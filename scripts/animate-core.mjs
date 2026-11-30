@@ -236,10 +236,58 @@ function compileMotion(motion, sel, key) {
   }
 }
 
+const COORD = '(-?(?:\\d+(?:\\.\\d+)?|\\.\\d+))';
+const RAIL = new RegExp(`^M\\s*${COORD}[ ,]+${COORD}\\s*([HVL])\\s*${COORD}(?:[ ,]+${COORD})?\\s*$`);
+
+function sliderMotions(name, parts, { rail, knob, axis = 'x', distance, dur, delay }) {
+  const dimension = axis === 'x' ? 0 : axis === 'y' ? 1 : -1;
+  const fail = (reason) => { throw new Error(`${name}: ${reason}`); };
+  if (dimension < 0 || !Array.isArray(rail) || rail.length !== 2
+    || new Set([...rail, knob]).size !== 3
+    || ![...rail, knob].every((i) => Number.isInteger(i) && parts[i] && !parts[i].clip && !parts[i].stencil)
+    || !Number.isFinite(distance) || distance === 0) fail('invalid slider parts, axis or distance');
+  const rails = rail.map((i) => {
+    const part = parts[i];
+    const m = RAIL.exec(part.d);
+    if (!m || !/\bstroke="/.test(part.attrs) || /\bstroke-dash/.test(part.attrs)) fail('slider rails must be straight, solid strokes');
+    const [, x, y, command, a, b] = m;
+    if ((command === 'L') !== (b !== undefined)) fail('invalid slider rail endpoint');
+    const start = [Number(x), Number(y)];
+    const end = command === 'H' ? [Number(a), start[1]] : command === 'V' ? [start[0], Number(a)] : [Number(a), Number(b)];
+    const fixed = 1 - dimension;
+    if (start[fixed] !== end[fixed]) fail('slider rail is not aligned with its axis');
+    const [lo, hi] = [start[dimension], end[dimension]].sort((a, b) => a - b);
+    return { i, part, lo, hi, cross: start[fixed] };
+  });
+  const [low, high] = rails;
+  if (low.cross !== high.cross || low.part.translate.some((n, i) => n !== high.part.translate[i])
+    || low.lo >= low.hi || low.hi >= high.lo || high.lo >= high.hi
+    || low.hi + distance <= low.lo || high.lo + distance >= high.hi) fail('slider travel must stay between aligned rails');
+
+  const common = { type: 'keyframes', dur: dur ?? 2.2, delay };
+  const frames = (base, peak) => ({ '0%,36%,100%': base, '14%,19%': peak });
+  const length = high.hi - low.lo;
+  // Dash each rail from its fixed outer end so the moving endpoints keep their original round caps.
+  return [
+    { ...common, parts: [knob], frames: frames('transform:none', `transform:translate${axis.toUpperCase()}(${num(distance)}px)`) },
+    ...rails.map(({ i, part, cross }, side) => {
+      const start = side ? high.hi : low.lo;
+      const end = side ? low.lo : high.hi;
+      const point = dimension === 0 ? `${num(start)} ${num(cross)}` : `${num(cross)} ${num(start)}`;
+      part.d = `M${point}${dimension === 0 ? 'H' : 'V'}${num(end)}`;
+      part.attrs += ' stroke-dasharray="1 2"';
+      const offset = (delta) => {
+        const visible = side ? high.hi - (high.lo + delta) : low.hi + delta - low.lo;
+        return `stroke-dashoffset:${Number((1 - visible / length).toFixed(7))}`;
+      };
+      return { ...common, parts: [i], base: offset(0), frames: frames(offset(0), offset(distance)) };
+    }),
+  ];
+}
+
 /**
  * Animate one icon. `svg` is the source artwork (Regular `spec.source`, or
  * the icon itself); `extras` maps each icon in `spec.add` to its artwork.
- * `spec` is { source?, split?, add?: [{ icon, parts }], roll?, motions: [...] }.
  */
 export function animateSvg(name, svg, spec, extras = {}) {
   if (!NAME_RE.test(name)) throw new Error(`Invalid name: ${name}`);
@@ -273,6 +321,14 @@ export function animateSvg(name, svg, spec, extras = {}) {
   }
   const prefix = `fa-${name}`;
   const motions = [...spec.motions];
+  if (spec.sliders !== undefined) {
+    if (!Array.isArray(spec.sliders) || spec.sliders.length > 3) throw new Error(`${name}: expected at most three sliders`);
+    const indexes = spec.sliders.flatMap(({ rail, knob }) => [...(Array.isArray(rail) ? rail : []), knob]);
+    if (new Set(indexes).size !== indexes.length || motions.some((motion) => motion.parts?.some((i) => indexes.includes(i)))) {
+      throw new Error(`${name}: slider parts cannot share another motion`);
+    }
+    for (const slider of spec.sliders) motions.push(...sliderMotions(name, parts, slider));
+  }
   let slot;
   const roll = spec.roll;
   if (roll) {
