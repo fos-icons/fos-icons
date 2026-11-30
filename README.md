@@ -16,6 +16,7 @@ consistently, from design to code. Icon count is not the success metric.
 | Framework | Package | Source |
 | --- | --- | --- |
 | React | `@fos-icons/react` | [packages/react](packages/react/) |
+| React Native / Expo | `@fos-icons/react-native` (local build) | [packages/react-native](packages/react-native/) |
 | Vue | `@fos-icons/vue` | [packages/vue](packages/vue/) |
 | Svelte | `@fos-icons/svelte` | [packages/svelte](packages/svelte/) |
 | SolidJS | `@fos-icons/solid` | [packages/solid](packages/solid/) |
