@@ -14,8 +14,9 @@ Changes are recorded under Unreleased until a release is tagged.
   before, so alert-circle and alert-square no longer share a shape. Window
   and layout frames (window, cursor-window, gauge-window, layout-*, table)
   and the calendar family take the same 4.24 radius and keep their
-  proportions. triangle, triangle-down/left/right and alert-triangle get
-  matching 1.0 fillets. 92 icons change in all four styles at every optical
+  proportions. triangle, triangle-down/left/right, alert-triangle and the
+  triangle inside triangle-circle get matching 2.0 fillets, scaled so each
+  keeps its footprint on the grid. 92 icons change in all four styles at every optical
   size, plus 24 presets built on calendar and window. Filled silhouettes
   follow the new outlines. The animations on the ten animated icons are
   unchanged.
