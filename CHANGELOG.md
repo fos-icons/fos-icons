@@ -6,6 +6,20 @@ Changes are recorded under Unreleased until a release is tagged.
 
 ### Added
 
+- **Standard container shapes (2026-11-30).** Containers now follow one rule
+  per shape. `*-circle` icons (search-circle, triangle-circle,
+  gauge-circle-low) use the Fos squircle. `*-square` icons use a true rounded
+  square, 16.75 wide with a 4.24 corner radius (the arrow-square-down shape).
+  This replaces the squircles, clipped corners and small radii they used
+  before, so alert-circle and alert-square no longer share a shape. Window
+  and layout frames (window, cursor-window, gauge-window, layout-*, table)
+  and the calendar family take the same 4.24 radius and keep their
+  proportions. triangle, triangle-down/left/right and alert-triangle get
+  matching 1.0 fillets. 92 icons change in all four styles at every optical
+  size, plus 24 presets built on calendar and window. Filled silhouettes
+  follow the new outlines. The animations on the ten animated icons are
+  unchanged.
+
 - **Animated Essentials (2026-11-30).** Added 67 animations to complete the
   Essentials category. Each uses the Regular drawing, with CSS-only motion
   and a static reduced-motion fallback.
