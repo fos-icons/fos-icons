@@ -133,6 +133,11 @@ Changes are recorded under Unreleased until a release is tagged.
 
 ### Changed
 
+- **A bolder Refresh badge (2026-11-30).** The `refresh` modifier is now two
+  heavy arcs with solid arrowheads, close in weight to the Upload badge and
+  a little narrower, so it holds up on top of other icons. Its clearance is
+  redrawn to match, and credit-card-refresh and refresh-window are
+  re-exported at every size.
 - **edit-circle and edit-square use the `edit` modifier.** They are now
   presets (circle / square-rounded + edit, top-right) like edit-window and
   user-edit. Their animations still wiggle the pencil:

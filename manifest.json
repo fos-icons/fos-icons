@@ -36846,10 +36846,10 @@
         "duotone": "icons/duotone/credit-card-refresh.svg"
       },
       "sha256": {
-        "regular": "3d5f1ed02922cfae5a9d69e944ec3d8d2d0f7a62fbd4a79bacec1d5e4e7a54f5",
-        "filled": "4abd96af311b521d81e76f4c6b91e83cbfd95927b9f24aa7ea8189ea1bb59637",
-        "duocolor": "63a8ce80825d1abb2d48a9bd6a3fd705c80fa69ba11037dbfce38d48ae83e68f",
-        "duotone": "ecc148b7912ba2840da3a63acd4d1288fc2f1816b380f47cd240b09e9df0616a"
+        "regular": "5a1608df6be3aa00f0569aebcc2e72e03e2d2bb1e9e002b20e0dd8799e645e68",
+        "filled": "dc4f2270abc80bab7b416b48f7c3806ecc49720ebf0ceebad87bbf4c47b6c625",
+        "duocolor": "7f0326daf1df7074fcee59cf6f659b1df515949ad1b1b614741aa0c97d08ba22",
+        "duotone": "1d6dc304970cafdbc6fb3ca4417b0f08a06aa25343227a2ea32ab372293dec72"
       },
       "duoAuthoring": {
         "version": 2,
@@ -36873,28 +36873,28 @@
       },
       "sizes": {
         "16": {
-          "regular": "f31e71c17eae97032cac987032c9386da48fd2bea4f1d06e993ad7cb4e127706",
-          "filled": "8098bc3bf22e9e341413cdc7a5c9b781b21bd26a9f674f0a441249dccfe38993",
-          "duocolor": "58ba4d80aed4ffb8e79d80f9f5ba816ecc868438171ae0e2ae3d416e02c525af",
-          "duotone": "8bed26cfd42b8178d969ad4ffd9032956c0a4381473bd86fe1f427b0bf50e787"
+          "regular": "c1e472f39a05d70b97ddd0a93685916439c517e1e318c9b5ce12eab4416a2a28",
+          "filled": "16118d11f5061980b25c2046a6a08385eb1075d399171e17458bce381787fd85",
+          "duocolor": "86a246b52e486a2ad98660b34b255c5e7746dee4525930cb4f7762b108a0aa89",
+          "duotone": "82e73b68bd880237e7a2093a18d1333efec3063fc4718875e14313c9c9ee1066"
         },
         "32": {
-          "regular": "d10bb840f489e35710e85ad8a1bd3f20ffb81d3595660e9aab4e429ed335304c",
-          "filled": "db4a77c03109f16354efd4796532a0f04f5e47b3466550d45fac91044d6360ba",
-          "duocolor": "bfdf1559f4006b3d69c5e6980bd653d4d8cbd901149fa24431c701466853f066",
-          "duotone": "98e22e19b0c28ef9cfd15ee2673518b0ce7c5f2844065b9b0d1fda65af8c38a0"
+          "regular": "bf857ab810a7af704a5b8d09ae29cea08469e57194b132c3616627b0a6b7b38f",
+          "filled": "d43f5e7c56132fbcbc64fe642da10478100592dc488b69e2429f4ae41ad8659f",
+          "duocolor": "e2b7af01b09692bdc190e78c723da74421d8fee0fab6a840f3fd1b024657713e",
+          "duotone": "50cf47a976bd6ff824f0285abfaa68b206f0b03e20b7047992443dbe405a9636"
         },
         "48": {
-          "regular": "0bb2296fa74e786971712f5d176fed8a2e97834a227a65afa9d379dbbea8b7aa",
-          "filled": "59af5019524c683115dc61f42009f3c511641d3f5c1bce8c01ef1a6aa0135482",
-          "duocolor": "2310401d471f905cc47f2d5c4b256affb58158be133f8bcf4990d264cbff9520",
-          "duotone": "f5aa95b1573fd4e886dd0befd4d7817ad971511959dce56f4fcfee6c70cf254e"
+          "regular": "c5adbed460029a7523e237d784510ea4387f95ed91d1823d47c4ca682c60ca6b",
+          "filled": "86549cf5a5a2c7944a457c81672f4785eebf5aa3fe153e72b5cb05060c6506c5",
+          "duocolor": "f33d0bfb1363c6302dbb3726b71992ee028ea61d75468c12f82f08a0c753029c",
+          "duotone": "60db5e545d86382a2793ea85349e8381d81d44b494b51e9fe9ba0de6c15da825"
         },
         "64": {
-          "regular": "86d94847e692854f4ae12226695ed09d99c00909afc4837aaff612278787cf99",
-          "filled": "461c49477a6c021941ff7c3511c9028485940c456d22823b0e243fec2748a3ec",
-          "duocolor": "abb817544b568c7f55bbc313c260519f16c325371aee6ad7f7cfc15957e25867",
-          "duotone": "3d65ea60af1d27908f972c1d86f3adfc0aa0ba625da6d36b701c42ee083110bf"
+          "regular": "89b1006d62bfe2c71d8b9bd0726446529eacb78fe06d242d9ab604bc14c7da20",
+          "filled": "c453894c5884f70d7beaba68008575b13d95364212971a33a38daef7d5d1a3a1",
+          "duocolor": "b005aca7a74f00e6feef16c7918996c35461e3730f1250029c1a22ba6f1d6c82",
+          "duotone": "2f1869468e4e72b8a23c708ff64b6f7dc5f907af66f0b0244cd41e832200fed9"
         }
       }
     },
@@ -97932,10 +97932,10 @@
         "duotone": "icons/duotone/refresh-window.svg"
       },
       "sha256": {
-        "regular": "adb71d17f92b505611dc911af7b13a2d78ef51ca9e9b0188a039195db5d5a6cc",
-        "filled": "3bcd7f793676a1f689f94902d8c51cf3e67959a9209b30ddee488720f2dc107f",
-        "duocolor": "4907d2b92af02c9d46a976ee08a4d24916fcd5ef8fc9508b4cfeabf8ad1df6a8",
-        "duotone": "735bf938a80eeba982b8e7b68896db1b1240371aa230cf337b655515b9d9e82e"
+        "regular": "3a12b8c9de42060d44e8c50b482f4bf98239be11625b77ce8aa404cdfe821e6b",
+        "filled": "12b4384c8be65bf4444de93762061ec30c20e4921bcb02bff87c2910ab396156",
+        "duocolor": "d91d313842bf58ee8a03777e1de600e724c2dc63a5f640aad88b47b1b10b9137",
+        "duotone": "59fd9383d90454543890734cebbf26825a8636ec4f185213aa7404a65f5e0a8c"
       },
       "duoAuthoring": {
         "version": 2,
@@ -97953,28 +97953,28 @@
       },
       "sizes": {
         "16": {
-          "regular": "b033638f7af250446a48c8bd16951ca82e4a1428480e46f76c972b2c04f49453",
-          "filled": "b2317640c199c61e3f5f19ff8cfb46dbfa1e24cab9ee2a3097de73cf7ed8d137",
-          "duocolor": "541cb737e837a67db7a14519053532ab7112c7c0b6584ca8e87b836c5d4dc115",
-          "duotone": "d5fc6e09028980ed0b56ccc2a5a9d9ebabd09814ee23408cb18ad32362062a98"
+          "regular": "73b5339f74795e5804dc191c40386edbea0daa6cbf5a1fe9f64930e9faa1e8ab",
+          "filled": "32ddaf940a6d5ebabb5e964ce07dd8a27b503c84f1b854fb5dc664cb67bdd4ea",
+          "duocolor": "e384f7306242615735a67d3a629df1ea76ee679cefc9a6d22032c94cfedfa984",
+          "duotone": "656555397c19bc4a9be73ff610bdbf45e98599e78d534f9826ed758e6c8a45fd"
         },
         "32": {
-          "regular": "bdc505b7a8767cf0e90fbc935cb55f828fc072e4db668e7dd3a2eec8cc8ce19e",
-          "filled": "226962269a4b661518b01a0aeb11227238ade74e90aabf9bc3ca3e35e50fd98e",
-          "duocolor": "0af79321b0dc3f4f4f6b4db476ec8c8c259f36fb1e0537efd53346cc5558d9e0",
-          "duotone": "3b6ad411a97f6a63a82c9193314a17a5ad4fde2a54e246f89682dbedff77cff5"
+          "regular": "065e1a51c80fadbec38354905b53fb58394adf038b7128eb49a01cb3dd7ccc6b",
+          "filled": "02d0f081eb4f6990163f94955e7a42cf02e3c12112197d5e067da589f62423f7",
+          "duocolor": "e91044bd7360b477cec0504d338ce8a3f40dca16e1f1f8c0af415aa7aff939d9",
+          "duotone": "54710bf3c203a34d22694e90df551fb877e906c59f2bc7353fd0a2abcb441f8f"
         },
         "48": {
-          "regular": "882489676220625edc736555543e8a93d8372c7dada2c59f4aa0dc7c89347eba",
-          "filled": "f49c0677ad1eb25a6279d8d00f671b3a341a30c9678b238da582ecf1dd28cddf",
-          "duocolor": "da5253696d768257998ae2cd85244f47cf094a56e490d75fff7225c90e0bdb14",
-          "duotone": "1d869917ed65950c2275dda7a935d41f633dccad300b0d318fbafb6e0e391f70"
+          "regular": "df4b848b11848d618c5356daaa5f05419c1643b65093907cfc0bb81fd0c8d31e",
+          "filled": "55e2a126589245e30e7ac31e3c421299b1d6a1c6d7e911ed4884cca72b03b021",
+          "duocolor": "18ec121e549829f69b2250547562f78faf1f9c0beaf49b0c9b4fbdb03e7250ea",
+          "duotone": "4edc0a91756cf9b39ce559863435ba654ba57629f4bc469ed1462774ebab80e7"
         },
         "64": {
-          "regular": "84d04472e96168383655a972f08e2b3ac197053da51b4a7d96af272643889366",
-          "filled": "27c94d2ff5ffe4f66793dac1e054894ef6435b95a7aa0ac055a1df3a6d697ef5",
-          "duocolor": "edf26018df93ac98a0eebe405e934b32d99aaaa0e46716346064fa326b2518ef",
-          "duotone": "1938cb0a104a38807992c31bbc26b91739451e5fdab95a1c6d0070b4e37d38e6"
+          "regular": "cc81745ec2ba7a5de52f3ecdda0eafdb2abc93f0093954314d6e3cdceaf2a122",
+          "filled": "80f8574f3916f46e9cb5a464157fa2e7b9931772880ef779f26300152235a9f8",
+          "duocolor": "2c25ce66e83a6db94b8261dd8300339471a52b9c52a2db73452fe1add1eecdb9",
+          "duotone": "d25f02098b5ce5c63e2dd66f118981d693e6183aa4dcb8a51f6c837692094588"
         }
       },
       "composition": {
