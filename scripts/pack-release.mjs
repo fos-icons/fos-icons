@@ -1,0 +1,177 @@
+import { execFileSync } from 'node:child_process';
+import { constants } from 'node:fs';
+import { copyFile, mkdir, mkdtemp, readFile, readdir, realpath, rm, writeFile } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { parseArgs } from 'node:util';
+
+const root = fileURLToPath(new URL('../', import.meta.url));
+const styles = {
+  free: ['regular', 'filled'],
+  pro: ['duocolor', 'duotone'],
+};
+const allStyles = Object.values(styles).flat();
+const dualBuild = {
+  'dist/esm': ['index.js', 'runtime.js'],
+  'dist/cjs': ['index.cjs', 'runtime.cjs'],
+  'dist/types': ['index.d.ts', 'index.d.cts', 'types.d.ts', 'types.d.cts'],
+};
+const builds = {
+  react: dualBuild,
+  vue: dualBuild,
+  svelte: { dist: ['index.js', 'index.d.ts', 'types.d.ts', 'Icon.svelte', 'runtime.js', 'attributes.js'] },
+  solid: { dist: ['index.js', 'index.d.ts', 'types.d.ts', 'client.js', 'server.js'] },
+  angular: { dist: ['index.js', 'index.d.ts', 'icon-base.js', 'icon-base.d.ts'] },
+  'react-native': { dist: ['index.js', 'index.d.ts', 'types.d.ts', 'runtime.js'] },
+};
+
+function narrowRoot(contents, selected, filename) {
+  const found = new Set();
+  const lines = contents.split(/\r?\n/).filter((line) => {
+    if (!line || /^'use (?:client|strict)';$/.test(line) ||
+      /^export type \{ [\w, ]+ \} from '\.\/types\.(?:js|cjs)';$/.test(line)) return true;
+    const style = /^export \* from '\.\/([a-z]+)\/index\.(?:js|cjs)';$/.exec(line)?.[1]
+      ?? /^Object\.defineProperty\(exports, '\w+', \{ enumerable: true, get: \(\) => require\('\.\/([a-z]+)\/[a-z0-9-]+\.cjs'\)\.\w+ \}\);$/.exec(line)?.[1];
+    if (!allStyles.includes(style)) throw new Error(`Unexpected generated root export in ${filename}: ${line}`);
+    found.add(style);
+    return selected.includes(style);
+  });
+  if (!selected.every((style) => found.has(style))) throw new Error(`Missing selected styles in ${filename}`);
+  return lines.join('\n');
+}
+
+export async function stagePackage({ framework, tier, source, target, version, license, preview = false }) {
+  const layout = builds[framework];
+  const selected = styles[tier];
+  if (!Object.hasOwn(builds, framework) || !Object.hasOwn(styles, tier)) throw new Error('Invalid framework or tier');
+  if (tier === 'pro' && !preview && !license?.trim()) throw new Error('A commercial license is required for a Pro release');
+  const input = JSON.parse(await readFile(path.join(source, 'package.json'), 'utf8'));
+  if (input.name !== `@fos-icons/${framework}`) throw new Error(`Unexpected input package: ${input.name}`);
+  const name = tier === 'pro' ? `@fos-icons-pro/${framework}` : input.name;
+  const exports = { '.': input.exports['.'] };
+  for (const style of selected) {
+    const entry = input.exports[`./${style}`];
+    const deep = input.exports[`./${style}/*`];
+    const fallback = input.exports['./*'];
+    if (!entry || (!deep && !fallback)) throw new Error(`Missing export map for ${framework}/${style}`);
+    exports[`./${style}`] = entry;
+    exports[`./${style}/*`] = deep ?? JSON.parse(JSON.stringify(fallback).replaceAll('/*', `/${style}/*`));
+  }
+  if (input.exports['./package.json']) exports['./package.json'] = input.exports['./package.json'];
+  const mit = await readFile(path.join(root, 'LICENSE'), 'utf8');
+  const manifest = {
+    name,
+    version,
+    description: `Fos Icons ${tier === 'pro' ? 'Duocolor and Duotone' : 'Regular and Filled'} for ${framework}`,
+    license: tier === 'pro' && !preview ? 'SEE LICENSE IN LICENSE' : 'MIT',
+    files: ['dist', 'LICENSE', 'NOTICE'],
+    exports,
+  };
+  for (const key of ['type', 'main', 'module', 'types', 'react-native', 'imports',
+    'sideEffects', 'dependencies', 'peerDependencies', 'peerDependenciesMeta', 'engines']) {
+    if (Object.hasOwn(input, key)) manifest[key] = input[key];
+  }
+  // npm can pack and install private packages, but refuses to publish them accidentally.
+  if (tier === 'pro' || preview) manifest.private = true;
+  else manifest.publishConfig = { access: 'public', registry: 'https://registry.npmjs.org/' };
+
+  await writeFile(path.join(target, 'package.json'), `${JSON.stringify(manifest, null, 2)}\n`);
+  await writeFile(path.join(target, 'LICENSE'), manifest.license === 'MIT' ? mit : license);
+  if (manifest.license !== 'MIT') await writeFile(path.join(target, 'NOTICE'), mit);
+  const installation = tier === 'pro'
+    ? `npm install ./fos-icons-pro-${framework}-${version}.tgz`
+    : `npm install ${name}`;
+  const example = tier === 'pro'
+    ? `import { CameraDuotone } from '${name}/duotone';`
+    : `import { CameraRegular } from '${name}/regular';`;
+  await writeFile(path.join(target, 'README.md'), `# ${name}\n\n${manifest.description}.\n\n`
+    + (preview ? '**Local preview. Not a production release.**\n\n' : '')
+    + (tier === 'pro' ? 'Download the matching archive from your Polar customer portal before installing.\n\n' : '')
+    + `\`\`\`sh\n${installation}\n\`\`\`\n\n`
+    + `\`\`\`js\n${example}\n\`\`\`\n`);
+
+  for (const [directory, common] of Object.entries(layout)) {
+    const from = path.join(source, directory);
+    const to = path.join(target, directory);
+    await mkdir(to, { recursive: true });
+    for (const file of common) {
+      if (file.startsWith('index.')) {
+        await writeFile(path.join(to, file), narrowRoot(await readFile(path.join(from, file), 'utf8'), selected, file));
+      } else {
+        await copyFile(path.join(from, file), path.join(to, file));
+      }
+    }
+    for (const style of selected) {
+      const entries = await readdir(path.join(from, style), { withFileTypes: true });
+      if (entries.length === 0) throw new Error(`Empty build output for ${framework}/${style}`);
+      await mkdir(path.join(to, style));
+      for (const entry of entries) {
+        if (!entry.isFile() || !/^[a-z0-9-]+\.(?:js|cjs|d\.ts|d\.cts)$/.test(entry.name)) {
+          throw new Error(`Unexpected build output for ${framework}/${style}: ${entry.name}`);
+        }
+      }
+      for (let offset = 0; offset < entries.length; offset += 64) {
+        await Promise.all(entries.slice(offset, offset + 64).map(({ name }) =>
+          copyFile(path.join(from, style, name), path.join(to, style, name))));
+      }
+    }
+  }
+}
+
+async function main() {
+  const { values } = parseArgs({ options: {
+    tier: { type: 'string' },
+    out: { type: 'string' },
+    framework: { type: 'string', multiple: true },
+    license: { type: 'string' },
+    preview: { type: 'boolean' },
+    version: { type: 'string' },
+  } });
+  const { tier, preview } = values;
+  const frameworks = [...new Set(values.framework ?? Object.keys(builds))];
+  if (!values.out || !Object.hasOwn(styles, tier) || frameworks.some((name) => !Object.hasOwn(builds, name))) {
+    throw new Error('Usage: npm run pack:release -- --tier <free|pro> --out <directory outside repo> [--framework <name>] [--version <x.y.z>] [--preview | --license <file>]');
+  }
+  if (values.version && !/^(?:0|[1-9]\d*)(?:\.(?:0|[1-9]\d*)){2}$/.test(values.version)) {
+    throw new Error('Pass --version as a release version (x.y.z).');
+  }
+  if (tier === 'pro' && !preview && !values.license) throw new Error('Pass --license for a Pro release or --preview for a local preview.');
+  const license = values.license ? await readFile(values.license, 'utf8') : undefined;
+  if (tier === 'pro' && !preview && !license.trim()) throw new Error('The commercial license file is empty.');
+  const out = await realpath(values.out);
+  const repo = await realpath(root);
+  if (out === repo || out.startsWith(`${repo}${path.sep}`)) throw new Error('Write the tarballs outside the repository.');
+  const scratch = await mkdtemp(path.join(tmpdir(), 'fos-package-release-'));
+  try {
+    const archives = [];
+    for (const framework of frameworks) {
+      const source = path.join(root, 'packages', framework);
+      execFileSync('npm', ['run', 'build'], { cwd: source, stdio: 'inherit' });
+      const target = path.join(scratch, framework);
+      await mkdir(target);
+      const cutoff = values.version ?? (framework === 'react-native' ? '0.2.0' : '0.5.0');
+      const version = preview ? `${cutoff}-preview.0` : cutoff;
+      await stagePackage({ framework, tier, source, target, version, license, preview });
+      const [packed] = JSON.parse(execFileSync('npm', ['pack', '--ignore-scripts', '--json'], {
+        cwd: target, encoding: 'utf8', maxBuffer: 32 * 1024 * 1024,
+      }));
+      if (packed.files.some(({ path: filename }) => filename.split('/').some(
+        (segment) => allStyles.includes(segment) && !styles[tier].includes(segment)))) {
+        throw new Error(`Unexpected style in ${packed.filename}`);
+      }
+      archives.push({ target, filename: packed.filename });
+    }
+    for (const { target, filename } of archives) {
+      const destination = path.join(out, filename);
+      await copyFile(path.join(target, filename), destination, constants.COPYFILE_EXCL);
+      console.log(destination);
+    }
+  } finally {
+    await rm(scratch, { recursive: true, force: true });
+  }
+}
+
+if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  await main();
+}

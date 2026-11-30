@@ -1,0 +1,80 @@
+import assert from 'node:assert/strict';
+import { execFileSync } from 'node:child_process';
+import { mkdir, mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import path from 'node:path';
+import { test } from 'node:test';
+import { stagePackage } from '../scripts/pack-release.mjs';
+
+test('packs installable free and Pro packages without exposing the other tier', async (t) => {
+  const scratch = await mkdtemp(path.join(tmpdir(), 'fos-test-release-'));
+  t.after(() => rm(scratch, { recursive: true, force: true }));
+  const source = path.join(scratch, 'source');
+  const esm = path.join(source, 'dist/esm');
+  const cjs = path.join(source, 'dist/cjs');
+  const types = path.join(source, 'dist/types');
+  for (const dir of [esm, cjs, types]) await mkdir(dir, { recursive: true });
+
+  const styles = ['regular', 'filled', 'duocolor', 'duotone'];
+  const exports = {
+    '.': { import: './dist/esm/index.js', require: './dist/cjs/index.cjs' },
+    './*': { import: './dist/esm/*.js', require: './dist/cjs/*.cjs' },
+  };
+  for (const style of styles) {
+    exports[`./${style}`] = { import: `./dist/esm/${style}/index.js`, require: `./dist/cjs/${style}/index.cjs` };
+    for (const dir of [esm, cjs, types]) await mkdir(path.join(dir, style));
+    await writeFile(path.join(esm, style, 'index.js'), `export { icon } from './camera.js';\n`);
+    await writeFile(path.join(esm, style, 'camera.js'), `export const icon = '${style}';\n`);
+    await writeFile(path.join(cjs, style, 'index.cjs'), `exports.icon = '${style}';\n`);
+  }
+  await writeFile(path.join(source, 'package.json'), JSON.stringify({ name: '@fos-icons/react', type: 'module', exports }));
+  for (const [dir, file] of [[esm, 'runtime.js'], [cjs, 'runtime.cjs'], [types, 'types.d.ts'], [types, 'types.d.cts']]) {
+    await writeFile(path.join(dir, file), '');
+  }
+  const rootExports = styles.map((style) => `export * from './${style}/index.js';`).join('\n') + '\n';
+  await writeFile(path.join(esm, 'index.js'), rootExports);
+  for (const file of ['index.d.ts', 'index.d.cts']) await writeFile(path.join(types, file), rootExports);
+  await writeFile(path.join(cjs, 'index.cjs'), styles.map((style) =>
+    `Object.defineProperty(exports, '${style}', { enumerable: true, get: () => require('./${style}/index.cjs').icon });`).join('\n') + '\n');
+  for (const style of styles) await writeFile(path.join(types, style, 'index.d.ts'), 'export declare const icon: string;\n');
+  await writeFile(path.join(source, 'dist/private-source.json'), '{}');
+
+  const app = path.join(scratch, 'app');
+  await mkdir(app);
+  await writeFile(path.join(app, 'package.json'), '{"private":true,"type":"module"}');
+  const archives = [];
+  for (const tier of ['free', 'pro']) {
+    const target = path.join(scratch, tier);
+    await mkdir(target);
+    const options = { framework: 'react', tier, source, target, version: '0.5.0' };
+    if (tier === 'pro') await assert.rejects(stagePackage(options), /commercial license/);
+    await stagePackage({ ...options, license: 'Release test terms' });
+    const manifest = JSON.parse(await readFile(path.join(target, 'package.json'), 'utf8'));
+    if (tier === 'pro') {
+      assert.equal(manifest.private, true);
+      assert.equal(await readFile(path.join(target, 'LICENSE'), 'utf8'), 'Release test terms');
+      assert.match(await readFile(path.join(target, 'NOTICE'), 'utf8'), /MIT License/);
+    }
+    const [{ filename, files }] = JSON.parse(execFileSync('npm', ['pack', '--json', '--ignore-scripts'], {
+      cwd: target, encoding: 'utf8',
+    }));
+    assert(!files.some(({ path: file }) => file.includes('private-source')));
+    const absent = tier === 'pro' ? ['regular', 'filled'] : ['duocolor', 'duotone'];
+    assert(!files.some(({ path: file }) => absent.some((style) => file.includes(`/${style}/`))));
+    archives.push(path.join(target, filename));
+  }
+  execFileSync('npm', ['install', '--offline', '--ignore-scripts', '--no-audit', '--no-fund', ...archives], { cwd: app });
+  execFileSync(process.execPath, ['--input-type=module', '-e', `
+    import assert from 'node:assert/strict';
+    import { createRequire } from 'node:module';
+    import { icon as regular } from '@fos-icons/react/regular/camera';
+    import { icon as duotone } from '@fos-icons-pro/react/duotone/camera';
+    const require = createRequire(import.meta.url);
+    assert.equal(regular, 'regular');
+    assert.equal(duotone, 'duotone');
+    assert.equal(require('@fos-icons/react').filled, 'filled');
+    assert.equal(require('@fos-icons-pro/react').duocolor, 'duocolor');
+    await assert.rejects(import('@fos-icons/react/duotone'), { code: 'ERR_PACKAGE_PATH_NOT_EXPORTED' });
+    await assert.rejects(import('@fos-icons-pro/react/regular'), { code: 'ERR_PACKAGE_PATH_NOT_EXPORTED' });
+  `], { cwd: app, encoding: 'utf8' });
+});

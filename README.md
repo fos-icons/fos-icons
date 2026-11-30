@@ -23,6 +23,26 @@ consistently, from design to code. Icon count is not the success metric.
 | Angular | `@fos-icons/angular` | [packages/angular](packages/angular/) |
 | Flutter | `fos_icons` (unpublished) | [packages/flutter](packages/flutter/) |
 
+### Preparing downloadable releases
+
+The release packer stages the static styles separately, without changing the
+development builds or publishing anything. Run `npm ci` in each framework
+package you intend to build. Use an existing output directory outside this
+checkout, and include `--preview` for local tests:
+
+```sh
+npm run pack:release -- --tier pro --framework react --preview --out /path/to/archives
+npm run pack:release -- --tier free --framework react --preview --out /path/to/archives
+```
+
+Free builds contain Regular and Filled; Pro builds contain Duocolor and
+Duotone. The packer does not include Animated or Flutter. Omit `--framework`
+to pack every npm framework. For a production Pro build, replace `--preview`
+with `--license /path/to/approved-license`. Pro archives are marked private
+to prevent accidental `npm publish`; install them from a downloaded file.
+Pass `--version x.y.z` for releases after the initial split. Already released
+MIT versions keep their original license.
+
 ## Plugins
 
 | Plugin | What it does | Source |
