@@ -6,6 +6,10 @@ Changes are recorded under Unreleased until a release is tagged.
 
 ### Added
 
+- **Animated Essentials (2026-11-30).** Added 67 animations to complete the
+  Essentials category. Each uses the Regular drawing, with CSS-only motion
+  and a static reduced-motion fallback.
+
 - **One search glass (2026-11-30).** Every search icon now uses the
   search-sparkles magnifier: search, zoom-in, zoom-out and search-scan at full
   size (centred), with search-circle and search-selection drawing it smaller

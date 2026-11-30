@@ -43,7 +43,19 @@ test('bad specs fail loudly', () => {
   assert.throws(() => animateSvg('x', svg, { motions: [{ type: 'spin', parts: [3] }] }), /out of range/);
   assert.throws(() => animateSvg('x', svg, { motions: [{ type: 'wobble', parts: [0] }] }), /Unknown motion/);
   assert.throws(() => animateSvg('Bad Name', svg, { motions: [] }), /Invalid name/);
-  assert.throws(() => parseParts('<svg><circle r="1"/></svg>'), /Unsupported/);
+  assert.throws(() => parseParts('<svg><circle cx="12" cy="8" r="0"/></svg>'), /Unsupported circle geometry/);
+  assert.throws(() => parseParts('<svg><rect width="2" height="2"/></svg>'), /Unsupported artwork/);
+});
+
+test('a filled circle stays one drawable part at its original center', () => {
+  const svg = '<svg><g transform="translate(-2 -3)"><circle cx="14" cy="11.5" r=".625" fill="currentColor"/></g></svg>';
+  assert.deepEqual(parseParts(svg, { split: true }), [{
+    attrs: 'fill="currentColor"',
+    d: 'M14.625 11.5A0.625 0.625 0 1 1 13.375 11.5A0.625 0.625 0 1 1 14.625 11.5Z',
+    translate: [-2, -3],
+  }]);
+  const output = animateSvg('info-test', svg, { motions: [{ type: 'pulse', parts: [0], origin: [12, 8.5] }] });
+  assert.match(output, /<path pathLength="1" fill="currentColor" d="M14\.625 [^"]+" transform="translate\(-2 -3\)"\/>/);
 });
 
 test('caller CSS cannot escape the style block', () => {

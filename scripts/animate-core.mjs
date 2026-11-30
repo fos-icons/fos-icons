@@ -59,17 +59,29 @@ export function parseParts(svg, { split = false } = {}) {
     outer = [Number(group[1]), Number(group[2] ?? 0)];
     inner = group[3];
   }
-  const paths = [...inner.matchAll(/<path\b([^>]*)\/>/g)];
-  const leftover = inner.replace(/<path\b[^>]*\/>/g, '');
-  if (!paths.length || leftover.trim()) throw new Error('Unsupported artwork: only paths, optionally in one translated group');
+  const drawing = /<(path|circle)\b([^>]*)\/>/g;
+  const shapes = [...inner.matchAll(drawing)];
+  const leftover = inner.replace(drawing, '');
+  if (!shapes.length || leftover.trim()) throw new Error('Unsupported artwork: only paths and circles, optionally in one translated group');
   const parts = [];
-  for (const [, attrs] of paths) {
+  for (const [, tag, attrs] of shapes) {
     const own = /\stransform="translate\(([-\d.]+)(?:[ ,]([-\d.]+))?\)"/.exec(attrs);
     if (/\stransform="(?!translate\()/.test(attrs)) throw new Error('Unsupported transform');
     const tx = outer[0] + Number(own?.[1] ?? 0);
     const ty = outer[1] + Number(own?.[2] ?? 0);
-    const d = /\sd="([^"]+)"/.exec(attrs)[1];
-    const rest = attrs.replace(/\s(?:d|transform)="[^"]*"/g, '').trim();
+    let d;
+    let rest;
+    if (tag === 'circle') {
+      const readNumber = (name) => Number(new RegExp(`\\s${name}="([-+]?(?:\\d+(?:\\.\\d+)?|\\.\\d+))"`).exec(attrs)?.[1]);
+      const [x, y, r] = ['cx', 'cy', 'r'].map(readNumber);
+      if (![x, y, r].every(Number.isFinite) || r <= 0) throw new Error('Unsupported circle geometry');
+      d = `M${num(x + r)} ${num(y)}A${num(r)} ${num(r)} 0 1 1 ${num(x - r)} ${num(y)}A${num(r)} ${num(r)} 0 1 1 ${num(x + r)} ${num(y)}Z`;
+      rest = attrs.replace(/\s(?:cx|cy|r|transform)="[^"]*"/g, '').trim();
+    } else {
+      d = /\sd="([^"]+)"/.exec(attrs)?.[1];
+      if (!d) throw new Error('Unsupported path geometry');
+      rest = attrs.replace(/\s(?:d|transform)="[^"]*"/g, '').trim();
+    }
     const pieces = split ? d.split(/(?=M)/).map((s) => s.trim()).filter(Boolean) : [d];
     for (const piece of pieces) parts.push({ attrs: rest, d: piece, translate: [tx, ty] });
   }
