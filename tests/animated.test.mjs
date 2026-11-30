@@ -81,3 +81,57 @@ test('animated presets keep the modifier clearance and move the badge alone', as
     assert.doesNotMatch(svg, /fos-[\w-]+-clearance/, `${name}: ids are scoped to the animated icon`);
   }
 });
+
+test('every Time & calendar icon has a playable asset', async () => {
+  const { icons } = JSON.parse(await readFile(new URL('../manifest.json', import.meta.url), 'utf8'));
+  const timeIcons = icons.filter(({ category }) => category === 'Time & calendar');
+  assert.ok(timeIcons.length);
+  for (const { name } of timeIcons) {
+    assert.match(built[name], new RegExp(`@keyframes fa-${name}-`), name);
+  }
+});
+
+test('numbered calendars stagger whole digits as the divider dips through the roll', () => {
+  for (const [name, svg] of Object.entries(built).filter(([name]) => /^calendar-month-\d+$/.test(name))) {
+    const [, definitions, body] = /(<defs>.*<\/defs>)(.*)<\/svg>/.exec(svg);
+    assert.match(definitions, new RegExp(`<clipPath id="fa-${name}-roll"[^>]*><rect`));
+    const wrapped = [...body.matchAll(new RegExp(`<g clip-path="url\\(#fa-${name}-roll\\)"><g class="fa-${name}-(\\d+)">(<path[^>]+/>)`, 'g'))]
+      .map(([, part, path]) => ({ part: Number(part), path }));
+    const { digits } = spec.icons[name].roll;
+    assert.equal(digits.length, name.split('-').at(-1).length);
+    const count = digits.flat().length;
+    assert.equal(wrapped.length, count * 2);
+    const rule = (part) => new RegExp(`\\.fa-${name}-${part}(?!\\d)[^{}]*\\{([^{}]*)\\}`).exec(svg)[1];
+    let copyIndex = count;
+    for (const [index, digit] of digits.entries()) {
+      const delay = index === 0 ? /1\) infinite/ : /1\) 0\.15s infinite/;
+      for (const part of digit) {
+        const copy = wrapped[copyIndex++];
+        assert.equal(copy.path, wrapped.find((entry) => entry.part === part).path);
+        assert.match(rule(part), delay);
+        assert.match(rule(copy.part), delay);
+        assert.match(rule(copy.part), /opacity:0;animation:/);
+      }
+    }
+    assert.match(svg, /0%,18%\{opacity:1;transform:translateY\(-7\.3px\)\}/);
+    assert.match(svg, /48%,100%\{transform:translateY\(7\.3px\)\}/);
+    const divider = rule(3).match(/animation:([\w-]+)/)[1];
+    assert.match(svg, new RegExp(`@keyframes ${divider}\\{[^]*?transform:translateY\\(1\\.65px\\)`));
+    assert.match(body, new RegExp(`<g class="fa-${name}-3"><path[^>]* d="M3\\.60938 17\\.941H20\\.3857"`));
+  }
+});
+
+test('calendar stencil badges keep their cutout, position, and source clipping rule', async () => {
+  for (const [name, rule] of [['calendar-alert', 'evenodd'], ['calendar-phone', 'nonzero'], ['clock-check', 'evenodd']]) {
+    const regular = await readFile(new URL(`../icons/regular/${name}.svg`, import.meta.url), 'utf8');
+    const parts = parseParts(regular);
+    const badge = parts.at(-1);
+    const id = `fa-${name}-2-stencil`;
+    const svg = built[name];
+    assert.ok(parts[0].clip);
+    assert.ok(badge.stencil);
+    assert.match(svg, new RegExp(`clip-rule="${rule}"`));
+    assert.match(svg, new RegExp(`<g class="fa-${name}-2"><svg x="${badge.translate[0]}" y="${badge.translate[1]}"`));
+    assert.ok(svg.includes(badge.stencil.markup.replace(`id="${badge.stencil.id}"`, `id="${id}"`).replace(`url(#${badge.stencil.id})`, `url(#${id})`)));
+  }
+});

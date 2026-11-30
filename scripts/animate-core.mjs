@@ -33,7 +33,9 @@ const px = ([x, y]) => `${num(x)}px ${num(y)}px`;
 
 // A composed preset (scripts/compose_svg.py at 24px): the base drawing clipped
 // by the modifier's clearance, then the badge in its own nested <svg>.
-const PRESET_RE = /^<defs><clipPath id="[\w-]+" clipPathUnits="userSpaceOnUse"><path fill-rule="evenodd" d="([-\d.\sMLCQZ]+)" clip-rule="evenodd"\/><\/clipPath><\/defs><g clip-path="url\(#[\w-]+\)"><svg width="24" height="24" fill="none" viewBox="0 0 24 24">([\s\S]*?)<\/svg><\/g><svg width="(\d+(?:\.\d+)?)" height="(\d+(?:\.\d+)?)" x="(-?[\d.]+)" y="(-?[\d.]+)"[^>]*viewBox="0 0 (\d+(?:\.\d+)?) (\d+(?:\.\d+)?)">([\s\S]*?)<\/svg>$/;
+const PRESET_RE = /^<defs><clipPath id="([\w-]+)" clipPathUnits="userSpaceOnUse"><path fill-rule="(evenodd|nonzero)" d="([-\d.+,\sAaCcEeHhLlMmQqSsTtVvZz]+)" clip-rule="\2"\/><\/clipPath><\/defs><g clip-path="url\(#\1\)"><svg width="24" height="24" fill="none" viewBox="0 0 24 24">([\s\S]*?)<\/svg><\/g><svg width="(\d+(?:\.\d+)?)" height="(\d+(?:\.\d+)?)" x="(-?[\d.]+)" y="(-?[\d.]+)"[^>]*viewBox="0 0 (\d+(?:\.\d+)?) (\d+(?:\.\d+)?)">([\s\S]*?)<\/svg>$/;
+const STENCIL_RE = /^<defs><mask id="([\w-]+)"[^<>]*><rect[^<>]*\/><svg[^<>]*>(?:<(?:path|rect|circle)[^<>]*\/>)+<\/svg><\/mask><\/defs><g mask="url\(#\1\)">(?:<(?:path|rect|circle)[^<>]*\/>)+<\/g>$/;
+const STENCIL_ATTR = /^(?:id|mask|width|height|x|y|viewBox|fill|fill-rule|clip-rule|mask-type|maskContentUnits|maskUnits|stroke(?:-width|-linecap|-linejoin)?|d|rx|ry|cx|cy|r)$/;
 
 /**
  * Split an icon's SVG into drawable parts, each with its absolute translate.
@@ -44,12 +46,26 @@ export function parseParts(svg, { split = false } = {}) {
   const body = svg.trim().replace(/^<svg\b[^>]*>/, '').replace(/<\/svg>$/, '');
   const preset = PRESET_RE.exec(body);
   if (preset) {
-    const [, clip, base, w, h, x, y, vw, vh, badge] = preset;
+    const [, , clipRule, clip, base, w, h, x, y, vw, vh, badge] = preset;
     if (Number(w) !== Number(vw) || Number(h) !== Number(vh)) throw new Error('Unsupported artwork: scaled preset badge');
     const wrap = (inner) => `<svg>${inner}</svg>`;
+    const stencil = STENCIL_RE.exec(badge);
+    if (stencil) {
+      for (const [, attributes] of badge.matchAll(/<[a-zA-Z]+([^<>]*?)\/?>/g)) {
+        const left = attributes.replace(/\s+([\w-]+)="[-\w.\s#(),+]*"/g, (attr, key) => STENCIL_ATTR.test(key) ? '' : attr);
+        if (left.trim()) throw new Error('Unsupported stencil badge attributes');
+      }
+    }
+    // A cutout and its painted badge travel together; separating the paths would lose the mask.
+    const badgeParts = stencil ? [{
+      d: '', attrs: '', translate: [Number(x), Number(y)],
+      stencil: { markup: badge, id: stencil[1], width: w, height: h },
+    }] : parseParts(wrap(badge), { split }).map((p) => ({
+      ...p, translate: [p.translate[0] + Number(x), p.translate[1] + Number(y)],
+    }));
     return [
-      ...parseParts(wrap(base), { split }).map((p) => ({ ...p, clip })),
-      ...parseParts(wrap(badge), { split }).map((p) => ({ ...p, translate: [p.translate[0] + Number(x), p.translate[1] + Number(y)] })),
+      ...parseParts(wrap(base), { split }).map((p) => ({ ...p, clip, clipRule })),
+      ...badgeParts,
     ];
   }
   let outer = [0, 0];
@@ -209,7 +225,7 @@ function compileMotion(motion, sel, key) {
 /**
  * Animate one icon. `svg` is the source artwork (Regular `spec.source`, or
  * the icon itself); `extras` maps each icon in `spec.add` to its artwork.
- * `spec` is { source?, split?, add?: [{ icon, parts }], motions: [...] }.
+ * `spec` is { source?, split?, add?: [{ icon, parts }], roll?, motions: [...] }.
  */
 export function animateSvg(name, svg, spec, extras = {}) {
   if (!NAME_RE.test(name)) throw new Error(`Invalid name: ${name}`);
@@ -221,6 +237,7 @@ export function animateSvg(name, svg, spec, extras = {}) {
   for (const [at, index] of Object.entries(spec.cuts ?? {}).sort((x, y) => Number(y[0]) - Number(x[0]))) {
     const part = parts[Number(at)];
     if (!part) throw new Error(`${name}: no part ${at} to cut`);
+    if (part.stencil) throw new Error(`${name}: cannot cut a stencil badge`);
     const commands = part.d.match(/[A-Za-z][^A-Za-z]*/g);
     if (!Number.isInteger(index) || index < 1 || index >= commands.length) throw new Error(`${name}: bad cut ${at}:${index}`);
     if (commands.slice(0, index + 1).some((c) => c[0] !== c[0].toUpperCase())) throw new Error(`${name}: cuts need absolute commands`);
@@ -241,20 +258,61 @@ export function animateSvg(name, svg, spec, extras = {}) {
     }
   }
   const prefix = `fa-${name}`;
+  const motions = [...spec.motions];
+  let slot;
+  const roll = spec.roll;
+  if (roll) {
+    const { digits, window } = roll;
+    if (!Array.isArray(digits) || !digits.length || digits.some((group) => !Array.isArray(group) || !group.length)
+      || new Set(digits.flat()).size !== digits.flat().length
+      || !Array.isArray(window) || window.length !== 4
+      || !window.every((n) => typeof n === 'number' && Number.isFinite(n) && n >= 0)
+      || !window[2] || !window[3] || window[0] + window[2] > 24 || window[1] + window[3] > 24) {
+      throw new Error(`${name}: roll needs distinct digit groups and an [x, y, width, height] window within the viewBox`);
+    }
+    const partCount = parts.length;
+    const [x, y, width, height] = window.map(num);
+    slot = `<clipPath id="${prefix}-roll" clipPathUnits="userSpaceOnUse"><rect x="${x}" y="${y}" width="${width}" height="${height}"/></clipPath>`;
+    // Both rows travel down together through a fixed window; at the end the
+    // identical, aligned copies swap so the original glyph is the rest pose.
+    const down = `transform:translateY(${height}px)`;
+    const up = `transform:translateY(-${height}px)`;
+    for (const [index, digit] of digits.entries()) {
+      const copies = digit.map((i) => {
+        if (!Number.isInteger(i) || i < 0 || i >= partCount || parts[i].clip || parts[i].stencil) {
+          throw new Error(`${name}: invalid roll part ${i}`);
+        }
+        parts[i] = { ...parts[i], roll: true };
+        return parts.push(parts[i]) - 1;
+      });
+      const common = { type: 'keyframes', dur: roll.dur ?? 2.2, delay: index * 0.15, ease: 'cubic-bezier(.42,0,.24,1)' };
+      motions.push(
+        { ...common, parts: digit, frames: { '0%,18%': 'transform:none', '48%,100%': down } },
+        { ...common, parts: copies, base: 'opacity:0', frames: { '0%,18%': `opacity:1;${up}`, '48%,100%': 'opacity:1;transform:none' } },
+      );
+    }
+  }
   const sel = (i) => {
     if (!Number.isInteger(i) || i < 0 || i >= parts.length) throw new Error(`${name}: part ${i} out of range (0-${parts.length - 1})`);
     return `.${prefix}-${i}`;
   };
-  const css = spec.motions.map((m, i) => compileMotion(m, sel, `${prefix}-m${i}`)).join('')
+  const css = motions.map((m, i) => compileMotion(m, sel, `${prefix}-m${i}`)).join('')
     + `@media (prefers-reduced-motion:reduce){.${prefix} *{animation:none!important}}`;
-  const clip = parts.find((p) => p.clip)?.clip;
-  const defs = clip
-    ? `<defs><clipPath id="${prefix}-clip" clipPathUnits="userSpaceOnUse"><path fill-rule="evenodd" clip-rule="evenodd" d="${clip}"/></clipPath></defs>`
+  const clipped = parts.find((p) => p.clip);
+  const clearance = clipped
+    ? `<clipPath id="${prefix}-clip" clipPathUnits="userSpaceOnUse"><path fill-rule="${clipped.clipRule}" clip-rule="${clipped.clipRule}" d="${clipped.clip}"/></clipPath>`
     : '';
-  const body = parts.map(({ attrs, d, translate: [x, y], clip: clipped }, i) => {
+  const defs = clearance || slot ? `<defs>${clearance}${slot ?? ''}</defs>` : '';
+  const body = parts.map(({ attrs, d, translate: [x, y], clip: clipped, stencil, roll: rolling }, i) => {
+    if (stencil) {
+      const { id, markup, width, height } = stencil;
+      const scoped = markup.replace(`id="${id}"`, `id="${prefix}-${i}-stencil"`).replace(`url(#${id})`, `url(#${prefix}-${i}-stencil)`);
+      return `<g class="${prefix}-${i}"><svg x="${num(x)}" y="${num(y)}" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}">${scoped}</svg></g>`;
+    }
     const t = x || y ? ` transform="translate(${num(x)} ${num(y)})"` : '';
     const c = clipped ? ` clip-path="url(#${prefix}-clip)"` : '';
-    return `<g class="${prefix}-${i}"${c}><path pathLength="1" ${attrs} d="${d}"${t}/></g>`;
+    const glyph = `<g class="${prefix}-${i}"${c}><path pathLength="1" ${attrs} d="${d}"${t}/></g>`;
+    return rolling ? `<g clip-path="url(#${prefix}-roll)">${glyph}</g>` : glyph;
   }).join('');
   return `<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" class="${prefix}"><style>${css}</style>${defs}${body}</svg>\n`;
 }
