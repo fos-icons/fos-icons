@@ -121,6 +121,17 @@ test('numbered calendars stagger whole digits as the divider dips through the ro
   }
 });
 
+test('spinning globes and the Ferris wheel leave the fixed parts at rest', () => {
+  const { globe, 'globe-slated': tilted, 'ferris-wheel': wheel } = built;
+  assert.match(globe, /<style>\.fa-globe-1\{[^}]*transform-origin:12px 12px;/);
+  assert.match(globe, /rotateY\(360deg\)/);
+  assert.match(tilted, /<style>\.fa-globe-slated-1\{[^}]*transform-origin:12px 9\.5px;/);
+  assert.match(tilted, /rotate\(-45deg\) perspective\(48px\) rotateY\(360deg\) rotate\(45deg\)/);
+  const [rotor] = /<style>([^{}]+)\{/.exec(wheel).slice(1);
+  assert.deepEqual(rotor.split(',').map((selector) => Number(selector.split('-').at(-1))), [0, 1, 3, 4, 5, 6, 7, 8]);
+  assert.match(wheel, /transform-origin:12px 10\.25px;/);
+});
+
 test('calendar stencil badges keep their cutout, position, and source clipping rule', async () => {
   for (const [name, rule] of [['calendar-alert', 'evenodd'], ['calendar-phone', 'nonzero'], ['clock-check', 'evenodd']]) {
     const regular = await readFile(new URL(`../icons/regular/${name}.svg`, import.meta.url), 'utf8');
