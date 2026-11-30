@@ -70,6 +70,26 @@ test('a retracting draw trims in either direction and returns to a full stroke',
   for (const invalid of [-1, 0, 1, '0.4']) assert.throws(() => make(invalid), /draw retract/);
 });
 
+test('slider rails move their inner endpoints with the knob without shifting the outer anchors', () => {
+  for (const [axis, low, high, lowOut, highOut] of [
+    ['x', 'M2 12H8', 'M12 12L22 12', 'M2 12H22', 'M22 12H2'],
+    ['y', 'M12 8L12 2', 'M12 12V22', 'M12 2V22', 'M12 22V2'],
+  ]) {
+    const artwork = (l) => `<svg><path stroke="currentColor" d="${l}${high}"/><path stroke="currentColor" d="M8 10C8 8 12 8 12 10Z"/></svg>`;
+    const build = (distance, svg = artwork(low)) => animateSvg('slider', svg, {
+      split: true, motions: [], sliders: [{ rail: [0, 1], knob: 2, axis, distance }],
+    });
+    const svg = build(2);
+    assert.ok(svg.includes(`stroke-dasharray="1 2" d="${lowOut}"`));
+    assert.ok(svg.includes(`stroke-dasharray="1 2" d="${highOut}"`));
+    assert.ok(svg.includes(`14%,19%{transform:translate${axis.toUpperCase()}(2px)}`));
+    assert.match(svg, /\.fa-slider-0\{stroke-dashoffset:0\.7;[^}]+\}@keyframes [^{]+\{0%,36%,100%\{stroke-dashoffset:0\.7\}14%,19%\{stroke-dashoffset:0\.6\}/);
+    assert.match(svg, /\.fa-slider-1\{stroke-dashoffset:0\.5;[^}]+\}@keyframes [^{]+\{0%,36%,100%\{stroke-dashoffset:0\.5\}14%,19%\{stroke-dashoffset:0\.6\}/);
+    assert.throws(() => build(10), /travel must stay between aligned rails/);
+    assert.throws(() => build(2, artwork('M2 2L8 8')), /not aligned/);
+  }
+});
+
 test('caller CSS cannot escape the style block', () => {
   const svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path stroke="currentColor" d="M1 1L2 2"/></svg>';
   const frames = (f) => () => animateSvg('x', svg, { motions: [{ type: 'keyframes', parts: [0], frames: f }] });

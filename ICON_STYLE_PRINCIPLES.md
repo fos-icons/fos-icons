@@ -59,6 +59,9 @@ not a generic wiggle:
 - Things that point move where they point: arrows and chevrons nudge in their
   direction. Double chevrons ripple one after the other; selectors spread
   outward; collapse icons move inward.
+- Slider knobs travel along their own axes while the frame and outer rail
+  ends stay still. The break in each rail follows the knob so no stroke shows
+  inside its hollow center.
 - Things that fill go from empty to full and hold. A battery adds its bars
   one by one (0 → 5, borrowed from `battery-full`). An hourglass starts with
   the top full and the bottom empty. The top drains quickly toward the neck

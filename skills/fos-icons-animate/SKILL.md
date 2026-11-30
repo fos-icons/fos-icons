@@ -50,6 +50,9 @@ Shaping the parts:
 - `"add": [{"icon": "hourglass-end", "parts": [4]}]` appends parts from another
   icon, such as the bottom sand of an hourglass. Hide added parts at rest
   with a `keyframes` motion's `base`.
+- In the curated generator, `"sliders": [{"rail": [0, 1], "knob": 2,
+  "distance": 2}]` moves the knob and the gap. Give the lower-coordinate rail
+  first, then the higher one. Use `"axis": "y"` for a vertical track.
 Every motion takes `parts`, `dur` (seconds), `delay`, and `ease`
 (`"linear"` or any CSS easing).
 
