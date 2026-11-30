@@ -108,6 +108,11 @@ download, upload, and more. They are built from the Regular artwork by
 [scripts/animate.mjs](scripts/animate.mjs), using the motions listed in
 [metadata/animated.json](metadata/animated.json).
 
+The full Time & calendar category is covered, including month and date
+variants, alarm and watch faces, and calendar badges. Numbered calendars
+roll the date down through a fixed window, with the right digit following
+the left on two-digit dates. The bottom divider dips while the frame stays still.
+
 ```sh
 npm run animate        # regenerate icons/animated/*.svg
 npm run animate:check  # CI: fail if a file is stale
