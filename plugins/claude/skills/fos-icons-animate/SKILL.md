@@ -55,7 +55,7 @@ Every motion takes `parts`, `dur` (seconds), `delay`, and `ease`
 
 | type | What it does | Options |
 | --- | --- | --- |
-| `draw` | Strokes draw in, one part after another | `span` (share of the cycle, 0.5), `reverse` (parts drawn from the end) |
+| `draw` | Strokes draw in, one part after another | `span` (share of the cycle, 0.5), `reverse` (parts drawn from the end), `retract` (fraction between 0 and 1 to trim and redraw from a fully drawn rest pose; use one continuous subpath per part) |
 | `reveal` | Parts appear one after another (none, then all) and hold | `span` (0.6) |
 | `spin` | Rotates, then rests | `deg` (360), `hold` (share of cycle at rest), `steps`, `origin` |
 | `pulse` | Heartbeat scale | `scale` (1.14), `origin` |

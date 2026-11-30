@@ -58,6 +58,18 @@ test('a filled circle stays one drawable part at its original center', () => {
   assert.match(output, /<path pathLength="1" fill="currentColor" d="M14\.625 [^"]+" transform="translate\(-2 -3\)"\/>/);
 });
 
+test('a retracting draw trims in either direction and returns to a full stroke', () => {
+  const svg = '<svg><path stroke="currentColor" d="M3 3H21"/><path stroke="currentColor" d="M3 5H21"/></svg>';
+  const make = (retract) => animateSvg('trace', svg, {
+    motions: [{ type: 'draw', parts: [0, 1], span: .8, reverse: [1], retract }],
+  });
+  const result = make(.4);
+  assert.match(result, /@keyframes fa-trace-m0-0\{0%\{[^}]+offset:0\}15\.2%\{[^}]+offset:0\.4\}40%,100%\{[^}]+offset:0\}/);
+  assert.match(result, /@keyframes fa-trace-m0-1\{0%,40%\{[^}]+offset:0\}55\.2%\{[^}]+offset:-0\.4\}80%,100%\{[^}]+offset:0\}/);
+  assert.doesNotMatch(result, /\.fa-trace-[01]\{[^}]*stroke-dasharray/);
+  for (const invalid of [-1, 0, 1, '0.4']) assert.throws(() => make(invalid), /draw retract/);
+});
+
 test('caller CSS cannot escape the style block', () => {
   const svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path stroke="currentColor" d="M1 1L2 2"/></svg>';
   const frames = (f) => () => animateSvg('x', svg, { motions: [{ type: 'keyframes', parts: [0], frames: f }] });
