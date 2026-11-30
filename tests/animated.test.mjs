@@ -71,7 +71,7 @@ test('caller CSS cannot escape the style block', () => {
 });
 
 test('animated presets keep the modifier clearance and move the badge alone', async () => {
-  for (const name of ['edit-circle', 'edit-square']) {
+  for (const name of ['edit-sparkles']) {
     const svg = built[name];
     const parts = parseParts(await readFile(new URL(`../icons/regular/${name}.svg`, import.meta.url), 'utf8'), { split: true });
     assert.ok(parts[0].clip, `${name}: base keeps its clearance`);

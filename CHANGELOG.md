@@ -152,6 +152,11 @@ Changes are recorded under Unreleased until a release is tagged.
 
 ### Changed
 
+- **edit-circle and edit-square match Figma again.** They are hand-drawn
+  icons (open squircle / open square with a pencil) instead of
+  `circle` / `square-rounded` + `edit` presets. Their animations wiggle the
+  pencil around its tip.
+
 - **A bolder Refresh badge (2026-11-30).** The `refresh` modifier is now two
   heavy arcs with solid arrowheads, close in weight to the Upload badge and
   a little narrower, so it holds up on top of other icons. Its clearance is
