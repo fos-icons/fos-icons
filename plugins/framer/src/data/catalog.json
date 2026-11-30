@@ -17098,6 +17098,20 @@
       ]
     },
     {
+      "name": "scissors-circle",
+      "category": "Workspace",
+      "tags": [
+        "cut",
+        "trim",
+        "clip",
+        "snip",
+        "shears",
+        "round",
+        "badge"
+      ],
+      "aliases": []
+    },
+    {
       "name": "scissors-dashed",
       "category": "Workspace",
       "tags": [
@@ -17112,6 +17126,35 @@
       "aliases": [
         "interface/scissors-dashed"
       ]
+    },
+    {
+      "name": "scissors-left",
+      "category": "Workspace",
+      "tags": [
+        "cut",
+        "trim",
+        "clip",
+        "snip",
+        "shears",
+        "reverse",
+        "flip"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "scissors-selection",
+      "category": "Workspace",
+      "tags": [
+        "cut out",
+        "crop",
+        "clip",
+        "snip",
+        "marquee",
+        "area",
+        "region",
+        "extract"
+      ],
+      "aliases": []
     },
     {
       "name": "scissors-sparkles",
@@ -17130,6 +17173,48 @@
         "generative cut",
         "ai scissors"
       ]
+    },
+    {
+      "name": "scissors-square",
+      "category": "Workspace",
+      "tags": [
+        "cut",
+        "trim",
+        "clip",
+        "snip",
+        "shears",
+        "box",
+        "tile"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "scissors-square-dashed",
+      "category": "Workspace",
+      "tags": [
+        "cut",
+        "trim",
+        "coupon",
+        "snip",
+        "cut line",
+        "perforation",
+        "tear"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "scissors-square-left",
+      "category": "Workspace",
+      "tags": [
+        "cut",
+        "trim",
+        "clip",
+        "snip",
+        "shears",
+        "box",
+        "reverse"
+      ],
+      "aliases": []
     },
     {
       "name": "scooter",
@@ -18790,6 +18875,19 @@
         "hexagram",
         "magen david",
         "hexagon star"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "star-off",
+      "category": "Shapes",
+      "tags": [
+        "unfavorite",
+        "remove favorite",
+        "unstar",
+        "no rating",
+        "disabled",
+        "hide"
       ],
       "aliases": []
     },
@@ -21574,7 +21672,7 @@
     },
     {
       "name": "Shapes",
-      "count": 74
+      "count": 75
     },
     {
       "name": "Sports & fitness",
@@ -21594,7 +21692,7 @@
     },
     {
       "name": "Workspace",
-      "count": 158
+      "count": 164
     }
   ],
   "styles": [

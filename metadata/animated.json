@@ -2952,9 +2952,7 @@
           "type": "pulse",
           "parts": [
             0,
-            1,
-            2,
-            3
+            1
           ],
           "scale": 1.2,
           "dur": 1.6
@@ -4021,9 +4019,7 @@
           "type": "keyframes",
           "parts": [
             0,
-            1,
-            2,
-            3
+            1
           ],
           "dur": 1.65,
           "frames": {
