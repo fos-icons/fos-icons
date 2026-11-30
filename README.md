@@ -40,7 +40,15 @@ npm run pack:release -- --tier free --framework react --preview --out /path/to/a
 
 Free builds contain Regular and Filled; Pro builds contain Duocolor and
 Duotone. The packer does not include Animated or Flutter. Omit `--framework`
-to pack every npm framework. For a production Pro build, omit `--preview`.
+to pack every npm framework. For a production Pro build, omit `--preview`
+and pass `--pro-source /path/to/private-artwork` from a clean public checkout.
+The private directory contains `pro-artwork.json` with `schemaVersion: 1`,
+the public commit as `publicRevision`, and a `files` map of canonical
+`icons/duocolor/<name>.svg` or `icons/duotone/<name>.svg` paths to SHA-256
+digests. The directory uses those same paths. Builds apply the verified
+private SVGs in temporary storage; artwork not listed in the map comes
+from the existing public catalog. This does not move or relicense that
+existing artwork.
 The downloaded `.tgz` includes the [Pro terms](PRO-LICENSE.md) as `LICENSE`
 and the MIT notice for reused material as `NOTICE`.
 Pro archives are marked private to prevent accidental `npm publish`;

@@ -1,10 +1,11 @@
 import { execFileSync } from 'node:child_process';
-import { constants } from 'node:fs';
+import { constants, existsSync } from 'node:fs';
 import { copyFile, mkdir, mkdtemp, readFile, readdir, realpath, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseArgs } from 'node:util';
+import { prepareProBuild } from './pro-build-input.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const styles = {
@@ -132,27 +133,39 @@ async function main() {
     tier: { type: 'string' },
     out: { type: 'string' },
     framework: { type: 'string', multiple: true },
+    'pro-source': { type: 'string' },
     preview: { type: 'boolean' },
     version: { type: 'string' },
   } });
   const { tier, preview } = values;
   const frameworks = [...new Set(values.framework ?? Object.keys(builds))];
   if (!values.out || !Object.hasOwn(styles, tier) || frameworks.some((name) => !Object.hasOwn(builds, name))) {
-    throw new Error('Usage: npm run pack:release -- --tier <free|pro> --out <directory outside repo> [--framework <name>] [--version <x.y.z>] [--preview]');
+    throw new Error('Usage: npm run pack:release -- --tier <free|pro> --out <directory outside repo> [--framework <name>] [--version <x.y.z>] [--preview] [--pro-source <directory>]');
   }
   if (values.version && !/^(?:0|[1-9]\d*)(?:\.(?:0|[1-9]\d*)){2}$/.test(values.version)) {
     throw new Error('Pass --version as a release version (x.y.z).');
   }
-  const license = tier === 'pro' && !preview ? await readFile(path.join(root, 'PRO-LICENSE.md'), 'utf8') : undefined;
-  if (tier === 'pro' && !preview) assertProLicense(license);
+  const isProRelease = tier === 'pro' && !preview;
+  const artworkRoot = values['pro-source'];
+  if (isProRelease && !artworkRoot) throw new Error('Production Pro builds require --pro-source <private artwork directory>.');
+  if (!isProRelease && artworkRoot) throw new Error('--pro-source is only valid for a production Pro build.');
+  const license = isProRelease ? await readFile(path.join(root, 'PRO-LICENSE.md'), 'utf8') : undefined;
+  if (isProRelease) assertProLicense(license);
   const out = await realpath(values.out);
   const repo = await realpath(root);
   if (out === repo || out.startsWith(`${repo}${path.sep}`)) throw new Error('Write the tarballs outside the repository.');
+  if (isProRelease) {
+    for (let dir = out; ; dir = path.dirname(dir)) {
+      if (existsSync(path.join(dir, '.git'))) throw new Error('Write Pro tarballs outside Git worktrees.');
+      if (dir === path.dirname(dir)) break;
+    }
+  }
   const scratch = await mkdtemp(path.join(tmpdir(), 'fos-package-release-'));
   try {
+    const buildRoot = isProRelease ? await prepareProBuild(root, artworkRoot, scratch, frameworks) : root;
     const archives = [];
     for (const framework of frameworks) {
-      const source = path.join(root, 'packages', framework);
+      const source = path.join(buildRoot, 'packages', framework);
       execFileSync('npm', ['run', 'build'], { cwd: source, stdio: 'inherit' });
       const target = path.join(scratch, framework);
       await mkdir(target);
