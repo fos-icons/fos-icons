@@ -130,11 +130,25 @@ function compileMotion(motion, sel, key) {
     case 'draw': {
       // Parts draw one after another within the first `span` of the cycle.
       const span = motion.span ?? 0.5;
+      const retract = motion.retract;
+      if (retract !== undefined && !(typeof retract === 'number' && retract > 0 && retract < 1)) {
+        throw new Error('draw retract must be a fraction between 0 and 1 (exclusive)');
+      }
       const reverse = new Set(motion.reverse ?? []);
       return parts.map((p, k) => {
         const a = (k * span) / parts.length;
         const b = ((k + 1) * span) / parts.length;
         const start = reverse.has(p) ? -1 : 1;
+        if (retract !== undefined) {
+          // Keep the full stroke outside the tracing interval, including reduced motion.
+          const dash = 'stroke-dasharray:1 2;stroke-dashoffset:';
+          const f = {
+            [`0%${a ? `,${pct(a)}` : ''}`]: `${dash}0`,
+            [pct(a + (b - a) * .38)]: `${dash}${num(start * retract)}`,
+            [`${pct(b)}${b < 1 ? ',100%' : ''}`]: `${dash}0`,
+          };
+          return `${sel(p)}{${loop(`${key}-${k}`)}}@keyframes ${key}-${k}{${fmt(f)}}`;
+        }
         const f = { [`0%${a ? `,${pct(a)}` : ''}`]: `stroke-dashoffset:${start}`, [`${pct(b)},100%`]: 'stroke-dashoffset:0' };
         return block(sel(p), f, `stroke-dasharray:1;${loop(`${key}-${k}`)}`).replace(`@keyframes ${key}{`, `@keyframes ${key}-${k}{`);
       }).join('');

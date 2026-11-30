@@ -4505,6 +4505,184 @@
         }
       ]
     },
+    "capsule-horizontal": {
+      "motions": [{ "type": "keyframes", "parts": [0], "dur": 1.65, "frames": { "25%": "transform:scaleX(.78)", "51%,100%": "transform:none" } }]
+    },
+    "capsule-vertical": {
+      "motions": [{ "type": "keyframes", "parts": [0], "dur": 1.65, "frames": { "25%": "transform:scaleY(.78)", "51%,100%": "transform:none" } }]
+    },
+    "circle": {
+      "motions": [{ "type": "draw", "parts": [0], "dur": 1.9, "span": 0.66, "retract": 0.42 }]
+    },
+    "circle-cut": {
+      "split": true,
+      "motions": [{ "type": "draw", "parts": [1, 3, 2, 5, 4], "dur": 2.45, "span": 0.83, "retract": 0.85, "reverse": [1, 2, 4] }]
+    },
+    "cone": {
+      "motions": [
+        { "type": "keyframes", "parts": [0, 1], "origin": [12, 20], "dur": 1.7, "frames": { "25%": "transform:scaleY(.83)", "56%,100%": "transform:none" } },
+        { "type": "draw", "parts": [1], "dur": 1.7, "span": 0.54, "retract": 0.54 }
+      ]
+    },
+    "cube": {
+      "split": true,
+      "motions": [{ "type": "draw", "parts": [2, 3, 1], "dur": 2.25, "span": 0.78, "retract": 0.85, "reverse": [1] }]
+    },
+    "cube-outline": {
+      "split": true,
+      "motions": [{ "type": "draw", "parts": [2, 3, 1, 4, 5, 6], "dur": 2.85, "span": 0.86, "retract": 0.82, "reverse": [1, 4] }]
+    },
+    "cuboid": {
+      "split": true,
+      "motions": [{ "type": "draw", "parts": [2, 3, 1], "dur": 2.25, "span": 0.78, "retract": 0.85, "reverse": [1] }]
+    },
+    "cylinder": {
+      "motions": [
+        { "type": "keyframes", "parts": [0, 1], "origin": [12, 20.5], "dur": 1.85, "frames": { "28%": "transform:scaleY(.84)", "58%,100%": "transform:none" } },
+        { "type": "draw", "parts": [1], "dur": 1.85, "span": 0.56, "retract": 0.66 }
+      ]
+    },
+    "decagon": {
+      "motions": [{ "type": "draw", "parts": [0], "dur": 2.05, "span": 0.65, "retract": 0.38, "reverse": [0] }]
+    },
+    "diamond": {
+      "motions": [{ "type": "keyframes", "parts": [0], "dur": 1.75, "frames": { "15%": "transform:scale(.88) rotate(0deg)", "34%": "transform:scale(.84) rotate(14deg)", "52%": "transform:scale(.88) rotate(0deg)", "68%,100%": "transform:none" } }]
+    },
+    "diamond-rounded": {
+      "motions": [{ "type": "keyframes", "parts": [0], "dur": 1.75, "frames": { "15%": "transform:scale(.88) rotate(0deg)", "34%": "transform:scale(.84) rotate(14deg)", "52%": "transform:scale(.88) rotate(0deg)", "68%,100%": "transform:none" } }]
+    },
+    "diamond-square": {
+      "motions": [{ "type": "keyframes", "parts": [1], "dur": 1.75, "frames": { "34%": "transform:rotate(14deg) scale(.84)", "68%,100%": "transform:none" } }]
+    },
+    "dodecagon": {
+      "motions": [{ "type": "draw", "parts": [0], "dur": 2.1, "span": 0.68, "retract": 0.38 }]
+    },
+    "ellipse-horizontal": {
+      "motions": [{ "type": "keyframes", "parts": [0], "dur": 1.8, "frames": { "26%": "transform:scale(.82,1.22)", "56%,100%": "transform:none" } }]
+    },
+    "ellipse-vertical": {
+      "motions": [{ "type": "keyframes", "parts": [0], "dur": 1.8, "frames": { "26%": "transform:scale(1.22,.82)", "56%,100%": "transform:none" } }]
+    },
+    "heptagon": {
+      "motions": [{ "type": "draw", "parts": [0], "dur": 1.9, "span": 0.63, "retract": 0.39 }]
+    },
+    "hexagon": {
+      "motions": [{ "type": "draw", "parts": [0], "dur": 1.85, "span": 0.62, "retract": 0.44 }]
+    },
+    "hexagon-rounded": {
+      "motions": [{ "type": "draw", "parts": [0], "dur": 1.85, "span": 0.62, "retract": 0.44 }]
+    },
+    "kite": {
+      "motions": [{ "type": "keyframes", "parts": [0], "origin": [12, 12], "dur": 1.9, "frames": { "19%": "transform:scale(.85) rotate(0deg)", "36%": "transform:scale(.85) rotate(-13deg)", "53%": "transform:scale(.85) rotate(8deg)", "73%,100%": "transform:none" } }]
+    },
+    "nonagon": {
+      "motions": [{ "type": "draw", "parts": [0], "dur": 2, "span": 0.64, "retract": 0.4 }]
+    },
+    "octagon": {
+      "motions": [{ "type": "draw", "parts": [0], "dur": 1.95, "span": 0.64, "retract": 0.37, "reverse": [0] }]
+    },
+    "octagon-rounded": {
+      "motions": [{ "type": "draw", "parts": [0], "dur": 1.95, "span": 0.64, "retract": 0.37, "reverse": [0] }]
+    },
+    "parallelogram": {
+      "motions": [{ "type": "keyframes", "parts": [0], "origin": [12, 18.5], "dur": 1.75, "frames": { "16%": "transform:scaleX(.82) skewX(0deg)", "32%": "transform:scaleX(.82) skewX(13deg)", "51%": "transform:scaleX(.82) skewX(0deg)", "67%,100%": "transform:none" } }]
+    },
+    "pentagon": {
+      "motions": [{ "type": "draw", "parts": [0], "dur": 1.8, "span": 0.61, "retract": 0.46 }]
+    },
+    "pentagon-rounded": {
+      "motions": [{ "type": "draw", "parts": [0], "dur": 1.8, "span": 0.61, "retract": 0.46 }]
+    },
+    "pyramid": {
+      "motions": [{ "type": "draw", "parts": [1], "dur": 1.8, "span": 0.62, "retract": 0.89 }]
+    },
+    "quarter-circle": {
+      "motions": [{ "type": "draw", "parts": [0], "dur": 1.8, "span": 0.63, "retract": 0.53 }]
+    },
+    "rectangle-landscape": {
+      "motions": [{ "type": "keyframes", "parts": [0], "dur": 1.8, "frames": { "25%": "transform:scaleX(.77)", "55%,100%": "transform:none" } }]
+    },
+    "rectangle-portrait": {
+      "motions": [{ "type": "keyframes", "parts": [0], "dur": 1.8, "frames": { "25%": "transform:scaleY(.77)", "55%,100%": "transform:none" } }]
+    },
+    "rectangle-rounded": {
+      "motions": [{ "type": "keyframes", "parts": [0], "dur": 1.8, "frames": { "25%": "transform:scaleX(.77)", "55%,100%": "transform:none" } }]
+    },
+    "ring": {
+      "motions": [{ "type": "keyframes", "parts": [1], "dur": 1.8, "frames": { "28%": "transform:scale(.69)", "60%,100%": "transform:none" } }]
+    },
+    "sector": {
+      "motions": [{ "type": "draw", "parts": [0], "dur": 1.85, "span": 0.64, "retract": 0.53, "reverse": [0] }]
+    },
+    "semicircle": {
+      "motions": [{ "type": "draw", "parts": [0], "dur": 1.85, "span": 0.64, "retract": 0.53 }]
+    },
+    "shape-circle-dashed": {
+      "split": true,
+      "motions": [{ "type": "keyframes", "parts": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11], "dur": 1.85, "stagger": 0.067, "frames": { "12%": "transform:scale(.81)", "28%,100%": "transform:none" } }]
+    },
+    "shape-circle-open": {
+      "motions": [{ "type": "draw", "parts": [0], "dur": 1.8, "span": 0.65, "retract": 0.62 }]
+    },
+    "shape-circle-partial": {
+      "motions": [{ "type": "draw", "parts": [0], "dur": 1.8, "span": 0.65, "retract": 0.62 }]
+    },
+    "shape-half-bottom": {
+      "split": true,
+      "motions": [{ "type": "keyframes", "parts": [3, 4, 5, 6, 7, 8, 9], "dur": 1.85, "stagger": 0.052, "frames": { "16%": "transform:translateY(1.7px)", "37%,100%": "transform:none" } }]
+    },
+    "shape-half-left": {
+      "split": true,
+      "motions": [{ "type": "keyframes", "parts": [3, 4, 5, 6, 7, 8, 9], "dur": 1.85, "stagger": 0.052, "frames": { "16%": "transform:translateX(-1.7px)", "37%,100%": "transform:none" } }]
+    },
+    "shape-half-right": {
+      "split": true,
+      "motions": [{ "type": "keyframes", "parts": [3, 4, 5, 6, 7, 8, 9], "dur": 1.85, "stagger": 0.052, "frames": { "16%": "transform:translateX(1.7px)", "37%,100%": "transform:none" } }]
+    },
+    "shape-half-top": {
+      "split": true,
+      "motions": [{ "type": "keyframes", "parts": [3, 4, 5, 6, 7, 8, 9], "dur": 1.85, "stagger": 0.052, "frames": { "16%": "transform:translateY(-1.7px)", "37%,100%": "transform:none" } }]
+    },
+    "shapes": {
+      "motions": [
+        { "type": "keyframes", "parts": [0], "origin": [7.75, 7.85], "dur": 1.95, "frames": { "16%": "transform:translate(-1px,-1px) scale(.72)", "44%,100%": "transform:none" } },
+        { "type": "keyframes", "parts": [1], "origin": [16.6, 8.4], "dur": 1.95, "frames": { "7%": "transform:none", "24%": "transform:translate(1px,-1px) scale(.7)", "52%,100%": "transform:none" } },
+        { "type": "keyframes", "parts": [2], "origin": [12, 16.7], "dur": 1.95, "frames": { "15%": "transform:none", "32%": "transform:translateY(1.2px) scale(.72)", "61%,100%": "transform:none" } }
+      ]
+    },
+    "sphere": {
+      "motions": [{ "type": "keyframes", "parts": [1], "dur": 1.9, "frames": { "15%": "transform:rotate(-13deg)", "42%": "transform:rotate(13deg)", "67%,100%": "transform:none" } }]
+    },
+    "square": {
+      "motions": [{ "type": "draw", "parts": [0], "dur": 1.75, "span": 0.62, "retract": 0.43 }]
+    },
+    "square-rounded": {
+      "motions": [{ "type": "draw", "parts": [0], "dur": 1.75, "span": 0.62, "retract": 0.43 }]
+    },
+    "squircle": {
+      "motions": [{ "type": "keyframes", "parts": [0], "dur": 1.85, "frames": { "18%": "transform:scale(.84,1)", "39%": "transform:scale(1,.84)", "65%,100%": "transform:none" } }]
+    },
+    "star-off": {
+      "motions": [{ "type": "draw", "parts": [1], "dur": 1.8, "span": 0.62, "retract": 0.69 }]
+    },
+    "trapezoid": {
+      "motions": [{ "type": "keyframes", "parts": [0], "origin": [12, 18.5], "dur": 1.75, "frames": { "25%": "transform:scale(1,.77)", "56%,100%": "transform:none" } }]
+    },
+    "triangle": {
+      "motions": [{ "type": "keyframes", "parts": [0], "origin": [12, 4.5], "dur": 1.65, "frames": { "25%": "transform:scaleY(.83)", "54%,100%": "transform:none" } }]
+    },
+    "triangle-circle": {
+      "motions": [{ "type": "keyframes", "parts": [1], "dur": 1.65, "frames": { "25%": "transform:translateY(-1.6px) scale(.93)", "54%,100%": "transform:none" } }]
+    },
+    "triangle-down": {
+      "motions": [{ "type": "keyframes", "parts": [0], "origin": [12, 19.5], "dur": 1.65, "frames": { "25%": "transform:scaleY(.83)", "54%,100%": "transform:none" } }]
+    },
+    "triangle-left": {
+      "motions": [{ "type": "keyframes", "parts": [0], "origin": [4.5, 12], "dur": 1.65, "frames": { "25%": "transform:scaleX(.83)", "54%,100%": "transform:none" } }]
+    },
+    "triangle-right": {
+      "motions": [{ "type": "keyframes", "parts": [0], "origin": [19.5, 12], "dur": 1.65, "frames": { "25%": "transform:scaleX(.83)", "54%,100%": "transform:none" } }]
+    },
     "zoom-out": {
       "motions": [
         {
