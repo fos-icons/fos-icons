@@ -6,6 +6,21 @@ Changes are recorded under Unreleased until a release is tagged.
 
 ### Added
 
+- **One search glass (2026-11-30).** Every search icon now uses the
+  search-sparkles magnifier: search, zoom-in, zoom-out and search-scan at full
+  size (centred), with search-circle and search-selection drawing it smaller
+  inside their frames. The `search` modifier badge uses the same solid glass,
+  so search-window, credit-card-search, filter-search and folder-search update
+  too. terminal-browser and browser-code are rebuilt on the browser base
+  (folded corner, header bar and dots). check-circle-broken loses the short
+  dash at the top right. All four styles at every optical size.
+
+- **Dollar and Coins modifiers.** The coin-stack modifier with a `$` is now
+  called **dollar**; **coins** is the same stack with no currency symbol. The
+  `$` is drawn as a fill so it passes the Regular stroke check.
+  **filter-dollar** is now a preset of filter with the dollar badge, so its
+  funnel matches the other filter-* icons.
+
 - **Scissors family, knife, and star-off (2026-11-30).** Redrew scissors as a
   line pair with two equal finger loops and straight crossing blades, now
   pointing right; scissors-dashed and scissors-sparkles follow. New icons:
