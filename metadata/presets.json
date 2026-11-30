@@ -1478,6 +1478,20 @@
       "componentSet": "169:100233"
     },
     {
+      "name": "filter-dollar",
+      "base": "filter",
+      "modifier": "dollar",
+      "position": "bottom-right",
+      "fit": null,
+      "source": {
+        "regular": "169:99348",
+        "filled": "169:99351",
+        "duocolor": "169:99362",
+        "duotone": "169:99365"
+      },
+      "componentSet": "169:99370"
+    },
+    {
       "name": "filter-edit",
       "base": "filter",
       "modifier": "edit",
