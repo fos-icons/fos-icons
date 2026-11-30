@@ -41,11 +41,17 @@ function narrowRoot(contents, selected, filename) {
   return lines.join('\n');
 }
 
+function assertProLicense(license) {
+  if (!license?.trim()) throw new Error('A commercial license is required for a Pro release');
+  if (/^Status: Draft\b/im.test(license)) throw new Error('A draft commercial license cannot be used for a Pro release');
+}
+
 export async function stagePackage({ framework, tier, source, target, version, license, preview = false }) {
   const layout = builds[framework];
   const selected = styles[tier];
   if (!Object.hasOwn(builds, framework) || !Object.hasOwn(styles, tier)) throw new Error('Invalid framework or tier');
-  if (tier === 'pro' && !preview && !license?.trim()) throw new Error('A commercial license is required for a Pro release');
+  const isProRelease = tier === 'pro' && !preview;
+  if (isProRelease) assertProLicense(license);
   const input = JSON.parse(await readFile(path.join(source, 'package.json'), 'utf8'));
   if (input.name !== `@fos-icons/${framework}`) throw new Error(`Unexpected input package: ${input.name}`);
   const name = tier === 'pro' ? `@fos-icons-pro/${framework}` : input.name;
@@ -64,7 +70,7 @@ export async function stagePackage({ framework, tier, source, target, version, l
     name,
     version,
     description: `Fos Icons ${tier === 'pro' ? 'Duocolor and Duotone' : 'Regular and Filled'} for ${framework}`,
-    license: tier === 'pro' && !preview ? 'SEE LICENSE IN LICENSE' : 'MIT',
+    license: isProRelease ? 'SEE LICENSE IN LICENSE' : 'MIT',
     files: ['dist', 'LICENSE', 'NOTICE'],
     exports,
   };
@@ -77,8 +83,8 @@ export async function stagePackage({ framework, tier, source, target, version, l
   else manifest.publishConfig = { access: 'public', registry: 'https://registry.npmjs.org/' };
 
   await writeFile(path.join(target, 'package.json'), `${JSON.stringify(manifest, null, 2)}\n`);
-  await writeFile(path.join(target, 'LICENSE'), manifest.license === 'MIT' ? mit : license);
-  if (manifest.license !== 'MIT') await writeFile(path.join(target, 'NOTICE'), mit);
+  await writeFile(path.join(target, 'LICENSE'), isProRelease ? license : mit);
+  if (isProRelease) await writeFile(path.join(target, 'NOTICE'), mit);
   const installation = tier === 'pro'
     ? `npm install ./fos-icons-pro-${framework}-${version}.tgz`
     : `npm install ${name}`;
@@ -88,6 +94,7 @@ export async function stagePackage({ framework, tier, source, target, version, l
   await writeFile(path.join(target, 'README.md'), `# ${name}\n\n${manifest.description}.\n\n`
     + (preview ? '**Local preview. Not a production release.**\n\n' : '')
     + (tier === 'pro' ? 'Download the matching archive from your Polar customer portal before installing.\n\n' : '')
+    + (isProRelease ? 'See [LICENSE](LICENSE) for the Pro terms and [NOTICE](NOTICE) for MIT-licensed material.\n\n' : '')
     + `\`\`\`sh\n${installation}\n\`\`\`\n\n`
     + `\`\`\`js\n${example}\n\`\`\`\n`);
 
@@ -124,21 +131,19 @@ async function main() {
     tier: { type: 'string' },
     out: { type: 'string' },
     framework: { type: 'string', multiple: true },
-    license: { type: 'string' },
     preview: { type: 'boolean' },
     version: { type: 'string' },
   } });
   const { tier, preview } = values;
   const frameworks = [...new Set(values.framework ?? Object.keys(builds))];
   if (!values.out || !Object.hasOwn(styles, tier) || frameworks.some((name) => !Object.hasOwn(builds, name))) {
-    throw new Error('Usage: npm run pack:release -- --tier <free|pro> --out <directory outside repo> [--framework <name>] [--version <x.y.z>] [--preview | --license <file>]');
+    throw new Error('Usage: npm run pack:release -- --tier <free|pro> --out <directory outside repo> [--framework <name>] [--version <x.y.z>] [--preview]');
   }
   if (values.version && !/^(?:0|[1-9]\d*)(?:\.(?:0|[1-9]\d*)){2}$/.test(values.version)) {
     throw new Error('Pass --version as a release version (x.y.z).');
   }
-  if (tier === 'pro' && !preview && !values.license) throw new Error('Pass --license for a Pro release or --preview for a local preview.');
-  const license = values.license ? await readFile(values.license, 'utf8') : undefined;
-  if (tier === 'pro' && !preview && !license.trim()) throw new Error('The commercial license file is empty.');
+  const license = tier === 'pro' && !preview ? await readFile(path.join(root, 'PRO-LICENSE.md'), 'utf8') : undefined;
+  if (tier === 'pro' && !preview) assertProLicense(license);
   const out = await realpath(values.out);
   const repo = await realpath(root);
   if (out === repo || out.startsWith(`${repo}${path.sep}`)) throw new Error('Write the tarballs outside the repository.');

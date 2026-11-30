@@ -42,18 +42,24 @@ test('packs installable free and Pro packages without exposing the other tier', 
   const app = path.join(scratch, 'app');
   await mkdir(app);
   await writeFile(path.join(app, 'package.json'), '{"private":true,"type":"module"}');
+  const proLicense = await readFile(new URL('../PRO-LICENSE.md', import.meta.url), 'utf8');
+  const mitLicense = await readFile(new URL('../LICENSE', import.meta.url), 'utf8');
   const archives = [];
   for (const tier of ['free', 'pro']) {
     const target = path.join(scratch, tier);
     await mkdir(target);
     const options = { framework: 'react', tier, source, target, version: '0.5.0' };
-    if (tier === 'pro') await assert.rejects(stagePackage(options), /commercial license/);
-    await stagePackage({ ...options, license: 'Release test terms' });
+    if (tier === 'pro') {
+      await assert.rejects(stagePackage(options), /commercial license is required/);
+      await assert.rejects(stagePackage({ ...options, license: 'Status: Draft for review.\n' }), /draft commercial license/);
+    }
+    await stagePackage({ ...options, license: proLicense });
     const manifest = JSON.parse(await readFile(path.join(target, 'package.json'), 'utf8'));
     if (tier === 'pro') {
       assert.equal(manifest.private, true);
-      assert.equal(await readFile(path.join(target, 'LICENSE'), 'utf8'), 'Release test terms');
-      assert.match(await readFile(path.join(target, 'NOTICE'), 'utf8'), /MIT License/);
+      assert.equal(manifest.license, 'SEE LICENSE IN LICENSE');
+    } else {
+      assert.equal(manifest.license, 'MIT');
     }
     const [{ filename, files }] = JSON.parse(execFileSync('npm', ['pack', '--json', '--ignore-scripts'], {
       cwd: target, encoding: 'utf8',
@@ -64,6 +70,11 @@ test('packs installable free and Pro packages without exposing the other tier', 
     archives.push(path.join(target, filename));
   }
   execFileSync('npm', ['install', '--offline', '--ignore-scripts', '--no-audit', '--no-fund', ...archives], { cwd: app });
+  const free = path.join(app, 'node_modules/@fos-icons/react');
+  const pro = path.join(app, 'node_modules/@fos-icons-pro/react');
+  assert.equal(await readFile(path.join(free, 'LICENSE'), 'utf8'), mitLicense);
+  assert.equal(await readFile(path.join(pro, 'LICENSE'), 'utf8'), proLicense);
+  assert.equal(await readFile(path.join(pro, 'NOTICE'), 'utf8'), mitLicense);
   execFileSync(process.execPath, ['--input-type=module', '-e', `
     import assert from 'node:assert/strict';
     import { createRequire } from 'node:module';

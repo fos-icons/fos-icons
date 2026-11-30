@@ -37,9 +37,11 @@ npm run pack:release -- --tier free --framework react --preview --out /path/to/a
 
 Free builds contain Regular and Filled; Pro builds contain Duocolor and
 Duotone. The packer does not include Animated or Flutter. Omit `--framework`
-to pack every npm framework. For a production Pro build, replace `--preview`
-with `--license /path/to/approved-license`. Pro archives are marked private
-to prevent accidental `npm publish`; install them from a downloaded file.
+to pack every npm framework. For a production Pro build, omit `--preview`.
+The downloaded `.tgz` includes the [Pro terms](PRO-LICENSE.md) as `LICENSE`
+and the MIT notice for reused material as `NOTICE`.
+Pro archives are marked private to prevent accidental `npm publish`;
+install them from a downloaded file.
 Pass `--version x.y.z` for releases after the initial split. Already released
 MIT versions keep their original license.
 
@@ -604,3 +606,7 @@ The Fos Icons core artwork and repository tooling are available under the
 [MIT License](LICENSE). Third-party brand artwork is **not included** in this
 grant or SVG package. Product names and trademarks belong to their respective
 owners; this project does not imply affiliation or endorsement.
+
+The [Fos Icons Pro License](PRO-LICENSE.md) applies only to new proprietary
+artwork distributed in the Pro packages. Anything already released under MIT
+keeps that license.
