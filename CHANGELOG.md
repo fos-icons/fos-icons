@@ -6,6 +6,17 @@ Changes are recorded under Unreleased until a release is tagged.
 
 ### Added
 
+- **Scissors family, knife, and star-off (2026-11-30).** Redrew scissors as a
+  line pair with two equal finger loops and straight crossing blades, now
+  pointing right; scissors-dashed and scissors-sparkles follow. New icons:
+  **scissors-left**, **scissors-circle**, **scissors-square**,
+  **scissors-square-left**, **scissors-square-dashed** (dashed bottom edge),
+  **scissors-selection** (scissors cutting along a dashed area), and
+  **star-off**. Redrew knife (straight spine, curved edge, capsule handle) and
+  cutlery to match. The download and upload modifiers now use a solid block
+  arrow, so every download/upload preset updates too. All four styles at every
+  optical size.
+
 - **Redraw batch (2026-11-28).** Softer, rounder corners on clapperboard,
   link-external, navigation-pointer(-off), flash(-off), first-aid-kit and
   tree-pine. Redrawn: attachment (a real gem paperclip), file-attachment (the
