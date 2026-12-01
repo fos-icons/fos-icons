@@ -546,12 +546,12 @@
       "position": "bottom-right",
       "fit": null,
       "source": {
-        "regular": "266:82635",
-        "filled": "266:82639",
-        "duocolor": "266:82641",
-        "duotone": "266:82645"
+        "regular": "345:157340",
+        "filled": "345:157344",
+        "duocolor": "345:157346",
+        "duotone": "345:157352"
       },
-      "componentSet": "266:82634"
+      "componentSet": "345:157339"
     },
     {
       "name": "clock-check",

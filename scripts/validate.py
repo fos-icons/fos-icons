@@ -16,6 +16,7 @@ ALL_STYLES = (*STYLES, *DUO_STYLES)
 ALLOWED = {
     "svg", "g", "path", "circle", "ellipse", "rect", "line",
     "polyline", "polygon", "defs", "clipPath", "mask", "use",
+    "linearGradient", "stop",
 }
 
 
@@ -48,7 +49,7 @@ def validate_svg(text, style, size=BASE_SIZE):
     def visit(node, definition=False, stroke_scale=1.0, width=None, painted=False):
         nonlocal visible_paints, geometry
         tag = node.tag.rsplit("}", 1)[-1]
-        definition = definition or tag in {"defs", "mask", "clipPath"}
+        definition = definition or tag in {"defs", "mask", "clipPath", "linearGradient"}
         if tag == "svg" and node is not root:
             try:
                 box = [float(value) for value in node.get("viewBox", "").split()]
@@ -88,9 +89,13 @@ def validate_svg(text, style, size=BASE_SIZE):
                 secondary = style in DUO_STYLES and re.fullmatch(
                     r"var\(--fos-secondary, #[0-9A-Fa-f]{6}\)", value,
                 )
-                if value not in {"none", "currentColor"} and not secondary:
+                # Duotone's shade is a local gradient whose stops are themed (checked below).
+                gradient = style == "duotone" and attr == "fill" and re.fullmatch(r"url\(#[^)]+\)", value)
+                if value not in {"none", "currentColor"} and not secondary and not gradient:
                     errors.append(f"Non-themable {attr}: {value}")
                 visible_paints += value == "currentColor" or bool(secondary)
+            if attr == "stop-color" and value != "currentColor":
+                errors.append(f"Non-themable stop-color: {value}")
             if attr == "stroke-width" and painted and style in stroked_styles and not definition:
                 try:
                     if abs(float(value) * stroke_scale - target) > 0.001:

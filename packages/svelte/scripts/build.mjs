@@ -9,7 +9,8 @@ import { aliasModule, iconAliasExports } from '../../../scripts/icon-aliases.mjs
 export const packageRoot = fileURLToPath(new URL('../', import.meta.url));
 const styles = ['regular', 'filled', 'duocolor', 'duotone'];
 const tags = new Set(['svg', 'g', 'path', 'circle', 'ellipse', 'rect', 'line',
-  'polyline', 'polygon', 'defs', 'clipPath', 'mask', 'use']);
+  'polyline', 'polygon', 'defs', 'clipPath', 'mask', 'use',
+  'linearGradient', 'stop']);
 const namespace = 'http://www.w3.org/2000/svg';
 
 export function componentName(name, style) {
