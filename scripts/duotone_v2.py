@@ -523,8 +523,10 @@ def _image_family(name):
     return f
 
 OVERRIDES = {
+    # colour venn: dark overlap lenses on light discs
+    'colors': {'only': _ext('duotone_v2_colors', 'duo')},
     # film: knocked-out frame lines dark on a light strip
-    'film': {'only': _knock('M12 3.625C18.482 3.625 19.537 4.8 19.537 12C19.537 19.2 18.482 20.375 12 20.375C5.518 20.375 4.462 19.2 4.462 12C4.462 4.8 5.518 3.625 12 3.625Z')},
+    'film': {'only': _knock('M7.8618 3.625H16.1382C18.4782 3.625 20.375 5.5219 20.375 7.8618V16.1382C20.375 18.4782 18.4782 20.375 16.1382 20.375H7.8618C5.5219 20.375 3.625 18.4782 3.625 16.1382V7.8618C3.625 5.5219 5.5219 3.625 7.8618 3.625Z')},
     # image family: light frame, dark sun + horizon, dark badge
     **{n: {'only': _image_family(n)} for n in ('image', 'image-4k', 'image-4k-sparkles', 'image-check', 'image-down', 'image-hd', 'image-hd-sparkles',
         'image-indent-left', 'image-indent-right', 'image-left', 'image-plus', 'image-right', 'image-sparkles', 'image-up', 'image-user',
