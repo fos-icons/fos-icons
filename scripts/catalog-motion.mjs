@@ -62,6 +62,77 @@ export const springStudy = [
 
 export const interfaceChoreography = new Map(springStudy.map(([name, , motions]) => [name, motions]));
 
+const cue = (parts, frames, origin, ease = 'cubic-bezier(.22,1,.36,1)') => ({
+  type: 'keyframes', parts, dur: 2, ease, ...(origin ? { origin } : {}), frames,
+});
+const traceStroke = (parts, retract = .83, span = .56, reverse) => ({
+  type: 'draw', parts, retract, span, dur: 2, ...(reverse ? { reverse } : {}),
+});
+const pose = (parts, value, origin) => cue(parts, { '12%,60%': 'transform:none', '31%,42%': value }, origin);
+
+// From the left shoulder across the crown, each ray grows from its inner tip.
+export const lightbulbRays = [
+  [7, [4.6, 10.4]], [5, [6.85, 5.75]], [4, [12, 4]],
+  [6, [17.15, 5.75]], [8, [19.4, 10.4]],
+].map(([part, origin], i) => {
+  const start = 16 + i * 7;
+  return cue([part], {
+    '0%': 'transform:none;opacity:1',
+    [`11%,${start}%`]: 'transform:scale(.12);opacity:0',
+    [`${start + 6}%,100%`]: 'transform:none;opacity:1',
+  }, origin);
+});
+
+// Compress only the crease toward the fold hinge. The ink around the page stays pinned.
+const fold = cue([1], {
+  '8%,49%': 'transform:none', '26%': 'transform:scale(.44,.67)',
+}, [13.5, 3.5]);
+const shell = {
+  fold: [fold],
+  label: [fold],
+  add: [traceStroke([2, 3, 4, 5], .92, .64, [4])],
+  attach: [pose([3], 'transform:translateY(1.25px)')],
+  bookmark: [cue([2], { '12%': 'transform:scaleY(.68)', '43%,100%': 'transform:none' }, [11.1, 3.7])],
+  cancel: [cue([2], { '18%': 'opacity:.22', '42%,100%': 'opacity:1' })],
+  chart: [2, 3, 4].map((p, i) => cue([p], {
+    [`${10 + i * 5}%`]: 'transform:scaleY(.22)', [`${28 + i * 7}%,100%`]: 'transform:none',
+  }, [12, 17.6])),
+  check: [traceStroke([2], .94)],
+  code: [cue([2], { '14%': 'transform:translateX(1.65px)', '37%,100%': 'transform:none' }),
+    cue([3], { '14%': 'transform:translateX(-1.65px)', '37%,100%': 'transform:none' }),
+    cue([4], { '23%': 'transform:rotate(-18deg);opacity:.45', '48%,100%': 'transform:none;opacity:1' }, [12, 13.8])],
+  download: [cue([2, 3], {
+    '12%,18%': 'transform:translateY(-1.85px)', '37%,100%': 'transform:none',
+  }), cue([4], { '30%,42%': 'opacity:.48', '50%,100%': 'opacity:1' })],
+  export: [cue([2], {
+    '14%': 'transform:translate(-1px,1px);opacity:.45', '42%,100%': 'transform:none;opacity:1',
+  })],
+  heart: [cue([2], {
+    '12%': 'transform:scale(1.17)', '22%': 'transform:none',
+    '32%': 'transform:scale(1.09)', '47%,100%': 'transform:none',
+  }, [12, 14])],
+  lock: [settle([3], {
+    to: -1.65, start: 130, travel: 270, hold: 190, back: 260, physics: click,
+    limits: [-1.72, 0], draw: y,
+  })],
+  minus: [traceStroke([2], .94, .46)],
+  question: [traceStroke([2], .72, .43), cue([3], { '26%,36%': 'opacity:.16', '48%,100%': 'opacity:1' })],
+  remove: [cue([2, 3], { '15%': 'transform:scale(.09)', '32%,100%': 'transform:none' }, [12, 14.77]),
+    cue([4, 5], { '20%,28%': 'transform:scale(.09)', '46%,100%': 'transform:none' }, [12, 14.77])],
+  ruler: [traceStroke([3, 4, 5], .7, .64)],
+  search: [cue([2, 3], { '22%': 'transform:translate(-1.8px,.4px)', '43%': 'transform:translate(.75px,.9px)', '60%,100%': 'transform:none' })],
+  settings: [cue([2], { '12%,65%': 'transform:none', '36%,45%': 'transform:rotate(24deg)' }, [17.75, 17.75])],
+  shield: [cue([2], { '14%': 'transform:scale(.92) translateY(.5px)', '37%,100%': 'transform:none' }, [17.75, 17.75])],
+  sparkles: [traceStroke([2, 3], .37, .57),
+    cue([4], { '15%': 'transform:scale(.6)', '33%': 'transform:scale(1.12)', '48%,100%': 'transform:none' }, [17.75, 6.25])],
+  text: [traceStroke([2, 3])],
+};
+
+export function fileMotion(recipe) {
+  if (!Object.hasOwn(shell, recipe)) throw new Error(`Unknown file motion: ${recipe}`);
+  return shell[recipe];
+}
+
 function springEasing(physics, window) {
   const curve = spring({ keyframes: [0, 1], ...physics, restDelta: .0001, restSpeed: .002 });
   const end = curve.next(window).value;

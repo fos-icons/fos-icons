@@ -73,7 +73,13 @@ not a generic wiggle:
   minute hand turns 12× faster than its hour hand (3 s and 36 s).
 - Signals and progress reveal in order. Wi-Fi arcs light from the dot outward,
   sound waves fade from the speaker, and checks and crosses draw their strokes
-  in writing order.
+  in writing order. Lightbulb rays appear one by one from their inner tips;
+  the glass and base stay fixed. Do not add rays to variants drawn without them.
+- On a composed icon, animate the modifier before moving the base. Make an
+  exception for a meaningful detail, such as a file's folded corner cueing
+  the format label. Keep the document outline and label background still.
+  When a badge contains a line symbol, draw the symbol in writing order;
+  do not scale the badge. A chat badge writes one line at a time.
 - Attention icons (bell, alert) swing from their natural pivot, with a decay.
 - When a motion "doesn't look right", replace it; don't tune it. A mail flap
   flipping read as broken, so mail hops and wiggles instead.
@@ -99,9 +105,10 @@ motion, such as a switch snapping into place, and preserve the original easing
 on choreographed sequences. Continuous turns and stepped loaders keep their
 cadence. The speed multiplier scales durations and delays together.
 
-**Scope.** Animate the icons people use most (status, loading, actions,
-navigation), not the whole library. When one icon in a family is animated,
-animate the whole family (every chevron, not just one).
+**Scope.** Extend motion by meaning and preserve finished choreography.
+When one icon in a family is animated, animate the rest of the family
+with the same motion logic (every chevron, not just one). Leave an icon
+unanimated rather than adding a generic whole-icon move.
 
 **Code rules** (the generator enforces these):
 

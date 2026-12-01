@@ -329,6 +329,26 @@ export function animateSvg(name, svg, spec, extras = {}, playback = {}) {
   }
   const prefix = `fa-${name}`;
   const motions = [...spec.motions];
+  const label = spec.letterBadge;
+  const letterParts = new Set(Array.isArray(label?.letters) ? label.letters.flat() : []);
+  if (label) {
+    const back = parts[label.background];
+    if (!back || back.clip || back.stencil || back.attrs !== 'fill="currentColor"'
+      || !Array.isArray(label.letters) || !label.letters.length
+      || label.letters.some((letter) => !Array.isArray(letter) || !letter.length)
+      || letterParts.has(label.background) || letterParts.size !== label.letters.flat().length
+      || [...letterParts].some((i) => !Number.isInteger(i) || !parts[i] || parts[i].clip || parts[i].stencil
+        || parts[i].attrs !== back.attrs || parts[i].translate.some((v, j) => v !== back.translate[j]))) {
+      throw new Error(`${name}: letter badge needs a solid background and distinct letter contours at the same origin`);
+    }
+    // The counters travel with their letter. Only the knockout moves, not the badge.
+    for (const [i, letter] of label.letters.entries()) {
+      motions.push({
+        type: 'keyframes', parts: [letter[0]], dur: 2, delay: i * .082, ease: 'cubic-bezier(.22,1,.36,1)',
+        frames: { '0%,10%': 'transform:none', '22%,25%': 'transform:translateY(-1.35px);opacity:.2', '44%,100%': 'transform:none;opacity:1' },
+      });
+    }
+  }
   if (spec.sliders !== undefined) {
     if (!Array.isArray(spec.sliders) || spec.sliders.length > 3) throw new Error(`${name}: expected at most three sliders`);
     const indexes = spec.sliders.flatMap(({ rail, knob }) => [...(Array.isArray(rail) ? rail : []), knob]);
@@ -380,8 +400,13 @@ export function animateSvg(name, svg, spec, extras = {}, playback = {}) {
   const clearance = clipped
     ? `<clipPath id="${prefix}-clip" clipPathUnits="userSpaceOnUse"><path fill-rule="${clipped.clipRule}" clip-rule="${clipped.clipRule}" d="${clipped.clip}"/></clipPath>`
     : '';
-  const defs = clearance || slot ? `<defs>${clearance}${slot ?? ''}</defs>` : '';
+  const labelMask = label ? `<mask id="${prefix}-letter-label" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24" mask-type="luminance"><rect width="24" height="24" fill="white"/>${label.letters.map((letter) => {
+    const [x, y] = parts[letter[0]].translate;
+    return `<g class="${prefix}-${letter[0]}"><path fill="black" fill-rule="evenodd" d="${letter.map((i) => parts[i].d).join(' ')}" transform="translate(${num(x)} ${num(y)})"/></g>`;
+  }).join('')}</mask>` : '';
+  const defs = clearance || slot || labelMask ? `<defs>${clearance}${slot ?? ''}${labelMask}</defs>` : '';
   const body = parts.map(({ attrs, d, translate: [x, y], clip: clipped, stencil, roll: rolling }, i) => {
+    if (letterParts.has(i)) return '';
     if (stencil) {
       const { id, markup, width, height } = stencil;
       const scoped = markup.replace(`id="${id}"`, `id="${prefix}-${i}-stencil"`).replace(`url(#${id})`, `url(#${prefix}-${i}-stencil)`);
@@ -389,7 +414,8 @@ export function animateSvg(name, svg, spec, extras = {}, playback = {}) {
     }
     const t = x || y ? ` transform="translate(${num(x)} ${num(y)})"` : '';
     const c = clipped ? ` clip-path="url(#${prefix}-clip)"` : '';
-    const glyph = `<g class="${prefix}-${i}"${c}><path pathLength="1" ${attrs} d="${d}"${t}/></g>`;
+    const mask = label?.background === i ? ` mask="url(#${prefix}-letter-label)"` : '';
+    const glyph = `<g class="${prefix}-${i}"${c}${mask}><path pathLength="1" ${attrs} d="${d}"${t}/></g>`;
     return rolling ? `<g clip-path="url(#${prefix}-roll)">${glyph}</g>` : glyph;
   }).join('');
   return `<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" class="${prefix}"><style>${css}</style>${defs}${body}</svg>\n`;

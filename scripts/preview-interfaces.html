@@ -143,7 +143,7 @@ html[data-tab-hidden] .glyph svg * { animation: none !important; }
     </div>
     <figure class="featured">
       <div class="grid-guide"><div class="glyph" aria-hidden="true"><!-- FEATURE --></div></div>
-      <figcaption><code>toggle-on</code><span><!-- FEATURE_NOTE --></span></figcaption>
+      <figcaption><code><!-- FEATURE_NAME --></code><span><!-- FEATURE_NOTE --></span></figcaption>
     </figure>
   </header>
   <div class="toolbar" role="group" aria-label="Gallery controls" hidden>
@@ -190,7 +190,8 @@ html[data-tab-hidden] .glyph svg * { animation: none !important; }
     }
     for (const section of sections) {
       section.hidden = !section.querySelector('[data-icon]:not([hidden])');
-      nav.querySelector(`[href="#${section.id}"]`).hidden = section.hidden;
+      const link = nav.querySelector(`[href="#${section.id}"]`);
+      if (link) link.hidden = section.hidden;
     }
     nav.hidden = remaining === 0;
     empty.hidden = remaining !== 0;
