@@ -1851,6 +1851,36 @@
       "aliases": []
     },
     {
+      "name": "asterisk-12",
+      "category": "Essentials",
+      "tags": [
+        "star",
+        "burst",
+        "sunburst",
+        "wildcard",
+        "sparkle",
+        "spokes",
+        "twelve",
+        "loading"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "asterisk-8",
+      "category": "Essentials",
+      "tags": [
+        "star",
+        "burst",
+        "wildcard",
+        "required",
+        "footnote",
+        "sparkle",
+        "spokes",
+        "eight"
+      ],
+      "aliases": []
+    },
+    {
       "name": "at-sign",
       "category": "Communication",
       "tags": [
@@ -21624,7 +21654,7 @@
     },
     {
       "name": "Essentials",
-      "count": 93
+      "count": 95
     },
     {
       "name": "Files",

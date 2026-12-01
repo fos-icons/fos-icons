@@ -1,6 +1,6 @@
 {
   "name": "@fos-icons/react-native",
-  "version": "0.1.0",
+  "version": "0.5.0",
   "description": "Fos Icons for React Native and Expo",
   "license": "MIT",
   "type": "module",
@@ -8,23 +8,54 @@
   "react-native": "./dist/index.js",
   "types": "./dist/index.d.ts",
   "sideEffects": false,
-  "files": ["dist"],
+  "files": [
+    "dist"
+  ],
   "repository": {
     "type": "git",
     "url": "git+https://github.com/fos-icons/fos-icons.git",
     "directory": "packages/react-native"
   },
-  "publishConfig": { "access": "public" },
+  "publishConfig": {
+    "access": "public"
+  },
   "exports": {
-    ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" },
-    "./regular": { "types": "./dist/regular/index.d.ts", "default": "./dist/regular/index.js" },
-    "./filled": { "types": "./dist/filled/index.d.ts", "default": "./dist/filled/index.js" },
-    "./duocolor": { "types": "./dist/duocolor/index.d.ts", "default": "./dist/duocolor/index.js" },
-    "./duotone": { "types": "./dist/duotone/index.d.ts", "default": "./dist/duotone/index.js" },
-    "./regular/*": { "types": "./dist/regular/*.d.ts", "default": "./dist/regular/*.js" },
-    "./filled/*": { "types": "./dist/filled/*.d.ts", "default": "./dist/filled/*.js" },
-    "./duocolor/*": { "types": "./dist/duocolor/*.d.ts", "default": "./dist/duocolor/*.js" },
-    "./duotone/*": { "types": "./dist/duotone/*.d.ts", "default": "./dist/duotone/*.js" },
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./regular": {
+      "types": "./dist/regular/index.d.ts",
+      "default": "./dist/regular/index.js"
+    },
+    "./filled": {
+      "types": "./dist/filled/index.d.ts",
+      "default": "./dist/filled/index.js"
+    },
+    "./duocolor": {
+      "types": "./dist/duocolor/index.d.ts",
+      "default": "./dist/duocolor/index.js"
+    },
+    "./duotone": {
+      "types": "./dist/duotone/index.d.ts",
+      "default": "./dist/duotone/index.js"
+    },
+    "./regular/*": {
+      "types": "./dist/regular/*.d.ts",
+      "default": "./dist/regular/*.js"
+    },
+    "./filled/*": {
+      "types": "./dist/filled/*.d.ts",
+      "default": "./dist/filled/*.js"
+    },
+    "./duocolor/*": {
+      "types": "./dist/duocolor/*.d.ts",
+      "default": "./dist/duocolor/*.js"
+    },
+    "./duotone/*": {
+      "types": "./dist/duotone/*.d.ts",
+      "default": "./dist/duotone/*.js"
+    },
     "./package.json": "./package.json"
   },
   "scripts": {
