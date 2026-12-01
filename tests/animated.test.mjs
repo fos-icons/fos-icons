@@ -3,6 +3,7 @@ import { readFile } from 'node:fs/promises';
 import test from 'node:test';
 import { animateSvg, buildAnimated, loadSpec, parseParts } from '../scripts/animate.mjs';
 import { interfaceChoreography } from '../scripts/catalog-motion.mjs';
+import { Resvg } from '@resvg/resvg-js';
 
 const spec = await loadSpec();
 const built = await buildAnimated();
@@ -20,7 +21,7 @@ test('styles are scoped to the icon, so several can share one page', () => {
     const selectors = css.replace(/@keyframes [\w-]+\{(?:[^{}]*\{[^}]*\})*\}/g, '').replace(/@media[^{]*\{/g, '')
       .match(/(^|\})[^{}@]+(?=\{)/g).map((s) => s.replace(/^\}/, '').trim());
     for (const sel of selectors) {
-      for (const part of sel.split(',')) assert.match(part.trim(), new RegExp(`^\\.fa-${name}(-\\d+)?( \\*)?$`), `${name}: unscoped selector ${part}`);
+      for (const part of sel.split(',')) assert.match(part.trim(), new RegExp(`^\\.fa-${name}(-\\d+){0,2}( \\*)?$`), `${name}: unscoped selector ${part}`);
     }
     for (const [, key] of css.matchAll(/@keyframes ([\w-]+)/g)) assert.ok(key.startsWith(`fa-${name}-`), `${name}: keyframes ${key}`);
     assert.ok(css.includes(`@media (prefers-reduced-motion:reduce){.fa-${name} *{animation:none!important}}`));
@@ -112,6 +113,74 @@ test('animated presets keep the modifier clearance and move the badge alone', as
     assert.match(svg, new RegExp(`<clipPath id="fa-${name}-clip"`));
     assert.match(svg, new RegExp(`<g class="fa-${name}-0" clip-path="url\\(#fa-${name}-clip\\)">`));
     assert.doesNotMatch(svg, /fos-[\w-]+-clearance/, `${name}: ids are scoped to the animated icon`);
+  }
+});
+
+test('all file and composed icons have a playable animation', async () => {
+  const { icons } = JSON.parse(await readFile(new URL('../manifest.json', import.meta.url), 'utf8'));
+  for (const { name } of icons.filter(({ name, composition }) => composition || /^file(?:-|$)/.test(name))) {
+    assert.match(built[name], new RegExp(`@keyframes fa-${name}-`), name);
+  }
+});
+
+test('file labels keep transparent glyph counters and modifier artwork keeps its still silhouette', async () => {
+  const { icons } = JSON.parse(await readFile(new URL('../manifest.json', import.meta.url), 'utf8'));
+  const targets = icons.filter(({ name, composition }) =>
+    spec.icons[name]?.letterBadge || spec.icons[name]?.modifierMotion || (composition && !spec.icons[name]));
+  for (const { name } of targets) {
+    const regular = await readFile(new URL(`../icons/regular/${name}.svg`, import.meta.url), 'utf8');
+    const animated = built[name].replace(/<style>[\s\S]*?<\/style>/, '');
+    const raster = (source) => new Resvg(source, {
+      font: { loadSystemFonts: false },
+      fitTo: { mode: 'width', value: 72 },
+    }).render().pixels;
+    const expected = raster(regular);
+    const actual = raster(animated);
+    assert.equal(actual.length, expected.length, name);
+    let delta = 0;
+    for (let i = 3; i < actual.length; i += 4) delta += Math.abs(actual[i] - expected[i]);
+    // The mask and combined path can antialias edges slightly differently.
+    assert.ok(delta / (actual.length / 4) < 1, `${name}: still silhouette or transparent knockout changed (${delta})`);
+  }
+});
+
+test('file format letters move separately from the page and badge; action icons keep the page fixed', () => {
+  const pdf = built['file-pdf'];
+  assert.match(pdf, /<mask id="fa-file-pdf-letter-label"[^>]+mask-type="luminance"/);
+  assert.match(pdf, /class="fa-file-pdf-2" mask="url\(#fa-file-pdf-letter-label\)"/);
+  const css = (name) => /<style>([\s\S]+?)<\/style>/.exec(built[name])[1];
+  assert.match(css('file-pdf'), /translateY\(-1\.35px\)/);
+  assert.match(css('file-pdf'), /scale\(\.44,\.67\)/);
+  assert.doesNotMatch(css('file-pdf'), /\.fa-file-pdf-[02]\{/);
+  assert.match(css('file-lock'), /\.fa-file-lock-3\{/);
+  assert.doesNotMatch(css('file-lock'), /\.fa-file-lock-[012]\{/);
+});
+
+test('modifier traces draw the actual knockout while the badge background stays still', () => {
+  for (const [name, badge, steps] of [
+    ['image-check', 0, 1], ['image-user-check', 1, 1],
+    ['file-plus-corner', 0, 2], ['folder-minus', 0, 1], ['mobile-phone-chat', 0, 2],
+  ]) {
+    const svg = built[name];
+    const key = `fa-${name}-badge-${badge}`;
+    assert.match(svg, new RegExp(`<mask[^>]+>(?:(?!</mask>)[\\s\\S])+class="fa-${name}-${badge}-1"`), name);
+    const guides = [...svg.matchAll(new RegExp(`class="fa-${name}-${badge}-\\d+"[^>]+stroke-dasharray[^>]+opacity="0"`, 'g'))];
+    assert.equal(guides.length, steps, name);
+    assert.doesNotMatch(svg, new RegExp(`\\.${`fa-${name}-${badge}`}\\{`), name);
+    assert.match(svg, new RegExp(`@keyframes ${key}-draw-0\\{[^]*?stroke-dashoffset:1\\.35`), name);
+  }
+});
+
+test('only the existing lightbulb rays light up, one by one across the crown', () => {
+  for (const name of ['lightbulb-on', 'lightbulb-classic-on']) {
+    const css = /<style>([\s\S]+?)<\/style>/.exec(built[name])[1];
+    const starts = [...css.matchAll(new RegExp(
+      `\\.fa-${name}-(\\d)\\{[^}]+\\}@keyframes [^{}]+\\{0%\\{[^}]+\\}11%,(\\d+)%\\{transform:scale\\(\\.12\\);opacity:0\\}`, 'g',
+    ))].map(([, part, start]) => [Number(part), Number(start)]);
+    assert.equal(starts.length, 5, name);
+    assert.deepEqual(starts.map(([part]) => part), [7, 5, 4, 6, 8], name);
+    assert.ok(starts.every(([, start], i) => i === 0 || start > starts[i - 1][1] + 6), name);
+    assert.doesNotMatch(css, new RegExp(`\\.fa-${name}-[0-3]\\{`), name);
   }
 });
 

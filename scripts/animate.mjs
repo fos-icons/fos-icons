@@ -23,7 +23,8 @@ import { mkdir, readFile, readdir, writeFile } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { animateSvg } from './animate-core.mjs';
-import { catalogEasing, interfaceChoreography } from './catalog-motion.mjs';
+import { catalogEasing, interfaceChoreography, fileMotion, lightbulbRays } from './catalog-motion.mjs';
+import { animateModifiers } from './animate-modifiers.mjs';
 
 export { animateSvg, parseParts, MOTION_TYPES } from './animate-core.mjs';
 
@@ -37,18 +38,29 @@ export async function loadSpec(root = ROOT) {
 export async function buildAnimated(root = ROOT) {
   const spec = await loadSpec(root);
   const { icons } = JSON.parse(await readFile(resolve(root, 'manifest.json'), 'utf8'));
+  const compositions = new Map(icons.map(({ name, composition }) => [name, composition]));
   const interfaceNames = new Set(icons.filter(({ category }) => category === 'Interfaces').map(({ name }) => name));
   const out = {};
+  const regular = (name) => readFile(resolve(root, 'icons/regular', `${name}.svg`), 'utf8');
   for (const [name, icon] of Object.entries(spec.icons)) {
-    const read = (icon) => readFile(resolve(root, 'icons/regular', `${icon}.svg`), 'utf8');
+    if (icon.modifierMotion) {
+      out[name] = animateModifiers(name, await regular(name), compositions.get(name));
+      continue;
+    }
     const extras = {};
-    for (const { icon: extra } of icon.add ?? []) extras[extra] = await read(extra);
-    const motions = interfaceChoreography.get(name) ?? icon.motions;
+    for (const { icon: extra } of icon.add ?? []) extras[extra] = await regular(extra);
+    const motions = interfaceChoreography.get(name)
+      ?? (icon.fileMotion ? fileMotion(icon.fileMotion) : icon.lightbulbRays ? lightbulbRays : icon.motions);
     const isInterface = interfaceNames.has(name);
-    out[name] = animateSvg(name, await read(icon.source ?? name), { ...icon, motions }, extras, {
+    out[name] = animateSvg(name, await regular(icon.source ?? name), { ...icon, motions }, extras, {
       speed: true,
       easing: (name, motion, ease) => catalogEasing(name, motion, ease, { isInterface }),
     });
+  }
+  if (spec.animateCompositions) {
+    for (const { name, composition } of icons) {
+      if (composition && !out[name]) out[name] = animateModifiers(name, await regular(name), composition);
+    }
   }
   return out;
 }

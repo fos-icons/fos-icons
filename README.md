@@ -129,7 +129,9 @@ baked into the SVGs without a browser library. Authored keyframes, steady
 turns, and discrete steps keep their choreography. Run `npm ci` before
 generating the SVGs. `npm run preview:interfaces -- --all` builds the full
 animated catalog gallery; use `--springs` to compare six original Interfaces
-loops to their spring versions.
+loops to their spring versions. Use `--semantic` for the file and modifier
+animations: the file outline stays put while the action moves, and format
+labels keep transparent letters that animate independently of the badge.
 
 ```sh
 npm run animate        # regenerate icons/animated/*.svg
