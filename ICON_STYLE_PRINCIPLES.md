@@ -94,6 +94,11 @@ an hour hand, takes longer. Loops restart from the rest pose, or from a
 symmetric angle (90° for a plus, 72° for a star, 45° for sun rays), so they
 never visibly jump.
 
+The catalog bakes Motion.dev curves into CSS. Use springs where they serve the
+motion, such as a switch snapping into place, and preserve the original easing
+on choreographed sequences. Continuous turns and stepped loaders keep their
+cadence. The speed multiplier scales durations and delays together.
+
 **Scope.** Animate the icons people use most (status, loading, actions,
 navigation), not the whole library. When one icon in a family is animated,
 animate the whole family (every chevron, not just one).

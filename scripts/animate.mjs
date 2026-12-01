@@ -23,6 +23,7 @@ import { mkdir, readFile, readdir, writeFile } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { animateSvg } from './animate-core.mjs';
+import { catalogEasing, interfaceChoreography } from './catalog-motion.mjs';
 
 export { animateSvg, parseParts, MOTION_TYPES } from './animate-core.mjs';
 
@@ -35,12 +36,19 @@ export async function loadSpec(root = ROOT) {
 /** Build every animated icon. Returns { name: svg }. */
 export async function buildAnimated(root = ROOT) {
   const spec = await loadSpec(root);
+  const { icons } = JSON.parse(await readFile(resolve(root, 'manifest.json'), 'utf8'));
+  const interfaceNames = new Set(icons.filter(({ category }) => category === 'Interfaces').map(({ name }) => name));
   const out = {};
   for (const [name, icon] of Object.entries(spec.icons)) {
     const read = (icon) => readFile(resolve(root, 'icons/regular', `${icon}.svg`), 'utf8');
     const extras = {};
     for (const { icon: extra } of icon.add ?? []) extras[extra] = await read(extra);
-    out[name] = animateSvg(name, await read(icon.source ?? name), icon, extras);
+    const motions = interfaceChoreography.get(name) ?? icon.motions;
+    const isInterface = interfaceNames.has(name);
+    out[name] = animateSvg(name, await read(icon.source ?? name), { ...icon, motions }, extras, {
+      speed: true,
+      easing: (name, motion, ease) => catalogEasing(name, motion, ease, { isInterface }),
+    });
   }
   return out;
 }

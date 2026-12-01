@@ -108,7 +108,7 @@ export function parseParts(svg, { split = false } = {}) {
  * Compile one motion into CSS. Every preset reduces to keyframes whose
  * omitted 0%/100% frames fall back to the rest pose.
  */
-function compileMotion(motion, sel, key) {
+function compileMotion(motion, sel, key, playback, name) {
   if (!motion || typeof motion !== 'object') throw new Error('Each motion must be an object');
   const parts = motion.parts ?? [];
   if (!Array.isArray(parts) || !parts.length) throw new Error(`${motion.type}: parts must list at least one part`);
@@ -119,8 +119,15 @@ function compileMotion(motion, sel, key) {
   const origin = motion.origin ?? [12, 12];
   const delay = motion.delay ?? 0;
   /** The animation shorthand; `fallback` is the preset's own easing when the motion sets none. */
-  const loop = (name, fallback = EASE) =>
-    `animation:${name} ${num(dur)}s ${motion.ease ?? fallback} ${delay ? `${num(delay)}s ` : ''}infinite`;
+  const sec = (seconds) => playback.speed
+    ? `calc(${num(seconds)}s / clamp(0.1,var(--fos-animation-speed,1),10))`
+    : `${num(seconds)}s`;
+  const loop = (key, fallback = EASE, forcedEase) => {
+    const ease = forcedEase ?? motion.ease ?? fallback;
+    const sampled = playback.easing?.(name, motion, ease);
+    return `animation:${key} ${sec(dur)} ${ease} ${delay ? `${sec(delay)} ` : ''}infinite`
+      + (sampled ? `;animation-timing-function:${sampled}` : '');
+  };
   const box = (o = origin) => `transform-box:view-box;transform-origin:${px(o)};`;
   const fmt = (obj) => Object.entries(obj).map(([at, decl]) => `${at}{${decl}}`).join('');
   const block = (selector, f, rule) => `${selector}{${rule}}@keyframes ${key}{${fmt(f)}}`;
@@ -169,7 +176,7 @@ function compileMotion(motion, sel, key) {
       if (motion.steps !== undefined && !(Number.isInteger(motion.steps) && motion.steps > 0 && motion.steps <= 60)) throw new Error('steps must be 1-60');
       const steps = motion.steps ? `steps(${motion.steps})` : null;
       const f = { '0%': 'transform:rotate(0)', [`${pct(1 - hold)}${hold ? ',100%' : ''}`]: `transform:rotate(${num(motion.deg ?? 360)}deg)` };
-      return block(all, f, `${box()}animation:${key} ${num(dur)}s ${steps ?? motion.ease ?? (hold ? EASE : 'linear')} ${delay ? `${num(delay)}s ` : ''}infinite`);
+      return block(all, f, box() + loop(key, hold ? EASE : 'linear', steps));
     }
     case 'pulse': {
       const s = motion.scale ?? 1.14;
@@ -204,14 +211,14 @@ function compileMotion(motion, sel, key) {
       const stagger = motion.stagger ?? 0.15;
       const f = { '25%': `opacity:${num(motion.min ?? 0.2)}` };
       return `${all}{${loop(key, 'ease-in-out')}}@keyframes ${key}{${fmt(f)}}`
-        + parts.map((p, k) => (k ? `${sel(p)}{animation-delay:${num(delay + k * stagger)}s}` : '')).join('');
+        + parts.map((p, k) => (k ? `${sel(p)}{animation-delay:${sec(delay + k * stagger)}}` : '')).join('');
     }
     case 'twinkle': {
       const stagger = motion.stagger ?? 0.25;
       const origins = motion.origins ?? parts.map(() => origin);
       const f = { '30%': `transform:scale(${num(motion.scale ?? 0.5)})`, '60%': 'transform:none' };
       return `${all}{transform-box:view-box;${loop(key, 'ease-in-out')}}@keyframes ${key}{${fmt(f)}}`
-        + parts.map((p, k) => `${sel(p)}{transform-origin:${px(origins[k])}${k ? `;animation-delay:${num(delay + k * stagger)}s` : ''}}`).join('');
+        + parts.map((p, k) => `${sel(p)}{transform-origin:${px(origins[k])}${k ? `;animation-delay:${sec(delay + k * stagger)}` : ''}}`).join('');
     }
     case 'blink': {
       const f = { '5%': 'transform:scaleY(.1)', '10%': 'transform:none' };
@@ -229,7 +236,7 @@ function compileMotion(motion, sel, key) {
       const base = motion.base === undefined ? '' : `${Object.values(safeFrames({ '0%': motion.base }))[0]};`;
       const usesTransform = [...Object.values(frames), base].some((v) => v.includes('transform'));
       return block(all, frames, (usesTransform ? box() : '') + base + loop(key))
-        + (stagger ? parts.map((p, k) => (k ? `${sel(p)}{animation-delay:${num(delay + k * stagger)}s}` : '')).join('') : '');
+        + (stagger ? parts.map((p, k) => (k ? `${sel(p)}{animation-delay:${sec(delay + k * stagger)}}` : '')).join('') : '');
     }
     default:
       throw new Error(`Unknown motion type: ${motion.type}`);
@@ -288,8 +295,9 @@ function sliderMotions(name, parts, { rail, knob, axis = 'x', distance, dur, del
 /**
  * Animate one icon. `svg` is the source artwork (Regular `spec.source`, or
  * the icon itself); `extras` maps each icon in `spec.add` to its artwork.
+ * `playback` is an optional build policy. Its easing callback returns trusted CSS.
  */
-export function animateSvg(name, svg, spec, extras = {}) {
+export function animateSvg(name, svg, spec, extras = {}, playback = {}) {
   if (!NAME_RE.test(name)) throw new Error(`Invalid name: ${name}`);
   if (!spec || !Array.isArray(spec.motions) || spec.motions.length > 8) throw new Error('motions must be an array of at most 8');
   const parts = parseParts(svg, spec);
@@ -366,7 +374,7 @@ export function animateSvg(name, svg, spec, extras = {}) {
     if (!Number.isInteger(i) || i < 0 || i >= parts.length) throw new Error(`${name}: part ${i} out of range (0-${parts.length - 1})`);
     return `.${prefix}-${i}`;
   };
-  const css = motions.map((m, i) => compileMotion(m, sel, `${prefix}-m${i}`)).join('')
+  const css = motions.map((m, i) => compileMotion(m, sel, `${prefix}-m${i}`, playback, name)).join('')
     + `@media (prefers-reduced-motion:reduce){.${prefix} *{animation:none!important}}`;
   const clipped = parts.find((p) => p.clip);
   const clearance = clipped

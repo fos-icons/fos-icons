@@ -7,6 +7,7 @@
     "optimize:check": "node scripts/optimize.mjs --check",
     "animate": "node scripts/animate.mjs --write",
     "animate:check": "node scripts/animate.mjs --check",
+    "preview:interfaces": "node scripts/preview-interfaces.mjs",
     "test": "node --test tests/*.test.mjs",
     "pack:release": "node scripts/pack-release.mjs",
     "sync:packages": "node scripts/sync-packages.mjs",
@@ -18,6 +19,7 @@
   },
   "devDependencies": {
     "@resvg/resvg-js": "2.6.2",
+    "motion": "14.14.0",
     "svgo": "4.1.0"
   },
   "version": ""
