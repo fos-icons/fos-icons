@@ -50,12 +50,15 @@ Shaping the parts:
 - `"add": [{"icon": "hourglass-end", "parts": [4]}]` appends parts from another
   icon, such as the bottom sand of an hourglass. Hide added parts at rest
   with a `keyframes` motion's `base`.
+- In the curated generator, `"sliders": [{"rail": [0, 1], "knob": 2,
+  "distance": 2}]` moves the knob and the gap. Give the lower-coordinate rail
+  first, then the higher one. Use `"axis": "y"` for a vertical track.
 Every motion takes `parts`, `dur` (seconds), `delay`, and `ease`
 (`"linear"` or any CSS easing).
 
 | type | What it does | Options |
 | --- | --- | --- |
-| `draw` | Strokes draw in, one part after another | `span` (share of the cycle, 0.5), `reverse` (parts drawn from the end) |
+| `draw` | Strokes draw in, one part after another | `span` (share of the cycle, 0.5), `reverse` (parts drawn from the end), `retract` (fraction between 0 and 1 to trim and redraw from a fully drawn rest pose; use one continuous subpath per part) |
 | `reveal` | Parts appear one after another (none, then all) and hold | `span` (0.6) |
 | `spin` | Rotates, then rests | `deg` (360), `hold` (share of cycle at rest), `steps`, `origin` |
 | `pulse` | Heartbeat scale | `scale` (1.14), `origin` |

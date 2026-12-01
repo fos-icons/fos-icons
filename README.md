@@ -108,6 +108,29 @@ download, upload, and more. They are built from the Regular artwork by
 [scripts/animate.mjs](scripts/animate.mjs), using the motions listed in
 [metadata/animated.json](metadata/animated.json).
 
+The full Time & calendar category is covered, including month and date
+variants, alarm and watch faces, and calendar badges. Numbered calendars
+roll the date down through a fixed window, with the right digit following
+the left on two-digit dates. The bottom divider dips while the frame stays still.
+The globes turn around their own axes, and the Ferris wheel turns around its
+hub without moving the base.
+
+The complete Interfaces category is animated too. Switches travel along their
+tracks, layout dividers resize panes, and sort arrows move in their indicated
+direction. Run `npm run preview:interfaces` and open `interfaces-in-motion.html`
+to review the full set. It plays on load without hover; set **Playback speed**
+from 0.25× to 2×, or use **Show stills** and **24 px** to inspect the artwork.
+For inline animated SVGs, set `--fos-animation-speed: 0.5` on the icon or an
+ancestor for half-speed (`1` is the default). This scales both durations and
+stagger delays. Host CSS cannot reach inside an SVG embedded with `<img>`.
+
+Motion.dev is a build-only dependency: sampled spring and easing curves are
+baked into the SVGs without a browser library. Authored keyframes, steady
+turns, and discrete steps keep their choreography. Run `npm ci` before
+generating the SVGs. `npm run preview:interfaces -- --all` builds the full
+animated catalog gallery; use `--springs` to compare six original Interfaces
+loops to their spring versions.
+
 ```sh
 npm run animate        # regenerate icons/animated/*.svg
 npm run animate:check  # CI: fail if a file is stale

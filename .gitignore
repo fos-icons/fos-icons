@@ -3,3 +3,6 @@ __pycache__/
 .DS_Store
 node_modules/
 plugins/openai/dist/
+/interfaces-in-motion.html
+/interfaces-spring-study.html
+/fos-icons-in-motion.html

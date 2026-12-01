@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import test from 'node:test';
 import { animateSvg, buildAnimated, loadSpec, parseParts } from '../scripts/animate.mjs';
+import { interfaceChoreography } from '../scripts/catalog-motion.mjs';
 
 const spec = await loadSpec();
 const built = await buildAnimated();
@@ -58,6 +59,38 @@ test('a filled circle stays one drawable part at its original center', () => {
   assert.match(output, /<path pathLength="1" fill="currentColor" d="M14\.625 [^"]+" transform="translate\(-2 -3\)"\/>/);
 });
 
+test('a retracting draw trims in either direction and returns to a full stroke', () => {
+  const svg = '<svg><path stroke="currentColor" d="M3 3H21"/><path stroke="currentColor" d="M3 5H21"/></svg>';
+  const make = (retract) => animateSvg('trace', svg, {
+    motions: [{ type: 'draw', parts: [0, 1], span: .8, reverse: [1], retract }],
+  });
+  const result = make(.4);
+  assert.match(result, /@keyframes fa-trace-m0-0\{0%\{[^}]+offset:0\}15\.2%\{[^}]+offset:0\.4\}40%,100%\{[^}]+offset:0\}/);
+  assert.match(result, /@keyframes fa-trace-m0-1\{0%,40%\{[^}]+offset:0\}55\.2%\{[^}]+offset:-0\.4\}80%,100%\{[^}]+offset:0\}/);
+  assert.doesNotMatch(result, /\.fa-trace-[01]\{[^}]*stroke-dasharray/);
+  for (const invalid of [-1, 0, 1, '0.4']) assert.throws(() => make(invalid), /draw retract/);
+});
+
+test('slider rails move their inner endpoints with the knob without shifting the outer anchors', () => {
+  for (const [axis, low, high, lowOut, highOut] of [
+    ['x', 'M2 12H8', 'M12 12L22 12', 'M2 12H22', 'M22 12H2'],
+    ['y', 'M12 8L12 2', 'M12 12V22', 'M12 2V22', 'M12 22V2'],
+  ]) {
+    const artwork = (l) => `<svg><path stroke="currentColor" d="${l}${high}"/><path stroke="currentColor" d="M8 10C8 8 12 8 12 10Z"/></svg>`;
+    const build = (distance, svg = artwork(low)) => animateSvg('slider', svg, {
+      split: true, motions: [], sliders: [{ rail: [0, 1], knob: 2, axis, distance }],
+    });
+    const svg = build(2);
+    assert.ok(svg.includes(`stroke-dasharray="1 2" d="${lowOut}"`));
+    assert.ok(svg.includes(`stroke-dasharray="1 2" d="${highOut}"`));
+    assert.ok(svg.includes(`14%,19%{transform:translate${axis.toUpperCase()}(2px)}`));
+    assert.match(svg, /\.fa-slider-0\{stroke-dashoffset:0\.7;[^}]+\}@keyframes [^{]+\{0%,36%,100%\{stroke-dashoffset:0\.7\}14%,19%\{stroke-dashoffset:0\.6\}/);
+    assert.match(svg, /\.fa-slider-1\{stroke-dashoffset:0\.5;[^}]+\}@keyframes [^{]+\{0%,36%,100%\{stroke-dashoffset:0\.5\}14%,19%\{stroke-dashoffset:0\.6\}/);
+    assert.throws(() => build(10), /travel must stay between aligned rails/);
+    assert.throws(() => build(2, artwork('M2 2L8 8')), /not aligned/);
+  }
+});
+
 test('caller CSS cannot escape the style block', () => {
   const svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path stroke="currentColor" d="M1 1L2 2"/></svg>';
   const frames = (f) => () => animateSvg('x', svg, { motions: [{ type: 'keyframes', parts: [0], frames: f }] });
@@ -79,5 +112,104 @@ test('animated presets keep the modifier clearance and move the badge alone', as
     assert.match(svg, new RegExp(`<clipPath id="fa-${name}-clip"`));
     assert.match(svg, new RegExp(`<g class="fa-${name}-0" clip-path="url\\(#fa-${name}-clip\\)">`));
     assert.doesNotMatch(svg, /fos-[\w-]+-clearance/, `${name}: ids are scoped to the animated icon`);
+  }
+});
+
+test('every Time & calendar icon has a playable asset', async () => {
+  const { icons } = JSON.parse(await readFile(new URL('../manifest.json', import.meta.url), 'utf8'));
+  const timeIcons = icons.filter(({ category }) => category === 'Time & calendar');
+  assert.ok(timeIcons.length);
+  for (const { name } of timeIcons) {
+    assert.match(built[name], new RegExp(`@keyframes fa-${name}-`), name);
+  }
+});
+
+test('every Interfaces icon animates its own artwork without hover', async () => {
+  const { icons } = JSON.parse(await readFile(new URL('../manifest.json', import.meta.url), 'utf8'));
+  const interfaces = icons.filter(({ category }) => category === 'Interfaces');
+  assert.ok(interfaces.length);
+  for (const { name } of interfaces) {
+    assert.ok(built[name], `${name}: no animated asset`);
+    assert.equal(spec.icons[name].source, undefined, name);
+  }
+});
+
+test('the whole catalog scales loop durations and delays and preserves discrete steps', () => {
+  for (const [name, svg] of Object.entries(built)) {
+    const css = /<style>([\s\S]*)<\/style>/.exec(svg)[1];
+    const loops = [...css.matchAll(/animation:fa-[^{};]+/g)].map(([loop]) => loop);
+    assert.ok(loops.length, name);
+    assert.doesNotMatch(css, /:hover/, name);
+    const scaledTime = /calc\([\d.]+s \/ clamp\(0\.1,var\(--fos-animation-speed,1\),10\)\)/;
+    for (const loop of loops) assert.match(loop, scaledTime, name);
+    for (const [delay] of css.matchAll(/animation-delay:[^;}]+/g)) assert.match(delay, scaledTime, name);
+    if (interfaceChoreography.has(name)) {
+      assert.match(css, /2\.2s .* linear infinite/, name);
+      assert.ok([...css.matchAll(/\d+\.\d+%\{transform:/g)].length > 20, `${name}: missing spring samples`);
+    } else if (loops.some((loop) => !loop.includes('steps('))) {
+      assert.match(css, /animation-timing-function:linear\(0,(?:[\d.,]+,)?1\)/, name);
+    }
+  }
+  assert.match(built['loader-spinner'], /linear infinite;animation-timing-function:linear\(0,1\)/);
+  assert.match(built['loading-dots'], / steps\(6\) infinite\}/);
+  assert.doesNotMatch(built['loading-dots'], /animation-timing-function:/);
+  for (const duration of [3, 36]) {
+    assert.ok(built.clock.includes(`calc(${duration}s / clamp(0.1,var(--fos-animation-speed,1),10)) linear infinite;animation-timing-function:linear(0,1)`));
+  }
+});
+
+test('numbered calendars stagger whole digits as the divider dips through the roll', () => {
+  for (const [name, svg] of Object.entries(built).filter(([name]) => /^calendar-month-\d+$/.test(name))) {
+    const [, definitions, body] = /(<defs>.*<\/defs>)(.*)<\/svg>/.exec(svg);
+    assert.match(definitions, new RegExp(`<clipPath id="fa-${name}-roll"[^>]*><rect`));
+    const wrapped = [...body.matchAll(new RegExp(`<g clip-path="url\\(#fa-${name}-roll\\)"><g class="fa-${name}-(\\d+)">(<path[^>]+/>)`, 'g'))]
+      .map(([, part, path]) => ({ part: Number(part), path }));
+    const { digits } = spec.icons[name].roll;
+    assert.equal(digits.length, name.split('-').at(-1).length);
+    const count = digits.flat().length;
+    assert.equal(wrapped.length, count * 2);
+    const rule = (part) => new RegExp(`\\.fa-${name}-${part}(?!\\d)[^{}]*\\{([^{}]*)\\}`).exec(svg)[1];
+    let copyIndex = count;
+    for (const [index, digit] of digits.entries()) {
+      const delay = index === 0 ? /1\) infinite/ : /1\) calc\(0\.15s \/ clamp\(0\.1,var\(--fos-animation-speed,1\),10\)\) infinite/;
+      for (const part of digit) {
+        const copy = wrapped[copyIndex++];
+        assert.equal(copy.path, wrapped.find((entry) => entry.part === part).path);
+        assert.match(rule(part), delay);
+        assert.match(rule(copy.part), delay);
+        assert.match(rule(copy.part), /opacity:0;animation:/);
+      }
+    }
+    assert.match(svg, /0%,18%\{opacity:1;transform:translateY\(-7\.3px\)\}/);
+    assert.match(svg, /48%,100%\{transform:translateY\(7\.3px\)\}/);
+    const divider = rule(3).match(/animation:([\w-]+)/)[1];
+    assert.match(svg, new RegExp(`@keyframes ${divider}\\{[^]*?transform:translateY\\(1\\.65px\\)`));
+    assert.match(body, new RegExp(`<g class="fa-${name}-3"><path[^>]* d="M3\\.60938 17\\.941H20\\.3857"`));
+  }
+});
+
+test('spinning globes and the Ferris wheel leave the fixed parts at rest', () => {
+  const { globe, 'globe-slated': tilted, 'ferris-wheel': wheel } = built;
+  assert.match(globe, /<style>\.fa-globe-1\{[^}]*transform-origin:12px 12px;/);
+  assert.match(globe, /rotateY\(360deg\)/);
+  assert.match(tilted, /<style>\.fa-globe-slated-1\{[^}]*transform-origin:12px 9\.5px;/);
+  assert.match(tilted, /rotate\(-45deg\) perspective\(48px\) rotateY\(360deg\) rotate\(45deg\)/);
+  const [rotor] = /<style>([^{}]+)\{/.exec(wheel).slice(1);
+  assert.deepEqual(rotor.split(',').map((selector) => Number(selector.split('-').at(-1))), [0, 1, 3, 4, 5, 6, 7, 8]);
+  assert.match(wheel, /transform-origin:12px 10\.25px;/);
+});
+
+test('calendar stencil badges keep their cutout, position, and source clipping rule', async () => {
+  for (const [name, rule] of [['calendar-alert', 'evenodd'], ['calendar-phone', 'nonzero'], ['clock-check', 'evenodd']]) {
+    const regular = await readFile(new URL(`../icons/regular/${name}.svg`, import.meta.url), 'utf8');
+    const parts = parseParts(regular);
+    const badge = parts.at(-1);
+    const id = `fa-${name}-2-stencil`;
+    const svg = built[name];
+    assert.ok(parts[0].clip);
+    assert.ok(badge.stencil);
+    assert.match(svg, new RegExp(`clip-rule="${rule}"`));
+    assert.match(svg, new RegExp(`<g class="fa-${name}-2"><svg x="${badge.translate[0]}" y="${badge.translate[1]}"`));
+    assert.ok(svg.includes(badge.stencil.markup.replace(`id="${badge.stencil.id}"`, `id="${id}"`).replace(`url(#${badge.stencil.id})`, `url(#${id})`)));
   }
 });

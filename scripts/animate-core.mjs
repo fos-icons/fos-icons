@@ -33,7 +33,9 @@ const px = ([x, y]) => `${num(x)}px ${num(y)}px`;
 
 // A composed preset (scripts/compose_svg.py at 24px): the base drawing clipped
 // by the modifier's clearance, then the badge in its own nested <svg>.
-const PRESET_RE = /^<defs><clipPath id="[\w-]+" clipPathUnits="userSpaceOnUse"><path fill-rule="evenodd" d="([-\d.\sMLCQZ]+)" clip-rule="evenodd"\/><\/clipPath><\/defs><g clip-path="url\(#[\w-]+\)"><svg width="24" height="24" fill="none" viewBox="0 0 24 24">([\s\S]*?)<\/svg><\/g><svg width="(\d+(?:\.\d+)?)" height="(\d+(?:\.\d+)?)" x="(-?[\d.]+)" y="(-?[\d.]+)"[^>]*viewBox="0 0 (\d+(?:\.\d+)?) (\d+(?:\.\d+)?)">([\s\S]*?)<\/svg>$/;
+const PRESET_RE = /^<defs><clipPath id="([\w-]+)" clipPathUnits="userSpaceOnUse"><path fill-rule="(evenodd|nonzero)" d="([-\d.+,\sAaCcEeHhLlMmQqSsTtVvZz]+)" clip-rule="\2"\/><\/clipPath><\/defs><g clip-path="url\(#\1\)"><svg width="24" height="24" fill="none" viewBox="0 0 24 24">([\s\S]*?)<\/svg><\/g><svg width="(\d+(?:\.\d+)?)" height="(\d+(?:\.\d+)?)" x="(-?[\d.]+)" y="(-?[\d.]+)"[^>]*viewBox="0 0 (\d+(?:\.\d+)?) (\d+(?:\.\d+)?)">([\s\S]*?)<\/svg>$/;
+const STENCIL_RE = /^<defs><mask id="([\w-]+)"[^<>]*><rect[^<>]*\/><svg[^<>]*>(?:<(?:path|rect|circle)[^<>]*\/>)+<\/svg><\/mask><\/defs><g mask="url\(#\1\)">(?:<(?:path|rect|circle)[^<>]*\/>)+<\/g>$/;
+const STENCIL_ATTR = /^(?:id|mask|width|height|x|y|viewBox|fill|fill-rule|clip-rule|mask-type|maskContentUnits|maskUnits|stroke(?:-width|-linecap|-linejoin)?|d|rx|ry|cx|cy|r)$/;
 
 /**
  * Split an icon's SVG into drawable parts, each with its absolute translate.
@@ -44,12 +46,26 @@ export function parseParts(svg, { split = false } = {}) {
   const body = svg.trim().replace(/^<svg\b[^>]*>/, '').replace(/<\/svg>$/, '');
   const preset = PRESET_RE.exec(body);
   if (preset) {
-    const [, clip, base, w, h, x, y, vw, vh, badge] = preset;
+    const [, , clipRule, clip, base, w, h, x, y, vw, vh, badge] = preset;
     if (Number(w) !== Number(vw) || Number(h) !== Number(vh)) throw new Error('Unsupported artwork: scaled preset badge');
     const wrap = (inner) => `<svg>${inner}</svg>`;
+    const stencil = STENCIL_RE.exec(badge);
+    if (stencil) {
+      for (const [, attributes] of badge.matchAll(/<[a-zA-Z]+([^<>]*?)\/?>/g)) {
+        const left = attributes.replace(/\s+([\w-]+)="[-\w.\s#(),+]*"/g, (attr, key) => STENCIL_ATTR.test(key) ? '' : attr);
+        if (left.trim()) throw new Error('Unsupported stencil badge attributes');
+      }
+    }
+    // A cutout and its painted badge travel together; separating the paths would lose the mask.
+    const badgeParts = stencil ? [{
+      d: '', attrs: '', translate: [Number(x), Number(y)],
+      stencil: { markup: badge, id: stencil[1], width: w, height: h },
+    }] : parseParts(wrap(badge), { split }).map((p) => ({
+      ...p, translate: [p.translate[0] + Number(x), p.translate[1] + Number(y)],
+    }));
     return [
-      ...parseParts(wrap(base), { split }).map((p) => ({ ...p, clip })),
-      ...parseParts(wrap(badge), { split }).map((p) => ({ ...p, translate: [p.translate[0] + Number(x), p.translate[1] + Number(y)] })),
+      ...parseParts(wrap(base), { split }).map((p) => ({ ...p, clip, clipRule })),
+      ...badgeParts,
     ];
   }
   let outer = [0, 0];
@@ -92,7 +108,7 @@ export function parseParts(svg, { split = false } = {}) {
  * Compile one motion into CSS. Every preset reduces to keyframes whose
  * omitted 0%/100% frames fall back to the rest pose.
  */
-function compileMotion(motion, sel, key) {
+function compileMotion(motion, sel, key, playback, name) {
   if (!motion || typeof motion !== 'object') throw new Error('Each motion must be an object');
   const parts = motion.parts ?? [];
   if (!Array.isArray(parts) || !parts.length) throw new Error(`${motion.type}: parts must list at least one part`);
@@ -103,8 +119,15 @@ function compileMotion(motion, sel, key) {
   const origin = motion.origin ?? [12, 12];
   const delay = motion.delay ?? 0;
   /** The animation shorthand; `fallback` is the preset's own easing when the motion sets none. */
-  const loop = (name, fallback = EASE) =>
-    `animation:${name} ${num(dur)}s ${motion.ease ?? fallback} ${delay ? `${num(delay)}s ` : ''}infinite`;
+  const sec = (seconds) => playback.speed
+    ? `calc(${num(seconds)}s / clamp(0.1,var(--fos-animation-speed,1),10))`
+    : `${num(seconds)}s`;
+  const loop = (key, fallback = EASE, forcedEase) => {
+    const ease = forcedEase ?? motion.ease ?? fallback;
+    const sampled = playback.easing?.(name, motion, ease);
+    return `animation:${key} ${sec(dur)} ${ease} ${delay ? `${sec(delay)} ` : ''}infinite`
+      + (sampled ? `;animation-timing-function:${sampled}` : '');
+  };
   const box = (o = origin) => `transform-box:view-box;transform-origin:${px(o)};`;
   const fmt = (obj) => Object.entries(obj).map(([at, decl]) => `${at}{${decl}}`).join('');
   const block = (selector, f, rule) => `${selector}{${rule}}@keyframes ${key}{${fmt(f)}}`;
@@ -114,11 +137,25 @@ function compileMotion(motion, sel, key) {
     case 'draw': {
       // Parts draw one after another within the first `span` of the cycle.
       const span = motion.span ?? 0.5;
+      const retract = motion.retract;
+      if (retract !== undefined && !(typeof retract === 'number' && retract > 0 && retract < 1)) {
+        throw new Error('draw retract must be a fraction between 0 and 1 (exclusive)');
+      }
       const reverse = new Set(motion.reverse ?? []);
       return parts.map((p, k) => {
         const a = (k * span) / parts.length;
         const b = ((k + 1) * span) / parts.length;
         const start = reverse.has(p) ? -1 : 1;
+        if (retract !== undefined) {
+          // Keep the full stroke outside the tracing interval, including reduced motion.
+          const dash = 'stroke-dasharray:1 2;stroke-dashoffset:';
+          const f = {
+            [`0%${a ? `,${pct(a)}` : ''}`]: `${dash}0`,
+            [pct(a + (b - a) * .38)]: `${dash}${num(start * retract)}`,
+            [`${pct(b)}${b < 1 ? ',100%' : ''}`]: `${dash}0`,
+          };
+          return `${sel(p)}{${loop(`${key}-${k}`)}}@keyframes ${key}-${k}{${fmt(f)}}`;
+        }
         const f = { [`0%${a ? `,${pct(a)}` : ''}`]: `stroke-dashoffset:${start}`, [`${pct(b)},100%`]: 'stroke-dashoffset:0' };
         return block(sel(p), f, `stroke-dasharray:1;${loop(`${key}-${k}`)}`).replace(`@keyframes ${key}{`, `@keyframes ${key}-${k}{`);
       }).join('');
@@ -139,7 +176,7 @@ function compileMotion(motion, sel, key) {
       if (motion.steps !== undefined && !(Number.isInteger(motion.steps) && motion.steps > 0 && motion.steps <= 60)) throw new Error('steps must be 1-60');
       const steps = motion.steps ? `steps(${motion.steps})` : null;
       const f = { '0%': 'transform:rotate(0)', [`${pct(1 - hold)}${hold ? ',100%' : ''}`]: `transform:rotate(${num(motion.deg ?? 360)}deg)` };
-      return block(all, f, `${box()}animation:${key} ${num(dur)}s ${steps ?? motion.ease ?? (hold ? EASE : 'linear')} ${delay ? `${num(delay)}s ` : ''}infinite`);
+      return block(all, f, box() + loop(key, hold ? EASE : 'linear', steps));
     }
     case 'pulse': {
       const s = motion.scale ?? 1.14;
@@ -174,14 +211,14 @@ function compileMotion(motion, sel, key) {
       const stagger = motion.stagger ?? 0.15;
       const f = { '25%': `opacity:${num(motion.min ?? 0.2)}` };
       return `${all}{${loop(key, 'ease-in-out')}}@keyframes ${key}{${fmt(f)}}`
-        + parts.map((p, k) => (k ? `${sel(p)}{animation-delay:${num(delay + k * stagger)}s}` : '')).join('');
+        + parts.map((p, k) => (k ? `${sel(p)}{animation-delay:${sec(delay + k * stagger)}}` : '')).join('');
     }
     case 'twinkle': {
       const stagger = motion.stagger ?? 0.25;
       const origins = motion.origins ?? parts.map(() => origin);
       const f = { '30%': `transform:scale(${num(motion.scale ?? 0.5)})`, '60%': 'transform:none' };
       return `${all}{transform-box:view-box;${loop(key, 'ease-in-out')}}@keyframes ${key}{${fmt(f)}}`
-        + parts.map((p, k) => `${sel(p)}{transform-origin:${px(origins[k])}${k ? `;animation-delay:${num(delay + k * stagger)}s` : ''}}`).join('');
+        + parts.map((p, k) => `${sel(p)}{transform-origin:${px(origins[k])}${k ? `;animation-delay:${sec(delay + k * stagger)}` : ''}}`).join('');
     }
     case 'blink': {
       const f = { '5%': 'transform:scaleY(.1)', '10%': 'transform:none' };
@@ -199,19 +236,68 @@ function compileMotion(motion, sel, key) {
       const base = motion.base === undefined ? '' : `${Object.values(safeFrames({ '0%': motion.base }))[0]};`;
       const usesTransform = [...Object.values(frames), base].some((v) => v.includes('transform'));
       return block(all, frames, (usesTransform ? box() : '') + base + loop(key))
-        + (stagger ? parts.map((p, k) => (k ? `${sel(p)}{animation-delay:${num(delay + k * stagger)}s}` : '')).join('') : '');
+        + (stagger ? parts.map((p, k) => (k ? `${sel(p)}{animation-delay:${sec(delay + k * stagger)}}` : '')).join('') : '');
     }
     default:
       throw new Error(`Unknown motion type: ${motion.type}`);
   }
 }
 
+const COORD = '(-?(?:\\d+(?:\\.\\d+)?|\\.\\d+))';
+const RAIL = new RegExp(`^M\\s*${COORD}[ ,]+${COORD}\\s*([HVL])\\s*${COORD}(?:[ ,]+${COORD})?\\s*$`);
+
+function sliderMotions(name, parts, { rail, knob, axis = 'x', distance, dur, delay }) {
+  const dimension = axis === 'x' ? 0 : axis === 'y' ? 1 : -1;
+  const fail = (reason) => { throw new Error(`${name}: ${reason}`); };
+  if (dimension < 0 || !Array.isArray(rail) || rail.length !== 2
+    || new Set([...rail, knob]).size !== 3
+    || ![...rail, knob].every((i) => Number.isInteger(i) && parts[i] && !parts[i].clip && !parts[i].stencil)
+    || !Number.isFinite(distance) || distance === 0) fail('invalid slider parts, axis or distance');
+  const rails = rail.map((i) => {
+    const part = parts[i];
+    const m = RAIL.exec(part.d);
+    if (!m || !/\bstroke="/.test(part.attrs) || /\bstroke-dash/.test(part.attrs)) fail('slider rails must be straight, solid strokes');
+    const [, x, y, command, a, b] = m;
+    if ((command === 'L') !== (b !== undefined)) fail('invalid slider rail endpoint');
+    const start = [Number(x), Number(y)];
+    const end = command === 'H' ? [Number(a), start[1]] : command === 'V' ? [start[0], Number(a)] : [Number(a), Number(b)];
+    const fixed = 1 - dimension;
+    if (start[fixed] !== end[fixed]) fail('slider rail is not aligned with its axis');
+    const [lo, hi] = [start[dimension], end[dimension]].sort((a, b) => a - b);
+    return { i, part, lo, hi, cross: start[fixed] };
+  });
+  const [low, high] = rails;
+  if (low.cross !== high.cross || low.part.translate.some((n, i) => n !== high.part.translate[i])
+    || low.lo >= low.hi || low.hi >= high.lo || high.lo >= high.hi
+    || low.hi + distance <= low.lo || high.lo + distance >= high.hi) fail('slider travel must stay between aligned rails');
+
+  const common = { type: 'keyframes', dur: dur ?? 2.2, delay };
+  const frames = (base, peak) => ({ '0%,36%,100%': base, '14%,19%': peak });
+  const length = high.hi - low.lo;
+  // Dash each rail from its fixed outer end so the moving endpoints keep their original round caps.
+  return [
+    { ...common, parts: [knob], frames: frames('transform:none', `transform:translate${axis.toUpperCase()}(${num(distance)}px)`) },
+    ...rails.map(({ i, part, cross }, side) => {
+      const start = side ? high.hi : low.lo;
+      const end = side ? low.lo : high.hi;
+      const point = dimension === 0 ? `${num(start)} ${num(cross)}` : `${num(cross)} ${num(start)}`;
+      part.d = `M${point}${dimension === 0 ? 'H' : 'V'}${num(end)}`;
+      part.attrs += ' stroke-dasharray="1 2"';
+      const offset = (delta) => {
+        const visible = side ? high.hi - (high.lo + delta) : low.hi + delta - low.lo;
+        return `stroke-dashoffset:${Number((1 - visible / length).toFixed(7))}`;
+      };
+      return { ...common, parts: [i], base: offset(0), frames: frames(offset(0), offset(distance)) };
+    }),
+  ];
+}
+
 /**
  * Animate one icon. `svg` is the source artwork (Regular `spec.source`, or
  * the icon itself); `extras` maps each icon in `spec.add` to its artwork.
- * `spec` is { source?, split?, add?: [{ icon, parts }], motions: [...] }.
+ * `playback` is an optional build policy. Its easing callback returns trusted CSS.
  */
-export function animateSvg(name, svg, spec, extras = {}) {
+export function animateSvg(name, svg, spec, extras = {}, playback = {}) {
   if (!NAME_RE.test(name)) throw new Error(`Invalid name: ${name}`);
   if (!spec || !Array.isArray(spec.motions) || spec.motions.length > 8) throw new Error('motions must be an array of at most 8');
   const parts = parseParts(svg, spec);
@@ -221,6 +307,7 @@ export function animateSvg(name, svg, spec, extras = {}) {
   for (const [at, index] of Object.entries(spec.cuts ?? {}).sort((x, y) => Number(y[0]) - Number(x[0]))) {
     const part = parts[Number(at)];
     if (!part) throw new Error(`${name}: no part ${at} to cut`);
+    if (part.stencil) throw new Error(`${name}: cannot cut a stencil badge`);
     const commands = part.d.match(/[A-Za-z][^A-Za-z]*/g);
     if (!Number.isInteger(index) || index < 1 || index >= commands.length) throw new Error(`${name}: bad cut ${at}:${index}`);
     if (commands.slice(0, index + 1).some((c) => c[0] !== c[0].toUpperCase())) throw new Error(`${name}: cuts need absolute commands`);
@@ -241,20 +328,69 @@ export function animateSvg(name, svg, spec, extras = {}) {
     }
   }
   const prefix = `fa-${name}`;
+  const motions = [...spec.motions];
+  if (spec.sliders !== undefined) {
+    if (!Array.isArray(spec.sliders) || spec.sliders.length > 3) throw new Error(`${name}: expected at most three sliders`);
+    const indexes = spec.sliders.flatMap(({ rail, knob }) => [...(Array.isArray(rail) ? rail : []), knob]);
+    if (new Set(indexes).size !== indexes.length || motions.some((motion) => motion.parts?.some((i) => indexes.includes(i)))) {
+      throw new Error(`${name}: slider parts cannot share another motion`);
+    }
+    for (const slider of spec.sliders) motions.push(...sliderMotions(name, parts, slider));
+  }
+  let slot;
+  const roll = spec.roll;
+  if (roll) {
+    const { digits, window } = roll;
+    if (!Array.isArray(digits) || !digits.length || digits.some((group) => !Array.isArray(group) || !group.length)
+      || new Set(digits.flat()).size !== digits.flat().length
+      || !Array.isArray(window) || window.length !== 4
+      || !window.every((n) => typeof n === 'number' && Number.isFinite(n) && n >= 0)
+      || !window[2] || !window[3] || window[0] + window[2] > 24 || window[1] + window[3] > 24) {
+      throw new Error(`${name}: roll needs distinct digit groups and an [x, y, width, height] window within the viewBox`);
+    }
+    const partCount = parts.length;
+    const [x, y, width, height] = window.map(num);
+    slot = `<clipPath id="${prefix}-roll" clipPathUnits="userSpaceOnUse"><rect x="${x}" y="${y}" width="${width}" height="${height}"/></clipPath>`;
+    // Both rows travel down together through a fixed window; at the end the
+    // identical, aligned copies swap so the original glyph is the rest pose.
+    const down = `transform:translateY(${height}px)`;
+    const up = `transform:translateY(-${height}px)`;
+    for (const [index, digit] of digits.entries()) {
+      const copies = digit.map((i) => {
+        if (!Number.isInteger(i) || i < 0 || i >= partCount || parts[i].clip || parts[i].stencil) {
+          throw new Error(`${name}: invalid roll part ${i}`);
+        }
+        parts[i] = { ...parts[i], roll: true };
+        return parts.push(parts[i]) - 1;
+      });
+      const common = { type: 'keyframes', dur: roll.dur ?? 2.2, delay: index * 0.15, ease: 'cubic-bezier(.42,0,.24,1)' };
+      motions.push(
+        { ...common, parts: digit, frames: { '0%,18%': 'transform:none', '48%,100%': down } },
+        { ...common, parts: copies, base: 'opacity:0', frames: { '0%,18%': `opacity:1;${up}`, '48%,100%': 'opacity:1;transform:none' } },
+      );
+    }
+  }
   const sel = (i) => {
     if (!Number.isInteger(i) || i < 0 || i >= parts.length) throw new Error(`${name}: part ${i} out of range (0-${parts.length - 1})`);
     return `.${prefix}-${i}`;
   };
-  const css = spec.motions.map((m, i) => compileMotion(m, sel, `${prefix}-m${i}`)).join('')
+  const css = motions.map((m, i) => compileMotion(m, sel, `${prefix}-m${i}`, playback, name)).join('')
     + `@media (prefers-reduced-motion:reduce){.${prefix} *{animation:none!important}}`;
-  const clip = parts.find((p) => p.clip)?.clip;
-  const defs = clip
-    ? `<defs><clipPath id="${prefix}-clip" clipPathUnits="userSpaceOnUse"><path fill-rule="evenodd" clip-rule="evenodd" d="${clip}"/></clipPath></defs>`
+  const clipped = parts.find((p) => p.clip);
+  const clearance = clipped
+    ? `<clipPath id="${prefix}-clip" clipPathUnits="userSpaceOnUse"><path fill-rule="${clipped.clipRule}" clip-rule="${clipped.clipRule}" d="${clipped.clip}"/></clipPath>`
     : '';
-  const body = parts.map(({ attrs, d, translate: [x, y], clip: clipped }, i) => {
+  const defs = clearance || slot ? `<defs>${clearance}${slot ?? ''}</defs>` : '';
+  const body = parts.map(({ attrs, d, translate: [x, y], clip: clipped, stencil, roll: rolling }, i) => {
+    if (stencil) {
+      const { id, markup, width, height } = stencil;
+      const scoped = markup.replace(`id="${id}"`, `id="${prefix}-${i}-stencil"`).replace(`url(#${id})`, `url(#${prefix}-${i}-stencil)`);
+      return `<g class="${prefix}-${i}"><svg x="${num(x)}" y="${num(y)}" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}">${scoped}</svg></g>`;
+    }
     const t = x || y ? ` transform="translate(${num(x)} ${num(y)})"` : '';
     const c = clipped ? ` clip-path="url(#${prefix}-clip)"` : '';
-    return `<g class="${prefix}-${i}"${c}><path pathLength="1" ${attrs} d="${d}"${t}/></g>`;
+    const glyph = `<g class="${prefix}-${i}"${c}><path pathLength="1" ${attrs} d="${d}"${t}/></g>`;
+    return rolling ? `<g clip-path="url(#${prefix}-roll)">${glyph}</g>` : glyph;
   }).join('');
   return `<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" class="${prefix}"><style>${css}</style>${defs}${body}</svg>\n`;
 }

@@ -4,7 +4,18 @@ Changes are recorded under Unreleased until a release is tagged.
 
 ## Unreleased
 
+### Changed
+
+- **Motion.dev for animated SVGs (2026-12-01).** Regenerated the animated
+  catalog with build-time easing and spring sampling. SVGs remain CSS-only
+  with configurable playback speed and reduced-motion support.
+
 ### Added
+
+- **Animated Interfaces (2026-12-01).** Added 140 animations to complete the
+  149-icon Interfaces category. The local gallery plays every visible SVG
+  automatically and respects reduced motion. The category uses build-time
+  Motion.dev spring timing and supports adjustable playback speed.
 
 - **Standard container shapes (2026-11-30).** Containers now follow one rule
   per shape. `*-circle` icons (search-circle, triangle-circle,
