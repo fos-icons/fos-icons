@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title><!-- TITLE --> · Fos Icons</title>
+<script>
+  (() => {
+    const param = new URLSearchParams(window.location.search).get("scoutTheme");
+    const theme =
+      param || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    document.documentElement.setAttribute("data-theme", theme);
+  })();
+</script>
+<style>
+:root {
+  color-scheme: light;
+  --cp-bg: #f7f4ef;
+  --cp-bg-elevated: #fcfbf8;
+  --cp-surface: #ffffff;
+  --cp-surface-soft: #f5f5f5;
+  --cp-border: #dedede;
+  --cp-border-strong: #919191;
+  --cp-text: #242424;
+  --cp-text-muted: #5c5c5c;
+  --cp-text-soft: #6f6f6f;
+  --cp-accent: #b11f4b;
+  --cp-accent-hover: #9a1a41;
+  --cp-accent-soft: rgba(177, 31, 75, 0.08);
+  --cp-accent-fg: #ffffff;
+  --cp-success: #16a34a;
+  --cp-danger: #dc2626;
+  --cp-warning: #f59e0b;
+  --cp-link: #0078d4;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.12);
+  --cp-overlay: rgba(255, 255, 255, 0.8);
+  --cp-panel: rgba(255, 255, 255, 0.86);
+  --cp-panel-strong: rgba(255, 255, 255, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.55);
+  --cp-highlight: rgba(177, 31, 75, 0.12);
+}
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --cp-bg: #3d3b3a;
+  --cp-bg-elevated: #343231;
+  --cp-surface: #292929;
+  --cp-surface-soft: #2e2e2e;
+  --cp-border: #474747;
+  --cp-border-strong: #5f5f5f;
+  --cp-text: #dedede;
+  --cp-text-muted: #919191;
+  --cp-text-soft: #b0b0b0;
+  --cp-accent: #fd8ea1;
+  --cp-accent-hover: #fb7b91;
+  --cp-accent-soft: rgba(253, 142, 161, 0.14);
+  --cp-accent-fg: #1a1a1a;
+  --cp-success: #4ade80;
+  --cp-danger: #f87171;
+  --cp-warning: #fbbf24;
+  --cp-link: #4da6ff;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.32);
+  --cp-overlay: rgba(41, 41, 41, 0.88);
+  --cp-panel: rgba(41, 41, 41, 0.72);
+  --cp-panel-strong: rgba(41, 41, 41, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.04);
+  --cp-highlight: rgba(253, 142, 161, 0.12);
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { scrollbar-color: var(--cp-border-strong) var(--cp-bg); }
+body { margin: 0; background: var(--cp-bg); color: var(--cp-text); font: 16px/1.5 "Segoe UI", Aptos, Calibri, -apple-system, BlinkMacSystemFont, sans-serif; }
+main { width: min(1120px, calc(100% - 64px)); margin-inline: auto; padding-block: 48px 80px; }
+h1, h2, p, figure { margin: 0; }
+::selection { color: var(--cp-accent-fg); background: var(--cp-accent); }
+:focus-visible { outline: 2px solid var(--cp-accent); outline-offset: 3px; }
+code { font: .78rem/1.35 Consolas, "Courier New", Courier, monospace; }
+.hero { display: grid; align-items: center; grid-template-columns: minmax(0, 1fr) minmax(248px, 30%); gap: 48px; padding-block-end: 36px; }
+h1 { max-width: 13ch; font-size: clamp(2.75rem, 7vw, 5rem); font-weight: 680; letter-spacing: -.04em; line-height: .96; }
+.lede { font-size: 1.125rem; color: var(--cp-text-soft); max-width: 42ch; margin-block: 20px; }
+.fact { color: var(--cp-accent); font-size: .9rem; font-weight: 650; }
+.featured { display: grid; justify-items: center; min-width: 0; background: var(--cp-bg-elevated); border: 1px solid var(--cp-border); border-radius: .625rem; padding: 16px 16px 12px; }
+.grid-guide { display: grid; place-items: center; color: var(--cp-accent); position: relative; }
+.grid-guide::after { content: ""; position: absolute; inset: 8.33%; border: 1px dashed var(--cp-border-strong); pointer-events: none; }
+.featured figcaption { display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: baseline; justify-content: space-between; width: 100%; padding-block-start: 8px; }
+.featured figcaption span, .section-head p, #status { color: var(--cp-text-soft); }
+.featured figcaption span, #status { font-size: .875rem; }
+.glyph { display: grid; place-items: center; }
+.glyph > svg { display: block; width: var(--glyph-size, 64px); height: var(--glyph-size, 64px); overflow: hidden; }
+.featured .glyph { --glyph-size: 144px; }
+.toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding-block: 12px; border-block: 1px solid var(--cp-border); }
+input, button, select { min-height: 44px; padding: 8px 12px; border: 1px solid var(--cp-border-strong); border-radius: .625rem; background: var(--cp-surface); color: var(--cp-text); font: inherit; }
+input { width: min(100%, 288px); caret-color: var(--cp-accent); }
+input::placeholder { color: var(--cp-text-soft); opacity: 1; }
+button { cursor: pointer; font-weight: 600; }
+button:hover { border-color: var(--cp-accent); }
+button[aria-pressed="true"] { border-color: var(--cp-accent); background: var(--cp-accent-soft); color: var(--cp-accent); }
+button:disabled { cursor: default; }
+.speed { display: flex; align-items: center; gap: 8px; padding-inline-start: 4px; font-size: .875rem; }
+.speed select { min-width: 76px; font-variant-numeric: tabular-nums; }
+#status { margin-inline-start: auto; font-variant-numeric: tabular-nums; }
+nav { display: flex; flex-wrap: wrap; gap: 4px 20px; margin-block: 8px 28px; }
+nav a { display: inline-flex; min-height: 44px; align-items: center; color: var(--cp-accent); font-size: .875rem; text-underline-offset: .24em; }
+section { scroll-margin-block: 16px; }
+section + section { margin-block-start: 40px; }
+.section-head { margin-block-end: 12px; }
+h2 { font-size: clamp(1.45rem, 3vw, 1.9rem); letter-spacing: -.025em; line-height: 1.15; }
+.section-head p { margin-block-start: 4px; max-width: 65ch; }
+.atlas { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(150px, 100%), 1fr)); gap: 1px; border: 1px solid var(--cp-border); border-radius: .625rem; background: var(--cp-bg-elevated); overflow: hidden; }
+.atlas li { display: grid; place-items: center; align-content: start; gap: 12px; min-height: 116px; padding: 12px 8px; background: var(--cp-surface); outline: 1px solid var(--cp-border); text-align: center; overflow-wrap: anywhere; }
+.comparison { margin: 0; padding: 0; list-style: none; border-block-end: 1px solid var(--cp-border); }
+.comparison li { display: grid; grid-template-columns: minmax(0, 1fr) repeat(2, minmax(112px, 23%)); gap: 1px; border-block-start: 1px solid var(--cp-border); }
+.pair-label { align-self: center; padding: 12px 20px 12px 0; }
+.pair-label p { color: var(--cp-text-soft); margin-block-start: 4px; font-size: .9375rem; }
+.sample { display: grid; place-items: center; align-content: center; gap: 4px; padding: 14px 8px; background: var(--cp-bg-elevated); }
+.sample:last-child { background: var(--cp-accent-soft); }
+.sample figcaption { color: var(--cp-text); font-size: .8125rem; text-align: center; }
+html[data-size="actual"] :is(.atlas, .comparison) .glyph { --glyph-size: 24px; }
+html[data-size="actual"] .atlas li { min-height: 76px; }
+html.motion-ready .glyph:not(.in-view) svg *,
+html[data-motion="still"] .glyph svg *,
+html[data-tab-hidden] .glyph svg * { animation: none !important; }
+@media (max-width: 680px) {
+  main { width: calc(100% - 32px); padding-block: 24px 48px; }
+  .hero { grid-template-columns: 1fr; gap: 16px; padding-block-end: 24px; }
+  .featured { padding-block-start: 8px; }
+  .featured .glyph { --glyph-size: 112px; }
+  .lede { margin-block: 12px; }
+  input { width: 100%; }
+  #status { flex-basis: 100%; margin-inline-start: 0; }
+  .atlas { grid-template-columns: repeat(auto-fill, minmax(min(130px, 100%), 1fr)); }
+  .comparison li { grid-template-columns: repeat(2, minmax(0, 1fr)); padding-block-end: 12px; }
+  .pair-label { grid-column: 1 / -1; padding-inline-end: 0; }
+}
+</style>
+</head>
+<body>
+<main>
+  <header class="hero">
+    <div>
+      <h1><!-- TITLE --></h1>
+      <p class="lede"><!-- LEDE --></p>
+      <p class="fact"><!-- FACT --></p>
+    </div>
+    <figure class="featured">
+      <div class="grid-guide"><div class="glyph" aria-hidden="true"><!-- FEATURE --></div></div>
+      <figcaption><code>toggle-on</code><span><!-- FEATURE_NOTE --></span></figcaption>
+    </figure>
+  </header>
+  <div class="toolbar" role="group" aria-label="Gallery controls" hidden>
+    <input id="query" type="search" aria-label="Search icons" placeholder="Search icon names">
+    <button id="still" type="button" aria-pressed="false">Show stills</button>
+    <button id="size" type="button" aria-pressed="false">24 px</button>
+    <label class="speed">Playback speed
+      <select id="speed">
+        <option value="0.25">0.25×</option>
+        <option value="0.5">0.5×</option>
+        <option value="0.75">0.75×</option>
+        <option value="1" selected>1×</option>
+        <option value="1.25">1.25×</option>
+        <option value="1.5">1.5×</option>
+        <option value="2">2×</option>
+      </select>
+    </label>
+    <p id="status" role="status"><!-- COUNT --> icons</p>
+  </div>
+  <nav aria-label="Icon families"><!-- NAV --></nav>
+  <p id="empty" hidden>No matching icons. Try a different name.</p>
+  <!-- GALLERY -->
+</main>
+<script>
+  const root = document.documentElement;
+  const tiles = [...document.querySelectorAll('[data-icon]')];
+  const sections = [...document.querySelectorAll('section')];
+  const nav = document.querySelector('nav');
+  const query = document.querySelector('#query');
+  const still = document.querySelector('#still');
+  const size = document.querySelector('#size');
+  const speed = document.querySelector('#speed');
+  const status = document.querySelector('#status');
+  const empty = document.querySelector('#empty');
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  document.querySelector('.toolbar').hidden = false;
+
+  function filter() {
+    const terms = query.value.toLowerCase().trim().split(/\s+/);
+    let remaining = 0;
+    for (const tile of tiles) {
+      tile.hidden = !terms.every((term) => tile.dataset.icon.includes(term));
+      if (!tile.hidden) remaining++;
+    }
+    for (const section of sections) {
+      section.hidden = !section.querySelector('[data-icon]:not([hidden])');
+      nav.querySelector(`[href="#${section.id}"]`).hidden = section.hidden;
+    }
+    nav.hidden = remaining === 0;
+    empty.hidden = remaining !== 0;
+    status.textContent = `${remaining} ${remaining === 1 ? 'icon' : 'icons'}`;
+  }
+  function reflectMotion() {
+    const isStill = still.getAttribute('aria-pressed') === 'true';
+    root.dataset.motion = isStill || motion.matches ? 'still' : 'play';
+    still.disabled = motion.matches;
+    speed.disabled = motion.matches;
+    still.textContent = motion.matches ? 'Reduced motion' : 'Show stills';
+  }
+  still.addEventListener('click', () => {
+    still.setAttribute('aria-pressed', String(still.getAttribute('aria-pressed') !== 'true'));
+    reflectMotion();
+  });
+  size.addEventListener('click', () => {
+    const actual = size.getAttribute('aria-pressed') !== 'true';
+    size.setAttribute('aria-pressed', String(actual));
+    root.dataset.size = actual ? 'actual' : 'large';
+  });
+  query.addEventListener('input', filter);
+  const reflectSpeed = () => root.style.setProperty('--fos-animation-speed', speed.value);
+  speed.addEventListener('change', reflectSpeed);
+  reflectSpeed();
+  motion.addEventListener('change', reflectMotion);
+  reflectMotion();
+  function reflectVisibility() { root.toggleAttribute('data-tab-hidden', document.hidden); }
+  document.addEventListener('visibilitychange', reflectVisibility);
+  reflectVisibility();
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver((entries) => {
+      for (const entry of entries) entry.target.classList.toggle('in-view', entry.isIntersecting);
+    });
+    for (const glyph of document.querySelectorAll('.glyph')) observer.observe(glyph);
+    root.classList.add('motion-ready');
+  }
+</script>
+</body>
+</html>

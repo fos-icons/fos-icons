@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import test from 'node:test';
 import { animateSvg, buildAnimated, loadSpec, parseParts } from '../scripts/animate.mjs';
+import { interfaceChoreography } from '../scripts/catalog-motion.mjs';
 
 const spec = await loadSpec();
 const built = await buildAnimated();
@@ -123,6 +124,40 @@ test('every Time & calendar icon has a playable asset', async () => {
   }
 });
 
+test('every Interfaces icon animates its own artwork without hover', async () => {
+  const { icons } = JSON.parse(await readFile(new URL('../manifest.json', import.meta.url), 'utf8'));
+  const interfaces = icons.filter(({ category }) => category === 'Interfaces');
+  assert.ok(interfaces.length);
+  for (const { name } of interfaces) {
+    assert.ok(built[name], `${name}: no animated asset`);
+    assert.equal(spec.icons[name].source, undefined, name);
+  }
+});
+
+test('the whole catalog scales loop durations and delays and preserves discrete steps', () => {
+  for (const [name, svg] of Object.entries(built)) {
+    const css = /<style>([\s\S]*)<\/style>/.exec(svg)[1];
+    const loops = [...css.matchAll(/animation:fa-[^{};]+/g)].map(([loop]) => loop);
+    assert.ok(loops.length, name);
+    assert.doesNotMatch(css, /:hover/, name);
+    const scaledTime = /calc\([\d.]+s \/ clamp\(0\.1,var\(--fos-animation-speed,1\),10\)\)/;
+    for (const loop of loops) assert.match(loop, scaledTime, name);
+    for (const [delay] of css.matchAll(/animation-delay:[^;}]+/g)) assert.match(delay, scaledTime, name);
+    if (interfaceChoreography.has(name)) {
+      assert.match(css, /2\.2s .* linear infinite/, name);
+      assert.ok([...css.matchAll(/\d+\.\d+%\{transform:/g)].length > 20, `${name}: missing spring samples`);
+    } else if (loops.some((loop) => !loop.includes('steps('))) {
+      assert.match(css, /animation-timing-function:linear\(0,(?:[\d.,]+,)?1\)/, name);
+    }
+  }
+  assert.match(built['loader-spinner'], /linear infinite;animation-timing-function:linear\(0,1\)/);
+  assert.match(built['loading-dots'], / steps\(6\) infinite\}/);
+  assert.doesNotMatch(built['loading-dots'], /animation-timing-function:/);
+  for (const duration of [3, 36]) {
+    assert.ok(built.clock.includes(`calc(${duration}s / clamp(0.1,var(--fos-animation-speed,1),10)) linear infinite;animation-timing-function:linear(0,1)`));
+  }
+});
+
 test('numbered calendars stagger whole digits as the divider dips through the roll', () => {
   for (const [name, svg] of Object.entries(built).filter(([name]) => /^calendar-month-\d+$/.test(name))) {
     const [, definitions, body] = /(<defs>.*<\/defs>)(.*)<\/svg>/.exec(svg);
@@ -136,7 +171,7 @@ test('numbered calendars stagger whole digits as the divider dips through the ro
     const rule = (part) => new RegExp(`\\.fa-${name}-${part}(?!\\d)[^{}]*\\{([^{}]*)\\}`).exec(svg)[1];
     let copyIndex = count;
     for (const [index, digit] of digits.entries()) {
-      const delay = index === 0 ? /1\) infinite/ : /1\) 0\.15s infinite/;
+      const delay = index === 0 ? /1\) infinite/ : /1\) calc\(0\.15s \/ clamp\(0\.1,var\(--fos-animation-speed,1\),10\)\) infinite/;
       for (const part of digit) {
         const copy = wrapped[copyIndex++];
         assert.equal(copy.path, wrapped.find((entry) => entry.part === part).path);
