@@ -413,6 +413,21 @@ def _clock12(k, F):
     hands = op(hands, clear, skia.PathOp.kDifference_PathOp)
     return op(badge, hands, skia.PathOp.kUnion_PathOp)
 
+def _pieces_in(*rects):
+    # whole Filled pieces whose bounds sit inside the given rects
+    def f(k, F):
+        box = union_all([_rect(*r, k) for r in rects]).computeTightBounds()
+        ps = [p for p in components(F) if box.contains(p.computeTightBounds())]
+        return union_all(ps) if ps else skia.Path()
+    return f
+
+def _mail_paper(k, F):
+    sw = {16: 1, 24: 1.25, 32: 1.5, 48: 2, 64: 2.5}.get(round(24 * k), 1.25 * k)
+    paper = op(fill_holes(F), _rect(6.846 - sw / 2, 3.625 - sw / 2, 17.154 + sw / 2, 9.42, k), skia.PathOp.kIntersect_PathOp)
+    line = skia.Path(); line.moveTo(9.423 * k, 6.85 * k); line.lineTo(14.577 * k, 6.85 * k)
+    gap = skia.Path(); skia.Paint(Style=skia.Paint.kStroke_Style, StrokeWidth=sw * 2.2, StrokeCap=skia.Paint.kRound_Cap).getFillPath(line, gap)
+    return op(paper, gap, skia.PathOp.kDifference_PathOp)
+
 def _holes_in(*rects):
     def f(k, F):
         box = union_all([_rect(*r, k) for r in rects])
@@ -455,6 +470,23 @@ def _sand(name):
 
 def _glass(k, F):
     return fill_holes(F)
+
+def _spokes(n, hub):
+    # alternate arms dark (even arms); open hub when every arm meets in the middle
+    def f(k, F):
+        import math
+        sw = {16: 1, 24: 1.25, 32: 1.5, 48: 2, 64: 2.5}.get(round(24 * k), 1.25 * k)
+        W = skia.Path(); h = math.pi / n
+        for i in range(0, n, 2):
+            a = math.radians(i * 360 / n - 90)
+            W.moveTo(12 * k, 12 * k)
+            W.lineTo((12 + 14 * math.cos(a - h)) * k, (12 + 14 * math.sin(a - h)) * k)
+            W.lineTo((12 + 14 * math.cos(a + h)) * k, (12 + 14 * math.sin(a + h)) * k); W.close()
+        D = op(F, W, skia.PathOp.kIntersect_PathOp)
+        if hub:
+            c = skia.Path(); c.addCircle(12 * k, 12 * k, sw * 1.51 * 0.9); D = op(D, c, skia.PathOp.kDifference_PathOp)
+        return D
+    return f
 
 def _letters_open(name, *rects):
     # dark letter holes, but the letters' own counters (from Regular) stay open
@@ -523,6 +555,16 @@ def _image_family(name):
     return f
 
 OVERRIDES = {
+    'asterisk-8': {'only': _spokes(8, True)},
+    'asterisk-12': {'only': _spokes(12, False)},
+    # lighthouse: dark light (rays + lantern glass ring), light tower/dome
+    'lighthouse': {'only': _pieces_in((0, 2, 8.4, 11), (15.6, 2, 24, 11))},
+    # pencil dark like edit-circle, frame light
+    'edit-square': {'only': _pieces_in((7.0, 4.5, 22.0, 19.5))},
+    # letter paper dark, envelope light
+    'mail-letter': {'only': _mail_paper},
+    # sound waves dark, handset light (64px master bled the waves into the handset)
+    'phone-ringing': {'only': _filled_in((0, 0, 24, 11.0)), 'sizes': (64,)},
     # colour venn: dark overlap lenses on light discs
     'colors': {'only': _ext('duotone_v2_colors', 'duo')},
     # film: knocked-out frame lines dark on a light strip
@@ -547,6 +589,7 @@ OVERRIDES = {
     # dark radii knocked into a light disc
     'pie-clock': {'only': lambda k, F: _pie_radii(k, F)},
     # calendar glyphs: dark glyphs + footer line, counters of 0/4/6/8/9/O stay open
+    **{n: {'only': _letters_open(n, (5, 5, 19, 19))} for n in [f'number-{i}' for i in range(1, 21)]},
     **{n: {'only': _letters_open(n, (3, 7, 21, 21))} for n in ('calendar-month-go', 'calendar-month-1', 'calendar-month-5', 'calendar-month-7',
         'calendar-month-25', 'calendar-month-28', 'calendar-month-29', 'calendar-month-30', 'calendar-month-31')},
     # dark gear knocked into a light calendar, gear centre stays light
@@ -593,6 +636,8 @@ OVERRIDES = {
 def build(name, size=24, master=None):
     B, D, log = _build(name, size, master)
     o = OVERRIDES.get(name)
+    if o and 'sizes' in o and size not in o['sizes']:
+        o = None
     if o:
         k = size / 24
         F = union_all([p for p, paint, op_ in Flat(files(name, size)['filled']).shapes if op_ > 0])

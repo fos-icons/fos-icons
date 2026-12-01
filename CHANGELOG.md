@@ -6,11 +6,25 @@ Changes are recorded under Unreleased until a release is tagged.
 
 ### Changed
 
+- **Icon fixes (2026-12-01).** The 9 in calendar-month-29, number-9,
+  number-19 and the sort-0-9/9-0 icons now uses a straight stem, so it no
+  longer reads as a g at small sizes. The 9 in the sort icons has a shorter
+  bowl and an open counter. Every message-* icon now uses the exact
+  message-circle or message-square bubble. watch-circle is now an analogue
+  watch and watch-square a digital one, both with rounded bands. Lighthouse
+  Filled has a lantern window and a separate dome. more-square dots sit
+  closer together.
+- **Duotone fixes (2026-12-01).** number-1 to number-20 keep their counters
+  open. edit-square has a dark pencil, mail-letter a dark letter, and
+  phone-ringing at 64px no longer fills its waves.
 - **Motion.dev for animated SVGs (2026-12-01).** Regenerated the animated
   catalog with build-time easing and spring sampling. SVGs remain CSS-only
   with configurable playback speed and reduced-motion support.
 
 ### Added
+
+- **asterisk-8 and asterisk-12 (2026-12-01).** Two new asterisks with 8 and
+  12 arms. In Duotone every other arm is dark. 1,602 icons.
 
 - **Animated Interfaces (2026-12-01).** Added 140 animations to complete the
   149-icon Interfaces category. The local gallery plays every visible SVG
