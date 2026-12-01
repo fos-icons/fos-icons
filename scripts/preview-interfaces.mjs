@@ -8,12 +8,21 @@ const read = (file) => readFile(new URL(file, root), 'utf8');
 const [mode, path] = process.argv.slice(2);
 const compareSprings = mode === '--springs';
 const all = mode === '--all';
-const outputPath = compareSprings || all ? path : mode;
+const latest = mode === '--semantic';
+const outputPath = compareSprings || all || latest ? path : mode;
 const { icons } = JSON.parse(await read('manifest.json'));
 const { icons: specs } = JSON.parse(await read('metadata/animated.json'));
-const selected = icons.filter(({ name, category }) => all ? Object.hasOwn(specs, name) : category === 'Interfaces');
+const { buildAnimated } = await import('./animate.mjs');
+const built = all || latest ? await buildAnimated() : null;
+const selected = icons.filter(({ name, category }) => latest ? specs[name]?.lightbulbRays || specs[name]?.fileMotion || specs[name]?.modifierMotion || (!specs[name] && built[name])
+  : all ? Object.hasOwn(built, name) : category === 'Interfaces');
 const escapeText = (text) => text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-const families = (all ? [...new Set(selected.map(({ category }) => category))].sort().map((category) => [
+const families = (latest ? [
+  ['lightbulbs', 'Lightbulbs', 'The five rays light in sequence. The glass, filament, and base stay still.', ({ name }) => specs[name]?.lightbulbRays],
+  ['file-actions', 'File actions', 'The document stays still. Its heart beats, its lock clicks shut, and its checkmark draws.', ({ name }) => (specs[name]?.fileMotion || specs[name]?.modifierMotion) && !specs[name]?.letterBadge],
+  ['file-formats', 'File format labels', 'The paper fold flexes before the letters settle from left to right. The badge itself stays still.', ({ name }) => specs[name]?.letterBadge],
+  ['modifier-actions', 'Modifier actions', 'The base stays fixed while the badge shows what changes.', () => true],
+] : all ? [...new Set(selected.map(({ category }) => category))].sort().map((category) => [
   category.toLowerCase().replace(/[^a-z0-9]+/g, '-'), category, '', ({ category: current }) => current === category,
 ]) : [
   ['controls', 'Controls', 'Switches flip, knobs slide along their tracks, and filter badges act on the funnel.', /^(toggle|slider|settings|filter)/],
@@ -30,11 +39,11 @@ const readSvg = async (name) => {
   return (await read(`icons/animated/${name}.svg`)).trim();
 };
 
-const entries = await Promise.all(selected.map(async (icon) => ({ ...icon, glyph: await readSvg(icon.name) })));
+const entries = await Promise.all(selected.map(async (icon) => ({ ...icon, glyph: built?.[icon.name]?.trim() ?? await readSvg(icon.name) })));
 for (const entry of entries) families.find(({ matches }) => matches(entry)).entries.push(entry);
 
-let title = all ? 'Fos Icons in motion' : 'Interfaces in motion';
-let lede = all ? 'Browse the full animated catalog. Loops play as they come into view, and you can slow them down to see how each part moves.'
+let title = latest ? 'Fos Icons motion preview' : all ? 'Fos Icons in motion' : 'Interfaces in motion';
+let lede = latest ? 'The movement belongs to the action, not the whole icon. See what changes at 24 px, or slow each loop down for a closer look.' : all ? 'Browse the full animated catalog. Loops play as they come into view, and you can slow them down to see how each part moves.'
   : 'A switch snaps into place. A divider glides to resize a pane. Review all the interface loops at your own speed.';
 let fact = `Fos Icons · ${entries.length} animated SVGs`;
 let nav = families.map(({ id, title }) => `<a href="#${id}">${escapeText(title)}</a>`).join('');
@@ -46,8 +55,9 @@ let sections = families.map(({ id, title, caption, entries }) => `
     </ul>
   </section>`).join('');
 
-let feature = entries.find(({ name }) => name === 'toggle-on').glyph;
-let featureNote = 'Knob travels, track stays still';
+let featureName = latest ? 'file-lock' : 'toggle-on';
+let feature = entries.find(({ name }) => name === featureName).glyph.replaceAll(`fa-${featureName}`, `fa-preview-${featureName}`);
+let featureNote = latest ? 'Shackle clicks; paper stays still' : 'Knob travels, track stays still';
 let count = entries.length;
 if (compareSprings) {
   const { springStudy } = await import('./catalog-motion.mjs');
@@ -79,11 +89,11 @@ if (compareSprings) {
   </section>`;
 }
 
-const defaultOutput = compareSprings ? 'interfaces-spring-study.html' : all ? 'fos-icons-in-motion.html' : 'interfaces-in-motion.html';
+const defaultOutput = compareSprings ? 'interfaces-spring-study.html' : latest ? 'fos-files-and-modifiers.html' : all ? 'fos-icons-in-motion.html' : 'interfaces-in-motion.html';
 const output = outputPath ? resolve(outputPath) : fileURLToPath(new URL(defaultOutput, root));
 const template = await read('scripts/preview-interfaces.html');
 const replacements = { TITLE: title, LEDE: lede, FACT: fact, COUNT: String(count), FEATURE: feature,
-  FEATURE_NOTE: featureNote, NAV: nav, GALLERY: sections };
+  FEATURE_NAME: featureName, FEATURE_NOTE: featureNote, NAV: nav, GALLERY: sections };
 await writeFile(output, template.replace(/<!-- ([A-Z_]+) -->/g, (_, key) => replacements[key]),
   { flag: outputPath ? 'wx' : 'w' });
 console.log(`Wrote ${count} ${compareSprings ? 'spring comparisons' : 'animated icons'} to ${output}`);

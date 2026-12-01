@@ -214,7 +214,10 @@ def validate_library(root):
     # npm run animate:check verifies their content, this only their presence.
     animated_spec = root / "metadata" / "animated.json"
     if animated_spec.exists():
-        animated = json.loads(animated_spec.read_text(encoding="utf-8")).get("icons", {})
+        spec = json.loads(animated_spec.read_text(encoding="utf-8"))
+        animated = set(spec.get("icons", {}))
+        if spec.get("animateCompositions"):
+            animated.update(row.get("name") for row in icons if row.get("composition"))
         names = {row.get("name") for row in icons}
         for name in animated:
             if name not in names:
