@@ -4,6 +4,19 @@ Changes are recorded under Unreleased until a release is published to npm.
 
 ## Unreleased
 
+## 0.5.0 - 2026-12-01
+
+### Added
+
+- `Asterisk8*` and `Asterisk12*`: asterisks with 8 and 12 arms (1,602 icons).
+- Duotone v2: a solid light body with a soft diagonal shade and dark details.
+
+### Changed
+
+- The 9 in numeric icons uses a straight stem; message-* icons share one
+  bubble; watch-circle is analogue and watch-square digital with rounded
+  bands; lighthouse, more-square, edit-square and mail-letter redrawn.
+
 ## 0.4.0 - 2026-11-28
 
 ### Breaking
