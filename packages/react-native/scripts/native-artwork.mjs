@@ -1,5 +1,5 @@
 const nativeTags = new Set(['g', 'path', 'circle', 'ellipse', 'rect', 'line',
-  'polyline', 'polygon', 'defs', 'clipPath', 'mask', 'use']);
+  'polyline', 'polygon', 'defs', 'clipPath', 'mask', 'use', 'linearGradient', 'stop']);
 const defaultColor = [0, '#000000'];
 const role = { primary: 1, secondary: 2, modifier: 3 };
 
@@ -59,7 +59,7 @@ export function nativeArtwork(root, filename) {
         if (value !== 'userSpaceOnUse') throw new Error(`${filename}: unsupported clip units`);
         continue;
       }
-      props[name] = name === 'fill' || name === 'stroke' ? paint(value, current) : value;
+      props[name] = name === 'fill' || name === 'stroke' || name === 'stopColor' ? paint(value, current) : value;
     }
     // On Android the clip rule for a single compound path is read from the clipped element.
     if (props.clipPath) props.clipRule = clips.get(props.clipPath.slice(5, -1)) ?? 'nonzero';

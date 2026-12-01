@@ -56,7 +56,10 @@ test('renders with react-native-svg web, including resolved paints and unique ba
   assert.match(html, /aria-label="Confirmed"/);
   assert.match(html, /role="img"/);
   assert.match(html, /clip-rule="evenodd"/);
-  assert.match(html, /opacity="0.16"/);
+  // Duotone v2: translucent body, a namespaced diagonal shade gradient, solid details.
+  assert.match(html, /opacity="0.35"/);
+  assert.match(html, /<linearGradient[^>]*id="fos-[^"]*telescope-duotone-shade"/);
+  assert.match(html, /fill="url\(#fos-[^)]*telescope-duotone-shade\)"/);
   for (const color of ['#112233', '#445566', '#778899', '#245B9E', '#0F7B0F']) {
     assert.ok(html.toLowerCase().includes(color.toLowerCase()), `expected paint ${color}`);
   }

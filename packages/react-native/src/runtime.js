@@ -1,9 +1,10 @@
 import { createElement, forwardRef, useId } from 'react';
 import { Platform } from 'react-native';
-import { Svg, G, Path, Circle, Ellipse, Rect, Line, Polyline, Polygon, Defs, ClipPath, Mask, Use } from 'react-native-svg';
+import { Svg, G, Path, Circle, Ellipse, Rect, Line, Polyline, Polygon, Defs, ClipPath, Mask, Use, LinearGradient, Stop } from 'react-native-svg';
 
 const components = { g: G, path: Path, circle: Circle, ellipse: Ellipse, rect: Rect,
-  line: Line, polyline: Polyline, polygon: Polygon, defs: Defs, clipPath: ClipPath, mask: Mask, use: Use };
+  line: Line, polyline: Polyline, polygon: Polygon, defs: Defs, clipPath: ClipPath, mask: Mask, use: Use,
+  linearGradient: LinearGradient, stop: Stop };
 
 function renderNode([tag, attrs, children], prefix, colors, key) {
   const props = { key };

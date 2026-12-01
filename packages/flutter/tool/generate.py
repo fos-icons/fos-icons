@@ -13,7 +13,7 @@ SVG = "http://www.w3.org/2000/svg"
 ET.register_namespace("", SVG)
 STYLES = ("regular", "filled", "duocolor", "duotone")
 NAME = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
-TAGS = {"svg", "g", "path", "circle", "rect", "defs", "clipPath", "mask"}
+TAGS = {"svg", "g", "path", "circle", "rect", "defs", "clipPath", "mask", "linearGradient", "stop"}
 MARKERS = {
     "primary": "#0102A1",
     "secondary": "#0102A2",
@@ -99,9 +99,9 @@ def normalize(raw, filename):
         )
         current = ("modifier" if is_badge else inherited) if color == "currentColor" else role_token(color)
         for attr, value in node.attrib.items():
-            if attr in ("fill", "stroke") and value == "currentColor":
+            if attr in ("fill", "stroke", "stop-color") and value == "currentColor":
                 node.set(attr, MARKERS[current])
-            elif attr in ("fill", "stroke") and value.startswith("var("):
+            elif attr in ("fill", "stroke", "stop-color") and value.startswith("var("):
                 node.set(attr, MARKERS[role_token(value)])
             elif "var(" in value or "currentColor" in value or attr == "style":
                 raise ValueError(f"{filename}: unsupported expression {attr}={value!r}")

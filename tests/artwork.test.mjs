@@ -20,7 +20,8 @@ function commands(path) {
 }
 
 test('image hill endpoints meet the frame centerline with rounded joins', async () => {
-  for (const style of ['regular', 'duocolor', 'duotone']) {
+  // Duotone is drawn as solid two-tone fills (Duotone v2), so only the stroked styles apply.
+  for (const style of ['regular', 'duocolor']) {
     const svg = await icon(style, 'image');
     const paths = [...svg.matchAll(/<path\b[^>]*>/g)]
       .map(match => match[0]).filter(path => /\bstroke=/.test(path));
