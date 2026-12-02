@@ -1,6 +1,6 @@
 {
   "name": "@fos-icons/angular",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "description": "Fos Icons in four styles as standalone Angular SVG components.",
   "license": "MIT",
   "type": "module",

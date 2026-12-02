@@ -4,7 +4,9 @@ Changes are recorded under Unreleased until a release is published to npm.
 
 ## Unreleased
 
-## 0.5.0 - 2026-12-01
+## 0.5.1 - 2026-12-02
+
+The first npm release of these changes: 0.5.0 was never published.
 
 ### Added
 
