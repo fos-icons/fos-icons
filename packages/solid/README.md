@@ -5,10 +5,10 @@ targets Solid 2 and includes browser and server renderers.
 
 ## Install
 
-The initial version is tested with Solid 2.0.0-rc.21.
+Works with Solid 2 (tested with 2.0.4).
 
 ```sh
-npm install @fos-icons/solid solid-js@2.0.0-rc.21 @solidjs/web@2.0.0-rc.21
+npm install @fos-icons/solid solid-js @solidjs/web
 ```
 
 ```tsx
