@@ -201,6 +201,7 @@ ESM, CommonJS, and declarations for all four styles. Generated output is ignored
 by git. Building requires Node.js 20 or later; consumers do not need the XML
 parser, SVG snapshot, or build scripts.
 
+Use Node.js 24.15 or a newer Node.js 24 release for `npm ci` and `npm test`.
 `npm test` builds the package and checks all components against their source
 SVGs, repeated-instance IDs, accessibility, props, attribute and listener
 fallthrough, reactivity, server rendering and hydration, tree-shaking,

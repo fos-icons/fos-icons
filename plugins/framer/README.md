@@ -6,7 +6,7 @@ stroke weight, then insert an SVG into the canvas.
 
 ## Development
 
-Node.js 24 and npm. The plugin uses the official Framer React/TypeScript/Vite
+Node.js 24.15 or a newer Node.js 24 release and npm. The plugin uses the official Framer React/TypeScript/Vite
 starter. Dependencies and packaging tools are locked in `package-lock.json`.
 
 ```sh
