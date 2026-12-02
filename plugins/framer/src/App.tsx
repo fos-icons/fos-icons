@@ -28,7 +28,6 @@ export function App({ host }: { host: Host }) {
   const [selected, setSelected] = useState(icons[0].name)
   const [limit, setLimit] = useState(PAGE)
   const [art, setArt] = useState<{ style: Style; data: Record<string, string> }>({ style, data: {} })
-  const [loadError, setLoadError] = useState("")
   const [retry, setRetry] = useState(0)
   const [actionError, setActionError] = useState("")
   const [notice, setNotice] = useState("")
@@ -46,6 +45,9 @@ export function App({ host }: { host: Host }) {
   const visible = results.slice(0, limit)
   const wanted = [...new Set([...visible.map(icon => icon.name), selected])]
   const chunkKey = chunksFor(wanted).join(",")
+  const loadRequest = `${style}:${chunkKey}:${retry}`
+  const [failedLoad, setFailedLoad] = useState<{ request: string; message: string } | null>(null)
+  const loadError = failedLoad?.request === loadRequest ? failedLoad.message : ""
   const currentArt = art.style === style ? art.data : {}
   const source = currentArt[selected]
   const selectedIcon = icons.find(icon => icon.name === selected)!
@@ -75,15 +77,18 @@ export function App({ host }: { host: Host }) {
   }, [])
   useEffect(() => {
     let active = true
-    setLoadError("")
     const chunks = chunkKey.split(",").filter(Boolean).map(Number)
     void Promise.all(chunks.map(chunk => loadChunk(style, chunk))).then(parts => {
-      if (active) setArt(previous => ({
+      if (!active) return
+      setFailedLoad(null)
+      setArt(previous => ({
         style, data: Object.assign({}, previous.style === style ? previous.data : {}, ...parts),
       }))
-    }).catch((error: unknown) => { if (active) setLoadError(messageOf(error)) })
+    }).catch((error: unknown) => {
+      if (active) setFailedLoad({ request: loadRequest, message: messageOf(error) })
+    })
     return () => { active = false }
-  }, [style, chunkKey, retry])
+  }, [style, chunkKey, loadRequest])
 
   const resetResults = () => {
     setLimit(PAGE)
@@ -94,7 +99,7 @@ export function App({ host }: { host: Host }) {
     const gridWidth = gridRef.current?.querySelector(".icon-grid")?.clientWidth ?? 320
     const columns = Math.max(1, Math.floor((gridWidth + 6) / 58))
     const offset = { ArrowRight: 1, ArrowLeft: -1, ArrowDown: columns, ArrowUp: -columns }[event.key]
-    let next = position
+    let next: number
     if (offset !== undefined) next = Math.max(0, Math.min(visible.length - 1, position + offset))
     else if (event.key === "Home") next = 0
     else if (event.key === "End") next = visible.length - 1

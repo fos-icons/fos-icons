@@ -18,7 +18,7 @@
     "check": "npm run sync:check && npm run lint && npm test && npm run build"
   },
   "dependencies": {
-    "@framer/plugin": "^4",
+    "@framer/plugin": "^5.1.0",
     "react": "^18",
     "react-dom": "^18",
     "vite-plugin-mkcert": "^1"
@@ -27,17 +27,17 @@
     "@testing-library/react": "^16.3.0",
     "@testing-library/user-event": "^14.6.1",
     "jsdom": "^31.0.1",
-    "vitest": "^4.1.11",
+    "vitest": "^5.1.2",
     "framer-plugin-tools": "1.2.3",
-    "@eslint/js": "^9",
+    "@eslint/js": "^10.0.1",
     "@types/react-dom": "^18",
     "@types/react": "^18",
     "@vitejs/plugin-react": "^6",
-    "eslint-plugin-react-hooks": "^5.1.0",
-    "eslint-plugin-react-refresh": "^0.4.9",
-    "typescript-eslint": "^8.0.1",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.5.8",
+    "typescript-eslint": "^8.74.0",
     "vite-plugin-framer": "^1.1.0",
-    "eslint": "^9.9.0",
+    "eslint": "^10.15.0",
     "globals": "^15.9.0",
     "typescript": "^5.9",
     "vite": "^8"
