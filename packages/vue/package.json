@@ -98,6 +98,7 @@
     "esbuild": "^0.25.0",
     "jsdom": "^26.0.0",
     "typescript": "^5.0.0",
+    "typescript7": "npm:typescript@^7.0.2",
     "vue": "^3.5.0",
     "vue-tsc": "^3.3.14"
   },

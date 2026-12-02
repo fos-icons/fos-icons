@@ -78,6 +78,6 @@
     "react-native": "0.88.1",
     "react-native-svg": "15.15.5",
     "react-native-web": "^0.21.4",
-    "typescript": "^5.9.0"
+    "typescript": "^7.0.2"
   }
 }

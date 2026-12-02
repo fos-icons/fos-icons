@@ -204,8 +204,8 @@ parser, SVG snapshot, or build scripts.
 `npm test` builds the package and checks all components against their source
 SVGs, repeated-instance IDs, accessibility, props, attribute and listener
 fallthrough, reactivity, server rendering and hydration, tree-shaking,
-TypeScript (TSX and SFC templates via `vue-tsc`), and an isolated packed-package
-consumer.
+TypeScript (TSX and SFC templates via `vue-tsc` with TypeScript 5), and an
+isolated packed-package consumer checked with TypeScript 7.
 
 The package does not generate animation, runtime modifier composition, a
 global plugin, or a dynamic icon-name registry; existing named modifier icons
