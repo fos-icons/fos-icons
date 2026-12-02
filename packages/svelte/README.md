@@ -97,7 +97,7 @@ All styles are separate components, not runtime variants.
 
 ## Local development and release
 
-From `packages/svelte`:
+From `packages/svelte`, on Node.js 24.15 or a newer Node.js 24 release:
 
 ```sh
 npm ci

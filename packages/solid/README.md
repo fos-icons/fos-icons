@@ -32,7 +32,7 @@ Supply `title`, `aria-label`, or `aria-labelledby` to give one an accessible nam
 
 ## Build from source
 
-Run these commands from `packages/solid` in the monorepo.
+Run these commands from `packages/solid` in the monorepo on Node.js 24.15 or a newer Node.js 24 release.
 
 ```sh
 npm ci
