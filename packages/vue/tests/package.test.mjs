@@ -24,7 +24,7 @@ test('the packed npm artifact works independently for ESM, CommonJS, and TypeScr
     await mkdir(scope, { recursive: true });
     await rename(path.join(temporary, 'package'), path.join(scope, 'vue'));
     // Link Vue and its scoped packages so the consumer resolves only the packed icons.
-    for (const dependency of ['vue', '@vue', 'typescript']) {
+    for (const dependency of ['vue', '@vue']) {
       await symlink(path.join(packageRoot, 'node_modules', dependency),
         path.join(temporary, 'node_modules', dependency), 'dir');
     }
@@ -73,7 +73,7 @@ test('the packed npm artifact works independently for ESM, CommonJS, and TypeScr
       export const same: typeof icons.CameraDuotone = camera.default;
     `);
     execFileSync(process.execPath, [
-      path.join(packageRoot, 'node_modules/typescript/bin/tsc'),
+      path.join(packageRoot, 'node_modules/typescript7/bin/tsc'),
       '--noEmit', '--strict', '--skipLibCheck', '--module', 'NodeNext',
       '--target', 'ES2022', '--jsx', 'preserve', '--jsxImportSource', 'vue',
       'consumer.tsx', 'consumer.cts',
