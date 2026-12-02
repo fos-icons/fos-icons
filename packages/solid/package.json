@@ -50,19 +50,19 @@
     "prepack": "npm run build"
   },
   "peerDependencies": {
-    "solid-js": "2.0.0-rc.21",
-    "@solidjs/web": "2.0.0-rc.21"
+    "solid-js": "^2.0.0-rc.21",
+    "@solidjs/web": "^2.0.0-rc.21"
   },
   "devDependencies": {
     "@babel/core": "^7.28.0",
     "@xmldom/xmldom": "^0.9.0",
     "esbuild": "^0.28.0",
     "jsdom": "^26.0.0",
-    "solid-js": "2.0.0-rc.21",
+    "solid-js": "^2.0.4",
     "typescript": "^5.9.0",
-    "@solidjs/web": "2.0.0-rc.21",
-    "@solidjs/babel-plugin": "2.0.0-rc.21",
-    "@solidjs/vite-plugin": "3.0.0-next.57",
+    "@solidjs/web": "^2.0.4",
+    "@solidjs/babel-plugin": "^2.0.3",
+    "@solidjs/vite-plugin": "^3.0.1",
     "vite": "^8.0.0"
   },
   "engines": {
