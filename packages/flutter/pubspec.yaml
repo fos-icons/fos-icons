@@ -1,6 +1,6 @@
 name: fos_icons
-description: Typed, tree-shakeable Fos Icons for Flutter in Regular, Filled, Duocolor, and Duotone.
-version: 0.1.0
+description: Typed, tree-shakeable Fos Icons for Flutter in Regular and Filled.
+version: 0.2.0
 publish_to: none
 repository: https://github.com/fos-icons/fos-icons
 

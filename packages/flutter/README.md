@@ -1,8 +1,9 @@
 # Fos Icons for Flutter
 
-Fos Icons for Flutter provides 1,588 icons in Regular, Filled, Duocolor, and
-Duotone styles, for 6,120 glyphs. It requires Flutter 3.44 or later and is not
-published to pub.dev yet.
+Fos Icons for Flutter provides 1,602 icons in the free Regular and Filled
+styles, for 3,204 glyphs. Duocolor and Duotone are Pro styles and are not part
+of this package. It requires Flutter 3.44 or later and is not published to
+pub.dev yet.
 
 Add a path dependency in your Flutter app's `pubspec.yaml`:
 
@@ -13,26 +14,24 @@ dependencies:
 ```
 
 Use `FosIcon` with a constant from `FosIcons`. Names are lower camel case with
-the style suffix: `binocularsRegular`, `binocularsFilled`, `telescopeDuocolor`,
-or `telescopeDuotone`.
+the style suffix: `binocularsRegular` or `binocularsFilled`.
 
 ```dart
 import 'package:flutter/widgets.dart';
 import 'package:fos_icons/fos_icons.dart';
 
 Widget confirmedCalendar() => const FosIcon(
-  FosIcons.calendarCheckDuocolor,
+  FosIcons.calendarCheckRegular,
   size: 32,
   primaryColor: Color(0xFF245B9E),
-  secondaryColor: Color(0xFF5B87B7),
   modifierColor: Color(0xFF0F7B0F),
   strokeWidth: 1.5,
   semanticLabel: 'Calendar confirmed',
 );
 ```
 
-By default, monochrome glyphs use `IconTheme.color`, while multicolor glyphs
-retain their authored colors. Omit `semanticLabel` when nearby text or a
+By default, glyphs use `IconTheme.color`. Set `primaryColor` to override it,
+and `modifierColor` to tint a badge separately. Omit `semanticLabel` when nearby text or a
 button already provides an accessible name. Stroke overrides apply to explicit
 SVG strokes; they do not expand filled shapes or change badge cutouts.
 
@@ -51,12 +50,14 @@ python3 tool/compare.py
 ```
 
 Run `python3 tool/generate.py` after canonical SVG changes. The generator
-validates manifest digests, then resolves SVG color inheritance and lowers
+emits only Regular and Filled (`PACKAGE_STYLES`) and fails if a Pro style
+would be generated; see [PACKAGING.md](../../PACKAGING.md). It validates
+manifest digests, then resolves SVG color inheritance and lowers
 nested viewports to transformed, clipped groups for `flutter_svg`. It does not
 rewrite source artwork.
 
 `tool/compare.py` checks that all glyphs decode and compares representative
 Flutter output against Chrome at 96 x 96 pixels. Cases include palette and
-stroke overrides, Duotone opacity, transparent cutouts, and scaled viewports.
+stroke overrides, modifier badges, transparent cutouts, and scaled viewports.
 Use `--chrome PATH` or `--flutter PATH` to override the executables. See
 [benchmark](benchmark/) for release footprint and unused-glyph checks.

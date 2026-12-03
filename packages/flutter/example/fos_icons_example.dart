@@ -7,7 +7,7 @@ void main() {
       textDirection: TextDirection.ltr,
       child: Center(
         child: FosIcon(
-          FosIcons.calendarCheckDuocolor,
+          FosIcons.calendarCheckRegular,
           size: 32,
           semanticLabel: 'Calendar confirmed',
         ),

@@ -93,7 +93,7 @@ void main() {
           final pixels = (await actual.toByteData())!;
           final hole = switch (name) {
             'regular/credit-card-down' => (71, 71),
-            'duocolor/calendar-check' => (68, 77),
+            'filled/calendar-check' => (68, 77),
             _ => null,
           };
           if (hole != null) {

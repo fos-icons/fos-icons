@@ -14,10 +14,10 @@ void main() {
             if (iconCount >= 1) FosIcon(FosIcons.binocularsRegular),
             if (iconCount == 6) ...[
               FosIcon(FosIcons.binocularsFilled),
-              FosIcon(FosIcons.telescopeDuocolor),
-              FosIcon(FosIcons.telescopeDuotone),
+              FosIcon(FosIcons.telescopeRegular),
+              FosIcon(FosIcons.telescopeFilled),
               FosIcon(FosIcons.creditCardDownRegular),
-              FosIcon(FosIcons.calendarCheckDuocolor),
+              FosIcon(FosIcons.calendarCheckRegular),
             ],
           ],
         ),

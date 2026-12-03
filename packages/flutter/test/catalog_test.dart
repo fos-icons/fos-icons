@@ -12,7 +12,8 @@ void main() {
   final manifest =
       jsonDecode(File('../../manifest.json').readAsStringSync())
           as Map<String, dynamic>;
-  final styles = (manifest['styles'] as List).cast<String>();
+  // The public package ships only the free styles; Duocolor and Duotone are Pro.
+  const styles = ['regular', 'filled'];
 
   test('has a typed constant for every canonical name and style', () {
     final expected = <String>{
@@ -25,8 +26,15 @@ void main() {
   test('legacy slashDivider constants refer to the canonical glyphs', () {
     expect(FosIcons.slashDividerRegular, same(FosIcons.slashRegular));
     expect(FosIcons.slashDividerFilled, same(FosIcons.slashFilled));
-    expect(FosIcons.slashDividerDuocolor, same(FosIcons.slashDuocolor));
-    expect(FosIcons.slashDividerDuotone, same(FosIcons.slashDuotone));
+  });
+
+  test('contains no Pro styles', () {
+    expect(
+      catalog.keys.where(
+        (key) => key.startsWith('duocolor/') || key.startsWith('duotone/'),
+      ),
+      isEmpty,
+    );
   });
 
   for (final style in styles) {
