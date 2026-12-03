@@ -418,8 +418,13 @@ test('direction and message motion leave badges, rings and bubbles in place when
     ['arrow-circle-right', [1, 2], /translate\(1\.25px,0px\)/],
     ['arrow-down-to-line', [0, 1], /translate\(0px,1\.4px\)/],
     ['compass-square', [1], /rotate\(24deg\)/],
+    ['arrows-to-circle', [1, 2, 3, 4, 5, 6, 7, 8], /translate\(0\.72px,0\.72px\)/],
     ['message-dots-square', [1, 2, 3], /translate\(0px,-0\.85px\)/],
     ['phone-outgoing', [1, 2], /translate\([.\d]+px,-[.\d]+px\)/],
+    ['face-happy', [3], /translateY\(-\.95px\)[\s\S]*translateY\(\.58px\)/],
+    ['mail-letter', [1, 2, 4, 5], /translateY\(3\.8px\)[\s\S]*translateY\(-1px\)/],
+    ['building-bank', [0, 1, 2, 3], /stroke-dashoffset/],
+    ['flag', [1], /skewY\(-7deg\)[\s\S]*skewY\(5deg\)/],
   ]) {
     const style = built[name].match(/<style>([\s\S]*?)<\/style>/)[1];
     const actualParts = [...style.matchAll(/([^{}]+)\{[^{}]*\banimation:/g)]
@@ -427,6 +432,23 @@ test('direction and message motion leave badges, rings and bubbles in place when
       .map(([, part]) => Number(part));
     assert.deepEqual(actualParts, expectedParts, name);
     assert.match(style, cue, name);
+  }
+});
+
+test('pen routes draw across one continuous path and numbered annotations roll inside their bubbles', () => {
+  for (const [name, start, end] of [
+    ['at-sign', 'M271.403 360.479', '273.766 370.197'],
+    ['voicemail', 'M198.375 3823.75', '209.625 3823.75'],
+  ]) {
+    const [, route] = built[name].match(new RegExp(`class="fa-${name}-0"><path[^>]+d="([^"]+)"`));
+    assert.ok(route.startsWith(start) && route.endsWith(end), name);
+    assert.equal(route.match(/M/g).length, 1, name);
+    assert.match(built[name], /stroke-dashoffset:1[\s\S]*stroke-dashoffset:0/, name);
+  }
+  for (const [name, digits] of [['annotation-7', 1], ['annotation-24', 2]]) {
+    const copies = built[name].match(new RegExp(`clip-path="url\\(#fa-${name}-roll\\)"`, 'g'));
+    assert.equal(copies.length, digits * 2, name);
+    assert.doesNotMatch(built[name], new RegExp(`\\.fa-${name}-0\\{`), name);
   }
 });
 

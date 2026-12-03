@@ -41,7 +41,11 @@ const follow = (parts, direction, distance) => {
   return go(parts, x * distance, y * distance);
 };
 const opposing = (a, b, first, second, distance = 1) => [follow(a, first, distance), follow(b, second, distance)];
-const approach = (part, dx, dy) => go([part], dx, dy);
+const writeThrough = [{ type: 'draw', parts: [0], dur: 2.6, span: .63, ease: 'linear' }];
+const rollAnnotation = {
+  'annotation-7': { digits: [[1]], window: [7, 7.25, 10, 7.25] },
+  'annotation-24': { digits: [[1], [2]], window: [7, 7.25, 10, 7.25] },
+};
 
 const buildingDetails = {
   barn: [0], bridge: [0], building: [0], 'building-apartment': [0], 'building-bank': [0],
@@ -83,14 +87,15 @@ function navigation(name, all) {
     'arrows-swap-vertical-circle': opposing([1, 3], [2, 4], 'down', 'up'),
     'arrows-swap-vertical-square': opposing([1, 3], [2, 4], 'down', 'up'),
     'arrows-to-circle': [
-      approach(1, .85, .85), approach(2, -.85, .85), approach(3, .85, -.85), approach(4, -.85, -.85),
-      ...sequence([5, 6, 8, 7]),
+      go([1, 2], .72, .72), go([3, 4], -.72, .72),
+      go([5, 6], .72, -.72), go([7, 8], -.72, -.72),
     ],
     'arrows-triangle': trace([0, 1, 2, 3, 4, 5]),
     'arrows-vertical': trace([0, 1, 2], { reverse: [1] }),
     'arrows-vertical-circle': trace([1, 2, 3]),
     'arrows-vertical-square': trace([1, 2, 3]),
     'beach-umbrella': [turn(all, 5, [12, 19])],
+    'building-bank': trace([0, 1, 2, 3], { span: .84, retract: .93, reverse: [0, 1, 2, 3] }),
     collapse: opposing([0, 2], [1, 3], 'down-right', 'up-left'),
     'collapse-circle': opposing([1, 3], [2, 4], 'down-right', 'up-left'),
     'collapse-circle-reverse': opposing([1, 3], [2, 4], 'up-left', 'down-right'),
@@ -108,7 +113,11 @@ function navigation(name, all) {
     'compass-square': [turn([1], 24, [12, 12])],
     door: trace([0]),
     expand: opposing([0, 2], [1, 3], 'up-left', 'down-right'),
-    flag: trace([0]),
+    flag: [frames([1], {
+      '0%,12%,75%,100%': 'transform:none',
+      '23%,51%': 'transform:skewY(-7deg)',
+      '36%,63%': 'transform:skewY(5deg)',
+    }, { origin: [4.796, 8] })],
     home: trace([0]),
     'home-cabin': trace([0, 13]),
     'home-door': trace([2, 3, 4]),
@@ -143,7 +152,7 @@ function navigation(name, all) {
 }
 
 const marks = {
-  'annotation-24': [1, 2], 'annotation-7': [1], 'annotation-check': [0], 'annotation-dismiss': [0, 1, 2, 3],
+  'annotation-check': [0], 'annotation-dismiss': [0, 1, 2, 3],
   'annotation-heart': [1], 'annotation-plus': [0, 1, 2, 3],
   'message-check-circle': [0], 'message-check-square': [0],
   'message-dismiss-circle': [0, 1], 'message-dismiss-square': [0, 1, 2, 3],
@@ -170,13 +179,17 @@ function communication(name, all) {
     'annotation-alert': [accent([0]), mark([2])],
     'annotation-info': [mark([2]), { ...accent([0]), delay: .28 }],
     'annotation-question': [accent([0]), { ...mark([2]), delay: .39 }],
-    'at-sign': trace([0]),
+    'at-sign': writeThrough,
     'bell-minus': trace([2]),
     'bell-off': [accent([2]), mark([0, 1])],
     'bell-plus': trace([2, 3, 4, 5]),
     'face-content': [blink([1, 2]), accent([3])],
     'face-frown': [go([3], 0, .75), blink([1, 2])],
-    'face-happy': trace([1, 2, 3]),
+    'face-happy': [frames([3], {
+      '0%,12%,75%,100%': 'transform:none',
+      '25%,50%': 'transform:translateY(-.95px)',
+      '37%,61%': 'transform:translateY(.58px)',
+    })],
     'face-neutral': [blink([1, 2])],
     'face-sad': [go([3], 0, .7), blink([1, 2]), ...(all.length > 4 ? [mark(all.slice(4))] : [])],
     'face-smile': [blink([1, 2]), accent([3])],
@@ -185,8 +198,18 @@ function communication(name, all) {
     'head-profile-man': trace([4]),
     'head-profile-woman': trace([1]),
     inbox: trace([0]),
-    'inbox-full': trace([2, 3], { span: .73 }),
-    'mail-letter': [accent([5]), accent([3], { span: .5, delay: .46 })],
+    'inbox-full': [[2, 10], [3, 22]].map(([part, start]) => frames([part], {
+      '0%,100%': 'transform:none;opacity:1',
+      [`${start}%`]: 'transform:none;opacity:1',
+      [`${start + 13}%`]: 'transform:translateY(7px);opacity:0',
+      [`${start + 17}%`]: 'transform:translateY(7px);opacity:1',
+      [`${start + 38}%,88%`]: 'transform:none;opacity:1',
+    })),
+    'mail-letter': [frames([1, 2, 4, 5], {
+      '0%,10%,76%,100%': 'transform:none',
+      '24%': 'transform:translateY(3.8px)',
+      '39%,51%': 'transform:translateY(-1px)',
+    })],
     'mail-open': trace([3, 0]),
     megaphone: [turn([0], -6, [12, 12]), ...(all.length > 1 ? [accent(all.slice(1))] : [])],
     'message-alert-circle': [accent([0]), mark([2])],
@@ -227,7 +250,7 @@ function communication(name, all) {
     'user-square': [go([1], 0, -.75)],
     'user-voice': sequence([2, 3]),
     users: trace(all.slice(2)),
-    voicemail: [accent([2]), mark([0]), { ...mark([1]), delay: .38 }],
+    voicemail: writeThrough,
   }[name];
 }
 
@@ -255,10 +278,11 @@ function animateHomeProfile(svg) {
 
 export function directionMotion(name, category, regular) {
   if (name === 'home-profile') return { artwork: animateHomeProfile(regular) };
+  if (Object.hasOwn(rollAnnotation, name)) return { svg: regular, motions: [], roll: rollAnnotation[name] };
   // The merged arrow has two source paths rotated around the center.
   const svg = name === 'arrow-merge'
     ? optimize(regular, { plugins: [{ name: 'convertPathData', params: { applyTransforms: true, applyTransformsStroked: true } }] }).data
-    : regular;
+    : penPaths[name] ? singleStroke(regular, penPaths[name]) : regular;
   const parts = parseParts(svg, { split: true });
   const all = parts.map((_, i) => i);
   const motions = category === 'Navigation' ? navigation(name, all) : communication(name, all);
@@ -268,3 +292,51 @@ export function directionMotion(name, category, regular) {
   }
   return { svg, motions };
 }
+
+// Keep the Regular contours, but order them the way a pen would draw them.
+const penPaths = {
+  'at-sign': 'M271.403 360.479V363.12C271.403 357.838 263.48 358.718 263.48 364C263.48 369.282 270.962 368.402 271.403 363.12V364.88C271.109 366.641 271.696 367.521 273.163 367.521C278.445 367.521 277.565 356.077 267.881 356.077C257.317 356.077 256.437 371.923 267.881 371.923C270.346 371.923 272.308 371.348 273.766 370.197',
+  voicemail: 'M198.375 3823.75C196.304 3823.75 194.625 3822.07 194.625 3820C194.625 3817.93 196.304 3816.25 198.375 3816.25C200.446 3816.25 202.125 3817.93 202.125 3820C202.125 3822.07 200.446 3823.75 198.375 3823.75H209.625C211.696 3823.75 213.375 3822.07 213.375 3820C213.375 3817.93 211.696 3816.25 209.625 3816.25C207.554 3816.25 205.875 3817.93 205.875 3820C205.875 3822.07 207.554 3823.75 209.625 3823.75',
+};
+
+function singleStroke(svg, d) {
+  const [part] = parseParts(svg);
+  return `<svg><path ${part.attrs} d="${d}" transform="translate(${part.translate.join(' ')})"/></svg>`;
+}
+
+export function clipPaper(svg, name) {
+  const isInbox = name === 'inbox-full';
+  const prefix = `fa-${name}`;
+  const parts = new Set((isInbox ? [2, 3] : [1, 2, 4, 5]).map((part) => `${prefix}-${part}`));
+  const element = (name, attributes, children = []) => ({ type: 'element', name, attributes, children });
+  return `${optimize(svg, { plugins: [{
+    name: 'clip-paper',
+    fn(root) {
+      const drawing = root.children.find((node) => node.name === 'svg');
+      const pages = drawing.children.filter((node) => parts.has(node.attributes?.class));
+      if (pages.length !== parts.size) throw new Error(`${name}: unexpected paper parts`);
+      drawing.children = drawing.children.filter((node) => !pages.includes(node));
+      const id = `${prefix}-slot`;
+      drawing.children.splice(1, 0,
+        element('defs', {}, [element('clipPath', { id }, [element('rect', { width: '24', height: isInbox ? '12.3' : '10.15' })])]),
+        element('g', { 'clip-path': `url(#${id})` }, pages));
+    },
+  }] }).data}\n`;
+}
+
+// The pen route changes a join on the @ and voicemail glyphs. Keep the exact
+// Regular drawing as the still/hold pose; show the continuous route only while writing.
+export function holdPenDrawing(svg, regular, name) {
+  const prefix = `fa-${name}`;
+  const still = regular.trim().replace(/^<svg\b[^>]*>/, '').replace(/<\/svg>$/, '');
+  const pen = `.${prefix}-0{opacity:0;animation:${prefix}-m0-0 ${penDuration} linear infinite,${prefix}-pen ${penDuration} steps(1) infinite}`;
+  const rest = `.${prefix}-1{animation:${prefix}-still ${penDuration} steps(1) infinite}`;
+  const switchPoses = `@keyframes ${prefix}-pen{0%{opacity:1}63%,100%{opacity:0}}@keyframes ${prefix}-still{0%{opacity:0}63%,100%{opacity:1}}`;
+  // The draw compiler emits one rule for the one path. Replace its shorthand
+  // to add the pen visibility animation without changing the trace itself.
+  return svg.replace(new RegExp(`\\.${prefix}-0\\{[^}]+\\}`), pen.replace('{opacity:0;', '{stroke-dasharray:1;opacity:0;'))
+    .replace('</style>', `${rest}${switchPoses}</style>`)
+    .replace('</svg>', `<g class="${prefix}-1">${still}</g></svg>`);
+}
+
+const penDuration = 'calc(2.6s / clamp(0.1,var(--fos-animation-speed,1),10))';

@@ -6869,25 +6869,25 @@
         "filled": "icons/filled/arrows-to-circle.svg"
       },
       "sha256": {
-        "regular": "23349171454e8dcb0250050d90e49ee2d2edf9900a1e9211c18bf26ccd447cc5",
-        "filled": "a654fb2182921a9386e620f1841aaad9cde585ced4117871ed2f51161cfd3e8e"
+        "regular": "4b13163b6aea205d13282c05a22f829ff45299106eec62a24c302500f8274985",
+        "filled": "ff82a4756ed5000a811046a182cb4943174ee8b80c2c40bf764a814689e20cf4"
       },
       "sizes": {
         "16": {
-          "regular": "ac100f646c93816caeff2a8668334c78c63aefcabedaa7d33675e1bae6d4b351",
-          "filled": "5d1c1da76083461b2f2e9ffdb4ba9da110b3ee87aba895738a5a84890acbf394"
+          "regular": "f4b5eb2c4c8711f5751172127e8dbdde3e75adeacfff308473ccd39d05cd9128",
+          "filled": "c3ce088f723dbf7a7f7ff7f269a612e65e28aaa9c37ff4d5417ff580e2fe6a51"
         },
         "32": {
-          "regular": "da6f4e60b3aca758810cb264ea1dabcea00ffa521b96380dc87a8abe29aaa313",
-          "filled": "135bc0b5a4712fd213deb9abb0adbc1dae64a82f74e88cd519c7852e5f9b5307"
+          "regular": "5631766334d678839f927bd15d76c4e2fc480932aca2dc071454823436570e44",
+          "filled": "ccf6bbe2c7e56423fb9498e19b1d873239038b0c217629312c4248515d644e25"
         },
         "48": {
-          "regular": "62d148e477cb2aa0091b97cbeae504161bd22141d4aa0a27f7a74423fe7b1b7d",
-          "filled": "38e4fe0ba46b01beab654a9bc0b7548416c461fea88e1123bb2a614c7ba6cd93"
+          "regular": "690bf8a2f45172ff6b489a8df7567f656f3e3ab5f13f244556eebcf29174a1ad",
+          "filled": "a8b46ce71f216f0bdcbd548d60a6bd027f0074cb5f9d79c393110314adea758d"
         },
         "64": {
-          "regular": "05534490a791d92442d5cbe69307379056e9b4d987f8e4c2ce9636f852234879",
-          "filled": "63c45a77a0c7709fd1e0282183c49cecd5d3190d30b00b8cc0664774e065aa81"
+          "regular": "ab87385017bec109a7864c893864475c2497b64035d55bee350363e28b6bd897",
+          "filled": "8113cd258d8a739af33c01545914a3363656da23f8ac74921bdea5a0e3a552c5"
         }
       }
     },
