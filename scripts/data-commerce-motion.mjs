@@ -44,6 +44,30 @@ const waterfallBridge = (part, index, left, right) => frames([part], waterfallFr
   return `translateY(${y}px) skewY(${angle.toFixed(5)}deg)`;
 }), { origin: [left, 0] });
 
+const ink = (offset, opacity = 1) => `stroke-dasharray:1 2;stroke-dashoffset:${offset};opacity:${opacity}`;
+const tucked = 'transform:translateY(-1.9px)';
+const down = 'transform:none';
+const paperFeed = { '0%,27%,100%': down, '42%': tucked, '57%': down };
+const printLine = (part, start, end) => frames([part], {
+  '0%,12%': `${down};${ink(0)}`,
+  '27%': `${down};${ink(1, 0)}`,
+  '42%': `${tucked};${ink(1, 0)}`,
+  [`57%,${start - 1}%`]: `${down};${ink(1, 0)}`,
+  [`${start}%`]: `${down};${ink(1)}`,
+  [`${end}%,100%`]: `${down};${ink(0)}`,
+});
+
+function writeStroke(parts, start, end, { reverse = false, extra } = {}) {
+  const hidden = reverse ? -1 : 1;
+  return frames(parts, {
+    '0%,8%': ink(0),
+    [`19%,${start - 1}%`]: ink(hidden, 0),
+    [`${start}%`]: ink(hidden),
+    ...extra,
+    [`${end}%,100%`]: ink(0),
+  }, { ease: 'linear' });
+}
+
 const recipes = {
   'bank-note': focus([[2], [1], [3]]),
   'bar-chart-circle': meter([[1], [2], [3]], 15.75),
@@ -53,7 +77,7 @@ const recipes = {
   'bar-chart-square-plus': [...meter([[1], [2]], 15.722), trace(span(3, 6), { span: .65 })],
   'bar-chart-square-up': [...meter([[1], [2]], 15.722), shift([3, 4], 0, -1)],
   barcode: focus([[0], [1], [2], [3], [4]], 10),
-  'bill-tag': [trace([2, 3])],
+  'bill-tag': [frames([1], paperFeed), printLine(2, 59, 70), printLine(3, 73, 84)],
   'chart-area': [trace([1], { reverse: [1] })],
   'chart-area-stacked': [trace([1], { span: .69 }), ...focus([[2], [3]])],
   'chart-bar-horizontal': meter([[3], [2], [1]], 6.417, 'X'),
@@ -102,7 +126,6 @@ const recipes = {
   'coins-stacked': focus([[0], [2], [3]]),
   'coins-swap': [trace([16, 17], { span: .92 }), ...focus([[1, 2, 3, 4, 5, 6, 7], [9, 10, 11, 12, 13, 14, 15]])],
   'credit-card': [trace([1]), ...focus([[2], [3]])],
-  cryptocurrency: [trace([1, 3, 5], { span: .86 })],
   data: [trace([2, 5, 3, 6, 4, 7], { span: .9 })],
   database: [trace([0, 3], { span: .87 })],
   dataflow: [trace([3, 4, 5], { span: .83 }), ...focus([[0], [1, 2]])],
@@ -131,29 +154,88 @@ const recipes = {
   'wallet-money': [shift([1, 2], 0, -.75), trace([5])],
 };
 
-const signOrder = {
-  bitcoin: [0, 7, 9, 10, 3, 4, 5, 1, 2, 6, 8, 11, 12],
-  dollar: [0, 1, 4, 5, 2, 3, 6, 7],
-  ethereum: [1, 2, 0, 3, 4, 5],
-  euro: [0, 1, 2, 3, 4, 5, 6],
-  franc: [0, 4, 5, 1, 2, 3],
-  lira: [0, 1, 2, 3, 4, 5, 6],
-  pound: [0, 1, 2, 3],
-  ruble: [0, 4, 5, 1, 2, 3],
-  rupee: [0, 1, 2, 3, 4, 5],
-  won: [0, 1, 4, 7, 9, 11, 13, 15, 17, 2, 3, 5, 6, 8, 10, 12, 14, 16, 18],
-  yen: [0, 1, 2, 3, 4, 5, 6, 7],
-  yuan: [0, 1, 2, 3, 4, 5],
+// Each route is a pen stroke. A complemented index traverses a straight
+// fragment backwards. The same routes fit the corresponding circle artwork.
+const signStrokes = {
+  bitcoin: [[0, 1, 3, 6], [2, 7, 9, ~5], [4], [~8], [11], [10], [12]],
+  dollar: [[0, 1, 4, 6], [~2, 3, 5, 7]],
+  ethereum: [[0], [1, ~2], [4, ~3], [5]],
+  euro: [[0, 1, 4], [~2, 3], [~5, 6]],
+  franc: [[0, 1, 4], [5], [~2, 3]],
+  lira: [[0, 1, 4], [~2, 3], [~5, 6]],
+  pound: [[0, 1], [~2, 3]],
+  ruble: [[0, 1, 4, 5], [~2, 3]],
+  rupee: [[0, 1], [2, 5], [3, 4]],
+  won: [[0, 1, 4, 7, 9, 11, 13, 15, 17], [~2, 3, 10, 12, 18], [~5, 6, 8, 14, 16]],
+  yen: [[0, 1, ~1, 2, 5], [~3, 4], [~6, 7]],
+  yuan: [[0], [1, 2, 4], [3], [5]],
 };
+
+function penRoute(parts, route, name) {
+  let d = '';
+  let previous;
+  for (const index of route) {
+    const part = parts[index < 0 ? ~index : index];
+    const [, x, y, commands] = /^M([-\d.]+) ([-\d.]+)(.+)$/.exec(part?.d ?? '') ?? [];
+    if (!commands || part.attrs !== parts[0].attrs || part.translate.some((v, i) => v !== parts[0].translate[i])) {
+      throw new Error(`${name}: unexpected currency path ${index}`);
+    }
+    let start = [x, y];
+    let end = start;
+    for (const [, command, args] of commands.matchAll(/([CHLV])([-\d. ]+)/g)) {
+      end = command === 'H' ? [args, end[1]] : command === 'V' ? [end[0], args] : args.split(' ').slice(-2);
+    }
+    let tail = commands;
+    if (commands.endsWith('Z')) {
+      // These contours explicitly return to their start before Z.
+      if (String(start) !== String(end)) throw new Error(`${name}: unexpected open contour before Z`);
+      if (route.length > 1) tail = commands.slice(0, -1);
+    }
+    if (index < 0) {
+      if (!/^(?:[HV][-\d.]+|L[-\d.]+ [-\d.]+)$/.test(commands)) throw new Error(`${name}: only straight fragments can reverse`);
+      [start, end] = [end, start];
+      tail = `L${end.join(' ')}`;
+    }
+    if (previous && String(previous) !== String(start)) throw new Error(`${name}: non-contiguous currency stroke at ${index}`);
+    d += (previous ? '' : `M${start.join(' ')}`) + tail;
+    previous = end;
+  }
+  return { ...parts[0], d };
+}
+
+function writeCurrency(name, sign, circle, source) {
+  const parts = source.slice(Number(circle));
+  const routes = signStrokes[sign];
+  if (new Set(routes.flat().map((i) => i < 0 ? ~i : i)).size !== parts.length) throw new Error(`${name}: incomplete currency routes`);
+  const paths = routes.map((route) => penRoute(parts, route, name));
+  const order = sign === 'bitcoin' ? [[0], [1], [2], [3, 4], [5, 6]] : paths.map((_, i) => [i]);
+  const timing = {
+    bitcoin: [22, 38, 58, 68, 76, 84],
+    ethereum: [22, 47, 59, 69, 84],
+  }[sign] ?? (order.length === 2 ? [22, 64, 84] : order.length === 3 ? [22, 57, 70, 84] : [22, 39, 61, 72, 84]);
+  const motions = order.map((stroke, i) => writeStroke(stroke.map((p) => p + Number(circle)), timing[i], timing[i + 1],
+    // At the fork, the pen doubles back over ink already drawn. Get back to
+    // the junction quickly so there is no visible pause before the downstroke.
+    sign === 'yen' && i === 0 ? { extra: { '45%': ink(.478), '47%': ink(.217) } } : {}));
+  const artwork = [...(circle ? source.slice(0, 1) : []), ...paths];
+  const svg = `<svg>${artwork.map(({ attrs, d, translate }) => `<path ${attrs} d="${d}" transform="translate(${translate.join(' ')})"/>`).join('')}</svg>`;
+  return { svg, split: false, motions };
+}
 
 export function commerceMotion(name, svg) {
   const parts = parseParts(svg, { split: true });
   const currency = /^currency-([a-z]+)(-circle)?$/.exec(name);
-  const sign = currency && signOrder[currency[1]];
-  const motions = sign ? [trace(sign.map((index) => index + Number(Boolean(currency[2]))), { span: .94 })] : recipes[name];
+  if (currency && Object.hasOwn(signStrokes, currency[1])) return writeCurrency(name, currency[1], Boolean(currency[2]), parts);
+  if (name === 'cryptocurrency') {
+    // The circuit grows out from the diamond; its supporting hexagon never moves.
+    return { svg, split: true, motions: [
+      writeStroke([1], 22, 60), writeStroke([2, 4], 61, 83, { reverse: true }), writeStroke([3, 5], 61, 83),
+    ] };
+  }
+  const motions = recipes[name];
   if (!motions?.length || motions.some(({ parts: indices, type }) => !indices.length
     || indices.some((index) => !parts[index] || (type === 'draw' && !/\bstroke=/.test(parts[index].attrs))))) {
     throw new Error(`Missing or invalid Data & commerce motion for ${name}`);
   }
-  return { split: true, motions };
+  return { svg, split: true, motions };
 }

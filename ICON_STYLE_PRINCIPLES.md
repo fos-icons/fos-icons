@@ -79,6 +79,10 @@ not a generic wiggle:
   enclosing frame still and roll each complete digit rather than its strokes.
 - Trace geometric outlines in place instead of squeezing or stretching them.
   When a shape has an enclosing frame, trace the inner detail and keep the frame still.
+- Write currency marks as connected pen strokes, not as the path fragments at
+  their intersections. Draw the main letterform before its crossbars or ticks.
+  Keep the currency circle and the bill tag's feed slot still; write on the
+  bill only after the paper has come down.
 - Workspace tools animate the operation: move the selection, write the
   text or caret, close the scissors at the pivot, or trace the paint flow.
   Leave the supporting frame or guide in place. The crop corners move

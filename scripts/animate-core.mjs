@@ -15,7 +15,7 @@ const num = (n) => {
 // Caller-supplied CSS (keyframes and easing) lands inside <style>: allow only
 // the properties a motion needs, and nothing that could close the block.
 const FRAME_KEY_RE = /^(?:from|to|\d{1,3}(?:\.\d+)?%)(?:\s*,\s*(?:from|to|\d{1,3}(?:\.\d+)?%))*$/;
-const DECL_RE = /^(?:transform|opacity|stroke-dashoffset)\s*:\s*[-\w\s.,()%+]+$/;
+const DECL_RE = /^(?:transform|opacity|stroke-dasharray|stroke-dashoffset)\s*:\s*[-\w\s.,()%+]+$/;
 const EASE_RE = /^(?:linear|ease|ease-in|ease-out|ease-in-out|cubic-bezier\(\s*-?[\d.]+\s*(?:,\s*-?[\d.]+\s*){3}\)|steps\(\d{1,3}(?:,\s*(?:start|end|jump-\w+))?\))$/;
 function safeFrames(frames) {
   if (!frames || typeof frames !== 'object' || Array.isArray(frames)) throw new Error('keyframes needs a frames object');

@@ -486,6 +486,46 @@ test('Data & commerce has authored loops that retain the Regular pose', async ()
   }
 });
 
+test('currency symbols draw connected pen strokes without moving their circle frames', () => {
+  const strokeCounts = {
+    bitcoin: 7, dollar: 2, ethereum: 4, euro: 3, franc: 3, lira: 3,
+    pound: 2, ruble: 2, rupee: 3, won: 3, yen: 3, yuan: 4,
+  };
+  for (const [sign, count] of Object.entries(strokeCounts)) {
+    for (const suffix of ['', '-circle']) {
+      const name = `currency-${sign}${suffix}`;
+      const prefix = `fa-${name}`;
+      const css = built[name].match(/<style>(.*?)<\/style>/)[1];
+      const animated = [...css.matchAll(new RegExp(`\\.${prefix}-(\\d+)(?=[,{])`, 'g'))].map(([, i]) => Number(i));
+      const first = Number(Boolean(suffix));
+      assert.deepEqual(animated, Array.from({ length: count }, (_, i) => i + first), name);
+      for (const i of animated) {
+        const [, path] = built[name].match(new RegExp(`class="${prefix}-${i}"><path[^>]+d="([^"]+)"`));
+        assert.equal(path.match(/M/g).length, 1, `${name}, stroke ${i}: no pen lifts within a stroke`);
+      }
+      if (sign === 'yen') {
+        assert.match(css, /@keyframes [^{}]+-m0\{[^]*?57%,100%\{[^}]*stroke-dashoffset:0/);
+        assert.match(css, /@keyframes [^{}]+-m1\{[^]*?57%\{[^}]*stroke-dashoffset:1/);
+        assert.match(css, /@keyframes [^{}]+-m2\{[^]*?70%\{[^}]*stroke-dashoffset:1/);
+      }
+    }
+  }
+  const crypto = built.cryptocurrency.match(/<style>(.*?)<\/style>/)[1];
+  assert.doesNotMatch(crypto, /\.fa-cryptocurrency-0\b/);
+  assert.match(crypto, /\.fa-cryptocurrency-2,\.fa-cryptocurrency-4\{animation:[^]*?61%\{[^}]*stroke-dashoffset:-1/);
+  assert.match(crypto, /\.fa-cryptocurrency-3,\.fa-cryptocurrency-5\{animation:[^]*?61%\{[^}]*stroke-dashoffset:1/);
+});
+
+test('bill tag feeds through its fixed slot before printing either line', () => {
+  const svg = built['bill-tag'];
+  const css = svg.match(/<style>(.*?)<\/style>/)[1];
+  assert.doesNotMatch(css, /\.fa-bill-tag-0\b/);
+  assert.match(svg, /<g clip-path="url\(#fa-bill-tag-slot\)"><g class="fa-bill-tag-1"/);
+  assert.match(css, /42%\{transform:translateY\(-1\.9px\)\}57%\{transform:none\}/);
+  assert.match(css, /57%,58%\{transform:none;[^}]*opacity:0\}59%\{[^}]*stroke-dashoffset:1/);
+  assert.match(css, /57%,72%\{transform:none;[^}]*opacity:0\}73%\{[^}]*stroke-dashoffset:1/);
+});
+
 test('waterfall bars and their bridges move, not the axes', () => {
   const css = built['chart-waterfall'].match(/<style>([\s\S]*?)<\/style>/)[1];
   assert.doesNotMatch(css, /\.fa-chart-waterfall-0\b/);
