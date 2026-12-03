@@ -35,12 +35,12 @@ test('renders with react-native-svg web, including resolved paints and unique ba
         import { renderToStaticMarkup } from 'react-dom/server';
         import { CameraRegular } from '@fos-icons/react-native/regular';
         import Camera from '@fos-icons/react-native/regular/camera';
-        import Calendar from '@fos-icons/react-native/duocolor/calendar-check';
-        import Telescope from '@fos-icons/react-native/duotone/telescope';
+        import Calendar from '@fos-icons/react-native/regular/calendar-check';
+        import Telescope from '@fos-icons/react-native/filled/telescope';
         export const sameIcon = CameraRegular === Camera;
         export const html = renderToStaticMarkup(h('div', null,
           h(Camera, { size: 32, color: '#123456' }),
-          h(Calendar, { primaryColor: '#112233', secondaryColor: '#445566', modifierColor: '#778899', accessibilityLabel: 'Confirmed' }),
+          h(Calendar, { color: '#112233', modifierColor: '#778899', accessibilityLabel: 'Confirmed' }),
           h(Calendar),
           h(Telescope),
         ));
@@ -56,11 +56,7 @@ test('renders with react-native-svg web, including resolved paints and unique ba
   assert.match(html, /aria-label="Confirmed"/);
   assert.match(html, /role="img"/);
   assert.match(html, /clip-rule="evenodd"/);
-  // Duotone v2: translucent body, a namespaced diagonal shade gradient, solid details.
-  assert.match(html, /opacity="0.35"/);
-  assert.match(html, /<linearGradient[^>]*id="fos-[^"]*telescope-duotone-shade"/);
-  assert.match(html, /fill="url\(#fos-[^)]*telescope-duotone-shade\)"/);
-  for (const color of ['#112233', '#445566', '#778899', '#245B9E', '#0F7B0F']) {
+  for (const color of ['#112233']) {
     assert.ok(html.toLowerCase().includes(color.toLowerCase()), `expected paint ${color}`);
   }
   assert.doesNotMatch(html, /currentColor|var\(--fos-/);

@@ -173,7 +173,7 @@ class ModifierTests(unittest.TestCase):
                 compose_svg("user", glyph)
 
     def test_sparkle_is_a_solid_modifier_independent_of_base_style(self):
-        for style in ("regular", "filled", "duocolor", "duotone"):
+        for style in ("regular", "filled"):
             with self.subTest(style=style):
                 root = ET.fromstring(compose_svg(
                     "mail", "sparkle", style=style, position="top-right",

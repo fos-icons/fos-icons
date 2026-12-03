@@ -22,7 +22,10 @@ from import_figma import SVG, extract_icon, references
 from sizes import OPTICAL_SIZES, SIZE_PATH, SIZES, STROKES, icon_path
 
 ROOT = Path(__file__).resolve().parents[1]
+# Column order on the Figma size sheets. Only the free styles are extracted
+# into this public repository; Duocolor and Duotone go to the private fos-icons-pro repo.
 STYLES = ("regular", "filled", "duocolor", "duotone")
+PUBLIC_STYLES = ("regular", "filled")
 PAINT_ROLES = {"primary": "#123456", "secondary": "#654321"}
 NUMBER = re.compile(r"-?(?:\d+\.?\d*|\.\d+)(?:e-?\d+)?")
 
@@ -135,7 +138,7 @@ def register_sizes(root=ROOT):
     return manifest
 
 
-def split_sheet(text, size, names, root=ROOT, styles=STYLES, pitch=None, rows=None):
+def split_sheet(text, size, names, root=ROOT, styles=STYLES, pitch=None, rows=None, extract=PUBLIC_STYLES):
     if size not in SIZES:
         raise ValueError(f"Unsupported optical size: {size}")
     pitch = pitch or size + 32
@@ -171,10 +174,11 @@ def split_sheet(text, size, names, root=ROOT, styles=STYLES, pitch=None, rows=No
     for (column, row), elements in cells.items():
         group = ET.SubElement(grouped, f"{{{SVG}}}g", id=f"cell-{column}-{row}")
         group.extend(elements)
-    wanted = [(column, style) for column, style in enumerate(STYLES) if style in styles]
+    present = [(column, style) for column, style in enumerate(STYLES) if style in styles]
+    wanted = [(column, style) for column, style in present if style in extract]
     missing = [
         f"{name}/{style}" for row, name in enumerate(names)
-        for column, style in wanted if (column, row) not in cells
+        for column, style in present if (column, row) not in cells
     ]
     extra = sorted({STYLES[column] for column, _ in cells} - set(styles))
     if extra:
@@ -204,6 +208,8 @@ if __name__ == "__main__":
     parser.add_argument("--root", type=Path, default=ROOT)
     parser.add_argument("--styles", default=",".join(STYLES),
                         help="Comma-separated styles present in the sheet (columns keep their places)")
+    parser.add_argument("--extract", default=",".join(PUBLIC_STYLES),
+                        help="Comma-separated styles to write (Duocolor/Duotone only with --root pointing at fos-icons-pro)")
     parser.add_argument("--pitch", type=int, help="Cell pitch in px (default: size + 32)")
     parser.add_argument("--rows", type=int, help="Icons per block before the sheet wraps")
     parser.add_argument("--register", action="store_true",
@@ -216,5 +222,6 @@ if __name__ == "__main__":
     files = split_sheet(
         args.sheet.read_text(encoding="utf-8"), args.size, args.names.split(","), args.root,
         styles=tuple(args.styles.split(",")), pitch=args.pitch, rows=args.rows,
+        extract=tuple(args.extract.split(",")),
     )
     print(f"Wrote {len(files)} SVGs at {args.size}px")

@@ -58,10 +58,10 @@ test('the packed npm artifact works independently for ESM, CommonJS, and TypeScr
     `);
     await writeFile(path.join(temporary, 'consumer.cts'), `
       import icons = require('@fos-icons/react');
-      import camera = require('@fos-icons/react/duotone/camera');
+      import camera = require('@fos-icons/react/filled/camera');
       import React = require('react');
-      export const example = React.createElement(icons.CameraDuotone, { size: 32 });
-      export const same: typeof icons.CameraDuotone = camera.default;
+      export const example = React.createElement(icons.CameraFilled, { size: 32 });
+      export const same: typeof icons.CameraFilled = camera.default;
     `);
     execFileSync(process.execPath, [
       path.join(packageRoot, 'node_modules/typescript/bin/tsc'),

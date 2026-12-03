@@ -1,7 +1,7 @@
 import { createRef } from 'react';
 import { CameraRegular, type FosIcon, type IconProps } from '@fos-icons/react';
 import Camera from '@fos-icons/react/regular/camera';
-import { CameraDuotone } from '@fos-icons/react/duotone';
+import { CameraFilled } from '@fos-icons/react/filled';
 import SlashDivider, { SlashDividerRegular } from '@fos-icons/react/regular/slash-divider';
 export const legacySlash: typeof SlashDividerRegular = SlashDivider;
 
@@ -16,7 +16,7 @@ const ref = createRef<SVGSVGElement>();
 const component: FosIcon = Camera;
 export const examples = <>
   <CameraRegular {...props} ref={ref} title="Take photo" onClick={event => event.currentTarget.focus()} />
-  <CameraDuotone size={32} aria-label="Camera" />
+  <CameraFilled size={32} aria-label="Camera" />
   <Camera width={40} height={40} />
 </>;
 export { component };

@@ -6,7 +6,7 @@ import json
 import re
 import xml.etree.ElementTree as ET
 from pathlib import Path
-from duo import DUO_STYLES
+DUO_STYLES = ("duocolor", "duotone")  # Pro styles: validated only when the manifest lists them.
 from sizes import BASE_SIZE, OPTICAL_SIZES, SIZE_PATH, SIZES, STROKES, icon_path
 
 ROOT = Path(__file__).resolve().parents[1]

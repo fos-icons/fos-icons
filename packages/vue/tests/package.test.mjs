@@ -67,10 +67,10 @@ test('the packed npm artifact works independently for ESM, CommonJS, and TypeScr
     `);
     await writeFile(path.join(temporary, 'consumer.cts'), `
       import icons = require('@fos-icons/vue');
-      import camera = require('@fos-icons/vue/duotone/camera');
+      import camera = require('@fos-icons/vue/filled/camera');
       import vue = require('vue');
-      export const example = vue.h(icons.CameraDuotone, { size: 32 });
-      export const same: typeof icons.CameraDuotone = camera.default;
+      export const example = vue.h(icons.CameraFilled, { size: 32 });
+      export const same: typeof icons.CameraFilled = camera.default;
     `);
     execFileSync(process.execPath, [
       path.join(packageRoot, 'node_modules/typescript7/bin/tsc'),

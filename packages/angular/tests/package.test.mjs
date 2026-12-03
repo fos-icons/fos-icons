@@ -24,7 +24,7 @@ test('ships a tree-shakeable root, style indexes, and individual imports', async
       contents: `
         export { CameraRegular } from '@fos-icons/angular';
         export { CameraFilled } from '@fos-icons/angular/filled';
-        export { default as CameraDuotone } from '@fos-icons/angular/duotone/camera';
+        export { default as CalendarAddRegular } from '@fos-icons/angular/regular/calendar-add';
       `,
       resolveDir: root,
     },
@@ -34,7 +34,8 @@ test('ships a tree-shakeable root, style indexes, and individual imports', async
     write: false,
   });
   const bundle = result.outputFiles[0].text;
-  for (const style of ['regular', 'filled', 'duotone']) assert.ok(bundle.includes(`svg[fos-camera-${style}]`));
+  for (const style of ['regular', 'filled']) assert.ok(bundle.includes(`svg[fos-camera-${style}]`));
+  assert.ok(bundle.includes('svg[fos-calendar-add-regular]'));
   assert.ok(!bundle.includes('svg[fos-accordion-'));
   assert.ok(!bundle.includes('svg[fos-camera-duocolor]'));
 });
@@ -84,7 +85,7 @@ test('Angular AOT consumers link and render native, accessible SVGs on the serve
       `<icons xmlns="http://www.w3.org/2000/svg">${html.match(/<icon-test[^>]*>([\s\S]*)<\/icon-test>/)[1]}</icons>`,
       'image/svg+xml',
     );
-    const [decorative, titled, filled, custom, first, second, duotone, slash, alias] = Array.from(dom.documentElement.children);
+    const [decorative, titled, filled, custom, first, second, plain, slash, alias] = Array.from(dom.documentElement.children);
     assert.equal(decorative.getAttribute('aria-hidden'), 'true');
     assert.equal(decorative.getAttribute('focusable'), 'false');
     assert.equal(decorative.getAttribute('class'), 'camera');
@@ -104,8 +105,7 @@ test('Angular AOT consumers link and render native, accessible SVGs on the serve
     assert.equal(filled.getAttribute('aria-label'), 'Record');
     assert.ok(!filled.getElementsByTagName('path')[0].hasAttribute('stroke-width'));
     assert.match(custom.getAttribute('style'), /--fos-primary:\s*navy/);
-    assert.match(custom.getAttribute('style'), /--fos-secondary:\s*skyblue/);
-    assert.equal(duotone.getAttribute('color'), 'var(--fos-primary, #245B9E)');
+    assert.ok(!plain.hasAttribute('aria-label'));
     const slashPath = slash.getElementsByTagName('path')[0].getAttribute('d');
     assert.ok(slashPath);
     assert.equal(alias.getElementsByTagName('path')[0].getAttribute('d'), slashPath);

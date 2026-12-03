@@ -2,7 +2,7 @@ import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { copyFile, mkdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
-import { packageRoot, parseSvg, styles } from './svg.mjs';
+import { packageRoot, packageStyles, parseSvg } from './svg.mjs';
 
 const args = process.argv.slice(2);
 if (args.length !== 2 || args[0] !== '--source') {
@@ -11,8 +11,8 @@ if (args.length !== 2 || args[0] !== '--source') {
 const sourceRoot = path.resolve(args[1]);
 const rawManifest = await readFile(path.join(sourceRoot, 'manifest.json'), 'utf8');
 const manifest = JSON.parse(rawManifest);
+packageStyles(manifest.styles);
 if (manifest.schemaVersion !== 1 || manifest.grid !== 24 || manifest.license !== 'MIT'
-  || JSON.stringify(manifest.styles) !== JSON.stringify(styles)
   || manifest.iconCount !== manifest.icons.length) {
   throw new Error('Unsupported or inconsistent canonical manifest');
 }

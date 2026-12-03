@@ -63,7 +63,7 @@ class SvgPackageTests(unittest.TestCase):
           <path d="M2 2H22V22H2Z" stroke="#123456" stroke-width="1.25"/></g></g>
           <defs><clipPath id="external"><rect width="24" height="24" fill="white"/>
           </clipPath></defs></svg>''')
-        for style in ("regular", "duocolor"):
+        for style in ("regular", "filled"):
             result = extract_icon(
                 sheet, {"id": "icon", "x": 0, "y": 0}, "nested", style=style,
                 paint_roles={"primary": "#123456", "secondary": "#654321"},

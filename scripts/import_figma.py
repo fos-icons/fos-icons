@@ -8,7 +8,14 @@ import re
 import xml.etree.ElementTree as ET
 from datetime import date
 from pathlib import Path
-from duo import DUO_STYLES, SECONDARY, apply_colors
+try:  # Duo color roles live with the Pro artwork in the private fos-icons-pro repo.
+    from duo import DUO_STYLES, SECONDARY, apply_colors
+except ImportError:
+    DUO_STYLES = ("duocolor", "duotone")
+    SECONDARY = None
+
+    def apply_colors(*_args, **_kwargs):
+        raise RuntimeError("Duo styles need scripts/duo.py from the private fos-icons-pro repo")
 
 SVG = "http://www.w3.org/2000/svg"
 ET.register_namespace("", SVG)

@@ -6,7 +6,7 @@ import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync
 import { join, resolve } from 'node:path';
 import { syncIcons } from './sync-icons.mjs';
 
-const styles = ['regular', 'filled', 'duocolor', 'duotone'];
+const styles = ['regular', 'filled'];
 const hash = (value) => createHash('sha256').update(value).digest('hex');
 const svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M1 2h3"/></svg>\n';
 
@@ -94,9 +94,9 @@ test('rejects tampered committed SVG without writing or deleting any outputs', (
   const lock = readFileSync(join(f.output, 'src/data/source-lock.json'));
   const stale = join(f.output, 'public/icons/regular/999.json');
   writeFileSync(stale, 'keep');
-  f.write('icons/duotone/icon-001.svg', svg.replace('M1', 'M9'));
+  f.write('icons/filled/icon-001.svg', svg.replace('M1', 'M9'));
   const revision = f.commit();
-  assert.throws(() => f.run({ revision }), /icon-001\/duotone: SHA256 mismatch/);
+  assert.throws(() => f.run({ revision }), /icon-001\/filled: SHA256 mismatch/);
   assert.deepEqual(readFileSync(join(f.output, 'src/data/source-lock.json')), lock);
   assert.equal(readFileSync(stale, 'utf8'), 'keep');
 });
@@ -142,8 +142,8 @@ test('rejects unsafe paths, duplicates, count and style mismatches before creati
     [(m) => { m.icons[0].name = '../escape'; }, /Invalid icon name/],
     [(m) => { m.icons[1] = m.icons[0]; }, /Duplicate icon name/],
     [(m) => { m.iconCount++; }, /iconCount/],
-    [(m) => { m.styles = ['regular', 'filled', 'duocolor', 'regular']; }, /Manifest styles/],
-    [(m) => { delete m.icons[0].sha256.duotone; }, /exactly all four styles/],
+    [(m) => { m.styles = ['regular', 'filled', 'duocolor', 'duotone']; }, /Manifest styles/],
+    [(m) => { delete m.icons[0].sha256.filled; }, /exactly the free styles/],
   ];
   for (const [mutate, error] of cases) {
     const f = fixture(t);

@@ -5,16 +5,16 @@ import { fileURLToPath } from 'node:url';
 import { transformAsync } from '@babel/core';
 import solid from '@solidjs/babel-plugin';
 import { DOMParser } from '@xmldom/xmldom';
-import { componentName, parseSvg, styles } from '../../../scripts/framework-svg.mjs';
+import { componentName, packageStyles, parseSvg } from '../../../scripts/framework-svg.mjs';
 import { aliasModule, iconAliasExports } from '../../../scripts/icon-aliases.mjs';
 
 const packageRoot = fileURLToPath(new URL('../', import.meta.url));
 const repoRoot = fileURLToPath(new URL('../../../', import.meta.url));
 const dist = path.join(packageRoot, 'dist');
 const source = JSON.parse(await readFile(path.join(repoRoot, 'manifest.json'), 'utf8'));
+const styles = packageStyles(source.styles);
 
-if (source.schemaVersion !== 1 || source.grid !== 24 || source.license !== 'MIT'
-  || JSON.stringify(source.styles) !== JSON.stringify(styles) || source.iconCount !== source.icons.length) {
+if (source.schemaVersion !== 1 || source.grid !== 24 || source.license !== 'MIT' || source.iconCount !== source.icons.length) {
   throw new Error('Unsupported or inconsistent SVG manifest');
 }
 
@@ -79,4 +79,4 @@ for (let offset = 0; offset < entries.length; offset += 64) {
   await Promise.all(entries.slice(offset, offset + 64)
     .map(([relative, content]) => writeFile(path.join(dist, relative), content)));
 }
-console.log(`Built ${names.size} Solid components from ${source.iconCount} icons in four styles.`);
+console.log(`Built ${names.size} Solid components from ${source.iconCount} icons in ${styles.length} styles.`);

@@ -12,7 +12,13 @@ from pathlib import Path
 
 from import_figma import SVG
 from import_modifiers import GLYPH_PAINT, POSITIONS, allowed_positions, namespace_ids
-from duo import DUO_STYLES, apply_colors
+try:  # Duo color roles live with the Pro artwork in the private fos-icons-pro repo.
+    from duo import DUO_STYLES, apply_colors
+except ImportError:
+    DUO_STYLES = ("duocolor", "duotone")
+
+    def apply_colors(*_args, **_kwargs):
+        raise RuntimeError("Duo styles need scripts/duo.py from the private fos-icons-pro repo")
 from sizes import BASE_SIZE, SIZES, icon_digest, icon_path
 
 ROOT = Path(__file__).resolve().parents[1]

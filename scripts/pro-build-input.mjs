@@ -4,7 +4,10 @@ import { copyFile, cp, mkdir, readFile, realpath, stat, symlink, writeFile } fro
 import path from 'node:path';
 
 const digest = data => createHash('sha256').update(data).digest('hex');
-const paidPath = /^icons\/(?:duocolor|duotone)\/[a-z0-9]+(?:-[a-z0-9]+)*\.svg$/;
+const PRO_STYLES = ['duocolor', 'duotone'];
+const FREE_STYLES = ['regular', 'filled'];
+const sha256 = /^[0-9a-f]{64}$/;
+const iconName = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 
 async function readAsset(root, file, expected) {
   const asset = path.resolve(root, file);
@@ -16,58 +19,79 @@ async function readAsset(root, file, expected) {
   return data;
 }
 
-export async function loadProBuildInput(publicRoot, artworkRoot, publicRevision) {
-  const [base, overlay] = await Promise.all([realpath(publicRoot), realpath(artworkRoot)]);
+/**
+ * Merges the public Regular/Filled manifest with the private fos-icons-pro checkout
+ * (pro-manifest.json) into the four-style input a Pro package build needs.
+ */
+export async function loadProBuildInput(publicRoot, proRoot) {
+  const [base, overlay] = await Promise.all([realpath(publicRoot), realpath(proRoot)]);
   if (base === overlay || overlay.startsWith(base + path.sep) || base.startsWith(overlay + path.sep)) {
     throw new Error('Pro artwork must be outside the public source checkout.');
   }
-  const overlayManifest = path.join(overlay, 'pro-artwork.json');
-  if (await realpath(overlayManifest) !== overlayManifest) throw new Error('Pro artwork manifest cannot be a symbolic link.');
-  const { schemaVersion, publicRevision: pinned, files } = JSON.parse(await readFile(overlayManifest, 'utf8'));
-  if (schemaVersion !== 1 || pinned !== publicRevision || !files || typeof files !== 'object' ||
-      Array.isArray(files) || Object.keys(files).length === 0) {
-    throw new Error('Pro artwork manifest must name the current public revision and contain a nonempty files map.');
+  const proManifestPath = path.join(overlay, 'pro-manifest.json');
+  if (await realpath(proManifestPath) !== proManifestPath) throw new Error('Pro manifest cannot be a symbolic link.');
+  const pro = JSON.parse(await readFile(proManifestPath, 'utf8'));
+  if (pro.schemaVersion !== 1 || JSON.stringify(pro.styles) !== JSON.stringify(PRO_STYLES)
+      || !pro.icons || typeof pro.icons !== 'object' || Array.isArray(pro.icons)) {
+    throw new Error('Unsupported pro-manifest.json');
   }
   const manifest = JSON.parse(await readFile(path.join(base, 'manifest.json'), 'utf8'));
-  const paths = new Set(manifest.icons.flatMap(icon => Object.values(icon.files)));
-  for (const [file, hash] of Object.entries(files)) {
-    if (!paidPath.test(file) || !paths.has(file) || typeof hash !== 'string' || !/^[0-9a-f]{64}$/.test(hash)) {
-      throw new Error(`Invalid Pro artwork entry: ${file}`);
-    }
+  if (JSON.stringify(manifest.styles) !== JSON.stringify(FREE_STYLES)) {
+    throw new Error('The public manifest must list only Regular and Filled.');
   }
+  const publicNames = manifest.icons.map(icon => icon.name).sort();
+  const proNames = Object.keys(pro.icons).sort();
+  if (JSON.stringify(publicNames) !== JSON.stringify(proNames)) {
+    const missing = publicNames.filter(name => !pro.icons[name]);
+    const extra = proNames.filter(name => !publicNames.includes(name));
+    throw new Error(`Pro artwork does not match the public icons (missing: ${missing.slice(0, 5).join(', ') || 'none'}; extra: ${extra.slice(0, 5).join(', ') || 'none'}).`);
+  }
+  const styles = [...FREE_STYLES, ...PRO_STYLES];
   const artwork = new Map();
   const icons = [];
+  const merged = [];
   for (const icon of manifest.icons) {
+    if (!iconName.test(icon.name)) throw new Error(`Invalid icon name: ${icon.name}`);
+    const files = { ...icon.files };
+    const hashes = { ...icon.sha256 };
+    for (const style of PRO_STYLES) {
+      const file = `icons/${style}/${icon.name}.svg`;
+      const hash = pro.icons[icon.name].sha256?.[style];
+      if (pro.icons[icon.name].files?.[style] !== file || typeof hash !== 'string' || !sha256.test(hash)) {
+        throw new Error(`Invalid Pro artwork entry: ${file}`);
+      }
+      files[style] = file;
+      hashes[style] = hash;
+    }
     const svg = {};
-    for (const style of manifest.styles) {
-      const file = icon.files[style];
+    for (const style of styles) {
+      const file = files[style];
       if (file !== `icons/${style}/${icon.name}.svg`) throw new Error(`Unexpected artwork path: ${file}`);
-      const hash = files[file];
-      svg[style] = await readAsset(hash ? overlay : base, file, hash ?? icon.sha256[style]);
-      if (hash) icon.sha256[style] = hash;
+      svg[style] = await readAsset(PRO_STYLES.includes(style) ? overlay : base, file, hashes[style]);
       artwork.set(file, svg[style]);
     }
-    icons.push({ name: icon.name, sha256: icon.sha256, svg });
+    icons.push({ name: icon.name, sha256: hashes, svg });
+    merged.push({ ...icon, files, sha256: hashes });
   }
   const snapshot = JSON.stringify({
     schemaVersion: manifest.schemaVersion,
     grid: manifest.grid,
     license: manifest.license,
-    styles: manifest.styles,
+    styles,
     iconCount: icons.length,
     iconAliases: manifest.iconAliases,
     excludedBrands: manifest.source.excludedBrands,
     icons,
   }) + '\n';
-  return { manifest, artwork, snapshot };
+  return { manifest: { ...manifest, styles, icons: merged }, artwork, snapshot };
 }
 
-export async function prepareProBuild(root, artworkRoot, scratch, frameworks) {
+export async function prepareProBuild(root, artworkRoot, scratch, frameworks, { requireClean = true } = {}) {
   const git = (...args) => execFileSync('git', args, { cwd: root, encoding: 'utf8' }).trim();
-  if (git('status', '--porcelain', '--untracked-files=normal')) {
+  if (requireClean && git('status', '--porcelain', '--untracked-files=normal')) {
     throw new Error('Production Pro builds require a clean public checkout.');
   }
-  const input = await loadProBuildInput(root, artworkRoot, git('rev-parse', 'HEAD'));
+  const input = await loadProBuildInput(root, artworkRoot);
   const buildRoot = path.join(scratch, 'build');
   await mkdir(path.join(buildRoot, 'scripts'), { recursive: true });
   await Promise.all(['framework-svg.mjs', 'icon-aliases.mjs'].map(file =>

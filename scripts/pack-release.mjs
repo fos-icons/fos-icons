@@ -147,8 +147,9 @@ async function main() {
   }
   const isProRelease = tier === 'pro' && !preview;
   const artworkRoot = values['pro-source'];
-  if (isProRelease && !artworkRoot) throw new Error('Production Pro builds require --pro-source <private artwork directory>.');
-  if (!isProRelease && artworkRoot) throw new Error('--pro-source is only valid for a production Pro build.');
+  // Duocolor and Duotone live only in the private fos-icons-pro checkout.
+  if (tier === 'pro' && !artworkRoot) throw new Error('Pro builds require --pro-source <fos-icons-pro checkout>.');
+  if (tier !== 'pro' && artworkRoot) throw new Error('--pro-source is only valid for a Pro build.');
   const license = isProRelease ? await readFile(path.join(root, 'PRO-LICENSE.md'), 'utf8') : undefined;
   if (isProRelease) assertProLicense(license);
   const out = await realpath(values.out);
@@ -162,7 +163,9 @@ async function main() {
   }
   const scratch = await mkdtemp(path.join(tmpdir(), 'fos-package-release-'));
   try {
-    const buildRoot = isProRelease ? await prepareProBuild(root, artworkRoot, scratch, frameworks) : root;
+    const buildRoot = tier === 'pro'
+      ? await prepareProBuild(root, artworkRoot, scratch, frameworks, { requireClean: isProRelease })
+      : root;
     const archives = [];
     for (const framework of frameworks) {
       const source = path.join(buildRoot, 'packages', framework);

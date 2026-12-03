@@ -1,7 +1,7 @@
 {
   "repository": "fos-icons/fos-icons",
-  "revision": "6a25dd43a35188a440929947e3badcacd0525b0e",
-  "dirty": false,
-  "manifestSha256": "1db0d3541ef45cfe2f3d7854fcae93bfb474b65a67c2c574aa248490206150fe",
-  "snapshotSha256": "b33e2b66700d3ab549d4cd6fab02d8c6fdc980ab943d60f28ef82b02e09b7929"
+  "revision": "d92dcd6a1a38c8110ab61b505186c5c1857073aa",
+  "dirty": true,
+  "manifestSha256": "ebfda22fea99efc1cfc21d771d30e64fd8ce1e2291e56d7cef91178b78642efd",
+  "snapshotSha256": "8e464db9b7d2f3210cb083a188896d62aa149344ec12284ccb4d46142f7f68d1"
 }

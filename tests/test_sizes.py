@@ -72,15 +72,15 @@ class SplitSheetTests(unittest.TestCase):
         sheet = f'<svg xmlns="{SVG}" width="256" height="128">{"".join(paths[:-1])}</svg>'
         with tempfile.TemporaryDirectory() as directory:
             written = split_sheet(sheet, size, ["alpha", "beta"], Path(directory))
-            self.assertEqual(len(written), 8)
-            beta = (Path(directory) / icon_path("beta", "duocolor", size)).read_text()
+            # Only the free columns are written; Duocolor and Duotone belong to fos-icons-pro.
+            self.assertEqual(len(written), 4)
+            self.assertFalse((Path(directory) / icon_path("beta", "duocolor", size)).exists())
+            beta = (Path(directory) / icon_path("beta", "filled", size)).read_text()
             self.assertIn('viewBox="0 0 32 32"', beta)
             # Each cell is moved to the origin: no sheet offset is left behind.
             self.assertNotIn("translate", beta)
             self.assertIn('d="M4 4H24"', beta)
-            self.assertEqual(validate_svg(beta, "duocolor", size), [])
-            secondary = (Path(directory) / icon_path("alpha", "duotone", size)).read_text()
-            self.assertIn("var(--fos-secondary", secondary)
+            self.assertIn('stroke="currentColor"', beta)
         self.assertIn('mask-type="luminance"', mask_type_attribute(paths[-1]))
 
     def test_long_lists_wrap_into_blocks(self):
