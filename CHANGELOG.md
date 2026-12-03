@@ -6,6 +6,10 @@ Changes are recorded under Unreleased until a release is tagged.
 
 ### Changed
 
+- **Settings gear redraw (2026-12-03).** settings now has 6 teeth with
+  softly rounded tips and roots, and a slightly larger hub, at every size.
+  Its animation turns 60° to match the new symmetry. settings-user shrinks
+  the gear slightly so the user badge clearance cuts it cleanly.
 - **Icon fixes (2026-12-01).** The 9 in calendar-month-29, number-9,
   number-19 and the sort-0-9/9-0 icons now uses a straight stem, so it no
   longer reads as a g at small sizes. The 9 in the sort icons has a shorter
