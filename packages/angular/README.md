@@ -14,7 +14,7 @@ npm pack
 ```
 
 ```sh
-npm install /path/to/angular-fos/fos-icons-angular-0.5.1.tgz
+npm install /path/to/angular-fos/fos-icons-angular-0.6.0.tgz
 ```
 
 The package targets Angular 20 through 22 and is tested with Angular 20. It

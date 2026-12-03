@@ -54,6 +54,7 @@ export async function stagePackage({ framework, tier, source, target, version, l
   if (isProRelease) assertProLicense(license);
   const input = JSON.parse(await readFile(path.join(source, 'package.json'), 'utf8'));
   if (input.name !== `@fos-icons/${framework}`) throw new Error(`Unexpected input package: ${input.name}`);
+  // The development package is private so it can't be published by mistake; the staged archive is the release.
   const name = tier === 'pro' ? `@fos-icons-pro/${framework}` : input.name;
   const exports = { '.': input.exports['.'] };
   for (const style of selected) {
@@ -155,8 +156,9 @@ async function main() {
       execFileSync('npm', ['run', 'build'], { cwd: source, stdio: 'inherit' });
       const target = path.join(scratch, framework);
       await mkdir(target);
-      const cutoff = values.version ?? (framework === 'react-native' ? '0.2.0' : '0.5.0');
-      const version = preview ? `${cutoff}-preview.0` : cutoff;
+      // Default to the package's own version so archives always match the repo.
+      const release = values.version ?? JSON.parse(await readFile(path.join(source, 'package.json'), 'utf8')).version;
+      const version = preview ? `${release}-preview.0` : release;
       await stagePackage({ framework, tier, source, target, version, license, preview });
       const [packed] = JSON.parse(execFileSync('npm', ['pack', '--ignore-scripts', '--json'], {
         cwd: target, encoding: 'utf8', maxBuffer: 32 * 1024 * 1024,
