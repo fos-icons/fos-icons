@@ -56,6 +56,6 @@ describe("standalone SVG", () => {
         }
       }
     }
-    expect(count).toBe(icons.length * 4)
+    expect(count).toBe(icons.length * styles.length)
   }, 120_000)
 })
