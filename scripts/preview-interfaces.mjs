@@ -13,19 +13,27 @@ const latest = mode === '--semantic';
 const weather = mode === '--weather';
 const shapes = mode === '--shapes';
 const workspace = mode === '--workspace';
-const outputPath = compareSprings || all || latest || weather || shapes || workspace ? path : mode;
+const directions = mode === '--navigation-communication';
+const outputPath = compareSprings || all || latest || weather || shapes || workspace || directions ? path : mode;
 const { icons } = JSON.parse(await read('manifest.json'));
 const { icons: specs } = JSON.parse(await read('metadata/animated.json'));
 const { buildAnimated } = await import('./animate.mjs');
-const built = all || latest || weather || shapes || workspace ? await buildAnimated() : null;
-const selected = icons.filter(({ name, category }) => workspace ? category === 'Workspace'
+const built = all || latest || weather || shapes || workspace || directions ? await buildAnimated() : null;
+const selected = icons.filter(({ name, category }) => directions ? ['Navigation', 'Communication'].includes(category)
+  : workspace ? category === 'Workspace'
   : shapes ? category === 'Shapes'
   : weather ? category === 'Weather'
   : latest ? specs[name]?.lightbulbRays || specs[name]?.fileMotion || specs[name]?.modifierMotion || (!specs[name] && built[name])
   : all ? Object.hasOwn(built, name) : category === 'Interfaces');
 const escapeText = (text) => text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const isNumber = ({ name }) => /^number-\d+$/.test(name);
-const families = (workspace ? [
+const families = (directions ? [
+  ['arrows', 'Arrows & direction', 'Arrowheads follow the direction they point. Circular and square frames stay still.', ({ name }) => /^(arrow|chevron|collapse|expand|move|resize|rotate|redo|undo|shuffle|refresh|repeat|trend)/.test(name)],
+  ['places', 'Maps & places', 'Routes trace between stops, map pins land, and houses put the emphasis on their signals and details.', ({ category }) => category === 'Navigation'],
+  ['messages', 'Messages & mail', 'Typing dots take turns, text writes in, and paper planes leave in the direction they point.', ({ name }) => /^(annotation|inbox|mail|message|send|sms)/.test(name)],
+  ['calls', 'Calls & notifications', 'Rings, call arrows, and badges signal what happened without shifting the whole icon.', ({ name }) => /^(bell|megaphone|notification|phone|voicemail)/.test(name)],
+  ['people', 'People & expressions', 'Faces blink and smile, and profile badges act on a still base.', () => true],
+] : workspace ? [
   ['selection', 'Selection & layout', 'Crop corners move in and back out, alignment rows shift, and selection handles move toward their targets.', ({ name }) => /^(align|text-align|selection|crop|transform|scale|skew|flip|fold|unfold|intersect|reflect|perspective|scan|cursor)/.test(name)],
   ['typing', 'Type & formatting', 'Letters and rules are written in order. Only the insertion point blinks.', ({ name }) => /^(bold|italic|type|heading|underline|strikethrough|subscript|superscript|text-|pilcrow|paragraph|font|letter|line-height|list|dotpoints|clear-formatting|right-indent|left-indent|quote|variable|sigma)/.test(name)],
   ['code', 'Code & commands', 'Prompts write before the caret blinks; branch paths show where changes go.', ({ name }) => /^(git|terminal|code|brackets|command|qr-code|content-replace|layers-rename|delete)/.test(name)],
@@ -60,8 +68,9 @@ const entries = await Promise.all(selected.map(async (icon) => ({ ...icon, glyph
 if (shapes) entries.sort((a, b) => a.name.localeCompare(b.name, 'en', { numeric: true }));
 for (const entry of entries) families.find(({ matches }) => matches(entry)).entries.push(entry);
 
-let title = workspace ? 'Workspace in motion' : shapes ? 'Shapes in motion' : latest ? 'Fos Icons motion preview' : all ? 'Fos Icons in motion' : 'Interfaces in motion';
-let lede = workspace ? 'See what each tool does. Review the motion at 24 px, slow it down, or compare it with the still artwork.'
+let title = directions ? 'Navigation & Communication in motion' : workspace ? 'Workspace in motion' : shapes ? 'Shapes in motion' : latest ? 'Fos Icons motion preview' : all ? 'Fos Icons in motion' : 'Interfaces in motion';
+let lede = directions ? 'Follow an arrow, trace a route, or watch a reply come together. Switch to 24 px to see how each loop reads at icon size.'
+  : workspace ? 'See what each tool does. Review the motion at 24 px, slow it down, or compare it with the still artwork.'
   : shapes ? 'Numbers 1–20 roll like calendar dates. Rectangles and other geometric shapes trace their outlines like the pentagon. Switch to 24 px to see how they read at icon size.'
   : latest ? 'The movement belongs to the action, not the whole icon. See what changes at 24 px, or slow each loop down for a closer look.' : all ? 'Browse the full animated catalog. Loops play as they come into view, and you can slow them down to see how each part moves.'
   : 'A switch snaps into place. A divider glides to resize a pane. Review all the interface loops at your own speed.';
@@ -75,10 +84,10 @@ let sections = families.map(({ id, title, caption, entries }) => `
     </ul>
   </section>`).join('');
 
-let featureName = workspace ? 'paint-pour' : shapes ? 'calendar-month-25' : weather ? 'cloud-rain' : latest ? 'file-lock' : 'toggle-on';
+let featureName = directions ? 'route' : workspace ? 'paint-pour' : shapes ? 'calendar-month-25' : weather ? 'cloud-rain' : latest ? 'file-lock' : 'toggle-on';
 let feature = (shapes ? built[featureName] : entries.find(({ name }) => name === featureName).glyph)
   .replaceAll(`fa-${featureName}`, `fa-preview-${featureName}`);
-let featureNote = workspace ? 'Paint flows from the lip into the puddle' : shapes ? 'Calendar roll reference' : latest ? 'Shackle clicks; paper stays still' : 'Knob travels, track stays still';
+let featureNote = directions ? 'The line traces between two stops' : workspace ? 'Paint flows from the lip into the puddle' : shapes ? 'Calendar roll reference' : latest ? 'Shackle clicks; paper stays still' : 'Knob travels, track stays still';
 let count = entries.length;
 const sample = (label, glyph) => `<figure class="sample"><div class="glyph" aria-hidden="true">${glyph}</div><figcaption>${label}</figcaption></figure>`;
 if (weather) {
@@ -152,7 +161,7 @@ if (weather) {
   </section>`;
 }
 
-const defaultOutput = workspace ? 'fos-workspace-motion.html' : shapes ? 'fos-shapes-motion.html' : weather ? 'fos-weather-motion.html' : compareSprings ? 'interfaces-spring-study.html' : latest ? 'fos-files-and-modifiers.html' : all ? 'fos-icons-in-motion.html' : 'interfaces-in-motion.html';
+const defaultOutput = directions ? 'fos-navigation-communication-motion.html' : workspace ? 'fos-workspace-motion.html' : shapes ? 'fos-shapes-motion.html' : weather ? 'fos-weather-motion.html' : compareSprings ? 'interfaces-spring-study.html' : latest ? 'fos-files-and-modifiers.html' : all ? 'fos-icons-in-motion.html' : 'interfaces-in-motion.html';
 const output = outputPath ? resolve(outputPath) : fileURLToPath(new URL(defaultOutput, root));
 const template = await read('scripts/preview-interfaces.html');
 const replacements = { TITLE: title, LEDE: lede, FACT: fact, COUNT: String(count), FEATURE: feature,

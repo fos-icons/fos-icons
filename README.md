@@ -154,6 +154,10 @@ Use `npm run preview:interfaces -- --shapes` to review the Shapes category,
 including the rolling numbers and their calendar reference.
 Use `npm run preview:interfaces -- --workspace` to review the Workspace
 icons by selection, typography, code, and tools.
+Use `npm run preview:interfaces -- --navigation-communication` to review the
+complete Navigation and Communication categories: arrows move in their
+pointing direction, routes trace between stops, building windows switch on and
+off without moving the walls, and message dots take turns.
 
 ```sh
 npm run animate        # regenerate icons/animated/*.svg

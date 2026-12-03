@@ -27,6 +27,7 @@ import { catalogEasing, interfaceChoreography, fileMotion, lightbulbRays } from 
 import { animateModifiers } from './animate-modifiers.mjs';
 import { weatherChoreography } from './weather-motion.mjs';
 import { animateCrossedTool, workspaceMotion } from './workspace-motion.mjs';
+import { clipPaper, directionCategories, directionMotion, holdPenDrawing } from './navigation-communication-motion.mjs';
 
 export { animateSvg, parseParts, MOTION_TYPES } from './animate-core.mjs';
 
@@ -45,6 +46,20 @@ export async function buildAnimated(root = ROOT) {
   const out = {};
   const regular = (name) => readFile(resolve(root, 'icons/regular', `${name}.svg`), 'utf8');
   const recipes = { ...spec.icons };
+  if (spec.animateNavigationAndCommunication) {
+    for (const { name, category, composition } of icons) {
+      if (!directionCategories.includes(category) || Object.hasOwn(recipes, name)) continue;
+      const source = await regular(name);
+      if (composition) {
+        out[name] = animateModifiers(name, source, composition);
+        continue;
+      }
+      const { svg, motions, artwork, roll } = directionMotion(name, category, source);
+      const animated = artwork ?? animateSvg(name, svg, { split: true, motions, roll }, {}, { speed: true, easing: catalogEasing });
+      out[name] = name === 'inbox-full' || name === 'mail-letter' ? clipPaper(animated, name)
+        : name === 'at-sign' || name === 'voicemail' ? holdPenDrawing(animated, source, name) : animated;
+    }
+  }
   const workspace = new Set(spec.animateWorkspace ? icons.filter(({ category }) => category === 'Workspace').map(({ name }) => name) : []);
   if (spec.animateWorkspace) {
     for (const name of Object.keys(workspaceMotion)) {
