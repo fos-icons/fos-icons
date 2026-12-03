@@ -115,3 +115,8 @@ npm run pack:release -- --tier pro --preview --out /path/outside/repo  # local t
   publishing. Order matters: if every version of a package is removed, npm
   blocks that name from being published again for 24 hours. Record the
   withdrawn versions in the changelogs.
+- **After any unpublish, check `latest`.** Unpublishing can move `latest`
+  back to an older version even when a newer one exists. Point it at the
+  intended version with
+  `npm dist-tag add @fos-icons/<pkg>@<version> latest --registry https://registry.npmjs.org`,
+  then confirm with `npm view @fos-icons/<pkg> dist-tags.latest`.
