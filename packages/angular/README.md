@@ -1,7 +1,7 @@
 # Angular Fos Icons
 
-Fos Icons for Angular ships 1,602 icons in Regular, Filled, Duocolor, and
-Duotone. Each of the 6,372 standalone components renders on a native SVG element
+Fos Icons for Angular ships 1,602 icons in Regular and Filled.
+Duocolor and Duotone are Pro styles and are not part of this package. Each of the 3,186 standalone components renders on a native SVG element
 using the artwork from the core Fos Icons library.
 
 ## Install locally
@@ -28,17 +28,16 @@ goes on an `svg` element.
 
 ```ts
 import { Component } from '@angular/core';
-import { CameraRegular, CameraDuotone } from '@fos-icons/angular';
+import { CameraRegular, CameraFilled } from '@fos-icons/angular';
 
 @Component({
   selector: 'app-camera-controls',
-  imports: [CameraRegular, CameraDuotone],
+  imports: [CameraRegular, CameraFilled],
   template: `
     <button type="button" aria-label="Take a photo">
       <svg fos-camera-regular [size]="20"></svg>
     </button>
-    <svg fos-camera-duotone size="2em" title="Camera"
-         primaryColor="#245B9E" secondaryColor="#5B87B7"></svg>
+    <svg fos-camera-filled size="2em" title="Camera" color="#245B9E"></svg>
   `,
 })
 export class CameraControls {}
@@ -60,15 +59,13 @@ beginning with a digit in the source gain an `Icon` prefix.
 | `size` | Sets width and height. Defaults to 24 and accepts a number or string such as `2em`. |
 | `color` | Sets the SVG's current color and takes precedence over `primaryColor` for that attribute. |
 | `primaryColor` | Sets the primary CSS custom property and the SVG color when `color` is omitted. |
-| `secondaryColor` | Sets the secondary CSS custom property for duo accents and tints. |
 | `modifierColor` | Sets the modifier CSS custom property for icons that use it. |
 | `strokeWidth` | Overrides the width of existing strokes. |
 | `title` | Adds an SVG title and provides an accessible name when `label` is omitted. |
 | `label` | Provides an accessible name and takes precedence over `title`. |
 | `iconId` | Supplies a stable, document-unique prefix for internal mask and clip path IDs. Use letters, digits, underscores, or hyphens. |
 
-Regular and Filled icons inherit the current text color by default. Duo icons
-keep their canonical colors until customized. Apply classes, styles, and
+Regular and Filled icons inherit the current text color by default. Apply classes, styles, and
 Angular event bindings directly to the SVG host.
 
 Icons are decorative by default. For a meaningful standalone icon, use

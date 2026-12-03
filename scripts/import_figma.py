@@ -140,6 +140,9 @@ def import_sheet(payload, output):
     before = json.loads(previous.read_text(encoding="utf-8")) if previous.exists() else {}
     if len(before.get("styles", [])) > len(styles):
         raise ValueError("A two-style snapshot cannot replace a four-style library")
+    # This public repository is MIT: Duocolor and Duotone columns in a four-style
+    # export are never written here. They belong to the private fos-icons-pro repo.
+    styles = [style for style in styles if style not in DUO_STYLES]
     presets_path = output / "metadata/presets.json"
     preset_names = {
         row["name"] for row in json.loads(presets_path.read_text())["presets"]

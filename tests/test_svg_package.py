@@ -96,6 +96,20 @@ class SvgPackageTests(unittest.TestCase):
             self.assertTrue(any("Non-themable" in error for error in errors))
             self.assertTrue(any("Unmanifested" in error for error in errors))
 
+    def test_four_style_export_writes_only_the_free_styles(self):
+        # Duocolor and Duotone are Pro artwork; this MIT repository never receives them.
+        data = payload()
+        data["styles"] = ["regular", "filled", "duocolor", "duotone"]
+        for style in ("duocolor", "duotone"):
+            data["records"][0]["positions"][style] = data["records"][0]["positions"]["regular"]
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            manifest = import_sheet(data, root)
+            self.assertEqual(manifest["styles"], ["regular", "filled"])
+            self.assertEqual(set(manifest["icons"][0]["files"]), {"regular", "filled"})
+            self.assertFalse((root / "icons/duocolor").exists())
+            self.assertFalse((root / "icons/duotone").exists())
+
     def test_round_trip_keeps_legacy_names_out_of_the_catalog(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)

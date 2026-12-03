@@ -16,7 +16,7 @@
       "interface": {
         "displayName": "Fos Icons",
         "shortDescription": "Find icons, get exact code",
-        "longDescription": "Fos Icons helps ChatGPT and Codex add icons to your app correctly. Instead of guessing icon names from memory or drawing SVG by hand, the agent searches the real Fos Icons catalog by meaning, uses names that exist, and writes the right import for your framework.\n\nThe library:\n- About 1,600 open-source icons under the MIT license\n- Four styles: Regular, Solid (Filled in code), Duocolor and Duotone\n- Packages for React, Vue, Svelte, SolidJS, Angular and Flutter, plus plain SVG\n\nWhat it does:\n- Search icons by name, tag or purpose, several at once (\"settings, profile, sign out\")\n- Browse icons by category\n- Give the exact install command, import and usage for one icon in your framework and style\n- Check icon names in your code and suggest the closest real icon when one is wrong\n- In Codex, switch a project from lucide, heroicons or react-icons using name maps, and report anything it couldn't match\n\nLimitations: the plugin is read-only. It returns names, code and setup steps, and plain SVG for the Regular style only. It doesn't change your account or anything outside your project. Downloads, bulk exports and icons with modifiers are on fosicons.com. No account needed.",
+        "longDescription": "Fos Icons helps ChatGPT and Codex add icons to your app correctly. Instead of guessing icon names from memory or drawing SVG by hand, the agent searches the real Fos Icons catalog by meaning, uses names that exist, and writes the right import for your framework.\n\nThe library:\n- About 1,600 open-source icons under the MIT license\n- Open-source styles: Regular and Solid (Filled in code); Duocolor and Duotone are Pro\n- Packages for React, Vue, Svelte, SolidJS, Angular and Flutter, plus plain SVG\n\nWhat it does:\n- Search icons by name, tag or purpose, several at once (\"settings, profile, sign out\")\n- Browse icons by category\n- Give the exact install command, import and usage for one icon in your framework and style\n- Check icon names in your code and suggest the closest real icon when one is wrong\n- In Codex, switch a project from lucide, heroicons or react-icons using name maps, and report anything it couldn't match\n\nLimitations: the plugin is read-only. It returns names, code and setup steps, and plain SVG for the Regular style only. It doesn't change your account or anything outside your project. Downloads, bulk exports and icons with modifiers are on fosicons.com. No account needed.",
         "developerName": "Fos Icons",
         "category": "Developer Tools",
         "capabilities": [
@@ -62,9 +62,9 @@
             },
             {
               "description": "Use a specific style in Flutter",
-              "prompt": "Show me how to use the duocolor telescope icon in Flutter at 32px",
+              "prompt": "Show me how to use the filled telescope icon in Flutter at 32px",
               "tools_triggered": "get_icon_code",
-              "expected_behavior": "Shows the pubspec.yaml path dependency (the package is not on pub.dev yet) and FosIcon(FosIcons.telescopeDuocolor, size: 32) code."
+              "expected_behavior": "Shows the pubspec.yaml path dependency (the package is not on pub.dev yet) and FosIcon(FosIcons.telescopeFilled, size: 32) code."
             },
             {
               "description": "Browse a category",

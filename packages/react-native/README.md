@@ -1,8 +1,8 @@
 # Fos Icons for React Native
 
 Fos Icons for React Native and Expo uses `react-native-svg` to draw the same
-24-unit artwork as Fos Icons for React. Regular, Filled, Duocolor, and Duotone
-are available, including authored modifiers. Animated SVGs and the other
+24-unit artwork as Fos Icons for React. Regular and Filled are
+available, including authored modifiers. Duocolor and Duotone are Pro styles and are not part of this package. Animated SVGs and the other
 optical sizes are not part of this package.
 
 ## Install a local build
@@ -26,19 +26,18 @@ Prefer a direct per-icon import. It avoids bringing the catalog into Metro's mod
 graph even when the app does not tree-shake package entry points.
 
 ```tsx
-import CameraDuocolor from '@fos-icons/react-native/duocolor/camera';
+import CameraFilled from '@fos-icons/react-native/filled/camera';
 
 export function CameraIcon() {
-  return <CameraDuocolor size={28} primaryColor="#245B9E" secondaryColor="#5B87B7" />;
+  return <CameraFilled size={28} color="#245B9E" />;
 }
 ```
 
 Named imports are also available from `@fos-icons/react-native` and from style
 entry points such as `@fos-icons/react-native/filled`. The `size` prop defaults
 to 24 and scales the 24-unit artwork. Regular and Filled default to black; set
-`color` explicitly to match your app's theme. Use `primaryColor` and
-`secondaryColor` for duo styles and `modifierColor` for an independently colored
-badge.
+`color` explicitly to match your app's theme. Use `modifierColor` for an
+independently colored badge.
 
 Icons are decorative by default. Give standalone meaningful icons an
 `accessibilityLabel`, and put the label on the `Pressable` instead when the icon

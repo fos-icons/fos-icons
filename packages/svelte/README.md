@@ -1,9 +1,9 @@
 # Svelte Fos Icons
 
-Fos Icons for Svelte 5.20 and later: 1,602 icons in Regular, Filled, Duocolor,
-and Duotone styles. The 6,372 components are generated from the canonical SVGs
+Fos Icons for Svelte 5.20 and later: 1,602 icons in Regular and Filled.
+Duocolor and Duotone are Pro styles and are not part of this package. The 3,186 components are generated from the canonical SVGs
 in `fos-icons/fos-icons` without changing their geometry, transparent cutouts,
-default 1.25px strokes, or duo colors. Third-party brand assets are not included.
+or default 1.25px strokes. Third-party brand assets are not included.
 
 This package is prepared for publication; the branch does not publish it to npm.
 
@@ -31,20 +31,20 @@ remain useful when minimizing development-time dependency traversal.
 
 ```svelte
 <script lang="ts">
-  import { CameraRegular, CameraFilled, CameraDuotone } from '@fos-icons/svelte';
+  import { CameraRegular, CameraFilled } from '@fos-icons/svelte';
 </script>
 
 <button type="button" aria-label="Take a photo">
   <CameraRegular size={24} />
 </button>
-<CameraDuotone size="2em" primaryColor="#245B9E" secondaryColor="#5B87B7" />
+<CameraFilled size="2em" color="#245B9E" />
 <CameraFilled title="Camera" />
 <CameraRegular size={32} strokeWidth={1.5} />
 ```
 
 Canonical names become PascalCase with the same style suffix as the React
-and Vue packages: `fuel-pump` becomes `FuelPumpRegular`, `FuelPumpFilled`,
-`FuelPumpDuocolor`, and `FuelPumpDuotone`. Names beginning with a digit gain
+and Vue packages: `fuel-pump` becomes `FuelPumpRegular` and
+`FuelPumpFilled`. Names beginning with a digit gain
 an `Icon` prefix. Import only the icons you use; root and style indexes are
 tree-shakeable, and individual paths avoid importing an index altogether.
 Choose one import style consistently in your app:
@@ -69,7 +69,6 @@ still recommends a consistent import style. No import-rewriting plugin or
 | `size` | Width and height; defaults to `24`. Accepts a number or CSS size string. |
 | `color` | SVG color; takes precedence over `primaryColor`. Regular/Filled inherit `currentColor` when omitted. |
 | `primaryColor` | Sets `--fos-primary` and the SVG color unless `color` is provided. |
-| `secondaryColor` | Sets `--fos-secondary` for duo accents and tints. |
 | `modifierColor` | Sets `--fos-modifier` for named presets with an independently colored glyph. |
 | `strokeWidth` | Overrides existing stroked elements only; does not add strokes to Filled shapes or redesign optical sizes. |
 | `title` | Adds an escaped SVG title, accessible name, and `role="img"`. |
@@ -78,7 +77,7 @@ still recommends a consistent import style. No import-rewriting plugin or
 Native SVG attributes, `class`, string `style`, and Svelte event handlers such
 as `onclick` pass through to the SVG. Explicit `width` and `height` override
 `size`. Caller CSS custom properties in `style` override the color-prop
-variables. Duo icons retain their canonical blue defaults when not customized.
+variables.
 
 Decorative icons default to `aria-hidden="true"` and `focusable="false"`.
 Provide `title`, `aria-label`, or `aria-labelledby` for meaningful standalone

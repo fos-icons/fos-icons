@@ -1,6 +1,7 @@
 # Fos Icons for SolidJS
 
-Typed icon components in Regular, Filled, Duocolor, and Duotone. The package
+Typed icon components in Regular and Filled. Duocolor and Duotone are Pro styles and are not part of this package.
+The package
 targets Solid 2 and includes browser and server renderers.
 
 ## Install
@@ -12,20 +13,19 @@ npm install @fos-icons/solid solid-js @solidjs/web
 ```
 
 ```tsx
-import { BinocularsRegular, TelescopeDuocolor } from '@fos-icons/solid';
+import { BinocularsRegular, TelescopeFilled } from '@fos-icons/solid';
 
 export function ExploreIcons() {
   return (
     <>
       <BinocularsRegular size={20} aria-label="Explore" />
-      <TelescopeDuocolor primaryColor="#245B9E" secondaryColor="#5B87B7" />
+      <TelescopeFilled color="#245B9E" />
     </>
   );
 }
 ```
 
-Import by style from `@fos-icons/solid/regular`, `/filled`, `/duocolor`, or
-`/duotone`. Individual icons are also default exports, such as
+Import by style from `@fos-icons/solid/regular` or `/filled`. Individual icons are also default exports, such as
 `@fos-icons/solid/regular/binoculars`. Components accept native SVG attributes,
 `size`, `strokeWidth`, and color overrides. Icons are decorative by default.
 Supply `title`, `aria-label`, or `aria-labelledby` to give one an accessible name.

@@ -5,8 +5,9 @@ description: Add or change icons in UI code with Fos Icons (React, Vue, Svelte, 
 
 # Fos Icons
 
-Fos Icons is an MIT icon library: about 1,600 icons in four styles (Regular,
-Filled, Duocolor, Duotone), drawn on a 24px grid with 1.25px strokes.
+Fos Icons is an MIT icon library: about 1,600 icons in Regular and Filled,
+drawn on a 24px grid with 1.25px strokes. Duocolor and Duotone are Pro styles:
+they are not in the open-source packages, so don't import them.
 
 ## Two rules
 
@@ -53,8 +54,6 @@ one of those.
 - **Regular** is the default. Keep one style per UI. Use Filled for a selected
   or active state (the selected tab in a tab bar), not at random.
 - The website and the code both call it Filled (the `Filled` suffix).
-- Duocolor and Duotone are for larger, illustrative spots (empty states,
-  feature cards), not dense toolbars.
 - **Size:** 24 is the default. Use 16 or 20 in dense UI and inline with small
   text. Set `size` once per context instead of sizing every icon differently.
 - **Color:** Regular and Filled inherit `currentColor`, so set color on the
