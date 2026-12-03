@@ -2,7 +2,17 @@
 
 ## Unreleased
 
-## 0.5.1 - 2026-12-02
+## 0.6.0 - 2026-12-03
+
+### Breaking
+
+- The public package now contains only Regular and Filled. The `/duocolor`
+  and `/duotone` imports and the `*Duocolor` and `*Duotone` components are
+  removed; they will be available as a Pro download.
+- 0.5.0 and 0.5.1 were withdrawn from npm because they included Duocolor and
+  Duotone by mistake. Upgrade to 0.6.0.
+
+## 0.5.1 - 2026-12-02 (withdrawn)
 
 The first npm release of these changes: 0.5.0 was never published.
 

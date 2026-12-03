@@ -1,6 +1,7 @@
 {
   "name": "@fos-icons/react-native",
-  "version": "0.5.1",
+  "version": "0.6.0",
+  "private": true,
   "description": "Fos Icons for React Native and Expo",
   "license": "MIT",
   "type": "module",

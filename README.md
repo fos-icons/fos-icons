@@ -42,8 +42,13 @@ The downloaded `.tgz` includes the [Pro terms](PRO-LICENSE.md) as `LICENSE`
 and the MIT notice for reused material as `NOTICE`.
 Pro archives are marked private to prevent accidental `npm publish`;
 install them from a downloaded file.
-Pass `--version x.y.z` for releases after the initial split. Already released
-MIT versions keep their original license.
+Archives take each package's own version; pass `--version x.y.z` to override.
+Already released MIT versions keep their original license.
+
+**Publishing to npm:** publish only the free archives, for example
+`npm publish /path/to/archives/fos-icons-react-0.6.0.tgz --access public`.
+The framework folders are marked `private` because their development builds
+include Duocolor and Duotone, so `npm publish` from `packages/*` is refused.
 
 ## Plugins
 

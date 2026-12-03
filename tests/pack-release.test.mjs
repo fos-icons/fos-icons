@@ -27,7 +27,7 @@ test('packs installable free and Pro packages without exposing the other tier', 
     await writeFile(path.join(esm, style, 'camera.js'), `export const icon = '${style}';\n`);
     await writeFile(path.join(cjs, style, 'index.cjs'), `exports.icon = '${style}';\n`);
   }
-  await writeFile(path.join(source, 'package.json'), JSON.stringify({ name: '@fos-icons/react', type: 'module', exports }));
+  await writeFile(path.join(source, 'package.json'), JSON.stringify({ name: '@fos-icons/react', private: true, type: 'module', exports }));
   for (const [dir, file] of [[esm, 'runtime.js'], [cjs, 'runtime.cjs'], [types, 'types.d.ts'], [types, 'types.d.cts']]) {
     await writeFile(path.join(dir, file), '');
   }
@@ -60,6 +60,8 @@ test('packs installable free and Pro packages without exposing the other tier', 
       assert.equal(manifest.license, 'SEE LICENSE IN LICENSE');
     } else {
       assert.equal(manifest.license, 'MIT');
+      // The private development package still yields a publishable free archive.
+      assert.equal(manifest.private, undefined);
     }
     const [{ filename, files }] = JSON.parse(execFileSync('npm', ['pack', '--json', '--ignore-scripts'], {
       cwd: target, encoding: 'utf8',
