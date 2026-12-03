@@ -315,9 +315,19 @@ export function animateSvg(name, svg, spec, extras = {}, playback = {}) {
     const coords = prev.slice(1).trim().split(/[\s,]+/).map(Number);
     if (!'MLCSQT'.includes(prev[0]) || coords.length < 2) throw new Error(`${name}: cut ${at}:${index} must follow M, L, C, S, Q or T`);
     const point = coords.slice(-2).join(' ');
+    const tail = commands.slice(index);
+    if (/^Z$/i.test(tail.at(-1)?.trim())) {
+      // The new subpath starts at the cut, but must close to the original start.
+      const start = commands[0].slice(1).trim().split(/[\s,]+/).map(Number);
+      if (commands[0][0] !== 'M' || start.length !== 2 || !start.every(Number.isFinite)
+        || tail.slice(0, -1).some((command) => /^\s*[MmZz]/.test(command))) {
+        throw new Error(`${name}: cuts on closed strokes need a single absolute move`);
+      }
+      tail[tail.length - 1] = `L${start.join(' ')}`;
+    }
     parts.splice(Number(at), 1,
       { ...part, d: commands.slice(0, index).join('').trim() },
-      { ...part, d: `M${point}${commands.slice(index).join('').trim()}` });
+      { ...part, d: `M${point}${tail.join('').trim()}` });
   }
   for (const extra of spec.add ?? []) {
     if (!extras[extra.icon]) throw new Error(`${name}: missing artwork for added icon ${extra.icon}`);

@@ -75,12 +75,25 @@ not a generic wiggle:
   sound waves fade from the speaker, and checks and crosses draw their strokes
   in writing order. Lightbulb rays appear one by one from their inner tips;
   the glass and base stay fixed. Do not add rays to variants drawn without them.
+- Standalone numbers use the calendar's downward counter roll. Keep the
+  enclosing frame still and roll each complete digit rather than its strokes.
+- Trace geometric outlines in place instead of squeezing or stretching them.
+  When a shape has an enclosing frame, trace the inner detail and keep the frame still.
+- Workspace tools animate the operation: move the selection, write the
+  text or caret, close the scissors at the pivot, or trace the paint flow.
+  Leave the supporting frame or guide in place. The crop corners move
+  together as the crop area changes; a telescope tilts at its tripod mount.
 - On a composed icon, animate the modifier before moving the base. Make an
   exception for a meaningful detail, such as a file's folded corner cueing
   the format label. Keep the document outline and label background still.
   When a badge contains a line symbol, draw the symbol in writing order;
   do not scale the badge. A chat badge writes one line at a time.
 - Attention icons (bell, alert) swing from their natural pivot, with a decay.
+- Weather is staged around the phenomenon: keep the cloud fixed, give
+  lightning two flashes, and let precipitation fall independently of the
+  sun's rays or the moon's tilt. At sunrise and sunset, animate the rays
+  without reshaping the sun. On the umbrella, pivot the handle at its
+  attachment, then flex the scalloped lower edge without moving the dome.
 - When a motion "doesn't look right", replace it; don't tune it. A mail flap
   flipping read as broken, so mail hops and wiggles instead.
 

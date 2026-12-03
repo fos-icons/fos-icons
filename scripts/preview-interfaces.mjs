@@ -1,7 +1,8 @@
-import { readFile, writeFile } from 'node:fs/promises';
+import { readdir, readFile, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { animateSvg } from './animate-core.mjs';
+import { weatherChoreography } from './weather-motion.mjs';
 
 const root = new URL('../', import.meta.url);
 const read = (file) => readFile(new URL(file, root), 'utf8');
@@ -9,15 +10,31 @@ const [mode, path] = process.argv.slice(2);
 const compareSprings = mode === '--springs';
 const all = mode === '--all';
 const latest = mode === '--semantic';
-const outputPath = compareSprings || all || latest ? path : mode;
+const weather = mode === '--weather';
+const shapes = mode === '--shapes';
+const workspace = mode === '--workspace';
+const outputPath = compareSprings || all || latest || weather || shapes || workspace ? path : mode;
 const { icons } = JSON.parse(await read('manifest.json'));
 const { icons: specs } = JSON.parse(await read('metadata/animated.json'));
 const { buildAnimated } = await import('./animate.mjs');
-const built = all || latest ? await buildAnimated() : null;
-const selected = icons.filter(({ name, category }) => latest ? specs[name]?.lightbulbRays || specs[name]?.fileMotion || specs[name]?.modifierMotion || (!specs[name] && built[name])
+const built = all || latest || weather || shapes || workspace ? await buildAnimated() : null;
+const selected = icons.filter(({ name, category }) => workspace ? category === 'Workspace'
+  : shapes ? category === 'Shapes'
+  : weather ? category === 'Weather'
+  : latest ? specs[name]?.lightbulbRays || specs[name]?.fileMotion || specs[name]?.modifierMotion || (!specs[name] && built[name])
   : all ? Object.hasOwn(built, name) : category === 'Interfaces');
 const escapeText = (text) => text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-const families = (latest ? [
+const isNumber = ({ name }) => /^number-\d+$/.test(name);
+const families = (workspace ? [
+  ['selection', 'Selection & layout', 'Crop corners move in and back out, alignment rows shift, and selection handles move toward their targets.', ({ name }) => /^(align|text-align|selection|crop|transform|scale|skew|flip|fold|unfold|intersect|reflect|perspective|scan|cursor)/.test(name)],
+  ['typing', 'Type & formatting', 'Letters and rules are written in order. Only the insertion point blinks.', ({ name }) => /^(bold|italic|type|heading|underline|strikethrough|subscript|superscript|text-|pilcrow|paragraph|font|letter|line-height|list|dotpoints|clear-formatting|right-indent|left-indent|quote|variable|sigma)/.test(name)],
+  ['code', 'Code & commands', 'Prompts write before the caret blinks; branch paths show where changes go.', ({ name }) => /^(git|terminal|code|brackets|command|qr-code|content-replace|layers-rename|delete)/.test(name)],
+  ['tools', 'Tools & materials', 'Scissors close at the pivot, paint follows the pour, and a stamp meets the page.', () => true],
+] : shapes ? [
+  ['numbers', 'Rolling numbers', 'The circular frame stays fixed. Two-digit numbers roll left digit first, then right.', isNumber],
+  ['outline-draws', 'Outline draws', 'The stroke redraws in place without squeezing or stretching the shape.', ({ name }) => specs[name]?.motions.some(({ type }) => type === 'draw')],
+  ['other-shapes', 'Other shapes', '', () => true],
+] : latest ? [
   ['lightbulbs', 'Lightbulbs', 'The five rays light in sequence. The glass, filament, and base stay still.', ({ name }) => specs[name]?.lightbulbRays],
   ['file-actions', 'File actions', 'The document stays still. Its heart beats, its lock clicks shut, and its checkmark draws.', ({ name }) => (specs[name]?.fileMotion || specs[name]?.modifierMotion) && !specs[name]?.letterBadge],
   ['file-formats', 'File format labels', 'The paper fold flexes before the letters settle from left to right. The badge itself stays still.', ({ name }) => specs[name]?.letterBadge],
@@ -40,10 +57,13 @@ const readSvg = async (name) => {
 };
 
 const entries = await Promise.all(selected.map(async (icon) => ({ ...icon, glyph: built?.[icon.name]?.trim() ?? await readSvg(icon.name) })));
+if (shapes) entries.sort((a, b) => a.name.localeCompare(b.name, 'en', { numeric: true }));
 for (const entry of entries) families.find(({ matches }) => matches(entry)).entries.push(entry);
 
-let title = latest ? 'Fos Icons motion preview' : all ? 'Fos Icons in motion' : 'Interfaces in motion';
-let lede = latest ? 'The movement belongs to the action, not the whole icon. See what changes at 24 px, or slow each loop down for a closer look.' : all ? 'Browse the full animated catalog. Loops play as they come into view, and you can slow them down to see how each part moves.'
+let title = workspace ? 'Workspace in motion' : shapes ? 'Shapes in motion' : latest ? 'Fos Icons motion preview' : all ? 'Fos Icons in motion' : 'Interfaces in motion';
+let lede = workspace ? 'See what each tool does. Review the motion at 24 px, slow it down, or compare it with the still artwork.'
+  : shapes ? 'Numbers 1–20 roll like calendar dates. Rectangles and other geometric shapes trace their outlines like the pentagon. Switch to 24 px to see how they read at icon size.'
+  : latest ? 'The movement belongs to the action, not the whole icon. See what changes at 24 px, or slow each loop down for a closer look.' : all ? 'Browse the full animated catalog. Loops play as they come into view, and you can slow them down to see how each part moves.'
   : 'A switch snaps into place. A divider glides to resize a pane. Review all the interface loops at your own speed.';
 let fact = `Fos Icons · ${entries.length} animated SVGs`;
 let nav = families.map(({ id, title }) => `<a href="#${id}">${escapeText(title)}</a>`).join('');
@@ -55,11 +75,55 @@ let sections = families.map(({ id, title, caption, entries }) => `
     </ul>
   </section>`).join('');
 
-let featureName = latest ? 'file-lock' : 'toggle-on';
-let feature = entries.find(({ name }) => name === featureName).glyph.replaceAll(`fa-${featureName}`, `fa-preview-${featureName}`);
-let featureNote = latest ? 'Shackle clicks; paper stays still' : 'Knob travels, track stays still';
+let featureName = workspace ? 'paint-pour' : shapes ? 'calendar-month-25' : weather ? 'cloud-rain' : latest ? 'file-lock' : 'toggle-on';
+let feature = (shapes ? built[featureName] : entries.find(({ name }) => name === featureName).glyph)
+  .replaceAll(`fa-${featureName}`, `fa-preview-${featureName}`);
+let featureNote = workspace ? 'Paint flows from the lip into the puddle' : shapes ? 'Calendar roll reference' : latest ? 'Shackle clicks; paper stays still' : 'Knob travels, track stays still';
 let count = entries.length;
-if (compareSprings) {
+const sample = (label, glyph) => `<figure class="sample"><div class="glyph" aria-hidden="true">${glyph}</div><figcaption>${label}</figcaption></figure>`;
+if (weather) {
+  const beforeDir = process.env.FOS_WEATHER_BEFORE;
+  const before = {};
+  if (beforeDir) {
+    const files = (await readdir(beforeDir)).filter((file) => /^\d+\.json$/.test(file));
+    if (!files.length) throw new Error('FOS_WEATHER_BEFORE must point to a website public/icons/animated snapshot directory');
+    for (const file of files) Object.assign(before, JSON.parse(await readFile(resolve(beforeDir, file), 'utf8')));
+  }
+  const groups = [
+    ['precipitation', 'Rain, snow & storms', /rain$|snow|drizzle|hail|lightning|droplets|sleet/],
+    ['air-and-water', 'Wind, clouds & water', /^cloud$|fog|wind|hurricane|tornado|waves|umbrella|cloud-off|rainbow/],
+    ['day-and-night', 'Sun, moon & stars', /sun|moon|stars/],
+    ['temperature', 'Temperature', /temperat|thermo/],
+  ].map(([id, heading, pattern]) => [id, heading, entries.filter(({ name }) => pattern.test(name))]);
+  // Mixed weather belongs with precipitation, not a second time under day and night.
+  const listed = new Set();
+  for (const group of groups) group[2] = group[2].filter(({ name }) => !listed.has(name) && listed.add(name));
+  if (listed.size !== entries.length) throw new Error('The review must display every weather icon');
+  title = 'Weather in motion';
+  lede = beforeDir
+    ? 'Compare the previous website loops with the proposed motion. Switch to 24 px to see what reads at icon size, or slow playback down to inspect the details.'
+    : 'Compare every proposed loop with its still artwork. Switch to 24 px to see what reads at icon size.';
+  fact = `Fos Icons · ${count} weather icons`;
+  featureNote = 'Reference: the cloud stays still; the rain falls';
+  nav = groups.map(([id, heading]) => `<a href="#${id}">${heading}</a>`).join('');
+  sections = (await Promise.all(groups.map(async ([id, heading, group]) => `
+  <section id="${id}" aria-labelledby="${id}-heading">
+    <header class="section-head"><h2 id="${id}-heading">${heading}</h2></header>
+    <ul class="comparison">${(await Promise.all(group.map(async ({ name, glyph }) => {
+    const previous = beforeDir ? before[name] : await read(`icons/regular/${name}.svg`);
+    if (!previous) throw new Error(`Missing previous weather icon: ${name}`);
+    const baseline = previous.replaceAll(`fa-${name}`, `fa-before-${name}`)
+      .replace(/(animation:fa-[\w-]+ )1\.8s /, '$1calc(1.8s / var(--fos-animation-speed,1)) ');
+    return `
+      <li data-icon="${name}">
+        <div class="pair-label"><code>${name}</code><p>${escapeText(weatherChoreography[name][0])}</p></div>
+        ${sample(beforeDir ? 'Previous' : 'Regular', baseline)}
+        ${sample(weatherChoreography[name][1] ? 'Proposed' : 'Kept as is', glyph)}
+      </li>`;
+  }))).join('')}
+    </ul>
+  </section>`))).join('');
+} else if (compareSprings) {
   const { springStudy } = await import('./catalog-motion.mjs');
   const updated = new Map(entries.map(({ name, glyph }) => [name, glyph]));
   const pairs = await Promise.all(springStudy.map(async ([name, note]) => {
@@ -75,7 +139,6 @@ if (compareSprings) {
   feature = pairs[0].variant;
   featureNote = 'Motion.dev spring, baked into CSS';
   nav = '<a href="#comparison">Compare the loops</a>';
-  const sample = (label, glyph) => `<figure class="sample"><div class="glyph" aria-hidden="true">${glyph}</div><figcaption>${label}</figcaption></figure>`;
   sections = `
   <section id="comparison" aria-labelledby="comparison-heading">
     <header class="section-head"><h2 id="comparison-heading">Original vs. Motion spring</h2><p>Both versions play on load. Switch to 24 px to judge how much of the difference reads in a real interface.</p></header>
@@ -89,7 +152,7 @@ if (compareSprings) {
   </section>`;
 }
 
-const defaultOutput = compareSprings ? 'interfaces-spring-study.html' : latest ? 'fos-files-and-modifiers.html' : all ? 'fos-icons-in-motion.html' : 'interfaces-in-motion.html';
+const defaultOutput = workspace ? 'fos-workspace-motion.html' : shapes ? 'fos-shapes-motion.html' : weather ? 'fos-weather-motion.html' : compareSprings ? 'interfaces-spring-study.html' : latest ? 'fos-files-and-modifiers.html' : all ? 'fos-icons-in-motion.html' : 'interfaces-in-motion.html';
 const output = outputPath ? resolve(outputPath) : fileURLToPath(new URL(defaultOutput, root));
 const template = await read('scripts/preview-interfaces.html');
 const replacements = { TITLE: title, LEDE: lede, FACT: fact, COUNT: String(count), FEATURE: feature,

@@ -25,6 +25,8 @@ import { fileURLToPath } from 'node:url';
 import { animateSvg } from './animate-core.mjs';
 import { catalogEasing, interfaceChoreography, fileMotion, lightbulbRays } from './catalog-motion.mjs';
 import { animateModifiers } from './animate-modifiers.mjs';
+import { weatherChoreography } from './weather-motion.mjs';
+import { animateCrossedTool, workspaceMotion } from './workspace-motion.mjs';
 
 export { animateSvg, parseParts, MOTION_TYPES } from './animate-core.mjs';
 
@@ -42,7 +44,34 @@ export async function buildAnimated(root = ROOT) {
   const interfaceNames = new Set(icons.filter(({ category }) => category === 'Interfaces').map(({ name }) => name));
   const out = {};
   const regular = (name) => readFile(resolve(root, 'icons/regular', `${name}.svg`), 'utf8');
-  for (const [name, icon] of Object.entries(spec.icons)) {
+  const recipes = { ...spec.icons };
+  const workspace = new Set(spec.animateWorkspace ? icons.filter(({ category }) => category === 'Workspace').map(({ name }) => name) : []);
+  if (spec.animateWorkspace) {
+    for (const name of Object.keys(workspaceMotion)) {
+      if (!workspace.has(name)) throw new Error(`Unknown Workspace icon: ${name}`);
+    }
+    for (const name of workspace) {
+      if (compositions.get(name)) continue;
+      if (!Object.hasOwn(workspaceMotion, name)) throw new Error(`Missing Workspace motion for ${name}`);
+      const motions = workspaceMotion[name];
+      if (motions === 'masked-tool') out[name] = animateCrossedTool(await regular(name));
+      else if (motions) recipes[name] = { split: true, motions };
+      else if (!recipes[name]) throw new Error(`Missing original Workspace recipe for ${name}`);
+    }
+  }
+  if (spec.animateWeather) {
+    const weather = icons.filter(({ category }) => category === 'Weather').map(({ name }) => name);
+    for (const name of Object.keys(weatherChoreography)) {
+      if (!weather.includes(name)) throw new Error(`Unknown Weather icon: ${name}`);
+    }
+    for (const name of weather) {
+      if (!Object.hasOwn(weatherChoreography, name)) throw new Error(`Missing Weather motion for ${name}`);
+      const [, motions, artwork] = weatherChoreography[name];
+      if (motions) recipes[name] = { split: true, motions, ...artwork };
+      else if (!recipes[name]) throw new Error(`Missing original Weather recipe for ${name}`);
+    }
+  }
+  for (const [name, icon] of Object.entries(recipes)) {
     if (icon.modifierMotion) {
       out[name] = animateModifiers(name, await regular(name), compositions.get(name));
       continue;
@@ -57,9 +86,11 @@ export async function buildAnimated(root = ROOT) {
       easing: (name, motion, ease) => catalogEasing(name, motion, ease, { isInterface }),
     });
   }
-  if (spec.animateCompositions) {
+  if (spec.animateCompositions || spec.animateWorkspace) {
     for (const { name, composition } of icons) {
-      if (composition && !out[name]) out[name] = animateModifiers(name, await regular(name), composition);
+      if (composition && !out[name] && (spec.animateCompositions || workspace.has(name))) {
+        out[name] = animateModifiers(name, await regular(name), composition, { workspace: workspace.has(name) });
+      }
     }
   }
   return out;
