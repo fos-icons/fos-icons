@@ -92,16 +92,21 @@ which includes every style. To stop that build from being published:
 Pro archives are not released yet. When they are:
 
 ```sh
-npm run pack:release -- --tier pro --out /path/outside/repo            # production
-npm run pack:release -- --tier pro --preview --out /path/outside/repo  # local test
+npm run pack:release -- --tier pro --pro-source /path/to/private-artwork --out /path/outside/git  # production
+npm run pack:release -- --tier pro --preview --out /path/outside/repo                            # local test
 ```
 
 - Upload the versioned archives and their checksums to the Polar File
   Downloads benefit. Never replace a released file with different bytes at
   the same version.
 - Never `npm publish` a Pro archive, and never commit one to a public repo.
-- Production Pro builds will read paid artwork from a separate private source.
-  The `feat/private-pro-artwork-input` branch adds that, but it is not merged yet.
+- Production Pro builds read Duocolor and Duotone artwork from a private
+  folder (`--pro-source`), not from this public repository. That folder holds
+  `pro-artwork.json`: `schemaVersion: 1`, `publicRevision` set to this
+  checkout's `HEAD` commit, and a `files` map of
+  `icons/{duocolor,duotone}/<name>.svg` to SHA-256 digests. The build refuses
+  a dirty checkout, a revision mismatch, a wrong digest or a symbolic link.
+- Production Pro archives must be written outside any Git worktree.
 
 ## When something goes wrong
 

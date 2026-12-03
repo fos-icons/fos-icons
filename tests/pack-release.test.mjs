@@ -1,10 +1,50 @@
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
-import { mkdir, mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
+import { createHash } from 'node:crypto';
+import { mkdir, mkdtemp, readFile, rm, symlink, unlink, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { test } from 'node:test';
 import { stagePackage } from '../scripts/pack-release.mjs';
+import { loadProBuildInput } from '../scripts/pro-build-input.mjs';
+
+test('a pinned external overlay replaces only paid artwork and rejects unsafe inputs', async (t) => {
+  const scratch = await mkdtemp(path.join(tmpdir(), 'fos-test-overlay-'));
+  t.after(() => rm(scratch, { recursive: true, force: true }));
+  const base = path.join(scratch, 'public');
+  const overlay = path.join(scratch, 'private');
+  const paid = 'icons/duotone/camera.svg';
+  const free = 'icons/regular/camera.svg';
+  const hash = value => createHash('sha256').update(value).digest('hex');
+  const old = '<svg><path d="M1 1L2 2"/></svg>';
+  const next = '<svg><path d="M3 3L4 4"/></svg>';
+  for (const [root, file, value] of [[base, free, old], [base, paid, old], [overlay, paid, next]]) {
+    await mkdir(path.dirname(path.join(root, file)), { recursive: true });
+    await writeFile(path.join(root, file), value);
+  }
+  await writeFile(path.join(base, 'manifest.json'), JSON.stringify({
+    schemaVersion: 1, grid: 24, license: 'MIT', source: { excludedBrands: [] }, styles: ['regular', 'duotone'],
+    icons: [{ name: 'camera', files: { regular: free, duotone: paid }, sha256: { regular: hash(old), duotone: hash(old) } }],
+  }));
+  const release = 'a'.repeat(40);
+  const configure = (files, publicRevision = release) =>
+    writeFile(path.join(overlay, 'pro-artwork.json'), JSON.stringify({ schemaVersion: 1, publicRevision, files }));
+  await configure({ [paid]: hash(next) });
+  const { artwork, snapshot } = await loadProBuildInput(base, overlay, release);
+  assert.equal(artwork.get(free), old);
+  assert.equal(artwork.get(paid), next);
+  assert.equal(JSON.parse(snapshot).icons[0].sha256.duotone, hash(next));
+  assert.equal(await readFile(path.join(base, paid), 'utf8'), old);
+  await assert.rejects(loadProBuildInput(base, overlay, 'b'.repeat(40)), /current public revision/);
+  await assert.rejects(loadProBuildInput(base, base, release), /outside the public/);
+  await configure({ [free]: hash(old) });
+  await assert.rejects(loadProBuildInput(base, overlay, release), /Invalid Pro artwork entry/);
+  await configure({ [paid]: hash(old) });
+  await assert.rejects(loadProBuildInput(base, overlay, release), /digest mismatch/);
+  await unlink(path.join(overlay, paid));
+  await symlink(path.join(base, paid), path.join(overlay, paid));
+  await assert.rejects(loadProBuildInput(base, overlay, release), /regular file inside its source/);
+});
 
 test('packs installable free and Pro packages without exposing the other tier', async (t) => {
   const scratch = await mkdtemp(path.join(tmpdir(), 'fos-test-release-'));
