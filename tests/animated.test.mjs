@@ -395,6 +395,41 @@ test('spinning globes and the Ferris wheel leave the fixed parts at rest', () =>
   assert.match(wheel, /transform-origin:12px 10\.25px;/);
 });
 
+test('Navigation and Communication are fully animated and retain the Regular pose', async () => {
+  const { icons } = JSON.parse(await readFile(new URL('../manifest.json', import.meta.url), 'utf8'));
+  const raster = (source) => new Resvg(source, {
+    font: { loadSystemFonts: false },
+    fitTo: { mode: 'width', value: 72 },
+  }).render().pixels;
+  for (const { name } of icons.filter(({ category }) => ['Navigation', 'Communication'].includes(category))) {
+    const svg = built[name];
+    assert.match(svg, new RegExp(`@keyframes fa-${name}-`), name);
+    assert.match(svg, /prefers-reduced-motion:reduce/, name);
+    const regular = raster(await readFile(new URL(`../icons/regular/${name}.svg`, import.meta.url), 'utf8'));
+    const still = raster(svg);
+    let delta = 0;
+    for (let i = 3; i < regular.length; i += 4) delta += Math.abs(regular[i] - still[i]);
+    assert.ok(delta / (regular.length / 4) < 1, `${name}: resting artwork has changed`);
+  }
+});
+
+test('direction and message motion leave badges, rings and bubbles in place when appropriate', () => {
+  for (const [name, expectedParts, cue] of [
+    ['arrow-circle-right', [1, 2], /translate\(1\.25px,0px\)/],
+    ['arrow-down-to-line', [0, 1], /translate\(0px,1\.4px\)/],
+    ['compass-square', [1], /rotate\(24deg\)/],
+    ['message-dots-square', [1, 2, 3], /translate\(0px,-0\.85px\)/],
+    ['phone-outgoing', [1, 2], /translate\([.\d]+px,-[.\d]+px\)/],
+  ]) {
+    const style = built[name].match(/<style>([\s\S]*?)<\/style>/)[1];
+    const actualParts = [...style.matchAll(/([^{}]+)\{[^{}]*\banimation:/g)]
+      .flatMap(([, selectors]) => [...selectors.matchAll(new RegExp(`\\.fa-${name}-(\\d+)`, 'g'))])
+      .map(([, part]) => Number(part));
+    assert.deepEqual(actualParts, expectedParts, name);
+    assert.match(style, cue, name);
+  }
+});
+
 test('calendar stencil badges keep their cutout, position, and source clipping rule', async () => {
   for (const [name, rule] of [['calendar-alert', 'evenodd'], ['calendar-phone', 'nonzero'], ['clock-check', 'evenodd']]) {
     const regular = await readFile(new URL(`../icons/regular/${name}.svg`, import.meta.url), 'utf8');

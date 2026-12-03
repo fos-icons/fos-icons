@@ -227,6 +227,8 @@ def validate_library(root):
             animated.update(row.get("name") for row in icons if row.get("category") == "Weather")
         if spec.get("animateWorkspace"):
             animated.update(row.get("name") for row in icons if row.get("category") == "Workspace")
+        if spec.get("animateNavigationAndCommunication"):
+            animated.update(row.get("name") for row in icons if row.get("category") in {"Navigation", "Communication"})
         names = {row.get("name") for row in icons}
         for name in animated:
             if name not in names:
