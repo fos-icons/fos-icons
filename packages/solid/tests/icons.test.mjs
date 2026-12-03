@@ -12,21 +12,21 @@ import { build as viteBuild } from 'vite';
 import * as icons from '@fos-icons/solid';
 import { BinocularsRegular } from '@fos-icons/solid/regular';
 import CreditCardDown from '@fos-icons/solid/regular/credit-card-down';
-import TelescopeDuocolor from '@fos-icons/solid/duocolor/telescope';
+import TelescopeRegular from '@fos-icons/solid/regular/telescope';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const manifest = JSON.parse(readFileSync(new URL('../../../manifest.json', import.meta.url), 'utf8'));
 const cardProps = { title: 'Download card', size: 24, strokeWidth: 1.25 };
 
 test('exports every canonical icon and selects the server renderer for SSR', () => {
-  assert.equal(Object.keys(icons).length, (manifest.iconCount + Object.keys(manifest.iconAliases ?? {}).length) * 4);
+  assert.equal(Object.keys(icons).length, (manifest.iconCount + Object.keys(manifest.iconAliases ?? {}).length) * manifest.styles.length);
   assert.equal(icons.BinocularsRegular, BinocularsRegular);
-  assert.equal(icons.TelescopeDuocolor, TelescopeDuocolor);
+  assert.equal(icons.TelescopeRegular, TelescopeRegular);
   const html = renderToString(() => [
     createComponent(BinocularsRegular, {}),
     createComponent(CreditCardDown, cardProps),
     createComponent(CreditCardDown, cardProps),
-    createComponent(TelescopeDuocolor, {
+    createComponent(TelescopeRegular, {
       size: 32, primaryColor: '#123456', secondaryColor: '#654321',
       strokeWidth: 2, 'aria-label': 'Observe',
     }),

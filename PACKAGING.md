@@ -22,6 +22,10 @@ the fosicons.com repository.
   (`packages/flutter/tool/generate.py`) emits only Regular and Filled
   (`PACKAGE_STYLES`) and fails if a Pro style would be generated. Do not add
   Duocolor or Duotone back to it.
+- Duocolor and Duotone artwork lives only in the private
+  `fos-icons/fos-icons-pro` repository. Never add it to this public repository:
+  anything merged here is MIT. `scripts/validate.py` fails if a duo folder
+  appears, and the Figma importers write only Regular and Filled here.
 - Versions already released under MIT stay MIT. 0.4.0 and earlier include
   Duocolor and Duotone; that cannot be undone and is accepted. 0.5.0 and 0.5.1
   were withdrawn because they included them by mistake. 0.6.0 is the first
@@ -29,8 +33,9 @@ the fosicons.com repository.
 
 ## The safeguard
 
-The framework folders in `packages/*` contain the **development build**,
-which includes every style. To stop that build from being published:
+The framework folders in `packages/*` contain the **development build**. It
+now has only Regular and Filled, but its `package.json` still declares the Pro
+export paths that `pack:release` needs. To stop that build from being published:
 
 - Each `packages/<framework>/package.json` has `"private": true`. npm refuses
   to publish a private package, so `npm publish` from a package folder fails.
@@ -93,20 +98,21 @@ which includes every style. To stop that build from being published:
 Pro archives are not released yet. When they are:
 
 ```sh
-npm run pack:release -- --tier pro --pro-source /path/to/private-artwork --out /path/outside/git  # production
-npm run pack:release -- --tier pro --preview --out /path/outside/repo                            # local test
+npm run pack:release -- --tier pro --pro-source /path/to/fos-icons-pro --out /path/outside/git            # production
+npm run pack:release -- --tier pro --preview --pro-source /path/to/fos-icons-pro --out /path/outside/repo  # local test
 ```
 
 - Upload the versioned archives and their checksums to the Polar File
   Downloads benefit. Never replace a released file with different bytes at
   the same version.
 - Never `npm publish` a Pro archive, and never commit one to a public repo.
-- Production Pro builds read Duocolor and Duotone artwork from a private
-  folder (`--pro-source`), not from this public repository. That folder holds
-  `pro-artwork.json`: `schemaVersion: 1`, `publicRevision` set to this
-  checkout's `HEAD` commit, and a `files` map of
-  `icons/{duocolor,duotone}/<name>.svg` to SHA-256 digests. The build refuses
-  a dirty checkout, a revision mismatch, a wrong digest or a symbolic link.
+- Every Pro build, preview included, reads Duocolor and Duotone from a
+  checkout of the private `fos-icons-pro` repository (`--pro-source`). Its
+  `pro-manifest.json` must list exactly the icons in this repository's
+  `manifest.json`, with a SHA-256 for each duo SVG. The build refuses a
+  missing or extra icon, a wrong digest or a symbolic link; production builds
+  also refuse a dirty public checkout. Run `node scripts/verify.mjs` in
+  `fos-icons-pro` first.
 - Production Pro archives must be written outside any Git worktree.
 
 ## When something goes wrong

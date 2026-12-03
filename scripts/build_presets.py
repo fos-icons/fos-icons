@@ -8,7 +8,7 @@ from pathlib import Path
 
 from compose_svg import ROOT, compose_svg
 from validate import validate_svg
-from duo import DUO_STYLES
+DUO_STYLES = ("duocolor", "duotone")  # Pro styles live in the private fos-icons-pro repo.
 from sizes import BASE_SIZE, icon_path
 
 

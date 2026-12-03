@@ -1,9 +1,10 @@
 import data from "../data/catalog.json"
 
-export const styles = ["regular", "filled", "duocolor", "duotone"] as const
+// Free styles only. Duocolor and Duotone are Pro and are not bundled in this plugin.
+export const styles = ["regular", "filled"] as const
 export type Style = typeof styles[number]
 export const styleLabels: Record<Style, string> = {
-  regular: "Regular", filled: "Filled", duocolor: "Duocolor", duotone: "Duotone",
+  regular: "Regular", filled: "Filled",
 }
 export interface Icon {
   name: string

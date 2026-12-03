@@ -1,4 +1,14 @@
-export const styles = ['regular', 'filled', 'duocolor', 'duotone'];
+/** The styles in this public repository. Duocolor and Duotone are Pro (private fos-icons-pro). */
+export const freeStyles = ['regular', 'filled'];
+/** A Pro build (pack:release --tier pro) merges the private artwork back in. */
+export const allStyles = ['regular', 'filled', 'duocolor', 'duotone'];
+
+/** The styles a package build may generate: the free pair, or all four in a Pro build. */
+export function packageStyles(styles) {
+  const json = JSON.stringify(styles);
+  if (json === JSON.stringify(freeStyles) || json === JSON.stringify(allStyles)) return [...styles];
+  throw new Error(`Unsupported icon styles: ${json}`);
+}
 const tags = new Set(['svg', 'g', 'path', 'circle', 'ellipse', 'rect', 'line',
   'polyline', 'polygon', 'defs', 'clipPath', 'mask', 'use',
   'linearGradient', 'stop']);

@@ -21727,9 +21727,7 @@
   ],
   "styles": [
     "regular",
-    "filled",
-    "duocolor",
-    "duotone"
+    "filled"
   ],
   "grid": 24,
   "strokeWidth": 1.25,

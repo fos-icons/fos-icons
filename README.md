@@ -1,7 +1,9 @@
 # Fos Icons
 
-1,602 icons in Regular, Filled, Duocolor, and Duotone styles, each drawn at five
-optical sizes (16, 24, 32, 48, and 64px): **31,760 SVGs**. The canonical 24 x 24
+1,602 icons in Regular and Filled, each drawn at five optical sizes (16, 24,
+32, 48, and 64px): **16,020 SVGs**, MIT licensed. Duocolor and Duotone are Pro
+styles maintained in a private repository; releases before December 3, 2026
+included them under MIT, and those copies stay MIT. The canonical 24 x 24
 grid uses 1.25px strokes; each other size has its own grid and stroke (see
 [Optical sizes](#optical-sizes)). Negative space and modifier clearances are
 transparent.
@@ -34,21 +36,18 @@ package you intend to build. Use an existing output directory outside this
 checkout, and include `--preview` for local tests:
 
 ```sh
-npm run pack:release -- --tier pro --framework react --preview --out /path/to/archives
 npm run pack:release -- --tier free --framework react --preview --out /path/to/archives
+npm run pack:release -- --tier pro --framework react --preview --pro-source /path/to/fos-icons-pro --out /path/to/archives
 ```
 
 Free builds contain Regular and Filled; Pro builds contain Duocolor and
 Duotone. The packer does not include Animated or Flutter. Omit `--framework`
-to pack every npm framework. For a production Pro build, omit `--preview`
-and pass `--pro-source /path/to/private-artwork` from a clean public checkout.
-The private directory contains `pro-artwork.json` with `schemaVersion: 1`,
-the public commit as `publicRevision`, and a `files` map of canonical
-`icons/duocolor/<name>.svg` or `icons/duotone/<name>.svg` paths to SHA-256
-digests. The directory uses those same paths. Builds apply the verified
-private SVGs in temporary storage; artwork not listed in the map comes
-from the existing public catalog. This does not move or relicense that
-existing artwork.
+to pack every npm framework. Every Pro build needs `--pro-source`, a checkout
+of the private `fos-icons/fos-icons-pro` repository: its `pro-manifest.json`
+must list exactly the icons in this repository's `manifest.json`, with a
+SHA-256 for each Duocolor and Duotone SVG. The packer merges the two in
+temporary storage. For a production Pro build, omit `--preview` and run from
+a clean checkout.
 The downloaded `.tgz` includes the [Pro terms](PRO-LICENSE.md) as `LICENSE`
 and the MIT notice for reused material as `NOTICE`.
 Pro archives are marked private to prevent accidental `npm publish`;
@@ -170,7 +169,7 @@ To add one, add an entry to `metadata/animated.json` and run
 
 | Path | What's inside |
 | --- | --- |
-| [icons/](icons/) | Canonical SVGs in Regular, Filled, Duocolor, and Duotone, plus generated animated icons |
+| [icons/](icons/) | Canonical SVGs in Regular and Filled, plus generated animated icons |
 | [modifiers/](modifiers/) | Reusable modifier glyphs and backplates |
 | [manifest.json](manifest.json) | Icon names, categories, tags, and Figma source IDs |
 
@@ -208,15 +207,8 @@ For design guidance and the review checklist, see the
 The core source release is `v0.1.0`. It contains all four SVG styles, reusable
 modifiers, and a Python composition tool.
 
-The duo styles default to blue, with 16 editable Figma color presets:
-Slate, Blue, Sky, Cyan, Teal, Green, Indigo, Violet, Lime, Yellow, Amber,
-Orange, Red, Rose, Fuchsia, and Stone.
-Each preset has Light/Dark primary and secondary variables in **Fos / Theme**.
-Alias `color/duo-primary` and `color/duo-secondary` to a matching
-`color/palette/{name}` pair to change the library's duo colors. For arbitrary
-colors, edit `color/custom/primary` and `color/custom/secondary` and alias the
-duo variables to that pair. Individual vector fills and strokes can also use
-the palette variables. Duotone retains its 16% interior fill.
+Duocolor and Duotone colors, palettes and authoring notes are documented in the
+private `fos-icons-pro` repository.
 
 Optional full warm-neutral themes are available in Figma: **Ivory, Sand, and
 Stone**, with backgrounds, surfaces, borders, text, and matching icon colors.
@@ -226,16 +218,6 @@ defaults are unchanged. `metadata/warm-themes.json` records the editable
 variables, native mode IDs, colors, and contrast verification. These are Figma
 theme presets; SVG defaults remain blue. For warm inline SVGs, use the matching
 primary/secondary values with `--fos-primary` and `--fos-secondary`.
-
-Duocolor accents separate details. Single-contour icons without a separate
-detail stay primary-only; continuous outlines are not split just to force
-two colors.
-
-The expansion preserves 30 approved duo masters and derives the remaining
-variants from native Regular geometry. Contour length distinguishes dominant
-structure from smaller details, without arbitrarily recoloring equal repeated
-strokes. Duotone tints explicitly closed contours at 16% with NORMAL isolation;
-open-only symbols do not get invented interior regions.
 
 AI editing includes `image-user-sparkles` (portrait/reference),
 `image-hd-sparkles` (resolution enhancement), `layers-rename-sparkles`,
@@ -289,8 +271,8 @@ instances, style-page navigation, live warm-theme samples, and editable stroke
 examples. It covers styles, instances, themes, modifiers, and native exports.
 The supplied reference guide remains alongside it.
 
-**Fos / Stroke** exposes the FLOAT variable `icon/stroke-width` for Regular,
-Duocolor, and Duotone. Select a frame or instance and apply a collection mode:
+**Fos / Stroke** exposes the FLOAT variable `icon/stroke-width` for the
+stroked styles. Select a frame or instance and apply a collection mode:
 
 | Stroke preset | Default value |
 | --- | --- |
@@ -322,12 +304,11 @@ panel; there is no need to drill into the layers. The credit-card actions,
 retain their modifier-family choices. The two optically fitted Add presets
 expose the nested Badge's **Glyph** (Add/Delete), not a Position control.
 Credit-card modifiers match the base foreground in Regular and Filled (black in
-Light mode); duo styles retain their semantic green, red, and other accent colors.
+Light mode).
 
 ### SVG
 
-Copy SVGs from `icons/regular/`, `icons/filled/`, `icons/duocolor/`, or
-`icons/duotone/`. There is no runtime
+Copy SVGs from `icons/regular/` or `icons/filled/`. There is no runtime
 dependency, framework wrapper, or icon font.
 
 ```html
@@ -366,13 +347,6 @@ on decorative inline SVGs and give icon-only controls an accessible name. For
 meaningful standalone inline SVGs, use `role="img"` and an accessible label.
 Do not globally override path fills: Filled icons use real transparent cutouts.
 
-Duo SVGs use `--fos-primary` and `--fos-secondary` with blue defaults.
-Set these CSS custom properties on an inline SVG or its ancestor; a CSS
-`color` rule can also override the root's primary default. Named duo presets
-add `--fos-modifier` for their solid glyph. `metadata/colors.json` records
-the 16 Light/Dark Figma palette pairs. Standalone SVGs default to Light;
-use the composer with `--theme dark` for dark-theme exports.
-
 ## Compose an SVG with a modifier
 
 The dependency-free Python tool uses the canonical core asset and modifier
@@ -381,8 +355,6 @@ geometry exported from Figma. It does not create or alter named core icons:
 ```sh
 python3 scripts/compose_svg.py user --modifier add --output user-add.svg
 python3 scripts/compose_svg.py file --style filled --modifier pdf --output file-pdf.svg
-python3 scripts/compose_svg.py user --style duocolor --modifier add --theme dark \
-  --color '#93C5FD' --secondary-color '#60A5FA' --cutout --output user-add-duo.svg
 python3 scripts/compose_svg.py home-smile --modifier key --position bottom-right \
   --color '#212121' --modifier-color '#245B9E' --output home-key.svg
 ```
@@ -404,12 +376,11 @@ Add top-left; Delete, Sparkle, and `24` bottom-right; Dot top-right; file
 types bottom-left. Other modifiers require an explicit `--position`:
 `top-left`, `top-right`, `bottom-left`, or `bottom-right`.
 
-Use `--theme dark` for dark-theme modifier and duo colors. `--color` controls the base;
-`--secondary-color` controls Duocolor details;
+Use `--theme dark` for dark-theme modifier colors. `--color` controls the base;
 `--modifier-color` and `--glyph-color` override the modifier's primary and stencil
 colors. Colors accept `#RGB`, `#RRGGBB`, `#RRGGBBAA`, or `currentColor`.
 Theme selection never paints a background. Regular/Filled retain inherited
-`currentColor`; duo styles receive the selected theme's blue defaults.
+`currentColor`.
 Use `--cutout` for transparent stencil marks rather than a theme-colored glyph.
 
 The exported SVG uses a contour-matched clip path, not a background-colored halo,
@@ -450,8 +421,7 @@ retaining the 1.25px Regular stroke. This is authored placement, not automatic
 conflict detection. The composer also uses that fit when the selected base,
 modifier, and corner exactly match a declared preset.
 
-Regular/Filled presets remain monochrome `currentColor`; duo presets retain
-their base color roles and solid semantic modifier color. All use genuinely
+Regular/Filled presets remain monochrome `currentColor`. All use genuinely
 transparent stencil marks and clearance gaps in SVG. The same presets are native
 four-style Figma components. Regenerate the named
 SVGs after changing their shared base or modifier:
@@ -544,14 +514,18 @@ geometry with stable group IDs, and removes its temporary section. The importer
 splits the sheet into standalone 24px SVGs, restores each tile's coordinate
 origin, converts visible primary paints to `currentColor`, maps secondary duo
 paints explicitly, retains referenced definitions, and regenerates the manifest.
-An old two-style snapshot cannot downgrade an existing four-style library.
+Only Regular and Filled are written here: Duocolor and Duotone columns in a
+four-style export are skipped, and `scripts/validate.py` fails if Pro artwork
+appears in this repository.
 Add or remove icons in the manifest
 deliberately before exporting; unmanifested files are not silently deleted.
 
 Optical sizes are exported from the `Size=16/32/48/64` variants. Clone each
 size's variants into a sheet (one row per icon; Regular, Filled, Duocolor,
 Duotone columns on a fixed pitch; duo paints swapped to `#123456` and
-`#654321`), export it as SVG, and split it. Figma writes about six significant
+`#654321`), export it as SVG, and split it. Only the Regular and Filled
+columns are written here; extract the duo columns into `fos-icons-pro` with
+`--root /path/to/fos-icons-pro --extract duocolor,duotone`. Figma writes about six significant
 digits, so keep each sheet under 1000px: long lists wrap into side-by-side
 blocks of `--rows` icons (block after block, left to right). The split moves
 every cell to the origin, so the files carry no sheet offset.
@@ -573,11 +547,8 @@ A 24px re-import keeps the recorded optical sizes; presets are recomposed at
 every size from their base and modifier, with the badge and clearance scaled
 to the size.
 
-For a duo-only refresh, run `scripts/export_duo_figma.js` and call
-`exportFosDuo()`, then import its snapshot with
-`python3 scripts/import_duo.py /path/to/duo-export.json`. This stages and validates
-the complete expansion, refreshes the live palette pairs, and refuses
-to rewrite Regular/Filled files or their original source IDs.
+Duocolor and Duotone refreshes use the duo export and import scripts in the
+private `fos-icons-pro` repository.
 
 For modifier updates, run `scripts/export_modifiers_figma.js` in the same live
 plugin context and call `exportFosModifiers()`. Save its returned snapshot
@@ -602,9 +573,7 @@ Modifier tests verify all 76 corner compositions in both monochrome styles, sour
 digests, transparent-clearance paths, ID isolation, theme/custom colors, and
 rejection of unapproved automatic defaults. Preset tests cover transparent
 stencils, optical fits, deterministic regeneration, shared-glyph updates,
-preserved names/IDs, and core re-imports. Duo tests cover explicit paint roles,
-theme/custom colors, palette persistence, transparent composition, original
-asset preservation, and rejection without partial writes.
+preserved names/IDs, and core re-imports.
 
 ### Conservative SVG optimization
 

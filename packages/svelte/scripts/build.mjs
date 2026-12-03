@@ -5,9 +5,10 @@ import { fileURLToPath } from 'node:url';
 import { DOMParser } from '@xmldom/xmldom';
 import { compile } from 'svelte/compiler';
 import { aliasModule, iconAliasExports } from '../../../scripts/icon-aliases.mjs';
+import { packageStyles } from '../../../scripts/framework-svg.mjs';
 
 export const packageRoot = fileURLToPath(new URL('../', import.meta.url));
-const styles = ['regular', 'filled', 'duocolor', 'duotone'];
+let styles = [];
 const tags = new Set(['svg', 'g', 'path', 'circle', 'ellipse', 'rect', 'line',
   'polyline', 'polygon', 'defs', 'clipPath', 'mask', 'use',
   'linearGradient', 'stop']);
@@ -75,6 +76,7 @@ export async function build() {
     throw new Error('SVG snapshot digest mismatch; synchronize the canonical sources again');
   }
   const manifest = JSON.parse(snapshot);
+  styles = packageStyles(manifest.styles);
   if (manifest.schemaVersion !== 1 || manifest.grid !== 24 || manifest.license !== 'MIT'
     || JSON.stringify(manifest.styles) !== JSON.stringify(styles)
     || manifest.iconCount !== manifest.icons.length) {
@@ -144,7 +146,7 @@ export async function build() {
       await writeFile(path.join(dist, relative), content);
     }));
   }
-  console.log(`Built ${names.size} Svelte components from ${canonicalNames.size} icons in four styles.`);
+  console.log(`Built ${names.size} Svelte components from ${canonicalNames.size} icons in ${styles.length} styles.`);
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {

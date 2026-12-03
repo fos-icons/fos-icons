@@ -1,7 +1,7 @@
 import { defineComponent, h, ref } from 'vue';
 import { CameraRegular, type FosIcon, type IconProps } from '@fos-icons/vue';
 import Camera from '@fos-icons/vue/regular/camera';
-import { CameraDuotone } from '@fos-icons/vue/duotone';
+import { CameraFilled } from '@fos-icons/vue/filled';
 import SlashDivider, { SlashDividerRegular } from '@fos-icons/vue/regular/slash-divider';
 export const legacySlash: typeof SlashDividerRegular = SlashDivider;
 
@@ -17,7 +17,7 @@ const component: FosIcon = Camera;
 
 export const Examples = defineComponent(() => () => <>
   <CameraRegular {...props} ref={icon} title="Take photo" class="icon" onClick={(event: MouseEvent) => event.preventDefault()} />
-  <CameraDuotone size={32} aria-label="Camera" />
+  <CameraFilled size={32} aria-label="Camera" />
   <Camera width={40} height={40} stroke-width="2" />
 </>);
 export const rendered = h(CameraRegular, { size: 24, color: 'currentColor', titleId: 'camera' });

@@ -1,6 +1,6 @@
 <script lang="ts">
-  import { CameraRegular, CameraDuotone, type IconProps, type FosIcon } from '@fos-icons/svelte';
-  import { CameraFilled } from '@fos-icons/svelte/filled';
+  import { CameraRegular, CameraFilled, type IconProps, type FosIcon } from '@fos-icons/svelte';
+  import { CameraFilled as CameraFilledByStyle } from '@fos-icons/svelte/filled';
   import Camera from '@fos-icons/svelte/regular/camera';
 
   const props: IconProps = { size: '2em', strokeWidth: 2, 'aria-label': 'Camera' };
@@ -15,7 +15,7 @@
 </script>
 
 <CameraRegular {...props} onclick={() => clicks++} />
-<CameraDuotone primaryColor="#245B9E" secondaryColor="#5B87B7" title="Camera" />
+<CameraFilledByStyle primaryColor="#245B9E" secondaryColor="#5B87B7" title="Camera" />
 <CameraFilled width={32} height={32} style="color: red" />
 <Camera titleId="camera-title" title="Take a photo" />
 <Icon size={24} />

@@ -3,7 +3,6 @@ import { initialCanvas, type Host } from "./host"
 import { categories, chunksFor, icons, loadChunk, styleLabels, styles, type Style } from "./lib/catalog"
 import { createIndex, search } from "./lib/search"
 import { buildSvg, isColor } from "./lib/svg"
-import paletteData from "./data/palettes.json"
 import "./App.css"
 
 const index = createIndex(icons)
@@ -36,7 +35,8 @@ export function App({ host }: { host: Host }) {
   const [size, setSize] = useState("24")
   const [weight, setWeight] = useState(1.25)
   const [primaryOverride, setPrimary] = useState<string | null>(null)
-  const [secondary, setSecondary] = useState("#5B87B7")
+  // Regular and Filled have no secondary color role; the renderer still takes one.
+  const secondary = "#5B87B7"
   const [theme, setTheme] = useState(document.body.dataset.framerTheme ?? "light")
   const primary = primaryOverride ?? (theme === "dark" ? "#F2F2F2" : "#212121")
   const searchRef = useRef<HTMLInputElement>(null)
@@ -51,7 +51,6 @@ export function App({ host }: { host: Host }) {
   const currentArt = art.style === style ? art.data : {}
   const source = currentArt[selected]
   const selectedIcon = icons.find(icon => icon.name === selected)!
-  const duo = style === "duocolor" || style === "duotone"
   const valid = isColor(primary) && isColor(secondary) && Number.isInteger(Number(size)) && Number(size) >= 8 && Number(size) <= 512
   const stroke = style === "filled" ? undefined : weight
   const previewPrimary = isColor(primary) ? primary : "#212121"
@@ -176,16 +175,8 @@ export function App({ host }: { host: Host }) {
           {[0.5, 0.75, 1, 1.25, 1.5, 1.75, 2, 2.25, 2.5].map(value => <option key={value} value={value}>{style === "filled" ? "Not applicable" : value}</option>)}
         </select></label>
       </div>
-      {duo && <label className="palette-row">Palette <select aria-label="Duo palette" value="" onChange={event => {
-        const palette = paletteData.palettes.find(item => item.name === event.target.value)
-        if (palette) {
-          const colors = theme === "dark" ? palette.dark : palette.light
-          setPrimary(colors.primary); setSecondary(colors.secondary); setNotice("")
-        }
-      }}><option value="" disabled>Choose palette</option>{paletteData.palettes.map(palette => <option key={palette.name}>{palette.name}</option>)}</select></label>}
       <div className="settings-row colors">
-        <ColorField label={duo ? "Primary" : "Color"} value={primary} onChange={value => { setPrimary(value); setNotice("") }} />
-        {duo && <ColorField label="Secondary" value={secondary} onChange={value => { setSecondary(value); setNotice("") }} />}
+        <ColorField label="Color" value={primary} onChange={value => { setPrimary(value); setNotice("") }} />
       </div>
       {!valid && <p className="error" role="alert">Use a size from 8–512 px and six-digit hex colors.</p>}
       {actionError && <p className="error" role="alert">{actionError}</p>}

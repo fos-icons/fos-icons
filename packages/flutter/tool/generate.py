@@ -11,7 +11,6 @@ PACKAGE = Path(__file__).resolve().parents[1]
 ROOT = PACKAGE.parents[1]
 SVG = "http://www.w3.org/2000/svg"
 ET.register_namespace("", SVG)
-STYLES = ("regular", "filled", "duocolor", "duotone")
 # The public package ships only the free styles. Duocolor and Duotone are Pro
 # (see PACKAGING.md at the repository root) and must never be generated here.
 PACKAGE_STYLES = ("regular", "filled")
@@ -128,7 +127,7 @@ def generate():
     icons = manifest["icons"]
     if (
         manifest["schemaVersion"] != 1 or manifest["grid"] != 24
-        or manifest["license"] != "MIT" or tuple(manifest["styles"]) != STYLES
+        or manifest["license"] != "MIT" or tuple(manifest["styles"]) != PACKAGE_STYLES
         or manifest["iconCount"] != len(icons)
     ):
         raise ValueError("Unsupported or inconsistent SVG manifest")
@@ -153,7 +152,7 @@ def generate():
         if not NAME.fullmatch(name) or name in excluded or name in names:
             raise ValueError(f"Invalid, excluded, or duplicate icon name: {name}")
         names.add(name)
-        if set(icon["files"]) != set(STYLES) or set(icon["sha256"]) != set(STYLES):
+        if set(icon["files"]) != set(PACKAGE_STYLES) or set(icon["sha256"]) != set(PACKAGE_STYLES):
             raise ValueError(f"{name}: missing or extra icon styles")
         for style in PACKAGE_STYLES:
             filename = f"icons/{style}/{name}.svg"

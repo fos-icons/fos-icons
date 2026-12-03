@@ -14,7 +14,7 @@ import { fileURLToPath } from 'node:url';
 import { TextDecoder } from 'node:util';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const STYLES = ['regular', 'filled', 'duocolor', 'duotone'];
+const STYLES = ['regular', 'filled']; // Free styles only: Duocolor and Duotone are Pro.
 const REPOSITORY = 'https://github.com/fos-icons/fos-icons';
 const CHUNK_SIZE = 96;
 const compare = (a, b) => a < b ? -1 : a > b ? 1 : 0;
@@ -92,7 +92,7 @@ export function syncIcons({ source = resolve(ROOT, '../..'), output = ROOT, revi
         `${icon.name}: ${field} must be an array of nonempty strings`);
     }
     assert(sameKeys(icon.files, STYLES) && sameKeys(icon.sha256, STYLES),
-      `${icon.name}: files and sha256 must define exactly all four styles`);
+      `${icon.name}: files and sha256 must define exactly the free styles`);
     for (const style of STYLES) {
       assert(icon.files[style] === `icons/${style}/${icon.name}.svg`,
         `${icon.name}/${style}: unsafe or unexpected source path`);

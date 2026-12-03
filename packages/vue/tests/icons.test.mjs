@@ -166,7 +166,7 @@ test('icons are decorative by default and support titles and caller-provided lab
 });
 
 test('size, attributes, color roles, style overrides, and slots reach the SVG', async () => {
-  const svg = parse(await render(icons.CreditCardPlusDuocolor, {
+  const svg = parse(await render(icons.CreditCardPlusRegular, {
     size: '2em',
     width: 40,
     color: 'purple',

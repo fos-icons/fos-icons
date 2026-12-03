@@ -8,7 +8,14 @@ import re
 import xml.etree.ElementTree as ET
 from datetime import date
 from pathlib import Path
-from duo import DUO_STYLES, SECONDARY, apply_colors
+try:  # Duo color roles live with the Pro artwork in the private fos-icons-pro repo.
+    from duo import DUO_STYLES, SECONDARY, apply_colors
+except ImportError:
+    DUO_STYLES = ("duocolor", "duotone")
+    SECONDARY = None
+
+    def apply_colors(*_args, **_kwargs):
+        raise RuntimeError("Duo styles need scripts/duo.py from the private fos-icons-pro repo")
 
 SVG = "http://www.w3.org/2000/svg"
 ET.register_namespace("", SVG)
@@ -133,6 +140,9 @@ def import_sheet(payload, output):
     before = json.loads(previous.read_text(encoding="utf-8")) if previous.exists() else {}
     if len(before.get("styles", [])) > len(styles):
         raise ValueError("A two-style snapshot cannot replace a four-style library")
+    # This public repository is MIT: Duocolor and Duotone columns in a four-style
+    # export are never written here. They belong to the private fos-icons-pro repo.
+    styles = [style for style in styles if style not in DUO_STYLES]
     presets_path = output / "metadata/presets.json"
     preset_names = {
         row["name"] for row in json.loads(presets_path.read_text())["presets"]

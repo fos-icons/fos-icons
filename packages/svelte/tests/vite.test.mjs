@@ -63,11 +63,11 @@ window.cleanup = () => unmount(window.app);
     })],
     optimizeDeps: {
       noDiscovery: true,
-      include: ['@fos-icons/svelte', '@fos-icons/svelte/regular/camera', '@fos-icons/svelte/duotone'],
+      include: ['@fos-icons/svelte', '@fos-icons/svelte/regular/camera', '@fos-icons/svelte/filled'],
     },
   });
   const optimized = await optimizeDeps(await resolveConfig(options(), 'serve'), true);
-  for (const specifier of ['@fos-icons/svelte', '@fos-icons/svelte/regular/camera', '@fos-icons/svelte/duotone']) {
+  for (const specifier of ['@fos-icons/svelte', '@fos-icons/svelte/regular/camera', '@fos-icons/svelte/filled']) {
     assert.ok(optimized.optimized[specifier], `${specifier} was prebundled`);
   }
   assert.deepEqual([...compiled], ['dist/Icon.svelte'], 'only the shared renderer needs Svelte compilation');

@@ -8,42 +8,47 @@ import { test } from 'node:test';
 import { stagePackage } from '../scripts/pack-release.mjs';
 import { loadProBuildInput } from '../scripts/pro-build-input.mjs';
 
-test('a pinned external overlay replaces only paid artwork and rejects unsafe inputs', async (t) => {
+test('a Pro build merges the private Duocolor/Duotone artwork with the public free styles', async (t) => {
   const scratch = await mkdtemp(path.join(tmpdir(), 'fos-test-overlay-'));
   t.after(() => rm(scratch, { recursive: true, force: true }));
   const base = path.join(scratch, 'public');
   const overlay = path.join(scratch, 'private');
-  const paid = 'icons/duotone/camera.svg';
-  const free = 'icons/regular/camera.svg';
   const hash = value => createHash('sha256').update(value).digest('hex');
-  const old = '<svg><path d="M1 1L2 2"/></svg>';
-  const next = '<svg><path d="M3 3L4 4"/></svg>';
-  for (const [root, file, value] of [[base, free, old], [base, paid, old], [overlay, paid, next]]) {
-    await mkdir(path.dirname(path.join(root, file)), { recursive: true });
-    await writeFile(path.join(root, file), value);
+  const art = style => `<svg><path d="M1 1L2 2" data-style="${style}"/></svg>`;
+  for (const style of ['regular', 'filled']) {
+    await mkdir(path.join(base, 'icons', style), { recursive: true });
+    await writeFile(path.join(base, `icons/${style}/camera.svg`), art(style));
   }
+  for (const style of ['duocolor', 'duotone']) {
+    await mkdir(path.join(overlay, 'icons', style), { recursive: true });
+    await writeFile(path.join(overlay, `icons/${style}/camera.svg`), art(style));
+  }
+  const free = { regular: 'icons/regular/camera.svg', filled: 'icons/filled/camera.svg' };
   await writeFile(path.join(base, 'manifest.json'), JSON.stringify({
-    schemaVersion: 1, grid: 24, license: 'MIT', source: { excludedBrands: [] }, styles: ['regular', 'duotone'],
-    icons: [{ name: 'camera', files: { regular: free, duotone: paid }, sha256: { regular: hash(old), duotone: hash(old) } }],
+    schemaVersion: 1, grid: 24, license: 'MIT', source: { excludedBrands: [] }, styles: ['regular', 'filled'],
+    icons: [{ name: 'camera', files: free, sha256: { regular: hash(art('regular')), filled: hash(art('filled')) } }],
   }));
-  const release = 'a'.repeat(40);
-  const configure = (files, publicRevision = release) =>
-    writeFile(path.join(overlay, 'pro-artwork.json'), JSON.stringify({ schemaVersion: 1, publicRevision, files }));
-  await configure({ [paid]: hash(next) });
-  const { artwork, snapshot } = await loadProBuildInput(base, overlay, release);
-  assert.equal(artwork.get(free), old);
-  assert.equal(artwork.get(paid), next);
-  assert.equal(JSON.parse(snapshot).icons[0].sha256.duotone, hash(next));
-  assert.equal(await readFile(path.join(base, paid), 'utf8'), old);
-  await assert.rejects(loadProBuildInput(base, overlay, 'b'.repeat(40)), /current public revision/);
-  await assert.rejects(loadProBuildInput(base, base, release), /outside the public/);
-  await configure({ [free]: hash(old) });
-  await assert.rejects(loadProBuildInput(base, overlay, release), /Invalid Pro artwork entry/);
-  await configure({ [paid]: hash(old) });
-  await assert.rejects(loadProBuildInput(base, overlay, release), /digest mismatch/);
-  await unlink(path.join(overlay, paid));
-  await symlink(path.join(base, paid), path.join(overlay, paid));
-  await assert.rejects(loadProBuildInput(base, overlay, release), /regular file inside its source/);
+  const configure = (icons) => writeFile(path.join(overlay, 'pro-manifest.json'),
+    JSON.stringify({ schemaVersion: 1, styles: ['duocolor', 'duotone'], icons }));
+  const entry = (duotone = hash(art('duotone'))) => ({ camera: {
+    files: { duocolor: 'icons/duocolor/camera.svg', duotone: 'icons/duotone/camera.svg' },
+    sha256: { duocolor: hash(art('duocolor')), duotone },
+  } });
+  await configure(entry());
+  const { manifest, artwork, snapshot } = await loadProBuildInput(base, overlay);
+  assert.deepEqual(manifest.styles, ['regular', 'filled', 'duocolor', 'duotone']);
+  assert.equal(artwork.get('icons/regular/camera.svg'), art('regular'));
+  assert.equal(artwork.get('icons/duotone/camera.svg'), art('duotone'));
+  assert.equal(JSON.parse(snapshot).icons[0].sha256.duotone, hash(art('duotone')));
+  await assert.rejects(loadProBuildInput(base, base), /outside the public/);
+  await configure({ ...entry(), tripod: entry().camera });
+  await assert.rejects(loadProBuildInput(base, overlay), /does not match the public icons/);
+  await configure(entry('0'.repeat(64)));
+  await assert.rejects(loadProBuildInput(base, overlay), /digest mismatch/);
+  await configure(entry());
+  await unlink(path.join(overlay, 'icons/duotone/camera.svg'));
+  await symlink(path.join(overlay, 'icons/duocolor/camera.svg'), path.join(overlay, 'icons/duotone/camera.svg'));
+  await assert.rejects(loadProBuildInput(base, overlay), /regular file inside its source/);
 });
 
 test('packs installable free and Pro packages without exposing the other tier', async (t) => {

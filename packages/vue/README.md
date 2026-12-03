@@ -1,8 +1,8 @@
 # Vue Fos Icons
 
-Fos Icons for Vue: an open-source SVG icon library in **Regular, Filled,
-Duocolor, and Duotone**. Drawn on a 24 x 24 grid, with 1.25px line strokes and
-transparent cutouts.
+Fos Icons for Vue: an open-source SVG icon library in **Regular and
+Filled**, drawn on a 24 x 24 grid with 1.25px line strokes and transparent
+cutouts. Duocolor and Duotone are Pro styles and are not part of this package.
 
 TypeScript declarations (including SFC template checking), tree-shakeable ESM
 exports, CommonJS imports, and server rendering are included. Vue 3.3 and later
@@ -48,29 +48,25 @@ import { CameraRegular } from '@fos-icons/vue';
 h(CameraRegular, { size: 32, title: 'Camera' });
 ```
 
-## Four styles
+## Two styles
 
 ```vue
 <script setup lang="ts">
 import {
   CameraRegular,
   CameraFilled,
-  CameraDuocolor,
-  CameraDuotone,
 } from '@fos-icons/vue';
 </script>
 
 <template>
   <CameraRegular />
   <CameraFilled />
-  <CameraDuocolor />
-  <CameraDuotone />
 </template>
 ```
 
 Canonical names become PascalCase with a style suffix: `fuel-pump` becomes
-`FuelPumpRegular`, `FuelPumpFilled`, `FuelPumpDuocolor`, or `FuelPumpDuotone`.
-All four styles are separate components, not runtime variants. Names are the
+`FuelPumpRegular` or `FuelPumpFilled`.
+Both styles are separate components, not runtime variants. Names are the
 same as in `@fos-icons/react`.
 
 ## Imports
@@ -95,11 +91,7 @@ global registration defeats tree-shaking.
 ```vue
 <template>
   <CameraRegular :size="32" color="currentColor" class="camera" />
-  <CameraDuocolor
-    size="2em"
-    primary-color="#245B9E"
-    secondary-color="#60A5FA"
-  />
+  <CameraFilled size="2em" color="#245B9E" />
 </template>
 ```
 
@@ -108,7 +100,6 @@ global registration defeats tree-shaking.
 | `size` | `number \| string` | Width and height; defaults to `24`. |
 | `color` | `string` | SVG `color`; takes precedence over `primaryColor`. |
 | `primaryColor` | `string` | `--fos-primary`, and `color` when `color` is absent. |
-| `secondaryColor` | `string` | `--fos-secondary` for duo accents. |
 | `modifierColor` | `string` | `--fos-modifier` for presets with an independent glyph color. |
 | `title` | `string` | Accessible name (see below). |
 | `titleId` | `string` | Explicit ID for the generated `<title>`. |
@@ -122,16 +113,13 @@ Every other attribute and listener (`class`, `style`, `data-*`, `@click`,
 is the component instance; its `$el` is the SVG element. Default-slot content
 is appended inside the SVG.
 
-Regular and Filled inherit `currentColor`. Duo styles retain their original
-blue defaults. Other glyphs keep the paint roles encoded in their source SVGs.
+Regular and Filled inherit `currentColor`. Other glyphs keep the paint roles encoded in their source SVGs.
 
-The library's CSS variables also work on the SVG or an ancestor:
+The `--fos-primary` CSS variable also works on the SVG or an ancestor:
 
 ```vue
 <template>
-  <CameraDuocolor
-    :style="{ '--fos-primary': '#245B9E', '--fos-secondary': '#60A5FA' }"
-  />
+  <CameraFilled :style="{ '--fos-primary': '#245B9E' }" />
 </template>
 ```
 
@@ -197,7 +185,7 @@ Review and commit snapshot changes alongside the lock file. `dirty: true` in
 the lock means the core checkout had uncommitted changes when it was synchronized.
 
 `npm run build` verifies the snapshot and per-SVG SHA-256 digests, then generates
-ESM, CommonJS, and declarations for all four styles. Generated output is ignored
+ESM, CommonJS, and declarations for both styles. Generated output is ignored
 by git. Building requires Node.js 20 or later; consumers do not need the XML
 parser, SVG snapshot, or build scripts.
 

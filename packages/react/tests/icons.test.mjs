@@ -150,7 +150,7 @@ test('icons are decorative by default and support titles and caller-provided lab
 });
 
 test('size, SVG props, color roles, and style overrides reach the SVG', () => {
-  const svg = parse(renderToStaticMarkup(createElement(icons.CreditCardPlusDuocolor, {
+  const svg = parse(renderToStaticMarkup(createElement(icons.CreditCardPlusRegular, {
     size: '2em',
     width: 40,
     color: 'purple',

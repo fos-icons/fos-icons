@@ -1,8 +1,8 @@
 # React Fos Icons
 
-Fos Icons for React: an open-source SVG icon library in **Regular, Filled,
-Duocolor, and Duotone**. Drawn on a 24 x 24 grid, with 1.25px line strokes and
-transparent cutouts.
+Fos Icons for React: an open-source SVG icon library in **Regular and
+Filled**, drawn on a 24 x 24 grid with 1.25px line strokes and transparent
+cutouts. Duocolor and Duotone are Pro styles and are not part of this package.
 
 TypeScript declarations, tree-shakeable ESM exports, CommonJS imports, and SVG
 refs are included. React 18 and 19 are supported; React is not bundled.
@@ -39,25 +39,21 @@ export function PhotoButton() {
 }
 ```
 
-## Four styles
+## Two styles
 
 ```tsx
 import {
   CameraRegular,
   CameraFilled,
-  CameraDuocolor,
-  CameraDuotone,
 } from '@fos-icons/react';
 
 <CameraRegular />;
 <CameraFilled />;
-<CameraDuocolor />;
-<CameraDuotone />;
 ```
 
 Canonical names become PascalCase with a style suffix: `fuel-pump` becomes
-`FuelPumpRegular`, `FuelPumpFilled`, `FuelPumpDuocolor`, or `FuelPumpDuotone`.
-All four styles are separate components, not runtime variants.
+`FuelPumpRegular` or `FuelPumpFilled`.
+Both styles are separate components, not runtime variants.
 
 ## Imports
 
@@ -81,18 +77,14 @@ frameworks, their `'use client'` boundary is retained.
 
 ```tsx
 import { createRef } from 'react';
-import { CameraRegular, CameraDuocolor } from '@fos-icons/react';
+import { CameraRegular, CameraFilled } from '@fos-icons/react';
 import type { IconProps } from '@fos-icons/react';
 
 const ref = createRef<SVGSVGElement>();
 const props: IconProps = { size: 32, color: 'currentColor' };
 
 <CameraRegular {...props} ref={ref} className="camera" />;
-<CameraDuocolor
-  size="2em"
-  primaryColor="#245B9E"
-  secondaryColor="#60A5FA"
-/>;
+<CameraFilled size="2em" color="#245B9E" />;
 ```
 
 `size` defaults to 24 and sets both dimensions. Explicit `width` and `height`
@@ -100,21 +92,14 @@ override it. Preserve equal dimensions for the intended square canvas.
 Sizing scales the original artwork; it does not select a separately drawn
 optical size. Native SVG props, event handlers, and SVG refs are supported.
 
-Regular and Filled inherit `currentColor`. Duo styles retain their original
-blue defaults. `color` or `primaryColor` can override the primary color;
-`color` takes precedence when both are supplied. `secondaryColor` controls
-duo accents. Presets with an independent glyph color accept `modifierColor`.
+Regular and Filled inherit `currentColor`. `color` or `primaryColor` can
+override it; `color` takes precedence when both are supplied. Presets with an independent glyph color accept `modifierColor`.
 Other glyphs keep the paint roles encoded in their source SVGs.
 
-The existing CSS variables work on the SVG or an ancestor:
+The `--fos-primary` CSS variable works on the SVG or an ancestor:
 
 ```tsx
-<CameraDuocolor
-  style={{
-    '--fos-primary': '#245B9E',
-    '--fos-secondary': '#60A5FA',
-  }}
-/>;
+<CameraFilled style={{ '--fos-primary': '#245B9E' }} />;
 ```
 
 Inline `style` values override custom properties supplied by the color props.
@@ -164,7 +149,7 @@ npm pack
 Review and commit snapshot changes alongside the lock file.
 
 `npm run build` verifies the snapshot and per-SVG SHA-256 digests, then generates
-ESM, CommonJS, and declarations for all four styles. Generated output is ignored
+ESM, CommonJS, and declarations for both styles. Generated output is ignored
 by git. Building requires Node.js 20 or later; consumers do not need the XML
 parser, SVG snapshot, or build scripts.
 

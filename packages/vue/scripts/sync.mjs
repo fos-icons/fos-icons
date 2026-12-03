@@ -4,6 +4,7 @@ import { copyFile, mkdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseSvg } from './build.mjs';
+import { packageStyles } from '../../../scripts/framework-svg.mjs';
 
 const packageRoot = fileURLToPath(new URL('../', import.meta.url));
 const args = process.argv.slice(2);
@@ -13,9 +14,9 @@ if (args.length !== 2 || args[0] !== '--source') {
 const sourceRoot = path.resolve(args[1]);
 const rawManifest = await readFile(path.join(sourceRoot, 'manifest.json'), 'utf8');
 const manifest = JSON.parse(rawManifest);
+packageStyles(manifest.styles);
 if (
   manifest.schemaVersion !== 1 || manifest.grid !== 24 || manifest.license !== 'MIT'
-  || JSON.stringify(manifest.styles) !== '["regular","filled","duocolor","duotone"]'
   || manifest.iconCount !== manifest.icons.length
 ) throw new Error('Unsupported or inconsistent canonical manifest');
 

@@ -20,8 +20,7 @@ function commands(path) {
 }
 
 test('image hill endpoints meet the frame centerline with rounded joins', async () => {
-  // Duotone is drawn as solid two-tone fills (Duotone v2), so only the stroked styles apply.
-  for (const style of ['regular', 'duocolor']) {
+  for (const style of ['regular']) {
     const svg = await icon(style, 'image');
     const paths = [...svg.matchAll(/<path\b[^>]*>/g)]
       .map(match => match[0]).filter(path => /\bstroke=/.test(path));
@@ -47,16 +46,4 @@ test('image hill endpoints meet the frame centerline with rounded joins', async 
     assert.match(paths.at(-1), /stroke-linecap="round"/);
     assert.match(paths.at(-1), /stroke-linejoin="round"/);
   }
-});
-
-test('head-profile Duocolor has a transparent interior and secondary-color ear', async () => {
-  const svg = await icon('duocolor', 'head-profile');
-  const size = 240;
-  const pixels = renderPixels(svg, 'custom', size);
-  const pixel = (x, y) => [...pixels.subarray(
-    (Math.floor(y * 10) * size + Math.floor(x * 10)) * 4,
-    (Math.floor(y * 10) * size + Math.floor(x * 10)) * 4 + 4,
-  )];
-  assert.equal(pixel(14, 8)[3], 0, 'head interior must not be filled');
-  assert.deepEqual(pixel(9.55, 11.55), [23, 163, 152, 255], 'ear uses secondary color');
 });

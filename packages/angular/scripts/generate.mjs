@@ -1,7 +1,7 @@
 import { createHash } from 'node:crypto';
 import { copyFile, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import path from 'node:path';
-import { componentName, packageRoot, parseSvg, styles } from './svg.mjs';
+import { componentName, packageRoot, packageStyles, parseSvg } from './svg.mjs';
 import { aliasModule, iconAliasEntries, iconAliasExports } from '../../../scripts/icon-aliases.mjs';
 
 const digest = value => createHash('sha256').update(value).digest('hex');
@@ -12,8 +12,8 @@ if (digest(snapshot) !== lock.snapshotSha256) {
   throw new Error('SVG snapshot digest mismatch; synchronize the canonical sources again');
 }
 const manifest = JSON.parse(snapshot);
+const styles = packageStyles(manifest.styles);
 if (manifest.schemaVersion !== 1 || manifest.grid !== 24 || manifest.license !== 'MIT'
-  || JSON.stringify(manifest.styles) !== JSON.stringify(styles)
   || manifest.iconCount !== manifest.icons.length) {
   throw new Error('Unsupported or inconsistent SVG snapshot');
 }
@@ -124,4 +124,4 @@ for (let offset = 0; offset < entries.length; offset += 64) {
     writeFile(path.join(generated, filename), content)));
 }
 await rm(path.join(packageRoot, 'dist'), { recursive: true, force: true });
-console.log(`Generated ${names.size} Angular components from ${iconNames.size} icons in four styles.`);
+console.log(`Generated ${names.size} Angular components from ${iconNames.size} icons in ${styles.length} styles.`);

@@ -3,15 +3,16 @@ import { copyFile, mkdir, readFile, readdir, unlink, writeFile } from 'node:fs/p
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { DOMParser } from '@xmldom/xmldom';
-import { componentName, parseSvg, styles } from '../../../scripts/framework-svg.mjs';
+import { componentName, packageStyles, parseSvg } from '../../../scripts/framework-svg.mjs';
 import { aliasModule, iconAliasExports } from '../../../scripts/icon-aliases.mjs';
 import { nativeArtwork } from './native-artwork.mjs';
 
 const root = fileURLToPath(new URL('../../../', import.meta.url));
 const dist = fileURLToPath(new URL('../dist/', import.meta.url));
 const manifest = JSON.parse(await readFile(path.join(root, 'manifest.json'), 'utf8'));
+const styles = packageStyles(manifest.styles);
 if (manifest.schemaVersion !== 1 || manifest.grid !== 24 || manifest.license !== 'MIT'
-  || manifest.iconCount !== manifest.icons.length || JSON.stringify(manifest.styles) !== JSON.stringify(styles)) {
+  || manifest.iconCount !== manifest.icons.length) {
   throw new Error('Unsupported or inconsistent SVG manifest');
 }
 
@@ -66,4 +67,4 @@ for (let offset = 0; offset < files.length; offset += 64) {
   await Promise.all(files.slice(offset, offset + 64).map(([file, contents]) => writeFile(path.join(dist, file), contents)));
 }
 await copyFile(path.join(root, 'LICENSE'), path.join(dist, 'LICENSE'));
-console.log(`Built ${names.size} React Native exports from ${manifest.iconCount} icons in four styles.`);
+console.log(`Built ${names.size} React Native exports from ${manifest.iconCount} icons in ${styles.length} styles.`);

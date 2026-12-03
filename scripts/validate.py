@@ -6,7 +6,7 @@ import json
 import re
 import xml.etree.ElementTree as ET
 from pathlib import Path
-from duo import DUO_STYLES
+DUO_STYLES = ("duocolor", "duotone")  # Pro styles: validated only when the manifest lists them.
 from sizes import BASE_SIZE, OPTICAL_SIZES, SIZE_PATH, SIZES, STROKES, icon_path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -123,8 +123,13 @@ def validate_library(root):
     if manifest.get("schemaVersion") != 1 or manifest.get("grid") != 24:
         errors.append("Unsupported manifest schema/grid")
     styles = manifest.get("styles", [])
-    if styles not in (list(STYLES), list(ALL_STYLES)) or manifest.get("license") != "MIT":
-        errors.append("Unexpected styles/license")
+    if styles != list(STYLES) or manifest.get("license") != "MIT":
+        errors.append("Unexpected styles/license: this public MIT repository holds only Regular and Filled")
+    # Duocolor and Duotone are Pro artwork (private fos-icons-pro). Anything merged here becomes MIT.
+    for duo in DUO_STYLES:
+        for folder in [ROOT / "icons" / duo, *(ROOT / "icons" / str(size) / duo for size in OPTICAL_SIZES)]:
+            if folder.exists():
+                errors.append(f"Pro artwork must not be in the public repository: {folder.relative_to(ROOT)}")
     sizes = manifest.get("sizes", [BASE_SIZE])
     if sizes not in ([BASE_SIZE], list(SIZES)):
         errors.append(f"Unsupported sizes: {sizes}")
