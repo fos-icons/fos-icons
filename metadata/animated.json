@@ -4,6 +4,7 @@
   "animateWeather": true,
   "animateWorkspace": true,
   "animateNavigationAndCommunication": true,
+  "animateDataCommerce": true,
   "description": "Animated icons built from Regular artwork by scripts/animate.mjs. `source` builds from another Regular icon; `add` borrows parts from others. Parts are paths in source order (subpaths too when split is true), then added parts; origins are 24px-grid coordinates.",
   "icons": {
     "activity": {

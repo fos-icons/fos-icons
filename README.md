@@ -158,6 +158,9 @@ Use `npm run preview:interfaces -- --navigation-communication` to review the
 complete Navigation and Communication categories: arrows move in their
 pointing direction, routes trace between stops, building windows switch on and
 off without moving the walls, and message dots take turns.
+Use `npm run preview:interfaces -- --data-commerce` to review Data & Commerce.
+The waterfall bars move with their connectors, gauge needles leave their
+dials still, and receipts write line by line.
 
 ```sh
 npm run animate        # regenerate icons/animated/*.svg
