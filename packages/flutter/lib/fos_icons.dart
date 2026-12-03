@@ -46,7 +46,7 @@ class FosIcon extends StatelessWidget {
   /// Overrides the primary color without changing the authored accent colors.
   final Color? primaryColor;
 
-  /// Overrides the secondary role used by Duocolor glyphs.
+  /// Overrides the secondary color role. Regular and Filled glyphs don't use it.
   final Color? secondaryColor;
 
   /// Overrides the independently tintable modifier badge, if present.

@@ -16,10 +16,10 @@ VARIANTS = (("baseline", 0), ("one", 1), ("all", 6))
 GLYPHS = (
     "regular/binoculars",
     "filled/binoculars",
-    "duocolor/telescope",
-    "duotone/telescope",
+    "regular/telescope",
+    "filled/telescope",
     "regular/credit-card-down",
-    "duocolor/calendar-check",
+    "regular/calendar-check",
 )
 
 

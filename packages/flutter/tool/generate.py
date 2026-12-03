@@ -12,6 +12,9 @@ ROOT = PACKAGE.parents[1]
 SVG = "http://www.w3.org/2000/svg"
 ET.register_namespace("", SVG)
 STYLES = ("regular", "filled", "duocolor", "duotone")
+# The public package ships only the free styles. Duocolor and Duotone are Pro
+# (see PACKAGING.md at the repository root) and must never be generated here.
+PACKAGE_STYLES = ("regular", "filled")
 NAME = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
 TAGS = {"svg", "g", "path", "circle", "rect", "defs", "clipPath", "mask", "linearGradient", "stop"}
 MARKERS = {
@@ -152,7 +155,7 @@ def generate():
         names.add(name)
         if set(icon["files"]) != set(STYLES) or set(icon["sha256"]) != set(STYLES):
             raise ValueError(f"{name}: missing or extra icon styles")
-        for style in STYLES:
+        for style in PACKAGE_STYLES:
             filename = f"icons/{style}/{name}.svg"
             raw = (ROOT / filename).read_bytes()
             if icon["files"][style] != filename or hashlib.sha256(raw).hexdigest() != icon["sha256"][style]:
@@ -176,7 +179,7 @@ def generate():
     for alias, target in manifest.get("iconAliases", {}).items():
         if not NAME.fullmatch(alias) or alias in names or alias in excluded or target not in names:
             raise ValueError(f"Invalid icon alias: {alias} → {target}")
-        for style in STYLES:
+        for style in PACKAGE_STYLES:
             symbol = glyph_symbol(alias, style)
             if symbol in symbols:
                 raise ValueError(f"Dart constant collision: {symbol}")
@@ -187,6 +190,8 @@ def generate():
                 "",
             ])
     output.pop()
+    if any(symbol.endswith(("Duocolor", "Duotone")) for symbol in symbols):
+        raise ValueError("Pro styles must not be generated into the public package")
     return {
         "lib/src/glyphs.g.dart": "\n".join([*output, "}", ""]),
         "test/catalog.g.dart": "\n".join([*inventory, "};", ""]),

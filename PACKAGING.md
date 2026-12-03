@@ -18,9 +18,10 @@ the fosicons.com repository.
 - Pro archives are not a re-export of the free packages, and the free
   packages do not depend on them. Import paths stay the same apart from the
   scope, for example `@fos-icons/react/regular` and `@fos-icons-pro/react/duotone`.
-- Flutter (`fos_icons`) is not on pub and gets no paid release. Its public
-  generator still emits all four styles, so it must be changed to Regular and
-  Filled before any Flutter release.
+- Flutter (`fos_icons`) is not on pub and gets no paid release. Its generator
+  (`packages/flutter/tool/generate.py`) emits only Regular and Filled
+  (`PACKAGE_STYLES`) and fails if a Pro style would be generated. Do not add
+  Duocolor or Duotone back to it.
 - Versions already released under MIT stay MIT. 0.4.0 and earlier include
   Duocolor and Duotone; that cannot be undone and is accepted. 0.5.0 and 0.5.1
   were withdrawn because they included them by mistake. 0.6.0 is the first
