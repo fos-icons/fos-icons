@@ -452,6 +452,24 @@ test('pen routes draw across one continuous path and numbered annotations roll i
   }
 });
 
+test('building lights switch only the existing windows, not the structures', () => {
+  for (const [name, windows] of [
+    ['building', [3, 4, 5, 6, 7, 8, 9, 10, 11]],
+    ['building-apartment', [3, 4, 5, 6, 7, 8, 9, 10]],
+    ['building-office', [4, 5, 6, 7, 8, 9, 10, 11]],
+    ['building-store', [8]],
+    ['buildings', [4, 5, 6, 7, 8, 9, 10, 11, 12]],
+  ]) {
+    const style = built[name].match(/<style>([\s\S]*?)<\/style>/)[1];
+    const animated = [...style.matchAll(/([^{}]+)\{[^{}]*\banimation:fa-/g)];
+    const parts = animated.flatMap(([, selectors]) => [...selectors.matchAll(new RegExp(`\\.fa-${name}-(\\d+)`, 'g'))])
+      .map(([, part]) => Number(part)).sort((a, b) => a - b);
+    assert.deepEqual(parts, windows, name);
+    assert.match(style, /steps\(1\).*opacity:0/);
+    assert.doesNotMatch(style, /transform:|stroke-dashoffset/);
+  }
+});
+
 test('calendar stencil badges keep their cutout, position, and source clipping rule', async () => {
   for (const [name, rule] of [['calendar-alert', 'evenodd'], ['calendar-phone', 'nonzero'], ['clock-check', 'evenodd']]) {
     const regular = await readFile(new URL(`../icons/regular/${name}.svg`, import.meta.url), 'utf8');

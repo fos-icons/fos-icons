@@ -47,14 +47,27 @@ const rollAnnotation = {
   'annotation-24': { digits: [[1], [2]], window: [7, 7.25, 10, 7.25] },
 };
 
+const buildingWindows = {
+  building: [[3, 5, 10], [4, 6, 8], [7, 9, 11]],
+  'building-apartment': [[3, 5, 7], [4, 6, 10], [8, 9]],
+  'building-office': [[4, 7, 10], [5, 8, 11], [6, 9]],
+  'building-store': [[8]],
+  buildings: [[4, 7, 8], [5, 6, 9], [10, 11, 12]],
+};
+const switchLights = (groups) => groups.map((parts, i) => frames(parts, {
+  '0%,100%': 'opacity:1',
+  [`${14 + i * 18}%`]: 'opacity:0',
+  [`${42 + i * 18}%`]: 'opacity:1',
+}, { ease: 'steps(1)' }));
+
 const buildingDetails = {
-  barn: [0], bridge: [0], building: [0], 'building-apartment': [0], 'building-bank': [0],
-  'building-office': [0], 'building-store': [0], buildings: [0], castle: [0], factory: [0],
+  barn: [0], bridge: [0], castle: [0], factory: [0],
   fence: [0], hotel: [0], monument: [0], school: [0], stadium: [0], tent: [0],
   warehouse: [0], 'water-tower': [0],
 };
 
 function navigation(name, all) {
+  if (Object.hasOwn(buildingWindows, name)) return switchLights(buildingWindows[name]);
   let match = /^arrow-(block|circle-broken|circle|square)-(down|left|right|up)(?:-(left|right))?$/.exec(name);
   if (match) {
     const [, frame, axis, diagonal] = match;
