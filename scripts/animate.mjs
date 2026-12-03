@@ -51,8 +51,13 @@ export async function buildAnimated(root = ROOT) {
     for (const { name, category, composition } of icons) {
       if (category !== commerceCategory || Object.hasOwn(recipes, name)) continue;
       const source = await regular(name);
-      out[name] = composition ? animateModifiers(name, source, composition)
-        : animateSvg(name, source, commerceMotion(name, source), {}, { speed: true, easing: catalogEasing });
+      if (composition) {
+        out[name] = animateModifiers(name, source, composition);
+        continue;
+      }
+      const { svg, ...recipe } = commerceMotion(name, source);
+      const animated = animateSvg(name, svg, recipe, {}, { speed: true, easing: catalogEasing });
+      out[name] = name === 'bill-tag' ? clipPaper(animated, name) : animated;
     }
   }
   if (spec.animateNavigationAndCommunication) {

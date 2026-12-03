@@ -319,8 +319,10 @@ function singleStroke(svg, d) {
 
 export function clipPaper(svg, name) {
   const isInbox = name === 'inbox-full';
+  const isBill = name === 'bill-tag';
   const prefix = `fa-${name}`;
-  const parts = new Set((isInbox ? [2, 3] : [1, 2, 4, 5]).map((part) => `${prefix}-${part}`));
+  const parts = new Set((isBill ? [1, 2, 3] : isInbox ? [2, 3] : [1, 2, 4, 5]).map((part) => `${prefix}-${part}`));
+  const window = isBill ? { y: '4.2', width: '24', height: '19.8' } : { width: '24', height: isInbox ? '12.3' : '10.15' };
   const element = (name, attributes, children = []) => ({ type: 'element', name, attributes, children });
   return `${optimize(svg, { plugins: [{
     name: 'clip-paper',
@@ -331,7 +333,7 @@ export function clipPaper(svg, name) {
       drawing.children = drawing.children.filter((node) => !pages.includes(node));
       const id = `${prefix}-slot`;
       drawing.children.splice(1, 0,
-        element('defs', {}, [element('clipPath', { id }, [element('rect', { width: '24', height: isInbox ? '12.3' : '10.15' })])]),
+        element('defs', {}, [element('clipPath', { id }, [element('rect', window)])]),
         element('g', { 'clip-path': `url(#${id})` }, pages));
     },
   }] }).data}\n`;
