@@ -25,6 +25,9 @@ consistently, from design to code. Icon count is not the success metric.
 
 ### Preparing downloadable releases
 
+Follow [PACKAGING.md](PACKAGING.md) for every build and release: what each
+tier contains, the publishing safeguard and the release steps.
+
 The release packer stages the static styles separately, without changing the
 development builds or publishing anything. Run `npm ci` in each framework
 package you intend to build. Use an existing output directory outside this

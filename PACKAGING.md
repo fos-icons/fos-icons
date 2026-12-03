@@ -1,0 +1,117 @@
+# Packaging and releasing
+
+These rules decide what ships in the code packages and how it is published.
+They apply to every person and every agent who builds or releases packages.
+The approved plan behind them is `docs/plans/paid-styles-in-packages.md` in
+the fosicons.com repository.
+
+## What goes where
+
+| Style | Tier | Where it ships |
+| --- | --- | --- |
+| Regular, Filled | Free, MIT | Public npm: `@fos-icons/{react,vue,svelte,solid,angular,react-native}` |
+| Duocolor, Duotone | Pro (Pro and Advanced plans) | `@fos-icons-pro/*` archives, downloaded from Polar. **Never on npm.** |
+| Animated | Not packaged | Website only, for now |
+
+- Public packages must never contain Duocolor, Duotone or Animated artwork.
+  That includes file paths, exports, types and the root barrel.
+- Pro archives are not a re-export of the free packages, and the free
+  packages do not depend on them. Import paths stay the same apart from the
+  scope, for example `@fos-icons/react/regular` and `@fos-icons-pro/react/duotone`.
+- Flutter (`fos_icons`) is not on pub and gets no paid release. Its public
+  generator still emits all four styles, so it must be changed to Regular and
+  Filled before any Flutter release.
+- Versions already released under MIT stay MIT. 0.4.0 and earlier include
+  Duocolor and Duotone; that cannot be undone and is accepted. 0.5.0 and 0.5.1
+  were withdrawn because they included them by mistake. 0.6.0 is the first
+  free-only release.
+
+## The safeguard
+
+The framework folders in `packages/*` contain the **development build**,
+which includes every style. To stop that build from being published:
+
+- Each `packages/<framework>/package.json` has `"private": true`. npm refuses
+  to publish a private package, so `npm publish` from a package folder fails.
+- **Do not remove `"private": true`**, and do not work around it with a copied
+  `package.json`, `--force` or another tool.
+- The only publishable artifact is a free archive staged by `pack:release`.
+  The packer writes a fresh manifest with only the chosen tier's exports and
+  files, and it fails if a file from the other tier is packed.
+- Pro archives are always `"private": true`, and production Pro builds
+  require a final (non-draft) `PRO-LICENSE.md`.
+
+## Releasing the free packages
+
+1. **Bump the version** in every `packages/<framework>/package.json` (and its
+   lockfile) in a PR. Use semver: removing an export or style is breaking, so
+   bump the minor version while on 0.x. Add a changelog entry to the React,
+   Vue and Svelte `CHANGELOG.md`, and update version strings in READMEs.
+2. **Merge only after CI passes.** For icon changes, also run
+   `npm run optimize` and `npm run optimize:check` (SVGO), and regenerate the
+   Flutter glyphs with `python3 packages/flutter/tool/generate.py`.
+3. **Build the archives** from a clean `main`, into an existing directory
+   outside the repository:
+
+   ```sh
+   npm run pack:release -- --tier free --out /path/outside/repo
+   ```
+
+   Archives take each package's own version. Pass `--version x.y.z` only to
+   override it. Never rebuild or delete the archives while a publish is in
+   progress.
+4. **Check the contents before anyone publishes.** For each `.tgz`, confirm
+   and report:
+   - the name is `@fos-icons/<framework>` at the expected version, with MIT license
+   - `exports` lists only `.`, `./regular`, `./regular/*`, `./filled`, `./filled/*` and `./package.json`
+   - `dist` contains only `regular` and `filled` style folders
+   - no path or file content mentions `duocolor` or `duotone`
+   - a smoke install works, and importing `/duotone` fails with `ERR_PACKAGE_PATH_NOT_EXPORTED`
+
+   If any premium artwork shows up, stop. Do not publish.
+5. **Publish from the maintainer's own terminal.** 2FA is a browser approval,
+   so it cannot run from an agent's shell:
+
+   ```sh
+   npm publish /path/outside/repo/fos-icons-<framework>-<version>.tgz --access public --registry https://registry.npmjs.org
+   ```
+
+   Always pass `--registry https://registry.npmjs.org`, because this machine's
+   default registry is a different feed.
+6. **Verify on npm, not from npm's output.** A new version can take some time
+   to appear after `+ @fos-icons/<pkg>@<version>`. Check
+   `npm view @fos-icons/<pkg> dist-tags.latest --prefer-online --registry https://registry.npmjs.org`
+   for all six.
+7. **Then update the website** (fosicons.com): version badge
+   (`REACT_PACKAGE_VERSION`), changelog and docs. Merge that PR only after
+   step 6 shows the new version as `latest`. Package code snippets on the site
+   and in its MCP server must only import Regular and Filled.
+
+## Releasing Pro archives
+
+Pro archives are not released yet. When they are:
+
+```sh
+npm run pack:release -- --tier pro --out /path/outside/repo            # production
+npm run pack:release -- --tier pro --preview --out /path/outside/repo  # local test
+```
+
+- Upload the versioned archives and their checksums to the Polar File
+  Downloads benefit. Never replace a released file with different bytes at
+  the same version.
+- Never `npm publish` a Pro archive, and never commit one to a public repo.
+- Production Pro builds will read paid artwork from a separate private source.
+  The `feat/private-pro-artwork-input` branch adds that, but it is not merged yet.
+
+## When something goes wrong
+
+- **E404 on `npm publish`** usually means the login expired. If
+  `npm whoami --registry https://registry.npmjs.org` returns 401, run
+  `npm login --registry https://registry.npmjs.org` and publish again.
+- **E409 "previously staged"**: a staged upload permanently reserves its
+  version number. Bump to the next version.
+- **Premium artwork published by mistake**: publish a clean replacement
+  first, then `npm unpublish @fos-icons/<pkg>@<version>` within 72 hours of
+  publishing. Order matters: if every version of a package is removed, npm
+  blocks that name from being published again for 24 hours. Record the
+  withdrawn versions in the changelogs.
