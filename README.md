@@ -147,6 +147,13 @@ animated catalog gallery; use `--springs` to compare six original Interfaces
 loops to their spring versions. Use `--semantic` for the file and modifier
 animations: the file outline stays put while the action moves, and format
 labels keep transparent letters that animate independently of the badge.
+Use `npm run preview:interfaces -- --weather` to review the weather set.
+For a before-and-after comparison, set `FOS_WEATHER_BEFORE` to the website's
+`public/icons/animated` snapshot directory.
+Use `npm run preview:interfaces -- --shapes` to review the Shapes category,
+including the rolling numbers and their calendar reference.
+Use `npm run preview:interfaces -- --workspace` to review the Workspace
+icons by selection, typography, code, and tools.
 
 ```sh
 npm run animate        # regenerate icons/animated/*.svg

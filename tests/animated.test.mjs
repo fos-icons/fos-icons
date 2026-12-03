@@ -203,6 +203,55 @@ test('every Interfaces icon animates its own artwork without hover', async () =>
   }
 });
 
+test('all weather icons have playable artwork, with the original cloud-rain loop retained', async () => {
+  const { icons } = JSON.parse(await readFile(new URL('../manifest.json', import.meta.url), 'utf8'));
+  for (const { name } of icons.filter(({ category }) => category === 'Weather')) {
+    assert.match(built[name], new RegExp(`@keyframes fa-${name}-`), name);
+    const regular = await readFile(new URL(`../icons/regular/${name}.svg`, import.meta.url), 'utf8');
+    const pixels = (svg) => new Resvg(svg, { font: { loadSystemFonts: false } }).render().pixels;
+    const source = pixels(regular);
+    const still = pixels(built[name]);
+    let delta = 0;
+    for (let i = 3; i < source.length; i += 4) delta += Math.abs(source[i] - still[i]);
+    assert.ok(delta / (source.length / 4) < 1, `${name}: rest pose changed`);
+  }
+  assert.match(built['cloud-rain'], /translate\(-0\.35px,1\.4px\);opacity:0/);
+  assert.match(built.moon, /30%\{transform:rotate\(-12deg\)\}70%\{transform:rotate\(8deg\)\}/);
+});
+
+test('weather moves the phenomenon instead of the cloud or instrument frame', () => {
+  for (const [name, parts, cue] of [
+    ['cloud-sun-rain', [3, 4, 5, 6, 7, 8], /translate\(-0\.27px,1\.17px\)/],
+    ['cloud-moon-lightning', [2, 3], /rotate\(10deg\)/],
+    ['cloud-sleet', [2, 3, 4, 5, 6], /translate\(0\.48px,0\.79px\)/],
+    ['cloud-wind', [2, 3], /stroke-dashoffset/],
+    ['thermometer', [1], /stroke-dashoffset:-0\.8/],
+    ['sunrise', [2, 3, 4, 5, 6], /scale\(\.18\)/],
+    ['sunset', [0, 1, 2], /scale\(\.18\)/],
+    ['sunset-angle', [2, 3, 4], /scale\(\.18\)/],
+    ['umbrella', [1, 3], /rotate\(-12deg\)/],
+  ]) {
+    const style = built[name].match(/<style>([\s\S]*?)<\/style>/)[1];
+    const animated = [...style.matchAll(/([^{}]+)\{[^{}]*\banimation:/g)]
+      .flatMap(([, selectors]) => [...selectors.matchAll(new RegExp(`\\.fa-${name}-(\\d+)`, 'g'))])
+      .map(([, part]) => Number(part));
+    assert.deepEqual([...new Set(animated)].sort((a, b) => a - b), parts, name);
+    assert.match(style, cue, name);
+  }
+});
+
+test('cutting a closed stroke does not add a chord across the moving section', () => {
+  const svg = '<svg><path d="M2 5C2 1 8 1 8 5C6 3 4 3 2 5Z" stroke="currentColor"/></svg>';
+  const output = animateSvg('rim', svg, { cuts: { 0: 2 }, motions: [{ type: 'nudge', parts: [1], y: 1 }] });
+  assert.match(output, /class="fa-rim-1"><path[^>]+d="M8 5C6 3 4 3 2 5L2 5"/);
+});
+
+test('every lightning bolt uses the original two flashes in one loop', () => {
+  for (const name of ['cloud-lightning', 'cloud-moon-lightning', 'cloud-rain-lightning', 'cloud-sun-lightning']) {
+    assert.match(built[name], /16%\{opacity:1;transform:scale\(1\.06\)\}24%\{opacity:0\.2;transform:none\}30%\{opacity:1;transform:scale\(1\.06\)\}/, name);
+  }
+});
+
 test('the whole catalog scales loop durations and delays and preserves discrete steps', () => {
   for (const [name, svg] of Object.entries(built)) {
     const css = /<style>([\s\S]*)<\/style>/.exec(svg)[1];
@@ -254,6 +303,84 @@ test('numbered calendars stagger whole digits as the divider dips through the ro
     const divider = rule(3).match(/animation:([\w-]+)/)[1];
     assert.match(svg, new RegExp(`@keyframes ${divider}\\{[^]*?transform:translateY\\(1\\.65px\\)`));
     assert.match(body, new RegExp(`<g class="fa-${name}-3"><path[^>]* d="M3\\.60938 17\\.941H20\\.3857"`));
+  }
+});
+
+test('all twenty shape numbers roll whole digits while their frames remain fixed', async () => {
+  for (let value = 1; value <= 20; value++) {
+    const name = `number-${value}`;
+    const svg = built[name];
+    const { digits } = spec.icons[name].roll;
+    const regular = await readFile(new URL(`../icons/regular/${name}.svg`, import.meta.url), 'utf8');
+    const [frame, ...parts] = parseParts(regular, { split: true });
+    assert.equal(digits.length, String(value).length, name);
+    assert.deepEqual(digits.flat(), parts.map((_, i) => i + 1), name);
+    assert.ok(svg.includes(`class="fa-${name}-0"><path`), name);
+    assert.ok(svg.includes(`d="${frame.d}"`), name);
+    const css = /<style>(.*?)<\/style>/.exec(svg)[1];
+    assert.doesNotMatch(css, new RegExp(`\\.fa-${name}-0\\b`), name);
+    const rolled = [...svg.matchAll(new RegExp(`<g clip-path="url\\(#fa-${name}-roll\\)"><g class="fa-${name}-(\\d+)">(<path[^>]+/>)`, 'g'))]
+      .map(([, index, path]) => [Number(index), path]);
+    assert.equal(rolled.length, parts.length * 2, name);
+    assert.deepEqual(rolled.slice(parts.length).map(([, path]) => path), rolled.slice(0, parts.length).map(([, path]) => path), name);
+    for (const part of digits[1] ?? []) {
+      assert.match(css, new RegExp(`\\.fa-${name}-${part}\\b[^{}]*\\{[^}]*calc\\(0\\.15s / clamp`), name);
+    }
+    const pixels = (source) => new Resvg(source, { font: { loadSystemFonts: false } }).render().pixels;
+    const original = pixels(regular);
+    const still = pixels(svg);
+    let alphaDelta = 0;
+    for (let i = 3; i < original.length; i += 4) alphaDelta += Math.abs(original[i] - still[i]);
+    assert.ok(alphaDelta / (original.length / 4) < 1, `${name}: slot clipped the resting numeral`);
+  }
+});
+
+test('geometric strokes draw in place while enclosing frames stay still', () => {
+  for (const [name, part, frame] of [
+    ['rectangle-landscape', 0], ['rectangle-portrait', 0], ['rectangle-rounded', 0],
+    ['ellipse-horizontal', 0], ['triangle-right', 0], ['ring', 1, 0],
+    ['triangle-circle', 1, 0], ['cylinder', 1, 0],
+  ]) {
+    const css = /<style>(.*?)<\/style>/.exec(built[name])[1];
+    assert.match(css, new RegExp(`\\.fa-${name}-${part}\\{animation:`), name);
+    assert.match(css, /stroke-dashoffset/);
+    assert.doesNotMatch(css, /transform:/, name);
+    if (frame !== undefined) assert.doesNotMatch(css, new RegExp(`\\.fa-${name}-${frame}\\{`), name);
+  }
+});
+
+test('Workspace animations preserve the original artwork without decorative scaling', async () => {
+  const { icons } = JSON.parse(await readFile(new URL('../manifest.json', import.meta.url), 'utf8'));
+  const raster = (source) => new Resvg(source, {
+    font: { loadSystemFonts: false },
+    fitTo: { mode: 'width', value: 72 },
+  }).render().pixels;
+  for (const { name } of icons.filter(({ category }) => category === 'Workspace')) {
+    const svg = built[name];
+    assert.match(svg, new RegExp(`@keyframes fa-${name}-`), name);
+    if (name !== 'crop') assert.doesNotMatch(svg, /\bscale[XYZ]?\(/, name);
+    const reference = raster(await readFile(new URL(`../icons/regular/${name}.svg`, import.meta.url), 'utf8'));
+    const rest = raster(svg);
+    let delta = 0;
+    for (let i = 3; i < reference.length; i += 4) delta += Math.abs(reference[i] - rest[i]);
+    assert.ok(delta / (reference.length / 4) < 1, `${name}: resting artwork has changed`);
+  }
+});
+
+test('Workspace motions leave the frame still and act on the tool or its output', () => {
+  for (const [name, parts, cue] of [
+    ['paint-pour', [2, 3], /stroke-dashoffset/],
+    ['terminal-square', [1, 2], /43%,68%\{opacity:0\}/],
+    ['scissors-square', [1, 2, 3, 4], /rotate\(-14deg\)/],
+    ['selection-copy', [16], /translate\(1\.08px,1\.08px\)/],
+    ['telescope', [4, 5], /rotate\(-13deg\)[^}]*\}68%,76%\{transform:rotate\(11deg\)/],
+  ]) {
+    const style = built[name].match(/<style>([\s\S]*?)<\/style>/)[1];
+    const animated = [...style.matchAll(/([^{}]+)\{[^{}]*\banimation:/g)]
+      .flatMap(([, selectors]) => [...selectors.matchAll(new RegExp(`\\.fa-${name}-(\\d+)`, 'g'))])
+      .map(([, part]) => Number(part));
+    assert.deepEqual([...new Set(animated)].sort((a, b) => a - b), parts, name);
+    assert.match(style, cue, name);
   }
 });
 

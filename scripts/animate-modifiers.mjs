@@ -98,7 +98,7 @@ function drawModifier(drawing, group, { modifier, layer, key, i, box, x, y }) {
   return rest + css;
 }
 
-function scopeArtworkIds(svg, prefix) {
+export function scopeArtworkIds(svg, prefix) {
   const walk = (node, visit) => {
     if (node.type !== 'element') return;
     visit(node.attributes);
@@ -138,7 +138,14 @@ function badgeGroups(name, svg, count) {
   throw new Error(`${name}: cannot identify ${count} separate modifier layers`);
 }
 
-export function animateModifiers(name, svg, composition) {
+const workspaceBadges = {
+  block: { '0%,100%': 'opacity:1', '16%,27%': 'opacity:.14', '48%': 'opacity:1' },
+  lock: { '0%,10%,76%,100%': 'transform:none', '24%,30%': 'transform:translateY(-.95px)', '43%,62%': 'transform:none' },
+  question: { '0%,100%': 'opacity:1', '18%,28%': 'opacity:.18', '50%': 'opacity:1' },
+  sparkle: { '0%,100%': 'opacity:1', '14%,20%': 'opacity:.22', '34%,65%': 'opacity:1' },
+};
+
+export function animateModifiers(name, svg, composition, { workspace = false } = {}) {
   const modifiers = composition.modifiers ?? [{ name: composition.modifier, position: composition.position }];
   const prefix = `fa-${name}`;
   let composed = false;
@@ -156,7 +163,8 @@ export function animateModifiers(name, svg, composition) {
         const layer = `${prefix}-${i}`;
         const key = `${prefix}-badge-${i}`;
         if (Object.hasOwn(traces, modifier)) return drawModifier(drawing, groups[i], { modifier, layer, key, i, box, x, y });
-        const frames = Object.hasOwn(recipes, modifier) ? recipes[modifier] : null;
+        const frames = workspace && Object.hasOwn(workspaceBadges, modifier) ? workspaceBadges[modifier]
+          : Object.hasOwn(recipes, modifier) ? recipes[modifier] : null;
         if (!frames) throw new Error(`${name}: no motion recipe for ${modifier}`);
         const first = parent.children.indexOf(groups[i][0]);
         const wrapper = el('g', { class: layer }, groups[i]);
