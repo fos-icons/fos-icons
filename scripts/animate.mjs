@@ -28,6 +28,7 @@ import { animateModifiers } from './animate-modifiers.mjs';
 import { weatherChoreography } from './weather-motion.mjs';
 import { animateCrossedTool, workspaceMotion } from './workspace-motion.mjs';
 import { clipPaper, directionCategories, directionMotion, holdPenDrawing } from './navigation-communication-motion.mjs';
+import { commerceCategory, commerceMotion } from './data-commerce-motion.mjs';
 
 export { animateSvg, parseParts, MOTION_TYPES } from './animate-core.mjs';
 
@@ -46,6 +47,14 @@ export async function buildAnimated(root = ROOT) {
   const out = {};
   const regular = (name) => readFile(resolve(root, 'icons/regular', `${name}.svg`), 'utf8');
   const recipes = { ...spec.icons };
+  if (spec.animateDataCommerce) {
+    for (const { name, category, composition } of icons) {
+      if (category !== commerceCategory || Object.hasOwn(recipes, name)) continue;
+      const source = await regular(name);
+      out[name] = composition ? animateModifiers(name, source, composition)
+        : animateSvg(name, source, commerceMotion(name, source), {}, { speed: true, easing: catalogEasing });
+    }
+  }
   if (spec.animateNavigationAndCommunication) {
     for (const { name, category, composition } of icons) {
       if (!directionCategories.includes(category) || Object.hasOwn(recipes, name)) continue;

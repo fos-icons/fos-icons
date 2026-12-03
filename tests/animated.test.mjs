@@ -470,6 +470,31 @@ test('building lights switch only the existing windows, not the structures', () 
   }
 });
 
+test('Data & commerce has authored loops that retain the Regular pose', async () => {
+  const { icons } = JSON.parse(await readFile(new URL('../manifest.json', import.meta.url), 'utf8'));
+  const raster = (source) => new Resvg(source, {
+    font: { loadSystemFonts: false },
+    fitTo: { mode: 'width', value: 72 },
+  }).render().pixels;
+  for (const { name } of icons.filter(({ category }) => category === 'Data & commerce')) {
+    assert.match(built[name], new RegExp(`@keyframes fa-${name}-`), name);
+    const regular = raster(await readFile(new URL(`../icons/regular/${name}.svg`, import.meta.url), 'utf8'));
+    const still = raster(built[name]);
+    let delta = 0;
+    for (let i = 3; i < regular.length; i += 4) delta += Math.abs(regular[i] - still[i]);
+    assert.ok(delta / (regular.length / 4) < 1, `${name}: resting artwork has changed`);
+  }
+});
+
+test('waterfall bars and their bridges move, not the axes', () => {
+  const css = built['chart-waterfall'].match(/<style>([\s\S]*?)<\/style>/)[1];
+  assert.doesNotMatch(css, /\.fa-chart-waterfall-0\b/);
+  for (const part of [1, 2, 3, 4, 5, 6]) assert.match(css, new RegExp(`\\.fa-chart-waterfall-${part}\\b`));
+  assert.match(css, /translateY\(-1\.25px\)/);
+  assert.match(css, /translateY\(0\.85px\)/);
+  assert.match(css, /skewY\([^)]*deg\)/);
+});
+
 test('calendar stencil badges keep their cutout, position, and source clipping rule', async () => {
   for (const [name, rule] of [['calendar-alert', 'evenodd'], ['calendar-phone', 'nonzero'], ['clock-check', 'evenodd']]) {
     const regular = await readFile(new URL(`../icons/regular/${name}.svg`, import.meta.url), 'utf8');
