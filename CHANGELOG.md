@@ -27,6 +27,10 @@ Changes are recorded under Unreleased until a release is tagged.
 
 ### Added
 
+- Added Flame, Radar Rings, Equal Circle, Honeycomb, Road, Home Database,
+  and Garage in Regular and Filled at all five optical sizes. Added the
+  reusable Database modifier. The catalog now contains 1,609 icons.
+
 - **asterisk-8 and asterisk-12 (2026-12-01).** Two new asterisks with 8 and
   12 arms. In Duotone every other arm is dark. 1,602 icons.
 
