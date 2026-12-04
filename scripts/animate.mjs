@@ -48,8 +48,13 @@ export async function buildAnimated(root = ROOT) {
   const out = {};
   const regular = (name) => readFile(resolve(root, 'icons/regular', `${name}.svg`), 'utf8');
   const recipes = { ...spec.icons };
-  for (const [name, motions] of Object.entries(detailMotion)) {
-    if (!compositions.has(name) || compositions.get(name) || Object.hasOwn(recipes, name)) {
+  const detailNames = new Set(spec.detailMotion ?? []);
+  if (Object.keys(detailMotion).some((name) => !detailNames.has(name))) {
+    throw new Error('Unregistered detail motion target in metadata/animated.json');
+  }
+  for (const name of detailNames) {
+    const motions = detailMotion[name];
+    if (!Object.hasOwn(detailMotion, name) || !compositions.has(name) || compositions.get(name) || Object.hasOwn(recipes, name)) {
       throw new Error(`Unexpected detail motion target: ${name}`);
     }
     recipes[name] = { split: true, motions };
