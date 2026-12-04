@@ -77,7 +77,8 @@ not a generic wiggle:
   the glass and base stay fixed. Do not add rays to variants drawn without them.
 - Standalone numbers use the calendar's downward counter roll. Keep the
   enclosing frame still and roll each complete digit rather than its strokes.
-- Trace geometric outlines in place instead of squeezing or stretching them.
+- Trace closed geometric outlines from start to finish, then hold the complete
+  drawing. Do not retract partway and reverse.
   When a shape has an enclosing frame, trace the inner detail and keep the frame still.
 - Write currency marks as connected pen strokes, not as the path fragments at
   their intersections. Draw the main letterform before its crossbars or ticks.

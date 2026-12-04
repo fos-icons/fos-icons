@@ -343,10 +343,17 @@ test('geometric strokes draw in place while enclosing frames stay still', () => 
     ['triangle-circle', 1, 0], ['cylinder', 1, 0],
   ]) {
     const css = /<style>(.*?)<\/style>/.exec(built[name])[1];
-    assert.match(css, new RegExp(`\\.fa-${name}-${part}\\{animation:`), name);
+    assert.match(css, new RegExp(`\\.fa-${name}-${part}\\{(?:stroke-dasharray:1;)?animation:`), name);
     assert.match(css, /stroke-dashoffset/);
     assert.doesNotMatch(css, /transform:/, name);
     if (frame !== undefined) assert.doesNotMatch(css, new RegExp(`\\.fa-${name}-${frame}\\{`), name);
+  }
+});
+
+test('closed Shapes outline loops start empty and trace the entire path before holding', () => {
+  for (const name of ['circle', 'capsule-horizontal', 'capsule-vertical', 'diamond', 'diamond-square', 'hexagon-rounded', 'ellipse-vertical', 'trapezoid']) {
+    const css = /<style>(.*?)<\/style>/.exec(built[name])[1];
+    assert.match(css, /0%\{stroke-dashoffset:-?1\}\d+(?:\.\d+)?%,100%\{stroke-dashoffset:0\}/, name);
   }
 });
 
@@ -359,6 +366,23 @@ test('asterisk variants share the original cadence and turn one spoke', () => {
     assert.match(built[name], new RegExp(`35%,100%\\{transform:rotate\\(${angle}deg\\)\\}`));
     assert.equal(normalize(name, angle), reference);
   }
+});
+
+test('infinity draws both lobes as one closed figure eight', () => {
+  const svg = built.infinity;
+  const path = /<path pathLength="1"[^>]+d="([^"]+)"/.exec(svg)[1];
+  assert.equal((path.match(/M/g) ?? []).length, 1);
+  assert.equal((path.match(/ 12 12C/g) ?? []).length, 2);
+  assert.match(path, /Z$/);
+  assert.match(svg, /0%\{stroke-dashoffset:1\}68%,100%\{stroke-dashoffset:0\}/);
+});
+
+test('save draws the label and moves the shutter latch while the shell and shutter stay still', () => {
+  const [, css] = /<style>(.*?)<\/style>/.exec(built.save);
+  assert.doesNotMatch(css, /\.fa-save-[01]\{/);
+  assert.match(css, /\.fa-save-2\{stroke-dasharray:1;animation:/);
+  assert.match(css, /\.fa-save-3\{[^}]*animation:fa-save-m1 /);
+  assert.match(css, /@keyframes fa-save-m1\{25%\{transform:translateY\(\.75px\)\}/);
 });
 
 test('replacement motion acts on the icon detail, not its supporting frame', () => {
