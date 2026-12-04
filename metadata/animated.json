@@ -338,6 +338,12 @@
         }
       ]
     },
+    "asterisk-8": {
+      "motions": [{ "type": "spin", "parts": [0], "deg": 45, "hold": 0.65, "dur": 1.7 }]
+    },
+    "asterisk-12": {
+      "motions": [{ "type": "spin", "parts": [0], "deg": 30, "hold": 0.65, "dur": 1.7 }]
+    },
     "atom": {
       "motions": [
         {

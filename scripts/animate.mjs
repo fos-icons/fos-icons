@@ -29,6 +29,7 @@ import { weatherChoreography } from './weather-motion.mjs';
 import { animateCrossedTool, workspaceMotion } from './workspace-motion.mjs';
 import { clipPaper, directionCategories, directionMotion, holdPenDrawing } from './navigation-communication-motion.mjs';
 import { commerceCategory, commerceMotion } from './data-commerce-motion.mjs';
+import { detailMotion } from './detail-motion.mjs';
 
 export { animateSvg, parseParts, MOTION_TYPES } from './animate-core.mjs';
 
@@ -47,6 +48,12 @@ export async function buildAnimated(root = ROOT) {
   const out = {};
   const regular = (name) => readFile(resolve(root, 'icons/regular', `${name}.svg`), 'utf8');
   const recipes = { ...spec.icons };
+  for (const [name, motions] of Object.entries(detailMotion)) {
+    if (!compositions.has(name) || compositions.get(name) || Object.hasOwn(recipes, name)) {
+      throw new Error(`Unexpected detail motion target: ${name}`);
+    }
+    recipes[name] = { split: true, motions };
+  }
   if (spec.animateDataCommerce) {
     for (const { name, category, composition } of icons) {
       if (category !== commerceCategory || Object.hasOwn(recipes, name)) continue;

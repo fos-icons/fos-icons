@@ -35,7 +35,8 @@ test('the static drawing is the rest pose: same geometry as Regular', async () =
     const joined = (parts) => parts.map((p) => `${p.translate}|${p.d}`).join(' ');
     const original = parseParts(regular);
     const animated = parseParts(regular, spec.icons[name]);
-    assert.equal(animated.map((p) => p.d).join(''), original.map((p) => p.d).join('').replace(/\s+(?=M)/g, ''), name);
+    const geometry = (parts) => parts.map((p) => p.d).join('').replace(/\s+(?=M)/g, '');
+    assert.equal(geometry(animated), geometry(original), name);
     assert.ok(joined(animated));
   }
 });
@@ -346,6 +347,32 @@ test('geometric strokes draw in place while enclosing frames stay still', () => 
     assert.match(css, /stroke-dashoffset/);
     assert.doesNotMatch(css, /transform:/, name);
     if (frame !== undefined) assert.doesNotMatch(css, new RegExp(`\\.fa-${name}-${frame}\\{`), name);
+  }
+});
+
+test('asterisk variants share the original cadence and turn one spoke', () => {
+  const normalize = (name, angle) => built[name].match(/<style>(.*?)<\/style>/)[1]
+    .replaceAll(`fa-${name}`, 'fa-asterisk')
+    .replace(`rotate(${angle}deg)`, 'rotate(SPOKE)');
+  const reference = normalize('asterisk', 60);
+  for (const [name, angle] of [['asterisk-8', 45], ['asterisk-12', 30]]) {
+    assert.match(built[name], new RegExp(`35%,100%\\{transform:rotate\\(${angle}deg\\)\\}`));
+    assert.equal(normalize(name, angle), reference);
+  }
+});
+
+test('replacement motion acts on the icon detail, not its supporting frame', () => {
+  for (const [name, parts, cue] of [
+    ['bookmark-check', [1], /stroke-dashoffset/],
+    ['crane', [4], /scaleY\(1\.25\)/],
+    ['fingerprint-scan', [4, 5, 7, 8, 6], /stroke-dashoffset/],
+    ['monitor-lock', [5], /stroke-dashoffset/],
+    ['shield-tick', [1], /stroke-dashoffset/],
+  ]) {
+    const css = built[name].match(/<style>(.*?)<\/style>/)[1];
+    const animated = [...css.matchAll(new RegExp(`\\.fa-${name}-(\\d+)\\{[^}]*animation:`, 'g'))].map(([, i]) => Number(i));
+    assert.deepEqual(animated, parts, name);
+    assert.match(css, cue, name);
   }
 });
 
