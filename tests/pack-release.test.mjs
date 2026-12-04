@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
-import { mkdir, mkdtemp, readFile, rm, symlink, unlink, writeFile } from 'node:fs/promises';
+import { copyFile, mkdir, mkdtemp, readFile, rm, symlink, unlink, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { test } from 'node:test';
@@ -85,11 +85,11 @@ test('packs installable free and Pro packages without exposing the other tier', 
   await writeFile(path.join(source, 'dist/private-source.json'), '{}');
 
   const app = path.join(scratch, 'app');
-  await mkdir(app);
-  await writeFile(path.join(app, 'package.json'), '{"private":true,"type":"module"}');
+  const vendor = path.join(app, 'vendor');
+  await mkdir(vendor, { recursive: true });
   const proLicense = await readFile(new URL('../PRO-LICENSE.md', import.meta.url), 'utf8');
   const mitLicense = await readFile(new URL('../LICENSE', import.meta.url), 'utf8');
-  const archives = [];
+  const dependencies = {};
   for (const tier of ['free', 'pro']) {
     const target = path.join(scratch, tier);
     await mkdir(target);
@@ -114,9 +114,16 @@ test('packs installable free and Pro packages without exposing the other tier', 
     assert(!files.some(({ path: file }) => file.includes('private-source')));
     const absent = tier === 'pro' ? ['regular', 'filled'] : ['duocolor', 'duotone'];
     assert(!files.some(({ path: file }) => absent.some((style) => file.includes(`/${style}/`))));
-    archives.push(path.join(target, filename));
+    await copyFile(path.join(target, filename), path.join(vendor, filename));
+    dependencies[manifest.name] = 'file:vendor/' + filename;
   }
-  execFileSync('npm', ['install', '--offline', '--ignore-scripts', '--no-audit', '--no-fund', ...archives], { cwd: app });
+  await writeFile(path.join(app, 'package.json'), JSON.stringify({ private: true, type: 'module', dependencies }));
+  const npmOptions = ['--offline', '--ignore-scripts', '--no-audit', '--no-fund'];
+  execFileSync('npm', ['install', '--package-lock-only', ...npmOptions], { cwd: app });
+  const lock = await readFile(path.join(app, 'package-lock.json'), 'utf8');
+  assert.deepEqual(JSON.parse(lock).packages[''].dependencies, dependencies);
+  execFileSync('npm', ['ci', ...npmOptions], { cwd: app });
+  assert.equal(await readFile(path.join(app, 'package-lock.json'), 'utf8'), lock);
   const free = path.join(app, 'node_modules/@fos-icons/react');
   const pro = path.join(app, 'node_modules/@fos-icons-pro/react');
   assert.equal(await readFile(path.join(free, 'LICENSE'), 'utf8'), mitLicense);
