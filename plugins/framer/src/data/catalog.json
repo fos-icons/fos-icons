@@ -7900,6 +7900,19 @@
       "aliases": []
     },
     {
+      "name": "equal-circle",
+      "category": "Shapes",
+      "tags": [
+        "equals",
+        "equal sign",
+        "math",
+        "equivalent",
+        "comparison",
+        "parity"
+      ],
+      "aliases": []
+    },
+    {
       "name": "equal-not",
       "category": "Essentials",
       "tags": [
@@ -9251,6 +9264,19 @@
         "milestone",
         "marker",
         "country"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "flame",
+      "category": "Essentials",
+      "tags": [
+        "fire",
+        "heat",
+        "streak",
+        "trending",
+        "hot",
+        "burn"
       ],
       "aliases": []
     },
@@ -10750,6 +10776,19 @@
       "aliases": []
     },
     {
+      "name": "home-database",
+      "category": "Navigation",
+      "tags": [
+        "house",
+        "local storage",
+        "data",
+        "server",
+        "backup",
+        "homelab"
+      ],
+      "aliases": []
+    },
+    {
       "name": "home-door",
       "category": "Navigation",
       "tags": [
@@ -10759,6 +10798,19 @@
         "residence",
         "building",
         "entry"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "home-garage",
+      "category": "Navigation",
+      "tags": [
+        "vehicle storage",
+        "house",
+        "parking",
+        "garage door",
+        "carport",
+        "building"
       ],
       "aliases": []
     },
@@ -10859,6 +10911,19 @@
       "aliases": [
         "interface/home-window"
       ]
+    },
+    {
+      "name": "honeycomb",
+      "category": "Shapes",
+      "tags": [
+        "hexagons",
+        "cluster",
+        "cells",
+        "polygon",
+        "beehive",
+        "grid"
+      ],
+      "aliases": []
     },
     {
       "name": "hoop-basketball",
@@ -16497,6 +16562,19 @@
       "aliases": []
     },
     {
+      "name": "radar-rings",
+      "category": "Shapes",
+      "tags": [
+        "scan",
+        "signal",
+        "pulse",
+        "detector",
+        "concentric",
+        "tracking"
+      ],
+      "aliases": []
+    },
+    {
       "name": "radiation",
       "category": "Health & medical",
       "tags": [
@@ -16761,6 +16839,19 @@
         "donut",
         "hoop",
         "loop"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "road",
+      "category": "Transport & space",
+      "tags": [
+        "highway",
+        "roadway",
+        "route",
+        "street",
+        "lanes",
+        "driving"
       ],
       "aliases": []
     },
@@ -21654,7 +21745,7 @@
     },
     {
       "name": "Essentials",
-      "count": 95
+      "count": 96
     },
     {
       "name": "Files",
@@ -21686,7 +21777,7 @@
     },
     {
       "name": "Navigation",
-      "count": 177
+      "count": 179
     },
     {
       "name": "Professions",
@@ -21702,7 +21793,7 @@
     },
     {
       "name": "Shapes",
-      "count": 75
+      "count": 78
     },
     {
       "name": "Sports & fitness",
@@ -21714,7 +21805,7 @@
     },
     {
       "name": "Transport & space",
-      "count": 42
+      "count": 43
     },
     {
       "name": "Weather",
