@@ -126,6 +126,9 @@ cadence. The speed multiplier scales durations and delays together.
 When one icon in a family is animated, animate the rest of the family
 with the same motion logic (every chevron, not just one). Leave an icon
 unanimated rather than adding a generic whole-icon move.
+All asterisks turn by one spoke and hold, with the same rhythm at every
+spoke count. Keep badges, screens, and mounts still when an inner mark,
+scan, or tool part can show the action instead.
 
 **Code rules** (the generator enforces these):
 

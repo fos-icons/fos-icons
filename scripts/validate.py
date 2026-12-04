@@ -221,6 +221,7 @@ def validate_library(root):
     if animated_spec.exists():
         spec = json.loads(animated_spec.read_text(encoding="utf-8"))
         animated = set(spec.get("icons", {}))
+        animated.update(spec.get("detailMotion", []))
         if spec.get("animateCompositions"):
             animated.update(row.get("name") for row in icons if row.get("composition"))
         if spec.get("animateWeather"):

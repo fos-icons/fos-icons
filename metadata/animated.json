@@ -5,6 +5,20 @@
   "animateWorkspace": true,
   "animateNavigationAndCommunication": true,
   "animateDataCommerce": true,
+  "detailMotion": [
+    "award-check", "bookmark-add", "bookmark-check", "bookmark-minus", "camera-plus", "music-note-plus",
+    "package-check", "package-minus", "package-plus", "volume-minus", "volume-plus",
+    "blueprint", "brick-wall", "copyright", "crane", "drill", "excavator", "hammer", "handcuffs",
+    "hard-hat", "legal-document", "person-doctor", "person-engineer", "person-judge", "person-lawyer",
+    "person-professional", "pickaxe", "police-badge", "police-cap", "prison", "registered",
+    "road-barrier", "scales", "sheriff-star", "trademark", "traffic-cone", "trowel",
+    "encryption", "face-id-square", "fingerprint", "fingerprint-scan", "firewall", "id-badge", "id-card",
+    "incognito", "iris-scan", "key-card", "key-skeleton", "keyhole-circle", "laptop-shield", "lock-dots",
+    "log-in-circle", "log-out-circle", "monitor-lock", "monitor-shield", "passcode-lock", "password",
+    "password-manager", "phone-lock", "shield", "shield-alert", "shield-block", "shield-dollar",
+    "shield-dots", "shield-keyhole", "shield-lock", "shield-off", "shield-plus", "shield-star",
+    "shield-tick", "shield-user", "shield-zap", "signature", "siren", "unlock", "usb-lock"
+  ],
   "description": "Animated icons built from Regular artwork by scripts/animate.mjs. `source` builds from another Regular icon; `add` borrows parts from others. Parts are paths in source order (subpaths too when split is true), then added parts; origins are 24px-grid coordinates.",
   "icons": {
     "activity": {
@@ -337,6 +351,12 @@
           "dur": 1.7
         }
       ]
+    },
+    "asterisk-8": {
+      "motions": [{ "type": "spin", "parts": [0], "deg": 45, "hold": 0.65, "dur": 1.7 }]
+    },
+    "asterisk-12": {
+      "motions": [{ "type": "spin", "parts": [0], "deg": 30, "hold": 0.65, "dur": 1.7 }]
     },
     "atom": {
       "motions": [
