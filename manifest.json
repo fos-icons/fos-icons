@@ -8,12 +8,12 @@
     "regular",
     "filled"
   ],
-  "iconCount": 1602,
+  "iconCount": 1609,
   "source": {
     "type": "figma",
     "fileKey": "5zcUV9E4Bu8FSssDfhyOWw",
-    "exportedOn": "2026-11-21",
-    "componentPairs": 1535,
+    "exportedOn": "2026-12-04",
+    "componentPairs": 1542,
     "excludedBrands": [
       "chrome-cast",
       "figma",
@@ -30856,6 +30856,57 @@
       }
     },
     {
+      "name": "equal-circle",
+      "category": "Shapes",
+      "tags": [
+        "equals",
+        "equal sign",
+        "math",
+        "equivalent",
+        "comparison",
+        "parity"
+      ],
+      "aliases": [],
+      "componentSet": "393:3375",
+      "source": {
+        "regular": "393:3374",
+        "filled": "393:89771"
+      },
+      "keyline": {
+        "key": "Circle",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/equal-circle.svg",
+        "filled": "icons/filled/equal-circle.svg"
+      },
+      "sha256": {
+        "regular": "dcb52bc15b0a6925e8693928fbaf9a2c30503ce9e21dc6aa069007949c18dff4",
+        "filled": "94564e793dba13d1be1a705a8dda31d80bbd1de534a3074724acd65498a4b438"
+      },
+      "sizes": {
+        "16": {
+          "regular": "fcb38c194819777aadc43629ae4e96031f55ab813c50925a386ba77a3454b753",
+          "filled": "d5f2f48cb68398583660e1bd973ab8461673e18cc891ec729b184ea4e3184e18"
+        },
+        "32": {
+          "regular": "95811dbe27cb9c42d8e21c0e63f71421db5e01730e70c8135202770d7644e86c",
+          "filled": "df0d885dd07d2db13c62c6c83d88459380de173d8e3462dbd713c59255642adf"
+        },
+        "48": {
+          "regular": "454c495eb1e0e396bc5e96a4bcbbdd33b38a593291c50dc3394cfb97965226a1",
+          "filled": "79a2a4daf028c92d171a40ebedd8732eb5d6ab6e972e8eee585b3c98698c9bb5"
+        },
+        "64": {
+          "regular": "335c6e7bb9ba36837e9c0450d0990c238b8564d7a5e2fb1d21fdff171d035222",
+          "filled": "3742da096fbf32704597fb010a4d21895e941f7a567d5d9abb5e3a4946efd68e"
+        }
+      }
+    },
+    {
       "name": "equal-not",
       "category": "Essentials",
       "tags": [
@@ -36365,6 +36416,57 @@
         "64": {
           "regular": "302c2140fd657d5eff1fa7c2c93ca1a186ed0a9a0cc63559197155a5d801694d",
           "filled": "dc5debd51fb900a252232686bb62a6886f977a4d995f352977b0a253f86a25f5"
+        }
+      }
+    },
+    {
+      "name": "flame",
+      "category": "Essentials",
+      "tags": [
+        "fire",
+        "heat",
+        "streak",
+        "trending",
+        "hot",
+        "burn"
+      ],
+      "aliases": [],
+      "componentSet": "393:3355",
+      "source": {
+        "regular": "393:3354",
+        "filled": "393:89459"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/flame.svg",
+        "filled": "icons/filled/flame.svg"
+      },
+      "sha256": {
+        "regular": "ffb7d68a80ce29e189b1b83bfef73192ebc8b9b8cd0cd3a77c86dabe0288c6ec",
+        "filled": "d5f76ec1f501d02454cfc9db03e08cac048b9a6ecf6107843b7d60f4c7dcb0c2"
+      },
+      "sizes": {
+        "16": {
+          "regular": "9fafcbcd5ff383abe63fb20bc898067315ad6979532709c33740c911d6088952",
+          "filled": "26dae1daedfa19d72a0404b562fea316b31df83fa2b316a4729c41183b3a7e32"
+        },
+        "32": {
+          "regular": "23dca3c69861f6b46ffa9905cc724e8583eb38b8970a792f0bc796556d863ba2",
+          "filled": "3e9b56ba09f04ce84685c433be53fb2407daced8c4e27be3ece3bd829755a27a"
+        },
+        "48": {
+          "regular": "e20973425d3e878335578753682a4343e018aa65e0cc46da09a80f08eae2c050",
+          "filled": "146cbfcc3b556a23cb0129b73e4fe312a479134e5bd2ead6781f5c82db6039f1"
+        },
+        "64": {
+          "regular": "024375e708c15911e1317c3f29dbad93427f43be816f49138e4c8a6e68866ba5",
+          "filled": "9e3f4886e934cd9c0e145f98803bc6eb4365cf070980ecce148dbd1600bab3d3"
         }
       }
     },
@@ -42128,6 +42230,57 @@
       }
     },
     {
+      "name": "home-database",
+      "category": "Navigation",
+      "tags": [
+        "house",
+        "local storage",
+        "data",
+        "server",
+        "backup",
+        "homelab"
+      ],
+      "aliases": [],
+      "componentSet": "393:3406",
+      "source": {
+        "regular": "393:3405",
+        "filled": "393:89541"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/home-database.svg",
+        "filled": "icons/filled/home-database.svg"
+      },
+      "sha256": {
+        "regular": "1bd58e375fe146c45286864b9a5cd3430c5164790b14486c77a72f704db1b884",
+        "filled": "d7791fe8da04c98eea95e0ec0baecb4fb0bf5f774de43076821decf8b90f610f"
+      },
+      "sizes": {
+        "16": {
+          "regular": "3c51467529eeda1266e493788958714f6eb2d7d08222e38fc0dcae73a166371e",
+          "filled": "1c824bea1c362a4315b1c4e70757988572ea5229d7e97ef1ae9d05826157d22b"
+        },
+        "32": {
+          "regular": "9b7da759ab3675c0ba6c1def0954178db855ea7b5d754b33dcbd25988478aa37",
+          "filled": "b94a7cf27dc3b4f9c647834c4cc5de579a104256b786384018866bd2470358e0"
+        },
+        "48": {
+          "regular": "3a2d023f2f29f7dcf0af0e615aef25fa1187151d68791d4d60dd81ac66a98700",
+          "filled": "ec4b53ea8b8a98d4585cd9486fd4128389e560095124987b01c5905177afa123"
+        },
+        "64": {
+          "regular": "4c1a8084d6f1914b0ed0d04beeb14ad1d65cfd1b4c41c89e401826991f2af885",
+          "filled": "05a454534673c0df56fc8b868cef0086aff4f75c5cbe49aba3af1ce3895184b2"
+        }
+      }
+    },
+    {
       "name": "home-door",
       "category": "Navigation",
       "tags": [
@@ -42175,6 +42328,57 @@
         "64": {
           "regular": "b418691031fdce4d26959d40462cffe1b2d2fd99a4458575fec688c28480d650",
           "filled": "eecb5b6c39ce330074479b70f1a4f4b329ab0405980212e27915ed3eae9645a9"
+        }
+      }
+    },
+    {
+      "name": "home-garage",
+      "category": "Navigation",
+      "tags": [
+        "vehicle storage",
+        "house",
+        "parking",
+        "garage door",
+        "carport",
+        "building"
+      ],
+      "aliases": [],
+      "componentSet": "393:3415",
+      "source": {
+        "regular": "393:3414",
+        "filled": "394:90071"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/home-garage.svg",
+        "filled": "icons/filled/home-garage.svg"
+      },
+      "sha256": {
+        "regular": "4a1e49cc8c7bf8a0e75d3d6c321575e54908d98662da34b6fedb48508b4569a3",
+        "filled": "5615d738bd348f3bf7ed9f40c5acc438b352cf58f7079aa7019d2be0545e1dfb"
+      },
+      "sizes": {
+        "16": {
+          "regular": "671a56c91470e1dbaac1f9210760831190f5ad53ac6d33bdae4fbf11c2d7c3ce",
+          "filled": "139779c904d68c737b19756ce9ae3bf81e8d7880d790235d7fb2262537aaa911"
+        },
+        "32": {
+          "regular": "252d476d5e81ec9916643c787ad39befeed5ab3930613e340915539828c8d6b8",
+          "filled": "d6cbf315583e4b401baa65f89a9aae69a52f3f70a0570d101a7b1c9c231f7aec"
+        },
+        "48": {
+          "regular": "8b64b3aad955f11aeb8828b8edb0c7d0a2b390a60b3abd963fe238f111c86934",
+          "filled": "79fddf53809590514d1450438bab24b4a5b16ba5d0f1d4dc8879ff6142544173"
+        },
+        "64": {
+          "regular": "c8c8b023edd6845596ba1ae2d47c55fb19d86d1cbaf9b934181ae37d396c25aa",
+          "filled": "b271d52af0356b263d992823c69c22598dc84e8cb640f25636946f411e8b471f"
         }
       }
     },
@@ -42546,6 +42750,57 @@
         "modifier": "home",
         "position": "bottom-right",
         "fit": null
+      }
+    },
+    {
+      "name": "honeycomb",
+      "category": "Shapes",
+      "tags": [
+        "hexagons",
+        "cluster",
+        "cells",
+        "polygon",
+        "beehive",
+        "grid"
+      ],
+      "aliases": [],
+      "componentSet": "393:3386",
+      "source": {
+        "regular": "393:3385",
+        "filled": "393:89857"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/honeycomb.svg",
+        "filled": "icons/filled/honeycomb.svg"
+      },
+      "sha256": {
+        "regular": "df3f95f562c976aa25bf66aeeee932fea8b3987a42353dbd460401df28bd90cd",
+        "filled": "2b505eb0435e5963ee319bccc32905aecb7fe1e777d3a7d2c25af9230edae1da"
+      },
+      "sizes": {
+        "16": {
+          "regular": "6371fdf58cdb0a38f485f35f34afe9cfede517ea2b080ac1b54aa3e71c51bbfd",
+          "filled": "2f150630eda26de5876513b4ab84f79781c1436e9c017004f33a83b629f62002"
+        },
+        "32": {
+          "regular": "1e5b09bdca98074bf348156da80a912b7d50a048feb00a2c76025ab42f46f929",
+          "filled": "53fac2d08f1282d6c2a7e0221c5f1052dd2772bd39c0343c60ab73dc35854e35"
+        },
+        "48": {
+          "regular": "17a5604e8b74cb339b8ff7382731b07415f8e791d7539c6e1ea6b1bdcf6b6e15",
+          "filled": "3162665091002c1cb99e45c143e08e6b1eae26b1af6753eb30564273f9d144d1"
+        },
+        "64": {
+          "regular": "ce5b8ac2fd3f6ec1e8d2ed4947f75796ccefa5882472ee05e6a2dd1c507a79f0",
+          "filled": "3f3590594a34f3cfb85f08dfdc8943f1989af8b171c1d2d604d82e4fa2308f63"
+        }
       }
     },
     {
@@ -64254,6 +64509,57 @@
       }
     },
     {
+      "name": "radar-rings",
+      "category": "Shapes",
+      "tags": [
+        "scan",
+        "signal",
+        "pulse",
+        "detector",
+        "concentric",
+        "tracking"
+      ],
+      "aliases": [],
+      "componentSet": "393:3366",
+      "source": {
+        "regular": "393:3365",
+        "filled": "393:89674"
+      },
+      "keyline": {
+        "key": "Circle",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/radar-rings.svg",
+        "filled": "icons/filled/radar-rings.svg"
+      },
+      "sha256": {
+        "regular": "bbeef99d05079d58c3e57ba7c53d99cc4014537a56aae1cf81cde278cc1b722d",
+        "filled": "fa8c9051eac42c8b4f8fb2a3fe1b11cab67a6431d31b50ac2b7b134bf38849e3"
+      },
+      "sizes": {
+        "16": {
+          "regular": "089a90da081bc33b13fdeffbbba2c137d4b590d0affe00e35016ca49f441a87f",
+          "filled": "0a5c9a58900bd19ecf2d25ddbca506810551a38ddf92b58ec16a3fffb38a9e4e"
+        },
+        "32": {
+          "regular": "21e7a5c4513ff3e3a35d4bb15039c09e2663de7742d5e202df805db0caaab15b",
+          "filled": "c5443d6512d708cb67fed69240f6ab7bca7e59edf7345892c3a6ea4d694fdda7"
+        },
+        "48": {
+          "regular": "9766725ea617b2eb8fe7684c3a80b80ffd851633296d3a66b3c4fc9880b36138",
+          "filled": "b80398398a017c4c589fac2a44f103fae90f2f6033649275e0ab69f203ffb713"
+        },
+        "64": {
+          "regular": "c496f4b25718534dab7360f4e511ecb0fe410ae33235bd656f40182306c17ada",
+          "filled": "69c2fe6c89bd59c99eb39d5f4f26ad08e105b69a8b2c75ee35e5207075e462c0"
+        }
+      }
+    },
+    {
       "name": "radiation",
       "category": "Health & medical",
       "tags": [
@@ -65284,6 +65590,57 @@
         "64": {
           "regular": "8acddfd554496edd91276b22f155cf6639e2e9a4386ff8da20ceaf4510c33a81",
           "filled": "35852186a22c4987bc8d9834eaeae1d9ed0fa6a89c2c6805c084589e42c1f8fa"
+        }
+      }
+    },
+    {
+      "name": "road",
+      "category": "Transport & space",
+      "tags": [
+        "highway",
+        "roadway",
+        "route",
+        "street",
+        "lanes",
+        "driving"
+      ],
+      "aliases": [],
+      "componentSet": "393:3395",
+      "source": {
+        "regular": "393:3394",
+        "filled": "394:89987"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/road.svg",
+        "filled": "icons/filled/road.svg"
+      },
+      "sha256": {
+        "regular": "3bf9fb643040fcb750d7c342556b2f603243540d75af40475209ad39e10fc371",
+        "filled": "e8cfb1dafc99be685c048b3e5514abf4adc6063fb266774e8c0426d2b924c03e"
+      },
+      "sizes": {
+        "16": {
+          "regular": "6897fa2c34ddbc8974678ecf58826f94a8f92b570c415c51fe0b9db6043e854c",
+          "filled": "749c3aeda3f58277cf70c6ce4633a159d51b4d892c07f3922af0595cf7c04586"
+        },
+        "32": {
+          "regular": "e979da0acb8d9a02029e9a21893893ff2c3f392ab7ed04283d1dea5a00530d2c",
+          "filled": "417b446e619deaf929c8e79fed410c37a8456c50d01ba1938040406466e9fd7a"
+        },
+        "48": {
+          "regular": "e681a10dd464b11750583d042e304a85e580b4d967636c9e95c3b848af5ff7b4",
+          "filled": "a72e1677fc96494046513dc54d098b6a92b76549ac6c2e37cad1227fac5b749d"
+        },
+        "64": {
+          "regular": "8d881a824962319467b62496bf21eef4e1e6dda6d6a6ee2265a82f4eec65b2a0",
+          "filled": "607afad6b2954fa85b1c7c684be36b5ec02829fab20514fbadcf6163b936293e"
         }
       }
     },

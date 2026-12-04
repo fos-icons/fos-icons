@@ -1052,6 +1052,44 @@
       "sha256": "803f217b51f0f774847097e5e16149830877bf09e9da7fbd2ce6a203d62f55cc"
     },
     {
+      "name": "database",
+      "label": "Database",
+      "group": "commerce",
+      "source": "393:89440",
+      "sourceGlyph": "393:89442",
+      "width": 10,
+      "height": 10,
+      "defaultPosition": "bottom-right",
+      "clearance": 1.25,
+      "colors": {
+        "light": {
+          "primary": "#245B9E",
+          "glyph": "#FFFFFF"
+        },
+        "dark": {
+          "primary": "#93C5FD",
+          "glyph": "#141414"
+        }
+      },
+      "allowedPositions": [
+        "bottom-right"
+      ],
+      "positions": {
+        "bottom-right": {
+          "x": 11.62,
+          "y": 11.78,
+          "clearance": [
+            {
+              "windingRule": "EVENODD",
+              "data": "M0 0H24V24H0Z M10.75 13.95 C10.75 11.8 13.2 10.78 16.62 10.78 C20.04 10.78 22.49 11.8 22.49 13.95 V19.6 C22.49 21.76 20.04 22.78 16.62 22.78 C13.2 22.78 10.75 21.76 10.75 19.6Z"
+            }
+          ]
+        }
+      },
+      "file": "modifiers/database.svg",
+      "sha256": "9e1d3b5fba929a60a6e96c773dd11bd016469d57e80aebbf205530a39157c071"
+    },
+    {
       "name": "dollar",
       "label": "Dollar",
       "group": "commerce",
