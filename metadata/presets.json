@@ -2126,7 +2126,11 @@
       "base": "settings",
       "modifier": "user",
       "position": "bottom-right",
-      "fit": null,
+      "fit": {
+        "scale": 0.95,
+        "x": 0,
+        "y": 0
+      },
       "source": {
         "regular": "31:6144",
         "filled": "33:40014",
