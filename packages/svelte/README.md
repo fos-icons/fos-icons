@@ -1,7 +1,7 @@
 # Svelte Fos Icons
 
-Fos Icons for Svelte 5.20 and later: 1,602 icons in Regular and Filled.
-Duocolor and Duotone are Pro styles and are not part of this package. The 3,186 components are generated from the canonical SVGs
+Fos Icons for Svelte 5.20 and later: 1,618 icons in Regular and Filled.
+Duocolor and Duotone are Pro styles and are not part of this package. The components are generated from the canonical SVGs
 in `fos-icons/fos-icons` without changing their geometry, transparent cutouts,
 or default 1.25px strokes. Third-party brand assets are not included.
 
