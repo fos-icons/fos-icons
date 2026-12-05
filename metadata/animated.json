@@ -21,6 +21,75 @@
   ],
   "description": "Animated icons built from Regular artwork by scripts/animate.mjs. `source` builds from another Regular icon; `add` borrows parts from others. Parts are paths in source order (subpaths too when split is true), then added parts; origins are 24px-grid coordinates.",
   "icons": {
+    "equal-circle": {
+      "split": true,
+      "motions": [
+        {
+          "type": "keyframes",
+          "parts": [1],
+          "dur": 1.55,
+          "delay": 0,
+          "frames": {
+            "16%": "transform:translate(2px,0px)",
+            "31%,40%": "transform:translate(-1px,0px)",
+            "62%,100%": "transform:none"
+          }
+        },
+        {
+          "type": "keyframes",
+          "parts": [2],
+          "dur": 1.55,
+          "delay": 0,
+          "frames": {
+            "16%": "transform:translate(-2px,0px)",
+            "31%,40%": "transform:translate(1px,0px)",
+            "62%,100%": "transform:none"
+          }
+        }
+      ]
+    },
+    "honeycomb": {
+      "motions": [
+        {
+          "type": "draw",
+          "parts": [0, 1, 2],
+          "dur": 2.2,
+          "span": 0.7
+        }
+      ]
+    },
+    "radar-rings": {
+      "motions": [
+        {
+          "type": "spin",
+          "parts": [1],
+          "deg": 90,
+          "hold": 0.4,
+          "dur": 2,
+          "origin": [12, 12]
+        },
+        {
+          "type": "spin",
+          "parts": [2],
+          "deg": -90,
+          "hold": 0.4,
+          "dur": 2,
+          "origin": [12, 12]
+        }
+      ]
+    },
+    "road": {
+      "split": true,
+      "motions": [
+        {
+          "type": "fade",
+          "parts": [2, 3, 4],
+          "dur": 1.8,
+          "stagger": 0.18,
+          "min": 0.2
+        }
+      ]
+    },
     "closed-captions": {
       "motions": [
         {
