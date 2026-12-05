@@ -6,6 +6,11 @@ Changes are recorded under Unreleased until a release is tagged.
 
 ### Changed
 
+- **Animations and Duotone for the December 4 icons (2026-12-05).** Road,
+  Honeycomb, Radar Rings and Equal Circle are now animated, so every icon
+  added on December 4 has an animated version. Duotone for Flame, Road,
+  Honeycomb, Radar Rings, Equal Circle, Home Database and Garage now uses
+  the light body and dark details of the rest of the library.
 - **Settings gear redraw (2026-12-03).** settings now has 6 teeth with
   softly rounded tips and roots, and a slightly larger hub, at every size.
   Its animation turns 60° to match the new symmetry. settings-user shrinks
