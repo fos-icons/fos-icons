@@ -6,15 +6,15 @@ using the artwork from the core Fos Icons library.
 
 ## Install locally
 
-Build a tarball from this folder and install it in an Angular application.
+From the repository root, build the free Angular archive into an existing
+directory outside the checkout, then install it in your Angular application.
 
 ```sh
-npm ci
-npm pack
+npm run pack:release -- --tier free --framework angular --out /path/to/archives
 ```
 
 ```sh
-npm install /path/to/angular-fos/fos-icons-angular-0.6.0.tgz
+npm install /path/to/archives/fos-icons-angular-0.7.0.tgz
 ```
 
 The package targets Angular 20 through 22 and is tested with Angular 20. It

@@ -11,10 +11,14 @@ the fosicons.com repository.
 | --- | --- | --- |
 | Regular, Filled | Free, MIT | Public npm: `@fos-icons/{react,vue,svelte,solid,angular,react-native}` |
 | Duocolor, Duotone | Pro (Pro and Advanced plans) | `@fos-icons-pro/*` archives, downloaded from Polar. **Never on npm.** |
-| Animated | Not packaged | Website only, for now |
+| Animated Regular | Free | Website only |
+| Animated Duotone | Advanced | Website only, through the authenticated artwork API |
 
 - Public packages must never contain Duocolor, Duotone or Animated artwork.
   That includes file paths, exports, types and the root barrel.
+- Animated artwork stays out of the Pro archives as well. The website requires
+  a paid styles entitlement for Duocolor and Duotone and an Advanced plan for
+  Animated Duotone.
 - Pro archives are not a re-export of the free packages, and the free
   packages do not depend on them. Import paths stay the same apart from the
   scope, for example `@fos-icons/react/regular` and `@fos-icons-pro/react/duotone`.

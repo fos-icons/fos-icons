@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+## 0.7.0
+
+- Added Flame, Radar Rings, Equal Circle, Honeycomb, Road, Home Database and
+  Home Garage in Regular and Filled.
+- Added Closed Captions, Closed Captions Off, Picture In, Picture Out, Plugin,
+  Browser Globe, Traces, Circle Dot Dashed and Hexagon Dot in Regular and
+  Filled. The packages now contain 1,618 icons.
+- Updated the Arrows to Circle, Save, Settings and Settings User artwork.
+
 ## 0.6.0 - 2026-12-03
 
 ### Breaking

@@ -55,10 +55,9 @@ install them from a downloaded file.
 Archives take each package's own version; pass `--version x.y.z` to override.
 Already released MIT versions keep their original license.
 
-**Publishing to npm:** publish only the free archives, for example
-`npm publish /path/to/archives/fos-icons-react-0.6.0.tgz --access public`.
-The framework folders are marked `private` because their development builds
-include Duocolor and Duotone, so `npm publish` from `packages/*` is refused.
+**Publishing to npm:** build and audit the 0.7.0 free archives using the
+[release workflow](PACKAGING.md). The framework folders are marked private to
+prevent direct publication.
 
 ## Plugins
 
