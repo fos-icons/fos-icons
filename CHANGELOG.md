@@ -27,6 +27,11 @@ Changes are recorded under Unreleased until a release is tagged.
 
 ### Added
 
+- **Video, developer and shape icons (2026-12-05).** Added Closed Captions,
+  Closed Captions Off, Picture In, Picture Out, Plugin, Browser Globe,
+  Traces, Circle Dot Dashed and Hexagon Dot in Regular and Filled at all five
+  optical sizes, each with an animated version. The catalog now contains
+  1,618 icons.
 - Added Flame, Radar Rings, Equal Circle, Honeycomb, Road, Home Database,
   and Garage in Regular and Filled at all five optical sizes. Added the
   reusable Database modifier. The catalog now contains 1,609 icons.

@@ -21,6 +21,119 @@
   ],
   "description": "Animated icons built from Regular artwork by scripts/animate.mjs. `source` builds from another Regular icon; `add` borrows parts from others. Parts are paths in source order (subpaths too when split is true), then added parts; origins are 24px-grid coordinates.",
   "icons": {
+    "closed-captions": {
+      "motions": [
+        {
+          "type": "draw",
+          "parts": [1, 2],
+          "dur": 2.2,
+          "retract": 0.83,
+          "span": 0.65
+        }
+      ]
+    },
+    "closed-captions-off": {
+      "split": true,
+      "motions": [
+        {
+          "type": "draw",
+          "parts": [2, 3, 4, 5],
+          "dur": 2.4,
+          "retract": 0.83,
+          "span": 0.7
+        }
+      ]
+    },
+    "picture-in": {
+      "motions": [
+        {
+          "type": "keyframes",
+          "parts": [1, 2],
+          "dur": 2,
+          "frames": {
+            "0%,8%,63%,100%": "transform:none",
+            "28%,42%": "transform:translate(1px,1px)"
+          }
+        }
+      ]
+    },
+    "picture-out": {
+      "motions": [
+        {
+          "type": "keyframes",
+          "parts": [1, 2],
+          "dur": 2,
+          "frames": {
+            "0%,8%,63%,100%": "transform:none",
+            "28%,42%": "transform:translate(-1px,-1px)"
+          }
+        }
+      ]
+    },
+    "plugin": {
+      "motions": [
+        {
+          "type": "keyframes",
+          "parts": [0, 1, 2],
+          "dur": 2,
+          "frames": {
+            "0%,8%,63%,100%": "transform:none",
+            "28%,42%": "transform:translate(0.9px,-0.9px)"
+          }
+        }
+      ]
+    },
+    "browser-globe": {
+      "motions": [
+        {
+          "type": "keyframes",
+          "parts": [3],
+          "origin": [16.65, 16.3],
+          "dur": 2.8,
+          "ease": "linear",
+          "frames": {
+            "0%": "transform:perspective(48px) rotateY(0deg)",
+            "100%": "transform:perspective(48px) rotateY(360deg)"
+          }
+        }
+      ]
+    },
+    "traces": {
+      "split": true,
+      "motions": [
+        {
+          "type": "draw",
+          "parts": [4, 5, 6],
+          "dur": 2.2,
+          "retract": 0.83,
+          "span": 0.65
+        }
+      ]
+    },
+    "circle-dot-dashed": {
+      "motions": [
+        {
+          "type": "spin",
+          "parts": [0],
+          "deg": 45,
+          "hold": 0.4,
+          "dur": 1.8,
+          "origin": [12, 12]
+        }
+      ]
+    },
+    "hexagon-dot": {
+      "motions": [
+        {
+          "type": "spin",
+          "parts": [0],
+          "deg": 60,
+          "hold": 0.4,
+          "dur": 1.8,
+          "origin": [12, 12]
+        }
+      ]
+    },
     "flame": {
       "motions": [
         {
