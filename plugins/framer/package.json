@@ -21,7 +21,7 @@
     "@framer/plugin": "^5.1.0",
     "react": "^18",
     "react-dom": "^18",
-    "vite-plugin-mkcert": "^1"
+    "vite-plugin-mkcert": "^2.1.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
