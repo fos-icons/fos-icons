@@ -121,7 +121,9 @@ Tests enforce the one-`.svelte`-file distribution and exercise exports,
 tree-shaking, SVG pixel parity, prop overrides, accessibility, cutout isolation,
 hydration, reactive updates, and events. A packed-package Vite consumer checks
 mixed root/subpath dependency optimization, client and server builds, and
-hydration; a Svelte/TypeScript fixture checks public imports.
+hydration; a Svelte/TypeScript fixture checks public imports with `svelte-check`
+(TypeScript 5), and the published declarations are checked with TypeScript 7
+under Bundler and NodeNext resolution.
 The core SVG repository is not modified by synchronization or building.
 
 To try the package in another local Svelte app, run

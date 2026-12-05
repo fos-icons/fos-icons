@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
+import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
-import { mkdtemp, readFile, readdir, rm } from 'node:fs/promises';
+import { mkdtemp, readFile, readdir, rm, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import test from 'node:test';
@@ -207,4 +208,30 @@ test('client hydration keeps IDs stable, isolates cutouts, and updates props and
   assert.equal(document.querySelector('svg').getAttribute('width'), '40');
   assert.deepEqual(warnings, []);
   await dom.window.cleanup();
+});
+
+test('TypeScript 7 accepts the published declarations under Bundler and NodeNext resolution', async t => {
+  const directory = await temporary(t);
+  // Inside the package, '@fos-icons/svelte' resolves to itself through the exports map.
+  await writeFile(path.join(directory, 'consumer.ts'), `
+    import type { ComponentProps } from 'svelte';
+    import { CameraRegular, type FosIcon, type IconProps } from '@fos-icons/svelte';
+    import { CameraFilled } from '@fos-icons/svelte/filled';
+    import Camera from '@fos-icons/svelte/regular/camera';
+    export const same: FosIcon = Camera;
+    export const filled: FosIcon = CameraFilled;
+    export const props: ComponentProps<typeof CameraRegular> = {
+      size: 32, color: 'red', title: 'Camera', strokeWidth: 1.5, class: 'icon', 'aria-label': 'Camera',
+    };
+    export const shared: IconProps = props;
+    // @ts-expect-error Size must be a number or CSS length.
+    export const invalid: IconProps = { size: { width: 24 } };
+  `);
+  const tsc = path.join(packageRoot, 'node_modules/typescript7/bin/tsc');
+  for (const [module, resolution] of [['ESNext', 'Bundler'], ['NodeNext', 'NodeNext']]) {
+    execFileSync(process.execPath, [
+      tsc, '--noEmit', '--strict', '--target', 'ES2022', '--module', module, '--moduleResolution', resolution,
+      '--types', '', path.join(directory, 'consumer.ts'),
+    ], { cwd: directory, stdio: 'pipe' });
+  }
 });
