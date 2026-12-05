@@ -8,12 +8,12 @@
     "regular",
     "filled"
   ],
-  "iconCount": 1609,
+  "iconCount": 1618,
   "source": {
     "type": "figma",
     "fileKey": "5zcUV9E4Bu8FSssDfhyOWw",
-    "exportedOn": "2026-12-04",
-    "componentPairs": 1542,
+    "exportedOn": "2026-12-05",
+    "componentPairs": 1551,
     "excludedBrands": [
       "chrome-cast",
       "figma",
@@ -12488,6 +12488,57 @@
       }
     },
     {
+      "name": "browser-globe",
+      "category": "Interfaces",
+      "tags": [
+        "domain",
+        "website",
+        "web",
+        "url",
+        "internet",
+        "hosting"
+      ],
+      "aliases": [],
+      "componentSet": "381:1884",
+      "source": {
+        "regular": "381:1883",
+        "filled": "411:70790"
+      },
+      "keyline": {
+        "key": "Horizontal",
+        "width": 20,
+        "height": 16,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/browser-globe.svg",
+        "filled": "icons/filled/browser-globe.svg"
+      },
+      "sha256": {
+        "regular": "34e73abaa7ceef603119fc66c91b9671212a1fa14c060967760f40bbe7c9ed15",
+        "filled": "0ef8f0d45952d201f8d919f403388f879bbeb872ff2b555b41de4703dc760662"
+      },
+      "sizes": {
+        "16": {
+          "regular": "6332cba32b6bc27d88450101b56045f7b59e1064aa0a71c20948e34361f02ca7",
+          "filled": "c7fa08257f047b5021a774409a0c56f9d8271b44eecac4ea8e2025804578979c"
+        },
+        "32": {
+          "regular": "a63fb8f1caa16206d5862b219bc64377b83ee6bbde7efd0eb882a6efbd0dc95e",
+          "filled": "2cff8d3b62db625dfefd86c55bbbcd5507fdda86d15ad0859eea38c7fb500b0f"
+        },
+        "48": {
+          "regular": "f11514be36057a7ad70b847cca47e36b778da2e3efc6b3484afe99f006f8a013",
+          "filled": "e46c83fb80fdbe173a07516557f87922868f108c8ef99f3573146a073610cd29"
+        },
+        "64": {
+          "regular": "258a7046594ccd6be76868157f6095bd20658abdb50985212e1798d951c2d1c7",
+          "filled": "975a3cd06fedf7ab4f19c30959c3d12f469e837faf2493a514f7172ef9834255"
+        }
+      }
+    },
+    {
       "name": "brush",
       "category": "Workspace",
       "tags": [
@@ -19820,6 +19871,57 @@
       }
     },
     {
+      "name": "circle-dot-dashed",
+      "category": "Shapes",
+      "tags": [
+        "radio",
+        "pending",
+        "in progress",
+        "target",
+        "status",
+        "selected"
+      ],
+      "aliases": [],
+      "componentSet": "388:2807",
+      "source": {
+        "regular": "388:2806",
+        "filled": "411:70887"
+      },
+      "keyline": {
+        "key": "Circle",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/circle-dot-dashed.svg",
+        "filled": "icons/filled/circle-dot-dashed.svg"
+      },
+      "sha256": {
+        "regular": "f799cdb1959b4359ec14f65401a8e7a50e0a64fee0d4849fc62df819bd59d62c",
+        "filled": "de1e5569a6ad49eefe6a27883cdb33148d265dd47b6c6637385ec306b119916b"
+      },
+      "sizes": {
+        "16": {
+          "regular": "fa2697fd67a937078d917d9027ef5724e0612577fa2eabb1a574a143c40ff4c9",
+          "filled": "a006767185d1772738f59a61429873535e64ddac16f5c7f64ae1b7ccc011dbe9"
+        },
+        "32": {
+          "regular": "78f981b321e1563b79dac80964932a0f0e57de3d3d038d6e6fc828b50a798991",
+          "filled": "f36306df9fe6e2bc472605aeb886e52a85cd32c45816c5a89fe8f991ebd9d4e7"
+        },
+        "48": {
+          "regular": "afbb8386b886356d421e0fa791efe7e2c4247767f8cc9d80c022a1644dd73db1",
+          "filled": "273b5c6067f4feb9f2860cc28728f919aa55451d51d856f7d4736ffdcfafd718"
+        },
+        "64": {
+          "regular": "85f91107742883b6c595a8bdbe35273ce3236e8660bb58f5c1323cb8a08283e3",
+          "filled": "9ff86684a9386b602167d0a6b5d01da85771af8b13b82d983c1855b9a1f3fff8"
+        }
+      }
+    },
+    {
       "name": "clapperboard",
       "category": "Media & devices",
       "tags": [
@@ -21044,6 +21146,108 @@
         "modifier": "delete",
         "position": "bottom-right",
         "fit": null
+      }
+    },
+    {
+      "name": "closed-captions",
+      "category": "Media & devices",
+      "tags": [
+        "cc",
+        "subtitles",
+        "accessibility",
+        "video",
+        "transcript",
+        "dialogue"
+      ],
+      "aliases": [],
+      "componentSet": "372:1726",
+      "source": {
+        "regular": "372:1725",
+        "filled": "411:70562"
+      },
+      "keyline": {
+        "key": "Horizontal",
+        "width": 20,
+        "height": 16,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/closed-captions.svg",
+        "filled": "icons/filled/closed-captions.svg"
+      },
+      "sha256": {
+        "regular": "26f4f24a1f7b47f81a4407e045e3bec673da1c3efe962ad47a00d1888ccd971d",
+        "filled": "195a959f5b1e042892eeeccb810d3a9ac67b5d3843c4f903d4a9890f3d82007a"
+      },
+      "sizes": {
+        "16": {
+          "regular": "d5a7f1b094ebb948d94227b7faf593c650c72f857790ab8ad201b3e74ce0fc9e",
+          "filled": "ac730acb4bf8d671415e89eddd77df6e74adcc679d0f1e14c62d7bc2a7fb8de8"
+        },
+        "32": {
+          "regular": "561da8d710aef95ca943de868711ad223d643549904f7a112b37078e9bc13cc0",
+          "filled": "598ec4775b91b54eedaa9d74e16951963dec0484644b4ac15d8d3ac866746852"
+        },
+        "48": {
+          "regular": "f128c40c5f400d3d6b28944dcb0a616900474ece3d5f7f817fe4a1af5030a18c",
+          "filled": "149190017b9c78bb8ea802669f213e001838d225079e815612ccba253f91ab40"
+        },
+        "64": {
+          "regular": "69a946775e528083ef8aca8aac0fc2c730e20b84f9b576663cbaaf4592e9d2d2",
+          "filled": "1ec4680830fb78c5bfe7ef1097f1a470dd9a8f36eba02e37bffbfc12f2431d21"
+        }
+      }
+    },
+    {
+      "name": "closed-captions-off",
+      "category": "Media & devices",
+      "tags": [
+        "cc",
+        "subtitles hidden",
+        "hide text",
+        "disable",
+        "video",
+        "mute"
+      ],
+      "aliases": [],
+      "componentSet": "372:1755",
+      "source": {
+        "regular": "372:1754",
+        "filled": "411:70601"
+      },
+      "keyline": {
+        "key": "Horizontal",
+        "width": 20,
+        "height": 16,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/closed-captions-off.svg",
+        "filled": "icons/filled/closed-captions-off.svg"
+      },
+      "sha256": {
+        "regular": "b7d8dc210f9e732ebe4310b068c9454e31c71d03f7de3e623ce5b76e8ae074e5",
+        "filled": "de116e5b417c54d4eaad7e8031588ce688483705c6c91c201e4a10a3e8d4685e"
+      },
+      "sizes": {
+        "16": {
+          "regular": "a91a02e38ed6aff6f8357b8f3e86efab1999dc270276b232b88b6a472232ac79",
+          "filled": "9b6a35b23ffc6b235c003d8f9432b38662ab406cba143811a1987140b7157cdc"
+        },
+        "32": {
+          "regular": "018bf7db54ed49fc98a7ac78882949a3075ecfa4ecfc9e9d47a3b57c85e970a3",
+          "filled": "48f40b8c01de9f8c6f9aa6ee87e73b09427a16d411044d035dff83027fcc222a"
+        },
+        "48": {
+          "regular": "28bc9902d43b5e19092212751027c4f33c5cfe50068b114b849f0436a05efc7c",
+          "filled": "988d842d022077d24faa8ab0db6db4a23337cfe6d7c2ccc3e3e856196b0e88a2"
+        },
+        "64": {
+          "regular": "564d63ed89086c3d05b0b2230793e7b5cd30a50a1725714dee2825d2ec2247e3",
+          "filled": "eb0d18fce77452ea53f3ac24ad4e5d48ad3186907fe2c6956dae3bdfaea78f04"
+        }
       }
     },
     {
@@ -41870,6 +42074,57 @@
       }
     },
     {
+      "name": "hexagon-dot",
+      "category": "Shapes",
+      "tags": [
+        "nut",
+        "bolt",
+        "node",
+        "settings",
+        "hardware",
+        "polygon"
+      ],
+      "aliases": [],
+      "componentSet": "387:2205",
+      "source": {
+        "regular": "387:2204",
+        "filled": "411:70929"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/hexagon-dot.svg",
+        "filled": "icons/filled/hexagon-dot.svg"
+      },
+      "sha256": {
+        "regular": "6b0eb1d5e151a619cdb3d701cc41f6fdfb7dfcd5360b3d948d8ca91de27336f6",
+        "filled": "7f9ca904f2c288f77e2d66ee5d76779f3835eea4f48530e4c3766e0839504ea7"
+      },
+      "sizes": {
+        "16": {
+          "regular": "76447b76ccd44a5366af31e4a418a3f4c044a070ad76c9d3d2e78b276bcc006b",
+          "filled": "8c1613153c2fe09b1ab7f025136033e8d1970dc43d62710ad978ad69ed314668"
+        },
+        "32": {
+          "regular": "126dfbac94dd42ce856adaadfc1f6fc6fe7d4408dca25f321b8c4efd02a8d5fe",
+          "filled": "98f16e17d60044df55a72022058bc5654208995c8c0173d9d05302b2803c3c70"
+        },
+        "48": {
+          "regular": "a6a4dbe990b52e9be403981c59537c3c220bae25847956b9f9a006f9f966abbb",
+          "filled": "b3d861174b3d7daab6bcca4a7590298beac6411a2a4184b9fe7adf651c637228"
+        },
+        "64": {
+          "regular": "130bb3193e09c1894380bceb8581522a6cac27cdff3f0f148531afca71baa46b",
+          "filled": "ef4133192097df5b309557740f54419dfa0ecc850465a336e5e3e6f6275b9d1c"
+        }
+      }
+    },
+    {
       "name": "hexagon-rounded",
       "category": "Shapes",
       "tags": [
@@ -62159,6 +62414,108 @@
       }
     },
     {
+      "name": "picture-in",
+      "category": "Media & devices",
+      "tags": [
+        "pip",
+        "mini player",
+        "dock",
+        "shrink",
+        "video",
+        "floating window"
+      ],
+      "aliases": [],
+      "componentSet": "379:1786",
+      "source": {
+        "regular": "379:1785",
+        "filled": "411:70651"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/picture-in.svg",
+        "filled": "icons/filled/picture-in.svg"
+      },
+      "sha256": {
+        "regular": "dde438e1421d0038fa92830ed43c19e87031260f29ad315c64f41e7e65cebb9c",
+        "filled": "e84ce457e80e5f1bc911d661334ae16263c9cbbaa02f5f99a6ded249389bd980"
+      },
+      "sizes": {
+        "16": {
+          "regular": "946f09b7691fe180e85e774b23a81684fe9663d95ec7ac5b8457712f68038002",
+          "filled": "1413ff51496a6a33c57fe2a1be904cf3a9bd507c145d775b9b85bde5f22876b8"
+        },
+        "32": {
+          "regular": "6b1d5a73c610359a719d6f23bec52ce57b8bd524e5ee5d90d7d99e3f79e9eda7",
+          "filled": "c91eb97d76b4c3f9b845aaeffca857388fbcb737bc5d28d5e081d29bdfb56568"
+        },
+        "48": {
+          "regular": "ae471b54cb28e09a694b728b5023a7378ede03936e497b6779db6ad177214645",
+          "filled": "551e3d0d958f0d88b93daf2b1339afc315959909af5daeeab77c6c6b80027e76"
+        },
+        "64": {
+          "regular": "ca228143e77015b852eaccd047eacd5e0fcc08e961eb67c8a5e297b12b676243",
+          "filled": "d59251f30c71fe13e533b01f950856c6c62f3717af2a87a7a57505d14f205f23"
+        }
+      }
+    },
+    {
+      "name": "picture-out",
+      "category": "Media & devices",
+      "tags": [
+        "pop-out",
+        "exit pip",
+        "undock",
+        "restore",
+        "video",
+        "floating window"
+      ],
+      "aliases": [],
+      "componentSet": "387:2308",
+      "source": {
+        "regular": "387:2307",
+        "filled": "411:70701"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/picture-out.svg",
+        "filled": "icons/filled/picture-out.svg"
+      },
+      "sha256": {
+        "regular": "9d7a8895c3461a5230f98f9d55ee089515753c7d6b1b1ed5bd0fd95a4b4b40a8",
+        "filled": "f9382dbd4833cd7ff9e9d0fc7a12d6e8527e73f64bfd517d62178b94eebaceab"
+      },
+      "sizes": {
+        "16": {
+          "regular": "1aad2ea45c1fe34ce2fbb11634a3afa1f2edea0d64aff8600562625300959e23",
+          "filled": "e77cf939714631e22938a6fe358ea03ad6e7126b06a73fac1b4466f23cd7767f"
+        },
+        "32": {
+          "regular": "157c7dcb532648e4ac25e67222d6f2869d1cdfecc46f5228fa1b0010a351ddc3",
+          "filled": "07c5f8ad6cb23ef35422f40783b7fa79ea300951d60119593f05843805eed67f"
+        },
+        "48": {
+          "regular": "63e1704af1ee73ace869875eea162ef9ad990503427e0aab1f00234ede22f32a",
+          "filled": "b27779523001fa9a9cca040303449960593e545aac1927dbbaca211ba74484d6"
+        },
+        "64": {
+          "regular": "2ac88382d13e6c650ab7c31e4dafe18c11f0eb25431eae9c55f863ba6c5f6ff0",
+          "filled": "f387c1d625c2312717db94aacaddd8dac67bac561bb1b99b603289878057c236"
+        }
+      }
+    },
+    {
       "name": "pie-clock",
       "category": "Time & calendar",
       "tags": [
@@ -63016,6 +63373,57 @@
         "64": {
           "regular": "8c35121140064172a0061d871b011c022241e89d06e42894e63b9149b1d9b2cf",
           "filled": "05b700b599ba841514eb972fbf0fa1e8fe673915f9cd4bc04f0153e1fa01ced0"
+        }
+      }
+    },
+    {
+      "name": "plugin",
+      "category": "Interfaces",
+      "tags": [
+        "plug",
+        "extension",
+        "add-on",
+        "integration",
+        "connector",
+        "power"
+      ],
+      "aliases": [],
+      "componentSet": "381:1848",
+      "source": {
+        "regular": "381:1847",
+        "filled": "411:70751"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/plugin.svg",
+        "filled": "icons/filled/plugin.svg"
+      },
+      "sha256": {
+        "regular": "2ad9bb649909bd00b899ce4dfc86c79e24548992aa2838db1abb4eb47b3ccd54",
+        "filled": "02c2ab2263d1a8501a0d4767aef35e7220881b3b23f20d7fab6f96cabb9dd5db"
+      },
+      "sizes": {
+        "16": {
+          "regular": "45651fd5c3d93bd491b3eb3789abcba4d0c7dc9da6a26c4c5f4b22b999d3c197",
+          "filled": "1e1ed73c122c98bc9368e7dd5d8ffc3b234b4dab68955dbc0c24671d28ec2c2e"
+        },
+        "32": {
+          "regular": "456bc4b38f47bf5023a962c0d8ae225930bc47df8db342192c76ef1c69931a6a",
+          "filled": "cdd488d27bc3e9531789270f9f86916054f2683e5094f298c846101142ae5ba4"
+        },
+        "48": {
+          "regular": "d3328900a4b6cf9d8306a61210eac3c239d5ad7908d0b632839b7b465ac76541",
+          "filled": "0f2de74dfdae257b99703d3deee897c260d5a21769883f571c476e3077be3375"
+        },
+        "64": {
+          "regular": "ff5696ca319114b0e10347fb1dccaefcecf57e6d2f2bc9ad88b926560dbdcf9a",
+          "filled": "f270f1b7c1f59bab59aea731bfc1d02a3e43ef55c269bf2eae5afccdbd87a2b8"
         }
       }
     },
@@ -77281,6 +77689,57 @@
         "64": {
           "regular": "ddb63b198f754d0c75ac2947012e4a6d14f3b7b639eeb86ec80767e0a2a8fb53",
           "filled": "6f3c0ef118add0ed90a131bedc66992c6beec032c5760564cafab4cec98d1bcb"
+        }
+      }
+    },
+    {
+      "name": "traces",
+      "category": "Interfaces",
+      "tags": [
+        "tracing",
+        "spans",
+        "observability",
+        "logs",
+        "monitoring",
+        "timeline"
+      ],
+      "aliases": [],
+      "componentSet": "381:1920",
+      "source": {
+        "regular": "381:1919",
+        "filled": "411:70869"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/traces.svg",
+        "filled": "icons/filled/traces.svg"
+      },
+      "sha256": {
+        "regular": "65f582926871b8d6fec9bfd8cb261606c8645013b34698c64588c81a3f2b69c0",
+        "filled": "b260a4c6baf6003a160c8b214210761b83f79f8aefc218c2a58a9dd0f5e0f270"
+      },
+      "sizes": {
+        "16": {
+          "regular": "c31d3bd8b5d44f2bba0a5422459c563dadcdf0aefba05d98886e4501e612c080",
+          "filled": "d1c8c924a48e29a669aa8a2a7b5ef19d3d073c8abd264c54a10d263f1bc43470"
+        },
+        "32": {
+          "regular": "a0032a9016b8906a1649e5c893dd4ff23c7e803bfc865f9c88538ece2e90a6cd",
+          "filled": "aaec09d9b5c854f72c253eca9a6e47bb15b788f44d5d68829b93caa6844a4f3e"
+        },
+        "48": {
+          "regular": "94473c47ec47ea6501fe5ec51615df65816a3afb522ba7755b06b5f7d03d9a21",
+          "filled": "10542d02c4b66269a2b729f680711f4fff1422b2e5fa81bb935238f15421dbbc"
+        },
+        "64": {
+          "regular": "3232e9013235f8302d2887c230ed02d0097e22a19908ee1ceffdef72ca38bbca",
+          "filled": "1959756952c990f2640b2db53b5ce468ce8fd99fe0e680bf1fd8fcac736cb445"
         }
       }
     },

@@ -3220,6 +3220,19 @@
       ]
     },
     {
+      "name": "browser-globe",
+      "category": "Interfaces",
+      "tags": [
+        "domain",
+        "website",
+        "web",
+        "url",
+        "internet",
+        "hosting"
+      ],
+      "aliases": []
+    },
+    {
       "name": "brush",
       "category": "Workspace",
       "tags": [
@@ -5098,6 +5111,19 @@
       "aliases": []
     },
     {
+      "name": "circle-dot-dashed",
+      "category": "Shapes",
+      "tags": [
+        "radio",
+        "pending",
+        "in progress",
+        "target",
+        "status",
+        "selected"
+      ],
+      "aliases": []
+    },
+    {
       "name": "clapperboard",
       "category": "Media & devices",
       "tags": [
@@ -5409,6 +5435,32 @@
       "aliases": [
         "interface/close-window"
       ]
+    },
+    {
+      "name": "closed-captions",
+      "category": "Media & devices",
+      "tags": [
+        "cc",
+        "subtitles",
+        "accessibility",
+        "video",
+        "transcript",
+        "dialogue"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "closed-captions-off",
+      "category": "Media & devices",
+      "tags": [
+        "cc",
+        "subtitles hidden",
+        "hide text",
+        "disable",
+        "video",
+        "mute"
+      ],
+      "aliases": []
     },
     {
       "name": "cloud",
@@ -10678,6 +10730,19 @@
         "honeycomb",
         "nut",
         "cell"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "hexagon-dot",
+      "category": "Shapes",
+      "tags": [
+        "nut",
+        "bolt",
+        "node",
+        "settings",
+        "hardware",
+        "polygon"
       ],
       "aliases": []
     },
@@ -15966,6 +16031,32 @@
       "aliases": []
     },
     {
+      "name": "picture-in",
+      "category": "Media & devices",
+      "tags": [
+        "pip",
+        "mini player",
+        "dock",
+        "shrink",
+        "video",
+        "floating window"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "picture-out",
+      "category": "Media & devices",
+      "tags": [
+        "pop-out",
+        "exit pip",
+        "undock",
+        "restore",
+        "video",
+        "floating window"
+      ],
+      "aliases": []
+    },
+    {
       "name": "pie-clock",
       "category": "Time & calendar",
       "tags": [
@@ -16177,6 +16268,19 @@
         "video",
         "audio",
         "run"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "plugin",
+      "category": "Interfaces",
+      "tags": [
+        "plug",
+        "extension",
+        "add-on",
+        "integration",
+        "connector",
+        "power"
       ],
       "aliases": []
     },
@@ -19924,6 +20028,19 @@
       "aliases": []
     },
     {
+      "name": "traces",
+      "category": "Interfaces",
+      "tags": [
+        "tracing",
+        "spans",
+        "observability",
+        "logs",
+        "monitoring",
+        "timeline"
+      ],
+      "aliases": []
+    },
+    {
       "name": "trademark",
       "category": "Professions",
       "tags": [
@@ -21761,11 +21878,11 @@
     },
     {
       "name": "Interfaces",
-      "count": 149
+      "count": 152
     },
     {
       "name": "Media & devices",
-      "count": 124
+      "count": 128
     },
     {
       "name": "Music & instruments",
@@ -21793,7 +21910,7 @@
     },
     {
       "name": "Shapes",
-      "count": 78
+      "count": 80
     },
     {
       "name": "Sports & fitness",
