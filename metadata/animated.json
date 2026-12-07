@@ -45,6 +45,20 @@
   ],
   "description": "Animated icons built from Regular artwork by scripts/animate.mjs. `source` builds from another Regular icon; `add` borrows parts from others. Parts are paths in source order (subpaths too when split is true), then added parts; origins are 24px-grid coordinates.",
   "icons": {
+    "triangle-square-circle": {
+      "split": true,
+      "motions": [
+        {"type":"keyframes","parts":[0],"dur":2.2,"frames":{"0%,6%,46%,100%":"transform:none","18%,26%":"transform:scale(0.8,0.8)"},"origin":[12,6.49],"delay":0},
+        {"type":"keyframes","parts":[1],"dur":2.2,"frames":{"0%,6%,46%,100%":"transform:none","18%,26%":"transform:scale(0.8,0.8)"},"origin":[6.88,17.12],"delay":0.22},
+        {"type":"keyframes","parts":[2],"dur":2.2,"frames":{"0%,6%,46%,100%":"transform:none","18%,26%":"transform:scale(0.8,0.8)"},"origin":[17.12,17.12],"delay":0.44}
+      ]
+    },
+    "gem": {
+      "split": true,
+      "motions": [
+        {"type":"draw","parts":[1,2,3,4],"dur":2.2,"span":0.7,"retract":0.88}
+      ]
+    },
     "movie-camera": {
       "split": true,
       "motions": [
