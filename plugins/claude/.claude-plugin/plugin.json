@@ -1,7 +1,7 @@
 {
   "name": "fos-icons",
   "version": "0.1.0",
-  "description": "Fos Icons MCP server and skills: search ~1,600 MIT icons, get exact imports for React, Vue, Svelte, SolidJS, Angular and Flutter, and migrate from lucide or heroicons.",
+  "description": "Fos Icons MCP server and skills: search ~1,800 MIT icons, get exact imports for React, Vue, Svelte, SolidJS, Angular and Flutter, and migrate from lucide or heroicons.",
   "author": {
     "name": "Fos Icons",
     "url": "https://www.fosicons.com"
