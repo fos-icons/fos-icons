@@ -6,7 +6,7 @@ alwaysApply: false
 
 # Fos Icons
 
-Fos Icons is an MIT icon library: about 1,600 icons in Regular and Filled on a
+Fos Icons is an MIT icon library: about 1,800 icons in Regular and Filled on a
 24px grid. Duocolor and Duotone are Pro styles, not in the open-source packages. Save this file as
 `.cursor/rules/fos-icons.mdc`. For live icon search, also add the MCP server
 `https://www.fosicons.com/mcp` (https://www.fosicons.com/ai-agents).
