@@ -4,6 +4,10 @@ Changes are recorded under Unreleased until a release is published to npm.
 
 ## Unreleased
 
+- Added 177 icons in Regular and Filled: the lowercase Greek alphabet (also
+  in circles and squares), letter-pair caption icons with -off versions,
+  64 straight arrows and more. The packages now contain 1,803 icons.
+- Redrew all arrow-* and arrows-* icons with straight shafts and heads.
 - Added Team, Abacus, Air Conditioner, Modem Wired, Folder File, Folders,
   Orbit and Plugin Connect in Regular and Filled. `router` is a new alias
   for Modem. The packages now contain 1,626 icons.
