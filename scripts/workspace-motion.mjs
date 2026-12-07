@@ -68,6 +68,7 @@ export const workspaceMotion = {
   'brackets-slash': type([2]),
   'brackets-x': type([2, 3, 5, 4]),
   briefcase: [step([4])],
+  'briefcase-dollar': write([2, 3], { span: .72, retract: .94 }),
   brush: write([6, 5, 2], { span: .7, retract: .91 }),
   calculator: [step([2, 6, 4], .2), { ...step([1]), delay: .64 }],
   certificate: [step([2, 1], .14), { ...sequence([3, 4], { span: .56, retract: .66 }), delay: .37 }],

@@ -508,7 +508,7 @@ test('direction and message motion leave badges, rings and bubbles in place when
     ['phone-outgoing', [1, 2], /translate\([.\d]+px,-[.\d]+px\)/],
     ['face-happy', [3], /translateY\(-\.95px\)[\s\S]*translateY\(\.58px\)/],
     ['mail-letter', [1, 2, 4, 5], /translateY\(3\.8px\)[\s\S]*translateY\(-1px\)/],
-    ['building-bank', [0, 1, 2, 3], /stroke-dashoffset/],
+    ['building-bank', [3, 5, 6, 7, 4], /stroke-dashoffset/],
     ['flag', [1], /skewY\(-7deg\)[\s\S]*skewY\(5deg\)/],
   ]) {
     const style = built[name].match(/<style>([\s\S]*?)<\/style>/)[1];

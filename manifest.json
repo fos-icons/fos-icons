@@ -8,7 +8,7 @@
     "regular",
     "filled"
   ],
-  "iconCount": 1803,
+  "iconCount": 1809,
   "source": {
     "type": "figma",
     "fileKey": "5zcUV9E4Bu8FSssDfhyOWw",
@@ -16303,6 +16303,57 @@
       }
     },
     {
+      "name": "briefcase-dollar",
+      "category": "Workspace",
+      "tags": [
+        "salary",
+        "income",
+        "business",
+        "finance",
+        "earnings",
+        "job"
+      ],
+      "aliases": [],
+      "componentSet": "456:40367",
+      "source": {
+        "regular": "456:40368",
+        "filled": "456:40374"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/briefcase-dollar.svg",
+        "filled": "icons/filled/briefcase-dollar.svg"
+      },
+      "sha256": {
+        "regular": "e3bc45d907c944d4cc665341f7c4ead322a2a643651660f0ef84249a15fcfa5f",
+        "filled": "b691d0061dec40095a198b7683b168672a550cacbd732fa89c7825ceeafd6008"
+      },
+      "sizes": {
+        "16": {
+          "regular": "f3bb12142ab56bcf79a099eec43669b800c0e0f683aaf20d4cfa80fe32f18d1e",
+          "filled": "06504fe6aba7065f7e1eeefbee8c443df9cd20064b58918b5b09507153e1c50f"
+        },
+        "32": {
+          "regular": "73768763074976b366acdb0da3502df4835b691b2461957c12dbd693a3099058",
+          "filled": "996d4afa3e1194ae54503c53056be2c98265342b72ba1c50d054b8f39f72de8a"
+        },
+        "48": {
+          "regular": "6fa437092ae90d217383bcac03ed843861992076127d7d6bbfa9473d3c2a9986",
+          "filled": "949b730caa5489ba73f29d4f98f2918f5f7fbd296ccf888c734ab04d1b6c63d4"
+        },
+        "64": {
+          "regular": "65ac5d9bb1b5ad8b96c25ae7fcfc3c37e34e2673fbdee394962657088ec583cf",
+          "filled": "2e9fd9975028e3539f41240af375ba77f888b331cdc87700d967ea32d8c19e02"
+        }
+      }
+    },
+    {
       "name": "briefcase-lock",
       "category": "Workspace",
       "tags": [
@@ -16807,25 +16858,25 @@
         "filled": "icons/filled/building-bank.svg"
       },
       "sha256": {
-        "regular": "d47e8cf6298f8cec44a74dacf8acfa4c3d1f9c795e8d01991d5368f4164a2012",
-        "filled": "c777dce54c49fc77dd553194bdadef6cb7d22bddf885c18805757967d61e552a"
+        "regular": "ef830b15fedb9bd5dcf412ac1d3502702b3d00140bb3c357783a85a6232a64b2",
+        "filled": "b0b0d209da349afab55062fc02e9ac9b65a9dff982253d9cf4db9e5035ef0cf7"
       },
       "sizes": {
         "16": {
-          "regular": "4dc92f17f97fe3c29a05a8f95e1cd4496b68437dd0fed3ec94cd13c62775f106",
-          "filled": "d4c21f73daf1f101f256b6a556a3ccdd3f3d9a6e16cff33f65a95b5f9415848b"
+          "regular": "d462cab8e5d464003ed8b2859d3b0916035e62f90f01f8f9e29dccb895e14ffa",
+          "filled": "20758353bd97d83fc1ea117a5f1df22c004b1ce3aabdb174248525ce20e689e8"
         },
         "32": {
-          "regular": "138480e0d388e3755dcc489f1fa16e2ca2158b90df69845ff06089e44197eb2b",
-          "filled": "24bc46cfce9bf99e29e96134677fdd29ae522d159615cbf30133d85b389b2015"
+          "regular": "6aa8b742f5d1951c46c2fd3ab642ec84318ee26b9fb1e9e2c6bbe9e77267eb4d",
+          "filled": "53b6ac41615052a24a953f945d81e3807b7973581f4bc6ea734467192184c40a"
         },
         "48": {
-          "regular": "7112f77de01b195832bdf0f121d3234e97c51a357cf837229b3de804722d80fb",
-          "filled": "7820a70103f857804583bf338a81f63bada2d6782534ae21479ee9bc73a2d20f"
+          "regular": "f118ddb5a55378683f3570dd4586ffc66f7e110b18f43c3362ec93520efaa6eb",
+          "filled": "8a3c28b74df1716ddadf62991ecc61cfa3084ad001c3f96310334d58335023c1"
         },
         "64": {
-          "regular": "fb3fd5fb7c2892fdd0fabceeb62305d25b7494bef6ef9fbaf8fd73b685db3724",
-          "filled": "a5d968a7af50c2da740d798d5d828b191bae959067ceef3f85446fe61d958b3c"
+          "regular": "d0965cef71f78e1aeb1cc13f98c18109e76067ec545eba2b5461447dd7c54838",
+          "filled": "44748ac74c5c29394e3a9f7a9df16920d2c8d93522853cbe61ca1f33449f0226"
         }
       }
     },
@@ -26958,6 +27009,57 @@
       }
     },
     {
+      "name": "coins-stacks",
+      "category": "Data & commerce",
+      "tags": [
+        "money",
+        "savings",
+        "cash",
+        "wealth",
+        "finance",
+        "currency"
+      ],
+      "aliases": [],
+      "componentSet": "456:40811",
+      "source": {
+        "regular": "456:40812",
+        "filled": "456:40818"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/coins-stacks.svg",
+        "filled": "icons/filled/coins-stacks.svg"
+      },
+      "sha256": {
+        "regular": "60a38df10d61be90ce7291df17a3d380db0b43ec78f516b762636a25a87dd85a",
+        "filled": "2d873534a52df3617c71f24435468ddbd4ea4091798928b8f7248e7da43657cc"
+      },
+      "sizes": {
+        "16": {
+          "regular": "a6e900a354e4b01f9fdbe770c5a440521e18c3fa5d3f74293a190b914a90ecae",
+          "filled": "d70ac82d99cfeea5ec3c0bf8a2a703ccb52742ee56602b66148888cc2a46f6a3"
+        },
+        "32": {
+          "regular": "9ca79a157856b0d7b0632f8357eee49b93112b97efd16afd6d325470143cef65",
+          "filled": "d0de3c8c13484cf028f686e1f2986f161f439f5a72d011d1c63fbfe6894b768b"
+        },
+        "48": {
+          "regular": "06444d93b67f86b8c5a394603321c986fe2c9433f96bb1e38846291f866ac022",
+          "filled": "688e0a391bd3cbc20770ad37ac20d408dedd8ea24bffdd2493f01b46430e2452"
+        },
+        "64": {
+          "regular": "7192b3e46098a9c1c1ce5bafd4418ff92d5945d67ec5770b0fa35e3137dfa4b7",
+          "filled": "f5e8785540c5e26e5407acbb29eb34a6936f7bcf86d97cd8625969d24cb31272"
+        }
+      }
+    },
+    {
       "name": "coins-swap",
       "category": "Data & commerce",
       "tags": [
@@ -28984,6 +29086,57 @@
         "64": {
           "regular": "618ce74f138b426c8070ee74b1a3d3dd5fb89c4633c09c8708c103f6895cf9dc",
           "filled": "c1b718c278da474773deb1cf8a84cf1e92eaace392c14337b965787cd6b980db"
+        }
+      }
+    },
+    {
+      "name": "credit-cards",
+      "category": "Data & commerce",
+      "tags": [
+        "payment",
+        "bank cards",
+        "debit",
+        "wallet",
+        "checkout",
+        "billing"
+      ],
+      "aliases": [],
+      "componentSet": "456:40922",
+      "source": {
+        "regular": "456:40923",
+        "filled": "456:40929"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/credit-cards.svg",
+        "filled": "icons/filled/credit-cards.svg"
+      },
+      "sha256": {
+        "regular": "4fb9a5d6c196432525586daba047a3ca7eee8004562142b4051557f5cab00536",
+        "filled": "6fe62d0ecd87e2fbf187112e403ee13ddbe9c2e208a616b136a24a7374a86b22"
+      },
+      "sizes": {
+        "16": {
+          "regular": "da073fa00357bc6119f07a3de6b62abf3df917facfc4ed2131b3b07dde7b0c1d",
+          "filled": "cce06871fb3461c749ca39e34779f57cc78667302bb5d9169077646a0b406b7f"
+        },
+        "32": {
+          "regular": "92d0dd9d6e0149aeb89e1f5842339213830a2d95e9f099fb0228af37bc897458",
+          "filled": "1d94f879f0078504943885d1f922864b9871272c3e2eac3e474bba9f7e23926f"
+        },
+        "48": {
+          "regular": "375b239694f3198a4d104a49e356c61a52af284ba4a7eccc8246437ba7d42ed6",
+          "filled": "46a4af74c8619284ac3f340a9e47ba42d60c83d104a47c0e2dd7578a91c0ab61"
+        },
+        "64": {
+          "regular": "ea2cee5a73a2a78b38b096ae2c9733257cf24e66fe1dd583ea584cfe55a2a3d7",
+          "filled": "0d5a57da1367641303c66be9773bb9c7b64e6b55ee7341ded1ac09ea5bf2120d"
         }
       }
     },
@@ -53879,6 +54032,57 @@
         "64": {
           "regular": "cff514ca2146a00c458133afc56b9efd4f7d5ebf11f9f14cab002e1c2a6d29d7",
           "filled": "370d6ade125a2e770942df49decb5e6fb453f2477b5829c24ed6c86e1eb5a5f4"
+        }
+      }
+    },
+    {
+      "name": "invoice",
+      "category": "Data & commerce",
+      "tags": [
+        "bill",
+        "billing",
+        "statement",
+        "payment due",
+        "receipt",
+        "accounting"
+      ],
+      "aliases": [],
+      "componentSet": "456:40700",
+      "source": {
+        "regular": "456:40701",
+        "filled": "456:40707"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/invoice.svg",
+        "filled": "icons/filled/invoice.svg"
+      },
+      "sha256": {
+        "regular": "94a0698f5e1583acbd3d791e859e0c78413a97ff295b973a5e74a05ea5be4c77",
+        "filled": "46784906934337fe6018d28360d666017447c0b1c2786a435aa2f6639307f6db"
+      },
+      "sizes": {
+        "16": {
+          "regular": "2bf7ceb96ec4fb6404764030af6d7f95f09c45d2dd7b2bc33b7ed5a7a62c5064",
+          "filled": "e986aa159947a6e4ad089ced19ce5c52f190653458b7722aa0d308c1d80864b8"
+        },
+        "32": {
+          "regular": "aeece2eac0e98f3ddf3eceef3d324e1a0f78017c5114bfa16ff5aa480584596f",
+          "filled": "01a2e6a4543dc1dbd6a2ad55e5fe3a4e03a1c091c6e17d7d2bc1578b975e461d"
+        },
+        "48": {
+          "regular": "988c86d0c98dc02f26d85e937136cda8cc647ff0090e0f829ea55c92c7df2fcb",
+          "filled": "6990b170419b99804233826493ba058566c7c1f127f96ef8bc49a0b38a1dce8a"
+        },
+        "64": {
+          "regular": "2e4ed8bb53a8cb856315db7cada87931738651c791df9bd2a8022eba28cf4a6b",
+          "filled": "a0b1f8b23c25833d9c8bf3f227dca8e5ffd6f5a1379be2f3f56fbb5c6f9ddca5"
         }
       }
     },
@@ -84927,6 +85131,108 @@
         "64": {
           "regular": "ce0b2cda53bd41814f5f18fcad48163fd6821fdcca1e09bf2414eb32c3a4e98a",
           "filled": "3c36959a700c21347a22d163b4ebd3b7b7c617d613f8bdb8374c6ff2a27313ee"
+        }
+      }
+    },
+    {
+      "name": "tag-dollar",
+      "category": "Data & commerce",
+      "tags": [
+        "price",
+        "cost",
+        "label",
+        "sale",
+        "shopping",
+        "retail"
+      ],
+      "aliases": [],
+      "componentSet": "456:40478",
+      "source": {
+        "regular": "456:40479",
+        "filled": "456:40485"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/tag-dollar.svg",
+        "filled": "icons/filled/tag-dollar.svg"
+      },
+      "sha256": {
+        "regular": "a1e336c1524c7187590addd4ae8fc2072c12ef8d94cafcdd0fc967e07c488af1",
+        "filled": "25bc8ccb206ed04e07feddf69b0d35f87100c3438879b9bd5147b9b6c2d31007"
+      },
+      "sizes": {
+        "16": {
+          "regular": "e76174d7218ddbdaa678af3d188dd5708b4eb466475209900b390e9c083f4f50",
+          "filled": "29c8d664b152948ee0524a31f499638be6bc5439fef64e23d157af45201ba4f4"
+        },
+        "32": {
+          "regular": "e761158400a4c35810f0b4f3b578eed3a3be38a24574d4374d86db543cbfda8f",
+          "filled": "8456afb5f03ad1c4b9f0945f95038bdbb5ea1e27a192f6bf495835585b256cd2"
+        },
+        "48": {
+          "regular": "d3d5a10a83e773d0d1f1781ee129d5d6de56de172fbe9ccecf133acae6bbcfe0",
+          "filled": "ff94676fd0f30bfd5ce7ca6e046a25c7182022f13a7850680b246a06abdfda3c"
+        },
+        "64": {
+          "regular": "7653fc529dc580c6f1043965869a532479e1a3cfef20b5bcf7a61aa8b308132d",
+          "filled": "9cc828e463e36420635ba966c1c299bde6039661dd7546e5a0e480fb4c200af5"
+        }
+      }
+    },
+    {
+      "name": "tag-percent",
+      "category": "Data & commerce",
+      "tags": [
+        "discount",
+        "sale",
+        "offer",
+        "coupon",
+        "promo",
+        "markdown"
+      ],
+      "aliases": [],
+      "componentSet": "456:40589",
+      "source": {
+        "regular": "456:40590",
+        "filled": "456:40596"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/tag-percent.svg",
+        "filled": "icons/filled/tag-percent.svg"
+      },
+      "sha256": {
+        "regular": "a8c3fadeb02e096bc66ef69cefe4a71a72094175ac7f9a37a86b49ce27096f4d",
+        "filled": "aef2ee8b112dc349c20b8de9463af89b6d5b7956b669558d8be3b79b6ec2f013"
+      },
+      "sizes": {
+        "16": {
+          "regular": "b98818ab33b9c89d60e63939d30a7df197a42d5a1bc8ec865d1ecc4f2d3d3fa7",
+          "filled": "9fec9881c83f08641b039ccf71fc7e0679bc13fae28fb968f1fd0ca7671a32dc"
+        },
+        "32": {
+          "regular": "41564b737c00f78e5d09cdc600ac4acf768080f27e0d31010a1a30b6f26482d2",
+          "filled": "80c4c137966c4a29d506b778144aa2fb4cffda56404f94ec0ac4436238397e76"
+        },
+        "48": {
+          "regular": "a92d48ad9fb38f1c370e9f2e56e62f47b7a1ccbd491b7f88ac22f42325c6c907",
+          "filled": "1e22493327e9076e70e82415104df8567c6537dee8b4bf69508ae25dbd4e5538"
+        },
+        "64": {
+          "regular": "2b3c106c2e58b3bc2e4d6e5390bbb2f5e4c1f25a11321a829fabe5f7d29f303b",
+          "filled": "f337753736100a955a7b39e081624dd699a10fb2ea44363c4160c4cd4e3df0bf"
         }
       }
     },
