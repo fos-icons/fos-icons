@@ -1,6 +1,19 @@
 {
   "icons": [
     {
+      "name": "abacus",
+      "category": "Workspace",
+      "tags": [
+        "counting",
+        "calculate",
+        "math",
+        "beads",
+        "arithmetic",
+        "finance"
+      ],
+      "aliases": []
+    },
+    {
       "name": "accordion",
       "category": "Music & instruments",
       "tags": [
@@ -143,6 +156,19 @@
         "cpu",
         "hardware",
         "silicon"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "air-conditioner",
+      "category": "Media & devices",
+      "tags": [
+        "ac",
+        "cooling",
+        "climate",
+        "hvac",
+        "split unit",
+        "ventilation"
       ],
       "aliases": []
     },
@@ -9576,6 +9602,19 @@
       "aliases": []
     },
     {
+      "name": "folder-file",
+      "category": "Files",
+      "tags": [
+        "document",
+        "open",
+        "papers",
+        "directory",
+        "archive",
+        "contents"
+      ],
+      "aliases": []
+    },
+    {
       "name": "folder-hash",
       "category": "Files",
       "tags": [
@@ -9696,6 +9735,19 @@
         "special",
         "directory",
         "auto"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "folders",
+      "category": "Files",
+      "tags": [
+        "directories",
+        "collection",
+        "stack",
+        "multiple",
+        "archive",
+        "organize"
       ],
       "aliases": []
     },
@@ -14102,12 +14154,26 @@
       "name": "modem",
       "category": "Media & devices",
       "tags": [
-        "router",
         "wifi",
         "internet",
         "network",
         "broadband",
         "wireless"
+      ],
+      "aliases": [
+        "router"
+      ]
+    },
+    {
+      "name": "modem-wired",
+      "category": "Media & devices",
+      "tags": [
+        "ethernet",
+        "broadband",
+        "internet",
+        "network",
+        "cable",
+        "dsl"
       ],
       "aliases": []
     },
@@ -15054,6 +15120,19 @@
         "ocean",
         "marine",
         "cephalopod"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "orbit",
+      "category": "Workspace",
+      "tags": [
+        "satellite",
+        "planet",
+        "rotation",
+        "cycle",
+        "space",
+        "revolve"
       ],
       "aliases": []
     },
@@ -16281,6 +16360,19 @@
         "integration",
         "connector",
         "power"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "plugin-connect",
+      "category": "Interfaces",
+      "tags": [
+        "integration",
+        "link",
+        "power",
+        "socket",
+        "attach",
+        "pair"
       ],
       "aliases": []
     },
@@ -19616,6 +19708,19 @@
       "aliases": []
     },
     {
+      "name": "team",
+      "category": "Communication",
+      "tags": [
+        "people",
+        "group",
+        "crew",
+        "staff",
+        "members",
+        "collaboration"
+      ],
+      "aliases": []
+    },
+    {
       "name": "telescope",
       "category": "Workspace",
       "tags": [
@@ -21854,7 +21959,7 @@
     },
     {
       "name": "Communication",
-      "count": 112
+      "count": 113
     },
     {
       "name": "Data & commerce",
@@ -21866,7 +21971,7 @@
     },
     {
       "name": "Files",
-      "count": 113
+      "count": 115
     },
     {
       "name": "Food & drink",
@@ -21878,11 +21983,11 @@
     },
     {
       "name": "Interfaces",
-      "count": 152
+      "count": 153
     },
     {
       "name": "Media & devices",
-      "count": 128
+      "count": 130
     },
     {
       "name": "Music & instruments",
@@ -21930,7 +22035,7 @@
     },
     {
       "name": "Workspace",
-      "count": 164
+      "count": 166
     }
   ],
   "styles": [

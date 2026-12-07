@@ -48,6 +48,7 @@ function cut(a, b, origin, degrees, guides = []) {
 }
 
 export const workspaceMotion = {
+  abacus: [move([5], 2.4, 0), { ...move([13], 2.4, 0), delay: .3 }],
   'align-center': [move([1], -1, 0), move([3], 1, 0)],
   'align-justify': lines,
   angle: write([4, 6, 7, 8, 9, 5], { span: .76, reverse: [5] }),
@@ -138,6 +139,7 @@ export const workspaceMotion = {
   marker: write([0, 2], { span: .71, reverse: [0, 2] }),
   microscope: [sequence([3]), turn([0], -6, [12, 7.5])],
   notebook: write([1, 2, 3], { span: .78, retract: .88 }),
+  orbit: [{ type: 'spin', parts: [0, 1, 3, 4], deg: 180, origin: [12, 12], dur: 3, ease: 'linear' }],
   'paint-pour': [sequence([2, 3], { span: .83, retract: .91 })],
   'paint-roller': [sequence([3], { span: .62, retract: .86 })],
   paintbrush: write([3, 0], { span: .68, retract: .81 }),
