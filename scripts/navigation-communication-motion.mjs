@@ -67,7 +67,26 @@ const buildingDetails = {
   warehouse: [0], 'water-tower': [0],
 };
 
+// Straight-style arrows added 2026-12-07: the arrow moves or draws, its anchor (bar, dot, frame, arc) stays.
+function straightArrow(name, all) {
+  const dir = (/-(up-left|up-right|down-left|down-right|up|down|left|right)(?:-|$)/.exec(name) || [])[1];
+  const pen = (rest) => [accent([0], { span: .63 }), { ...mark(rest), delay: .32 }];
+  let m = /^arrow-autofit-(up|down|left|right|height|width)$/.exec(name);
+  if (m) return m[1] === 'height' || m[1] === 'width' ? trace([1, 2, 3]) : [follow([1, 2], m[1], .9)];
+  if (/^arrow-(up|down|left|right)-dashed$/.test(name)) return [follow([0, 1], dir, .9), ...sequence([3, 2])];
+  if (/^arrow-move-(up|down|left|right)-x$/.test(name)) return [follow([0, 1], dir, .9), mark([2, 3])];
+  if (/^arrow-move-/.test(name)) return [follow([0, 1], dir, .9)];
+  if (/^arrow-ramp-/.test(name)) return trace(all);
+  if (/^arrow-(up|right)-tail$/.test(name)) return [follow(all, dir, .9)];
+  if (/^arrow-(up|right|up-left|up-right)-(bar|circle|square|rhombus|from-arc|to-arc)$/.test(name)) return [follow([0, 1], dir, .9)];
+  if (/^arrow-(rotary|roundabout|sharp-turn|wave)-|^arrow-zig-zag$/.test(name)) return pen(all.slice(1));
+  if (/^arrows-(cross|diff|double-|diagonal-minimize)/.test(name)) return [accent(all.filter((i) => i % 2 === 0)), { ...mark(all.filter((i) => i % 2)), delay: .32 }];
+  return undefined;
+}
+
 function navigation(name, all) {
+  const straight = straightArrow(name, all);
+  if (straight) return straight;
   if (Object.hasOwn(buildingWindows, name)) return switchLights(buildingWindows[name]);
   let match = /^arrow-(block|circle-broken|circle|square)-(down|left|right|up)(?:-(left|right))?$/.exec(name);
   if (match) {
@@ -192,6 +211,7 @@ function communication(name, all) {
   if (Object.hasOwn(marks, name)) return trace(marks[name]);
   return {
     annotation: [go([0], 0, -.85)],
+    lectern: [accent([4]), { ...mark([2]), delay: .32 }],
     'annotation-alert': [accent([0]), mark([2])],
     'annotation-info': [mark([2]), { ...accent([0]), delay: .28 }],
     'annotation-question': [accent([0]), { ...mark([2]), delay: .39 }],

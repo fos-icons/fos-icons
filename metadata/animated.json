@@ -45,6 +45,31 @@
   ],
   "description": "Animated icons built from Regular artwork by scripts/animate.mjs. `source` builds from another Regular icon; `add` borrows parts from others. Parts are paths in source order (subpaths too when split is true), then added parts; origins are 24px-grid coordinates.",
   "icons": {
+    "movie-camera": {
+      "split": true,
+      "motions": [
+        {"type":"keyframes","parts":[2],"dur":2,"frames":{"0%,8%,63%,100%":"transform:none","28%,42%":"transform:scale(0.78,0.78)"},"origin":[6.3,7.34],"delay":0},
+        {"type":"keyframes","parts":[3],"dur":2,"frames":{"0%,8%,63%,100%":"transform:none","28%,42%":"transform:scale(0.78,0.78)"},"origin":[12.15,6.79],"delay":0.15}
+      ]
+    },
+    "popcorn": {
+      "split": true,
+      "motions": [
+        {"type":"keyframes","parts":[1],"dur":2,"ease":"cubic-bezier(.3,.72,.3,1)","frames":{"0%,10%,62%,100%":"transform:none","24%":"transform:translateY(-1.6px)","38%":"transform:translateY(0.3px)","48%":"transform:none"}}
+      ]
+    },
+    "sigma": {
+      "motions": [{"type":"draw","parts":[0],"dur":2.2,"span":0.74,"retract":0.91,"ease":"cubic-bezier(.27,.65,.38,1)"}]
+    },
+    "apps-shapes": {
+      "split": true,
+      "motions": [
+        {"type":"keyframes","parts":[0],"dur":2,"frames":{"0%,8%,63%,100%":"transform:none","28%,42%":"transform:scale(0.74,0.74)"},"origin":[6.88,6.88],"delay":0},
+        {"type":"keyframes","parts":[3,4],"dur":2,"frames":{"0%,8%,63%,100%":"transform:none","28%,42%":"transform:scale(0.74,0.74)"},"origin":[17.12,6.88],"delay":0.115},
+        {"type":"keyframes","parts":[2],"dur":2,"frames":{"0%,8%,63%,100%":"transform:none","28%,42%":"transform:scale(0.74,0.74)"},"origin":[17.12,17.12],"delay":0.23},
+        {"type":"keyframes","parts":[1],"dur":2,"frames":{"0%,8%,63%,100%":"transform:none","28%,42%":"transform:scale(0.74,0.74)"},"origin":[6.88,17.12],"delay":0.34500000000000003}
+      ]
+    },
     "equal-circle": {
       "split": true,
       "motions": [

@@ -160,6 +160,31 @@
       "aliases": []
     },
     {
+      "name": "ai-gateway",
+      "category": "AI & agents",
+      "tags": [
+        "model router",
+        "api gateway",
+        "routing",
+        "proxy",
+        "network"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "air-balloon",
+      "category": "Transport & space",
+      "tags": [
+        "hot air balloon",
+        "travel",
+        "flight",
+        "adventure",
+        "sky",
+        "tourism"
+      ],
+      "aliases": []
+    },
+    {
       "name": "air-conditioner",
       "category": "Media & devices",
       "tags": [
@@ -754,6 +779,18 @@
       "aliases": []
     },
     {
+      "name": "apps-shapes",
+      "category": "Interfaces",
+      "tags": [
+        "app grid",
+        "launcher",
+        "modules",
+        "widgets",
+        "categories"
+      ],
+      "aliases": []
+    },
+    {
       "name": "apps-square-add",
       "category": "Interfaces",
       "tags": [
@@ -858,6 +895,84 @@
         "army",
         "truck",
         "defense"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-autofit-down",
+      "category": "Navigation",
+      "tags": [
+        "direction",
+        "south",
+        "downward",
+        "descend",
+        "resize",
+        "fit"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-autofit-height",
+      "category": "Navigation",
+      "tags": [
+        "direction",
+        "resize",
+        "fit",
+        "expand",
+        "dimension",
+        "vertical"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-autofit-left",
+      "category": "Navigation",
+      "tags": [
+        "direction",
+        "west",
+        "back",
+        "previous",
+        "resize",
+        "fit"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-autofit-right",
+      "category": "Navigation",
+      "tags": [
+        "direction",
+        "east",
+        "forward",
+        "next",
+        "resize",
+        "fit"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-autofit-up",
+      "category": "Navigation",
+      "tags": [
+        "direction",
+        "north",
+        "upward",
+        "ascend",
+        "resize",
+        "fit"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-autofit-width",
+      "category": "Navigation",
+      "tags": [
+        "direction",
+        "resize",
+        "fit",
+        "expand",
+        "dimension",
+        "horizontal"
       ],
       "aliases": []
     },
@@ -1124,6 +1239,20 @@
       "aliases": []
     },
     {
+      "name": "arrow-down-dashed",
+      "category": "Navigation",
+      "tags": [
+        "direction",
+        "south",
+        "downward",
+        "descend",
+        "dotted",
+        "path",
+        "route"
+      ],
+      "aliases": []
+    },
+    {
       "name": "arrow-down-left",
       "category": "Navigation",
       "tags": [
@@ -1203,6 +1332,20 @@
       "aliases": []
     },
     {
+      "name": "arrow-left-dashed",
+      "category": "Navigation",
+      "tags": [
+        "direction",
+        "west",
+        "back",
+        "previous",
+        "dotted",
+        "path",
+        "route"
+      ],
+      "aliases": []
+    },
+    {
       "name": "arrow-left-to-line",
       "category": "Navigation",
       "tags": [
@@ -1230,6 +1373,194 @@
       "aliases": []
     },
     {
+      "name": "arrow-move-down",
+      "category": "Navigation",
+      "tags": [
+        "direction",
+        "south",
+        "downward",
+        "descend",
+        "drag",
+        "reposition"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-move-down-x",
+      "category": "Navigation",
+      "tags": [
+        "direction",
+        "south",
+        "downward",
+        "descend",
+        "drag",
+        "reposition"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-move-left",
+      "category": "Navigation",
+      "tags": [
+        "direction",
+        "west",
+        "back",
+        "previous",
+        "drag",
+        "reposition"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-move-left-x",
+      "category": "Navigation",
+      "tags": [
+        "direction",
+        "west",
+        "back",
+        "previous",
+        "drag",
+        "reposition"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-move-right",
+      "category": "Navigation",
+      "tags": [
+        "direction",
+        "east",
+        "forward",
+        "next",
+        "drag",
+        "reposition"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-move-right-x",
+      "category": "Navigation",
+      "tags": [
+        "direction",
+        "east",
+        "forward",
+        "next",
+        "drag",
+        "reposition"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-move-up",
+      "category": "Navigation",
+      "tags": [
+        "direction",
+        "north",
+        "upward",
+        "ascend",
+        "drag",
+        "reposition"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-move-up-x",
+      "category": "Navigation",
+      "tags": [
+        "direction",
+        "north",
+        "upward",
+        "ascend",
+        "drag",
+        "reposition"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-ramp-left",
+      "category": "Navigation",
+      "tags": [
+        "direction",
+        "west",
+        "back",
+        "previous",
+        "exit",
+        "highway",
+        "road"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-ramp-left-2",
+      "category": "Navigation",
+      "tags": [
+        "direction",
+        "west",
+        "back",
+        "previous",
+        "exit",
+        "highway",
+        "road"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-ramp-left-3",
+      "category": "Navigation",
+      "tags": [
+        "direction",
+        "west",
+        "back",
+        "previous",
+        "exit",
+        "highway",
+        "road"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-ramp-right",
+      "category": "Navigation",
+      "tags": [
+        "direction",
+        "east",
+        "forward",
+        "next",
+        "exit",
+        "highway",
+        "road"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-ramp-right-2",
+      "category": "Navigation",
+      "tags": [
+        "direction",
+        "east",
+        "forward",
+        "next",
+        "exit",
+        "highway",
+        "road"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-ramp-right-3",
+      "category": "Navigation",
+      "tags": [
+        "direction",
+        "east",
+        "forward",
+        "next",
+        "exit",
+        "highway",
+        "road"
+      ],
+      "aliases": []
+    },
+    {
       "name": "arrow-right",
       "category": "Navigation",
       "tags": [
@@ -1243,6 +1574,114 @@
       "aliases": []
     },
     {
+      "name": "arrow-right-bar",
+      "category": "Navigation",
+      "tags": [
+        "direction",
+        "east",
+        "forward",
+        "next",
+        "limit",
+        "end"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-right-circle",
+      "category": "Navigation",
+      "tags": [
+        "direction",
+        "east",
+        "forward",
+        "next",
+        "dot",
+        "origin",
+        "start"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-right-dashed",
+      "category": "Navigation",
+      "tags": [
+        "direction",
+        "east",
+        "forward",
+        "next",
+        "dotted",
+        "path",
+        "route"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-right-from-arc",
+      "category": "Navigation",
+      "tags": [
+        "direction",
+        "east",
+        "forward",
+        "next",
+        "boundary",
+        "target"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-right-rhombus",
+      "category": "Navigation",
+      "tags": [
+        "direction",
+        "east",
+        "forward",
+        "next",
+        "diamond",
+        "start",
+        "origin"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-right-square",
+      "category": "Navigation",
+      "tags": [
+        "direction",
+        "east",
+        "forward",
+        "next",
+        "start",
+        "origin",
+        "node"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-right-tail",
+      "category": "Navigation",
+      "tags": [
+        "direction",
+        "east",
+        "forward",
+        "next",
+        "feather",
+        "fletching"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-right-to-arc",
+      "category": "Navigation",
+      "tags": [
+        "direction",
+        "east",
+        "forward",
+        "next",
+        "boundary",
+        "target"
+      ],
+      "aliases": []
+    },
+    {
       "name": "arrow-right-to-line",
       "category": "Navigation",
       "tags": [
@@ -1252,6 +1691,154 @@
         "jump",
         "east",
         "tab"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-rotary-first-left",
+      "category": "Navigation",
+      "tags": [
+        "direction",
+        "west",
+        "back",
+        "previous",
+        "roundabout",
+        "traffic circle",
+        "junction"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-rotary-first-right",
+      "category": "Navigation",
+      "tags": [
+        "direction",
+        "east",
+        "forward",
+        "next",
+        "roundabout",
+        "traffic circle",
+        "junction"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-rotary-last-left",
+      "category": "Navigation",
+      "tags": [
+        "direction",
+        "west",
+        "back",
+        "previous",
+        "roundabout",
+        "traffic circle",
+        "junction"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-rotary-last-right",
+      "category": "Navigation",
+      "tags": [
+        "direction",
+        "east",
+        "forward",
+        "next",
+        "roundabout",
+        "traffic circle",
+        "junction"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-rotary-left",
+      "category": "Navigation",
+      "tags": [
+        "direction",
+        "west",
+        "back",
+        "previous",
+        "roundabout",
+        "traffic circle",
+        "junction"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-rotary-right",
+      "category": "Navigation",
+      "tags": [
+        "direction",
+        "east",
+        "forward",
+        "next",
+        "roundabout",
+        "traffic circle",
+        "junction"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-rotary-straight",
+      "category": "Navigation",
+      "tags": [
+        "direction",
+        "roundabout",
+        "traffic circle",
+        "junction",
+        "road"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-roundabout-left",
+      "category": "Navigation",
+      "tags": [
+        "direction",
+        "west",
+        "back",
+        "previous",
+        "traffic circle",
+        "road",
+        "junction"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-roundabout-right",
+      "category": "Navigation",
+      "tags": [
+        "direction",
+        "east",
+        "forward",
+        "next",
+        "traffic circle",
+        "road",
+        "junction"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-sharp-turn-left",
+      "category": "Navigation",
+      "tags": [
+        "direction",
+        "west",
+        "back",
+        "previous",
+        "road"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-sharp-turn-right",
+      "category": "Navigation",
+      "tags": [
+        "direction",
+        "east",
+        "forward",
+        "next",
+        "road"
       ],
       "aliases": []
     },
@@ -1514,6 +2101,60 @@
       "aliases": []
     },
     {
+      "name": "arrow-up-bar",
+      "category": "Navigation",
+      "tags": [
+        "direction",
+        "north",
+        "upward",
+        "ascend",
+        "limit",
+        "end"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-up-circle",
+      "category": "Navigation",
+      "tags": [
+        "direction",
+        "north",
+        "upward",
+        "ascend",
+        "dot",
+        "origin",
+        "start"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-up-dashed",
+      "category": "Navigation",
+      "tags": [
+        "direction",
+        "north",
+        "upward",
+        "ascend",
+        "dotted",
+        "path",
+        "route"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-up-from-arc",
+      "category": "Navigation",
+      "tags": [
+        "direction",
+        "north",
+        "upward",
+        "ascend",
+        "boundary",
+        "target"
+      ],
+      "aliases": []
+    },
+    {
       "name": "arrow-up-left",
       "category": "Navigation",
       "tags": [
@@ -1522,6 +2163,33 @@
         "corner",
         "direction",
         "top left"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-up-left-circle",
+      "category": "Navigation",
+      "tags": [
+        "direction",
+        "north",
+        "upward",
+        "ascend",
+        "west",
+        "back"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-up-rhombus",
+      "category": "Navigation",
+      "tags": [
+        "direction",
+        "north",
+        "upward",
+        "ascend",
+        "diamond",
+        "start",
+        "origin"
       ],
       "aliases": []
     },
@@ -1536,6 +2204,59 @@
         "direction",
         "top right",
         "trend up"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-up-right-circle",
+      "category": "Navigation",
+      "tags": [
+        "direction",
+        "north",
+        "upward",
+        "ascend",
+        "east",
+        "forward"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-up-square",
+      "category": "Navigation",
+      "tags": [
+        "direction",
+        "north",
+        "upward",
+        "ascend",
+        "start",
+        "origin",
+        "node"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-up-tail",
+      "category": "Navigation",
+      "tags": [
+        "direction",
+        "north",
+        "upward",
+        "ascend",
+        "feather",
+        "fletching"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-up-to-arc",
+      "category": "Navigation",
+      "tags": [
+        "direction",
+        "north",
+        "upward",
+        "ascend",
+        "boundary",
+        "target"
       ],
       "aliases": []
     },
@@ -1603,6 +2324,32 @@
       "aliases": []
     },
     {
+      "name": "arrow-wave-left-down",
+      "category": "Navigation",
+      "tags": [
+        "direction",
+        "west",
+        "back",
+        "previous",
+        "south",
+        "downward"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-wave-left-up",
+      "category": "Navigation",
+      "tags": [
+        "direction",
+        "west",
+        "back",
+        "previous",
+        "north",
+        "upward"
+      ],
+      "aliases": []
+    },
+    {
       "name": "arrow-wave-right",
       "category": "Navigation",
       "tags": [
@@ -1616,6 +2363,54 @@
       "aliases": []
     },
     {
+      "name": "arrow-wave-right-down",
+      "category": "Navigation",
+      "tags": [
+        "direction",
+        "east",
+        "forward",
+        "next",
+        "south",
+        "downward"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-wave-right-up",
+      "category": "Navigation",
+      "tags": [
+        "direction",
+        "east",
+        "forward",
+        "next",
+        "north",
+        "upward"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-zig-zag",
+      "category": "Navigation",
+      "tags": [
+        "direction",
+        "zigzag",
+        "route",
+        "path"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrows-cross",
+      "category": "Navigation",
+      "tags": [
+        "arrow",
+        "direction",
+        "shuffle",
+        "swap"
+      ],
+      "aliases": []
+    },
+    {
       "name": "arrows-diagonal",
       "category": "Navigation",
       "tags": [
@@ -1625,6 +2420,30 @@
         "fullscreen",
         "enlarge",
         "stretch"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrows-diagonal-minimize",
+      "category": "Navigation",
+      "tags": [
+        "arrow",
+        "direction",
+        "collapse",
+        "shrink",
+        "exit fullscreen"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrows-diagonal-minimize-2",
+      "category": "Navigation",
+      "tags": [
+        "arrow",
+        "direction",
+        "collapse",
+        "shrink",
+        "exit fullscreen"
       ],
       "aliases": []
     },
@@ -1650,6 +2469,65 @@
         "fullscreen",
         "enlarge",
         "box"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrows-diff",
+      "category": "Navigation",
+      "tags": [
+        "arrow",
+        "direction",
+        "compare",
+        "swap"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrows-double-ne-sw",
+      "category": "Navigation",
+      "tags": [
+        "arrow",
+        "direction",
+        "bidirectional",
+        "both ways",
+        "resize"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrows-double-nw-se",
+      "category": "Navigation",
+      "tags": [
+        "arrow",
+        "direction",
+        "bidirectional",
+        "both ways",
+        "resize"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrows-double-se-nw",
+      "category": "Navigation",
+      "tags": [
+        "arrow",
+        "direction",
+        "bidirectional",
+        "both ways",
+        "resize"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrows-double-sw-ne",
+      "category": "Navigation",
+      "tags": [
+        "arrow",
+        "direction",
+        "bidirectional",
+        "both ways",
+        "resize"
       ],
       "aliases": []
     },
@@ -1864,7 +2742,7 @@
     },
     {
       "name": "asterisk",
-      "category": "Essentials",
+      "category": "Characters",
       "tags": [
         "star",
         "wildcard",
@@ -1878,7 +2756,7 @@
     },
     {
       "name": "asterisk-12",
-      "category": "Essentials",
+      "category": "Characters",
       "tags": [
         "star",
         "burst",
@@ -1892,8 +2770,32 @@
       "aliases": []
     },
     {
+      "name": "asterisk-12-circle",
+      "category": "Characters",
+      "tags": [
+        "star",
+        "required",
+        "footnote",
+        "wildcard",
+        "badge"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "asterisk-12-square",
+      "category": "Characters",
+      "tags": [
+        "star",
+        "required",
+        "footnote",
+        "wildcard",
+        "badge"
+      ],
+      "aliases": []
+    },
+    {
       "name": "asterisk-8",
-      "category": "Essentials",
+      "category": "Characters",
       "tags": [
         "star",
         "burst",
@@ -1903,6 +2805,54 @@
         "sparkle",
         "spokes",
         "eight"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "asterisk-8-circle",
+      "category": "Characters",
+      "tags": [
+        "star",
+        "required",
+        "footnote",
+        "wildcard",
+        "badge"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "asterisk-8-square",
+      "category": "Characters",
+      "tags": [
+        "star",
+        "required",
+        "footnote",
+        "wildcard",
+        "badge"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "asterisk-circle",
+      "category": "Characters",
+      "tags": [
+        "star",
+        "required",
+        "footnote",
+        "wildcard",
+        "badge"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "asterisk-square",
+      "category": "Characters",
+      "tags": [
+        "star",
+        "required",
+        "footnote",
+        "wildcard",
+        "badge"
       ],
       "aliases": []
     },
@@ -2592,6 +3542,30 @@
       "aliases": []
     },
     {
+      "name": "binary-tree",
+      "category": "Data & commerce",
+      "tags": [
+        "hierarchy",
+        "nodes",
+        "data structure",
+        "graph",
+        "branches"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "binary-tree-2",
+      "category": "Data & commerce",
+      "tags": [
+        "hierarchy",
+        "nodes",
+        "data structure",
+        "graph",
+        "org chart"
+      ],
+      "aliases": []
+    },
+    {
       "name": "binder-clip",
       "category": "Workspace",
       "tags": [
@@ -2834,6 +3808,19 @@
         "study",
         "literature",
         "education"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "book-open-thin",
+      "category": "Workspace",
+      "tags": [
+        "reading",
+        "read",
+        "pages",
+        "library",
+        "ebook",
+        "literature"
       ],
       "aliases": []
     },
@@ -6614,6 +7601,28 @@
       "aliases": []
     },
     {
+      "name": "currency-cent",
+      "category": "Data & commerce",
+      "tags": [
+        "money",
+        "coin",
+        "price",
+        "change"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "currency-cent-circle",
+      "category": "Data & commerce",
+      "tags": [
+        "money",
+        "coin",
+        "price",
+        "change"
+      ],
+      "aliases": []
+    },
+    {
       "name": "currency-dollar",
       "category": "Data & commerce",
       "tags": [
@@ -7422,7 +8431,7 @@
     },
     {
       "name": "divide",
-      "category": "Essentials",
+      "category": "Characters",
       "tags": [
         "division",
         "math",
@@ -7965,7 +8974,7 @@
     },
     {
       "name": "equal",
-      "category": "Essentials",
+      "category": "Characters",
       "tags": [
         "equals",
         "equality",
@@ -7979,7 +8988,7 @@
     },
     {
       "name": "equal-circle",
-      "category": "Shapes",
+      "category": "Characters",
       "tags": [
         "equals",
         "equal sign",
@@ -7992,7 +9001,7 @@
     },
     {
       "name": "equal-not",
-      "category": "Essentials",
+      "category": "Characters",
       "tags": [
         "unequal",
         "inequality",
@@ -9890,6 +10899,19 @@
       ]
     },
     {
+      "name": "gem",
+      "category": "Shapes",
+      "tags": [
+        "diamond",
+        "jewel",
+        "jewelry",
+        "premium",
+        "crystal",
+        "luxury"
+      ],
+      "aliases": []
+    },
+    {
       "name": "gift",
       "category": "Data & commerce",
       "tags": [
@@ -10078,6 +11100,798 @@
         "bunch",
         "produce",
         "berries"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-alpha",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "variable"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-alpha-circle",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "badge"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-alpha-square",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "badge"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-beta",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "variable"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-beta-circle",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "badge"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-beta-square",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "badge"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-chi",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "variable"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-chi-circle",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "badge"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-chi-square",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "badge"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-delta",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "variable"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-delta-circle",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "badge"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-delta-square",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "badge"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-epsilon",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "variable"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-epsilon-circle",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "badge"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-epsilon-square",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "badge"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-eta",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "variable"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-eta-circle",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "badge"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-eta-square",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "badge"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-gamma",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "variable"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-gamma-circle",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "badge"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-gamma-square",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "badge"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-iota",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "variable"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-iota-circle",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "badge"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-iota-square",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "badge"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-kappa",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "variable"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-kappa-circle",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "badge"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-kappa-square",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "badge"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-lambda",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "variable"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-lambda-circle",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "badge"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-lambda-square",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "badge"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-mu",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "variable"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-mu-circle",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "badge"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-mu-square",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "badge"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-nu",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "variable"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-nu-circle",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "badge"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-nu-square",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "badge"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-omega",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "variable"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-omega-circle",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "badge"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-omega-square",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "badge"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-omicron",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "variable"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-omicron-circle",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "badge"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-omicron-square",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "badge"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-phi",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "variable"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-phi-circle",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "badge"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-phi-square",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "badge"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-pi",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "variable"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-pi-circle",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "badge"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-pi-square",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "badge"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-psi",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "variable"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-psi-circle",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "badge"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-psi-square",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "badge"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-rho",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "variable"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-rho-circle",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "badge"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-rho-square",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "badge"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-sigma",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "variable"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-sigma-circle",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "badge"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-sigma-square",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "badge"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-tau",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "variable"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-tau-circle",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "badge"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-tau-square",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "badge"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-theta",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "variable"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-theta-circle",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "badge"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-theta-square",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "badge"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-upsilon",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "variable"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-upsilon-circle",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "badge"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-upsilon-square",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "badge"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-xi",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "variable"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-xi-circle",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "badge"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-xi-square",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "badge"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-zeta",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "variable"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-zeta-circle",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "badge"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "greek-zeta-square",
+      "category": "Characters",
+      "tags": [
+        "letter",
+        "alphabet",
+        "math",
+        "badge"
       ],
       "aliases": []
     },
@@ -10398,7 +12212,7 @@
     },
     {
       "name": "hash",
-      "category": "Essentials",
+      "category": "Characters",
       "tags": [
         "pound",
         "number sign",
@@ -10406,6 +12220,32 @@
         "hashtag",
         "tag",
         "channel",
+        "sharp"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "hash-circle",
+      "category": "Characters",
+      "tags": [
+        "hashtag",
+        "number",
+        "pound",
+        "channel",
+        "tag",
+        "sharp"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "hash-square",
+      "category": "Characters",
+      "tags": [
+        "hashtag",
+        "number",
+        "pound",
+        "channel",
+        "tag",
         "sharp"
       ],
       "aliases": []
@@ -12662,6 +14502,19 @@
       ]
     },
     {
+      "name": "lectern",
+      "category": "Communication",
+      "tags": [
+        "podium",
+        "speech",
+        "presentation",
+        "lecture",
+        "politics",
+        "speaker"
+      ],
+      "aliases": []
+    },
+    {
       "name": "left-indent",
       "category": "Workspace",
       "tags": [
@@ -12712,6 +14565,240 @@
         "text",
         "font",
         "horizontal"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letters-ab",
+      "category": "Characters",
+      "tags": [
+        "text",
+        "label",
+        "abbreviation",
+        "caption",
+        "badge"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letters-ab-off",
+      "category": "Characters",
+      "tags": [
+        "text",
+        "label",
+        "abbreviation",
+        "caption",
+        "badge",
+        "disabled",
+        "hidden"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letters-ad",
+      "category": "Characters",
+      "tags": [
+        "text",
+        "label",
+        "abbreviation",
+        "caption",
+        "badge"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letters-ad-off",
+      "category": "Characters",
+      "tags": [
+        "text",
+        "label",
+        "abbreviation",
+        "caption",
+        "badge",
+        "disabled",
+        "hidden"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letters-bc",
+      "category": "Characters",
+      "tags": [
+        "text",
+        "label",
+        "abbreviation",
+        "caption",
+        "badge"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letters-bc-off",
+      "category": "Characters",
+      "tags": [
+        "text",
+        "label",
+        "abbreviation",
+        "caption",
+        "badge",
+        "disabled",
+        "hidden"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letters-do",
+      "category": "Characters",
+      "tags": [
+        "text",
+        "label",
+        "abbreviation",
+        "caption",
+        "badge"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letters-do-off",
+      "category": "Characters",
+      "tags": [
+        "text",
+        "label",
+        "abbreviation",
+        "caption",
+        "badge",
+        "disabled",
+        "hidden"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letters-ed",
+      "category": "Characters",
+      "tags": [
+        "text",
+        "label",
+        "abbreviation",
+        "caption",
+        "badge"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letters-ed-off",
+      "category": "Characters",
+      "tags": [
+        "text",
+        "label",
+        "abbreviation",
+        "caption",
+        "badge",
+        "disabled",
+        "hidden"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letters-no",
+      "category": "Characters",
+      "tags": [
+        "text",
+        "label",
+        "abbreviation",
+        "caption",
+        "badge"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letters-no-off",
+      "category": "Characters",
+      "tags": [
+        "text",
+        "label",
+        "abbreviation",
+        "caption",
+        "badge",
+        "disabled",
+        "hidden"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letters-ok",
+      "category": "Characters",
+      "tags": [
+        "text",
+        "label",
+        "abbreviation",
+        "caption",
+        "badge"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letters-ok-off",
+      "category": "Characters",
+      "tags": [
+        "text",
+        "label",
+        "abbreviation",
+        "caption",
+        "badge",
+        "disabled",
+        "hidden"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letters-on",
+      "category": "Characters",
+      "tags": [
+        "text",
+        "label",
+        "abbreviation",
+        "caption",
+        "badge"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letters-on-off",
+      "category": "Characters",
+      "tags": [
+        "text",
+        "label",
+        "abbreviation",
+        "caption",
+        "badge",
+        "disabled",
+        "hidden"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letters-xy",
+      "category": "Characters",
+      "tags": [
+        "text",
+        "label",
+        "abbreviation",
+        "caption",
+        "badge"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letters-xy-off",
+      "category": "Characters",
+      "tags": [
+        "text",
+        "label",
+        "abbreviation",
+        "caption",
+        "badge",
+        "disabled",
+        "hidden"
       ],
       "aliases": []
     },
@@ -14038,7 +16125,7 @@
     },
     {
       "name": "minus",
-      "category": "Essentials",
+      "category": "Characters",
       "tags": [
         "subtract",
         "remove",
@@ -14530,6 +16617,19 @@
       "aliases": []
     },
     {
+      "name": "movie-camera",
+      "category": "Media & devices",
+      "tags": [
+        "film camera",
+        "cinema",
+        "video",
+        "recording",
+        "director",
+        "filming"
+      ],
+      "aliases": []
+    },
+    {
       "name": "music-clef-treble",
       "category": "Music & instruments",
       "tags": [
@@ -14823,7 +16923,7 @@
     },
     {
       "name": "number-1",
-      "category": "Shapes",
+      "category": "Characters",
       "tags": [
         "one",
         "digit",
@@ -14836,7 +16936,7 @@
     },
     {
       "name": "number-10",
-      "category": "Shapes",
+      "category": "Characters",
       "tags": [
         "ten",
         "digit",
@@ -14849,7 +16949,7 @@
     },
     {
       "name": "number-11",
-      "category": "Shapes",
+      "category": "Characters",
       "tags": [
         "eleven",
         "digit",
@@ -14862,7 +16962,7 @@
     },
     {
       "name": "number-12",
-      "category": "Shapes",
+      "category": "Characters",
       "tags": [
         "twelve",
         "digit",
@@ -14875,7 +16975,7 @@
     },
     {
       "name": "number-13",
-      "category": "Shapes",
+      "category": "Characters",
       "tags": [
         "thirteen",
         "digit",
@@ -14888,7 +16988,7 @@
     },
     {
       "name": "number-14",
-      "category": "Shapes",
+      "category": "Characters",
       "tags": [
         "fourteen",
         "digit",
@@ -14901,7 +17001,7 @@
     },
     {
       "name": "number-15",
-      "category": "Shapes",
+      "category": "Characters",
       "tags": [
         "fifteen",
         "digit",
@@ -14914,7 +17014,7 @@
     },
     {
       "name": "number-16",
-      "category": "Shapes",
+      "category": "Characters",
       "tags": [
         "sixteen",
         "digit",
@@ -14927,7 +17027,7 @@
     },
     {
       "name": "number-17",
-      "category": "Shapes",
+      "category": "Characters",
       "tags": [
         "seventeen",
         "digit",
@@ -14940,7 +17040,7 @@
     },
     {
       "name": "number-18",
-      "category": "Shapes",
+      "category": "Characters",
       "tags": [
         "eighteen",
         "digit",
@@ -14953,7 +17053,7 @@
     },
     {
       "name": "number-19",
-      "category": "Shapes",
+      "category": "Characters",
       "tags": [
         "nineteen",
         "digit",
@@ -14966,7 +17066,7 @@
     },
     {
       "name": "number-2",
-      "category": "Shapes",
+      "category": "Characters",
       "tags": [
         "two",
         "digit",
@@ -14979,7 +17079,7 @@
     },
     {
       "name": "number-20",
-      "category": "Shapes",
+      "category": "Characters",
       "tags": [
         "twenty",
         "digit",
@@ -14992,7 +17092,7 @@
     },
     {
       "name": "number-3",
-      "category": "Shapes",
+      "category": "Characters",
       "tags": [
         "three",
         "digit",
@@ -15005,7 +17105,7 @@
     },
     {
       "name": "number-4",
-      "category": "Shapes",
+      "category": "Characters",
       "tags": [
         "four",
         "digit",
@@ -15018,7 +17118,7 @@
     },
     {
       "name": "number-5",
-      "category": "Shapes",
+      "category": "Characters",
       "tags": [
         "five",
         "digit",
@@ -15031,7 +17131,7 @@
     },
     {
       "name": "number-6",
-      "category": "Shapes",
+      "category": "Characters",
       "tags": [
         "six",
         "digit",
@@ -15044,7 +17144,7 @@
     },
     {
       "name": "number-7",
-      "category": "Shapes",
+      "category": "Characters",
       "tags": [
         "seven",
         "digit",
@@ -15057,7 +17157,7 @@
     },
     {
       "name": "number-8",
-      "category": "Shapes",
+      "category": "Characters",
       "tags": [
         "eight",
         "digit",
@@ -15070,7 +17170,7 @@
     },
     {
       "name": "number-9",
-      "category": "Shapes",
+      "category": "Characters",
       "tags": [
         "nine",
         "digit",
@@ -15627,7 +17727,7 @@
     },
     {
       "name": "percent",
-      "category": "Essentials",
+      "category": "Characters",
       "tags": [
         "percentage",
         "discount",
@@ -15640,8 +17740,21 @@
       "aliases": []
     },
     {
+      "name": "percent-burst",
+      "category": "Characters",
+      "tags": [
+        "percentage",
+        "discount",
+        "sale",
+        "offer",
+        "badge",
+        "deal"
+      ],
+      "aliases": []
+    },
+    {
       "name": "percent-circle",
-      "category": "Essentials",
+      "category": "Characters",
       "tags": [
         "percentage",
         "discount",
@@ -15650,6 +17763,19 @@
         "rate",
         "interest",
         "coupon"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "percent-square",
+      "category": "Characters",
+      "tags": [
+        "percentage",
+        "discount",
+        "sale",
+        "rate",
+        "badge",
+        "interest"
       ],
       "aliases": []
     },
@@ -16378,7 +18504,7 @@
     },
     {
       "name": "plus",
-      "category": "Essentials",
+      "category": "Characters",
       "tags": [
         "add",
         "new",
@@ -16491,6 +18617,19 @@
         "uniform",
         "cop",
         "security"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "popcorn",
+      "category": "Food & drink",
+      "tags": [
+        "cinema",
+        "movie",
+        "snack",
+        "entertainment",
+        "film",
+        "theater"
       ],
       "aliases": []
     },
@@ -18444,7 +20583,7 @@
     },
     {
       "name": "sigma",
-      "category": "Workspace",
+      "category": "Characters",
       "tags": [
         "math",
         "sum",
@@ -20425,6 +22564,17 @@
       "aliases": []
     },
     {
+      "name": "triangle-square-circle",
+      "category": "Shapes",
+      "tags": [
+        "primitives",
+        "categories",
+        "playground",
+        "basics"
+      ],
+      "aliases": []
+    },
+    {
       "name": "trombone",
       "category": "Music & instruments",
       "tags": [
@@ -21741,7 +23891,7 @@
     },
     {
       "name": "x",
-      "category": "Essentials",
+      "category": "Characters",
       "tags": [
         "close",
         "cancel",
@@ -21955,19 +24105,23 @@
   "categories": [
     {
       "name": "AI & agents",
-      "count": 18
+      "count": 19
+    },
+    {
+      "name": "Characters",
+      "count": 134
     },
     {
       "name": "Communication",
-      "count": 113
+      "count": 114
     },
     {
       "name": "Data & commerce",
-      "count": 108
+      "count": 112
     },
     {
       "name": "Essentials",
-      "count": 96
+      "count": 84
     },
     {
       "name": "Files",
@@ -21975,7 +24129,7 @@
     },
     {
       "name": "Food & drink",
-      "count": 36
+      "count": 37
     },
     {
       "name": "Health & medical",
@@ -21983,11 +24137,11 @@
     },
     {
       "name": "Interfaces",
-      "count": 153
+      "count": 154
     },
     {
       "name": "Media & devices",
-      "count": 130
+      "count": 131
     },
     {
       "name": "Music & instruments",
@@ -21999,7 +24153,7 @@
     },
     {
       "name": "Navigation",
-      "count": 179
+      "count": 243
     },
     {
       "name": "Professions",
@@ -22015,7 +24169,7 @@
     },
     {
       "name": "Shapes",
-      "count": 80
+      "count": 61
     },
     {
       "name": "Sports & fitness",
@@ -22027,7 +24181,7 @@
     },
     {
       "name": "Transport & space",
-      "count": 43
+      "count": 44
     },
     {
       "name": "Weather",
