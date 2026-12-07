@@ -5,6 +5,30 @@
   "animateWorkspace": true,
   "animateNavigationAndCommunication": true,
   "animateDataCommerce": true,
+  "deviceMotion": [
+    "accordion", "airplay", "audio-focus", "battery-empty", "battery-full", "battery-low", "battery-mid",
+    "bee", "beer-mug", "bird", "bluetooth-connect", "bluetooth-off", "bluetooth-on", "butterfly",
+    "camera-lens", "camera-off", "clapperboard", "cpu-chip", "disc", "drum", "drum-kit", "fast-backward",
+    "film", "flash", "flash-off", "game-controller", "gaming-pad", "glass-water", "hard-drive",
+    "headphones-audio", "headset-mic", "image", "keyboard", "lightbulb-ai", "lightbulb-bolt",
+    "lightbulb-classic-sparkle", "lightbulb-filament", "lightbulb-off", "lightbulb-sparkle", "microphone",
+    "mobile-phone", "modem", "mouse-scroll", "music-clef-treble", "music-note", "music-note-half",
+    "music-note-single", "music-sharp", "network-3g", "network-4g", "network-5g", "network-6g",
+    "pause-circle", "pause-square", "play", "play-circle", "play-square", "podcast", "recording",
+    "rss", "satellite-dish", "seedling", "server", "speaker", "stop", "stop-circle", "stop-square",
+    "tablet", "tambourine", "tea", "video-recorder", "video-recorder-off", "volume-min", "webcam",
+    "wine-glass", "xylophone",
+    "apple", "banana", "banjo", "bottle-water", "bowl", "bread", "burger", "cactus", "cake", "carrot",
+    "cat", "chef-hat", "chicken-leg", "clarinet", "cocktail", "coffee-beans", "coffee-takeaway", "colors",
+    "cookie", "crab", "croissant", "cutlery", "dice-1", "dice-2", "dice-3", "dice-4", "dice-5", "dice-6",
+    "dog", "dolphin", "earbuds", "egg", "elephant", "fish", "flower", "flute", "fork", "grapes", "guitar",
+    "guitar-electric", "harp", "headphones", "headset", "horse", "hot-dog", "ice-cream", "joystick", "knife",
+    "ladybug", "laptop", "leaf", "leaf-split", "lightbulb-classic", "maracas", "monitor", "mouse", "mouse-wired",
+    "noodles", "octopus", "palm-tree", "pause", "paw", "piano", "pizza", "plate", "rabbit", "restaurant",
+    "salad", "sandwich", "saxophone", "shark", "simcard", "spoon", "sushi", "sushi-roll", "tree", "tree-pine",
+    "trombone", "trumpet", "turtle", "tv", "usb-flash-drive", "violin", "whale", "zen-stones",
+    "missile", "space-shuttle", "rocket", "air-conditioner", "modem-wired", "folder-file", "folders"
+  ],
   "detailMotion": [
     "award-check", "bookmark-add", "bookmark-check", "bookmark-minus", "camera-plus", "music-note-plus",
     "package-check", "package-minus", "package-plus", "volume-minus", "volume-plus",
@@ -3624,39 +3648,6 @@
     "rewind-clock": {
       "motions": [
         { "type": "keyframes", "parts": [0, 1, 2], "origin": [11.19, 12], "dur": 2.1, "frames": { "13%": "transform:rotate(7deg)", "35%,54%": "transform:rotate(-23deg)", "76%,100%": "transform:none" } }
-      ]
-    },
-    "rocket": {
-      "split": true,
-      "motions": [
-        {
-          "type": "nudge",
-          "parts": [
-            0,
-            1,
-            2,
-            3
-          ],
-          "x": 1,
-          "y": -1,
-          "dur": 1.8
-        },
-        {
-          "type": "keyframes",
-          "parts": [
-            4
-          ],
-          "origin": [
-            7.3,
-            16.7
-          ],
-          "dur": 1.8,
-          "frames": {
-            "25%": "transform:translate(1px,-1px) scale(1.25);opacity:0.35",
-            "50%": "transform:translate(1px,-1px) scale(0.85);opacity:1",
-            "75%": "transform:translate(0.4px,-0.4px) scale(1.15);opacity:0.45"
-          }
-        }
       ]
     },
     "save": {

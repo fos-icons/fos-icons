@@ -2,6 +2,7 @@ import { optimize } from 'svgo';
 import { parseParts } from './animate-core.mjs';
 import { scopeArtworkIds } from './animate-modifiers.mjs';
 import { catalogEasing } from './catalog-motion.mjs';
+import { wifiSignal } from './wifi-motion.mjs';
 
 export const directionCategories = ['Navigation', 'Communication'];
 
@@ -140,7 +141,7 @@ function navigation(name, all) {
     'home-signal': [...sequence([2, 3, 4])],
     'home-smile': trace([2]),
     'home-user': trace([1, 2]),
-    'home-wifi': sequence([4, 3, 2]),
+    'home-wifi': wifiSignal([4, 3, 2]),
     lighthouse: [mark([4, 5]), { ...mark([6, 7]), delay: .26 }],
     map: trace([3, 1]),
     'marker-pin': [arrive(all)],
