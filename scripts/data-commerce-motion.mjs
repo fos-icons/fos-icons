@@ -69,6 +69,10 @@ function writeStroke(parts, start, end, { reverse = false, extra } = {}) {
 }
 
 const recipes = {
+  'binary-tree': [...focus([[0], [1, 2], [3, 4]]), trace([5, 6, 7, 8], { span: .7 })],
+  'binary-tree-2': [...focus([[0], [1, 2], [3]]), trace([4, 5, 6], { span: .7 })],
+  'currency-cent': [trace([0])],
+  'currency-cent-circle': [trace([1])],
   'bank-note': focus([[2], [1], [3]]),
   'bar-chart-circle': meter([[1], [2], [3]], 15.75),
   'bar-chart-square': meter([[1], [2], [3]], 15.722),

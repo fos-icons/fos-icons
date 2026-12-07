@@ -6,6 +6,14 @@ Changes are recorded under Unreleased until a release is tagged.
 
 ### Changed
 
+- **Straight arrows and a Characters category (2026-12-07).** All 78
+  arrow-* and arrows-* icons now have straight shafts and straight
+  arrowheads, and their turns and U-turns use the library's 4.24 corner
+  radius. Endpoints and tips are unchanged. A new Characters category
+  holds letters, numbers and typographic symbols: number-1 to number-20
+  move there from Shapes, and sigma, asterisk, asterisk-8, asterisk-12,
+  hash, percent, percent-circle, plus, minus, x, equal, divide,
+  equal-not and equal-circle move there from Essentials and Workspace.
 - **Camera, edit and Food & drink redraws (2026-12-07).** camera,
   camera-plus and camera-off have a more distinctive body with a
   viewfinder, flash and layered lens. puzzle-piece is redrawn. edit-circle
@@ -40,6 +48,24 @@ Changes are recorded under Unreleased until a release is tagged.
   with configurable playback speed and reduced-motion support.
 
 ### Added
+
+- **Greek letters, arrows and more (2026-12-07).** Added 177 icons in
+  Regular and Filled at all five optical sizes:
+  - Characters: the lowercase Greek alphabet (greek-alpha to
+    greek-omega), each also in a circle and a square; letter pairs on the
+    closed-captions frame (letters-ab, -bc, -ad, -xy, -on, -no, -ok, -ed,
+    -do) with -off versions; asterisk, asterisk-8 and asterisk-12 in a
+    circle and a square; hash-circle, hash-square, percent-square and
+    percent-burst.
+  - Navigation: 64 new straight arrows, including arrow-autofit-*,
+    dashed, move, ramp, rotary, roundabout, sharp-turn, wave, bar, tail,
+    arc and double-headed arrows.
+  - apps-shapes, book-open-thin, air-balloon, ai-gateway, binary-tree,
+    binary-tree-2, gem, triangle-square-circle, currency-cent,
+    currency-cent-circle, lectern, popcorn and movie-camera.
+
+  Every new Navigation, Communication, Data & commerce, Interfaces and
+  Workspace icon is animated. The catalog now contains 1,803 icons.
 
 - **Team, workspace and folder icons (2026-12-07).** Added Team, Abacus,
   Air Conditioner, Modem Wired, Folder File, Folders, Orbit and Plugin
