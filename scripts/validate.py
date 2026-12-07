@@ -222,6 +222,7 @@ def validate_library(root):
         spec = json.loads(animated_spec.read_text(encoding="utf-8"))
         animated = set(spec.get("icons", {}))
         animated.update(spec.get("detailMotion", []))
+        animated.update(spec.get("deviceMotion", []))
         if spec.get("animateCompositions"):
             animated.update(row.get("name") for row in icons if row.get("composition"))
         if spec.get("animateWeather"):
