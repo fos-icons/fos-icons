@@ -6,6 +6,13 @@ Changes are recorded under Unreleased until a release is tagged.
 
 ### Changed
 
+- **Camera, edit and Food & drink redraws (2026-12-07).** camera,
+  camera-plus and camera-off have a more distinctive body with a
+  viewfinder, flash and layered lens. puzzle-piece is redrawn. edit-circle
+  and edit-square now use the same pencil, breaking out of the container at
+  the same corner. All 36 Food & drink icons are redrawn in one consistent
+  style. Every redraw ships at all five optical sizes, and the animated
+  camera, camera-plus, edit-circle and edit-square follow the new artwork.
 - **Animations and Duotone for the December 4 icons (2026-12-05).** Road,
   Honeycomb, Radar Rings and Equal Circle are now animated, so every icon
   added on December 4 has an animated version. Duotone for Flame, Road,
@@ -32,6 +39,12 @@ Changes are recorded under Unreleased until a release is tagged.
 
 ### Added
 
+- **Team, workspace and folder icons (2026-12-07).** Added Team, Abacus,
+  Air Conditioner, Modem Wired, Folder File, Folders, Orbit and Plugin
+  Connect in Regular and Filled at all five optical sizes. Team, Abacus,
+  Orbit and Plugin Connect are animated. `router` is now an alias for
+  modem, so the wired modem has its own name and nothing is renamed. The
+  catalog now contains 1,626 icons.
 - **Video, developer and shape icons (2026-12-05).** Added Closed Captions,
   Closed Captions Off, Picture In, Picture Out, Plugin, Browser Globe,
   Traces, Circle Dot Dashed and Hexagon Dot in Regular and Filled at all five

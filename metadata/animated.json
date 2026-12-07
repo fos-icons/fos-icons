@@ -152,6 +152,20 @@
         }
       ]
     },
+    "plugin-connect": {
+      "split": true,
+      "motions": [
+        {
+          "type": "keyframes",
+          "parts": [0, 1, 2, 4],
+          "dur": 2,
+          "frames": {
+            "0%,8%,63%,100%": "transform:none",
+            "28%,42%": "transform:translate(0.35px,-0.35px)"
+          }
+        }
+      ]
+    },
     "browser-globe": {
       "motions": [
         {
@@ -852,11 +866,12 @@
         {
           "type": "keyframes",
           "parts": [
-            1
+            2,
+            3
           ],
           "origin": [
             12,
-            12.82
+            13.55
           ],
           "dur": 2,
           "frames": {
@@ -2086,12 +2101,11 @@
           "parts": [
             1,
             2,
-            3,
-            4
+            3
           ],
           "origin": [
-            10.3,
-            12.5
+            7.2,
+            16.8
           ],
           "dur": 1.8,
           "frames": {
@@ -2129,13 +2143,11 @@
           "parts": [
             1,
             2,
-            3,
-            4,
-            5
+            3
           ],
           "origin": [
-            8.5,
-            18
+            7.2,
+            16.8
           ],
           "dur": 1.8,
           "frames": {

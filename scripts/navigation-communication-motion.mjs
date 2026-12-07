@@ -253,6 +253,7 @@ function communication(name, all) {
     'send-right': [fly(all, 3.2, 0)],
     'send-up': [fly(all, 0, -3.2)],
     sms: trace(all.slice(1), { span: .82 }),
+    team: [go([5], 0, -.85), { ...go([2, 3], 0, -.6), delay: .2 }],
     user: [go([0], 0, -.85)],
     'user-badge': trace([1, 2]),
     'user-circle': [go([1], 0, -.75)],

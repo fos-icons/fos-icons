@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- Added Team, Abacus, Air Conditioner, Modem Wired, Folder File, Folders,
+  Orbit and Plugin Connect in Regular and Filled. `router` is a new alias
+  for Modem. The packages now contain 1,626 icons.
+- Redrew Camera, Camera Plus, Camera Off, Puzzle Piece and all 36 Food &
+  drink icons. Edit Circle and Edit Square now share the same pencil.
+
 ## 0.7.0
 
 - Added Flame, Radar Rings, Equal Circle, Honeycomb, Road, Home Database and

@@ -1,6 +1,6 @@
 # Angular Fos Icons
 
-Fos Icons for Angular ships 1,618 icons in Regular and Filled.
+Fos Icons for Angular ships 1,626 icons in Regular and Filled.
 Duocolor and Duotone are Pro styles and are not part of this package. Each standalone component renders on a native SVG element
 using the artwork from the core Fos Icons library.
 
