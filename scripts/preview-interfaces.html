@@ -107,6 +107,11 @@ h2 { font-size: clamp(1.45rem, 3vw, 1.9rem); letter-spacing: -.025em; line-heigh
 .section-head p { margin-block-start: 4px; max-width: 65ch; }
 .atlas { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(150px, 100%), 1fr)); gap: 1px; border: 1px solid var(--cp-border); border-radius: .625rem; background: var(--cp-bg-elevated); overflow: hidden; }
 .atlas li { display: grid; place-items: center; align-content: start; gap: 12px; min-height: 116px; padding: 12px 8px; background: var(--cp-surface); outline: 1px solid var(--cp-border); text-align: center; overflow-wrap: anywhere; }
+.review-atlas { grid-template-columns: repeat(auto-fill, minmax(min(224px, 100%), 1fr)); }
+.review-atlas li { grid-template-columns: 72px minmax(0, 1fr); align-content: center; place-items: center start; gap: 8px; min-height: 116px; padding: 12px; text-align: start; }
+.review-atlas .glyph { --glyph-size: 56px; width: 100%; }
+.review-details p { margin-block-start: 4px; font-size: .8125rem; color: var(--cp-text-soft); }
+.review-mark { display: table; margin-block-start: 4px; color: var(--cp-accent); font-size: .75rem; font-weight: 650; }
 .comparison { margin: 0; padding: 0; list-style: none; border-block-end: 1px solid var(--cp-border); }
 .comparison li { display: grid; grid-template-columns: minmax(0, 1fr) repeat(2, minmax(112px, 23%)); gap: 1px; border-block-start: 1px solid var(--cp-border); }
 .pair-label { align-self: center; padding: 12px 20px 12px 0; }
@@ -128,6 +133,7 @@ html[data-tab-hidden] .glyph svg * { animation: none !important; }
   input { width: 100%; }
   #status { flex-basis: 100%; margin-inline-start: 0; }
   .atlas { grid-template-columns: repeat(auto-fill, minmax(min(130px, 100%), 1fr)); }
+  .review-atlas { grid-template-columns: repeat(auto-fill, minmax(min(240px, 100%), 1fr)); }
   .comparison li { grid-template-columns: repeat(2, minmax(0, 1fr)); padding-block-end: 12px; }
   .pair-label { grid-column: 1 / -1; padding-inline-end: 0; }
 }
@@ -148,6 +154,7 @@ html[data-tab-hidden] .glyph svg * { animation: none !important; }
   </header>
   <div class="toolbar" role="group" aria-label="Gallery controls" hidden>
     <input id="query" type="search" aria-label="Search icons" placeholder="Search icon names">
+    <!-- REVIEW_FILTER -->
     <button id="still" type="button" aria-pressed="false">Show stills</button>
     <button id="size" type="button" aria-pressed="false">24 px</button>
     <label class="speed">Playback speed
@@ -173,6 +180,8 @@ html[data-tab-hidden] .glyph svg * { animation: none !important; }
   const sections = [...document.querySelectorAll('section')];
   const nav = document.querySelector('nav');
   const query = document.querySelector('#query');
+  const reviewFilter = document.querySelector('#review-filter');
+  const redrawFilter = document.querySelector('#redraw-filter');
   const still = document.querySelector('#still');
   const size = document.querySelector('#size');
   const speed = document.querySelector('#speed');
@@ -183,9 +192,13 @@ html[data-tab-hidden] .glyph svg * { animation: none !important; }
 
   function filter() {
     const terms = query.value.toLowerCase().trim().split(/\s+/);
+    const onlyPreviouslyStill = reviewFilter?.getAttribute('aria-pressed') === 'true';
+    const onlyRedrawn = redrawFilter?.getAttribute('aria-pressed') === 'true';
     let remaining = 0;
     for (const tile of tiles) {
-      tile.hidden = !terms.every((term) => tile.dataset.icon.includes(term));
+      tile.hidden = (onlyPreviouslyStill && !tile.hasAttribute('data-previously-still'))
+        || (onlyRedrawn && !tile.hasAttribute('data-redrawn'))
+        || !terms.every((term) => tile.dataset.icon.includes(term));
       if (!tile.hidden) remaining++;
     }
     for (const section of sections) {
@@ -214,6 +227,13 @@ html[data-tab-hidden] .glyph svg * { animation: none !important; }
     root.dataset.size = actual ? 'actual' : 'large';
   });
   query.addEventListener('input', filter);
+  for (const button of [redrawFilter, reviewFilter].filter(Boolean)) {
+    button.addEventListener('click', () => {
+      button.setAttribute('aria-pressed', String(button.getAttribute('aria-pressed') !== 'true'));
+      filter();
+    });
+  }
+  if (redrawFilter) filter();
   const reflectSpeed = () => root.style.setProperty('--fos-animation-speed', speed.value);
   speed.addEventListener('change', reflectSpeed);
   reflectSpeed();

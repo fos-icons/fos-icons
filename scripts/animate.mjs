@@ -30,6 +30,8 @@ import { animateCrossedTool, workspaceMotion } from './workspace-motion.mjs';
 import { clipPaper, directionCategories, directionMotion, holdPenDrawing } from './navigation-communication-motion.mjs';
 import { commerceCategory, commerceMotion } from './data-commerce-motion.mjs';
 import { detailMotion } from './detail-motion.mjs';
+import { deviceMotion } from './device-motion.mjs';
+import { completionMotion } from './completion-motion.mjs';
 
 export { animateSvg, parseParts, MOTION_TYPES } from './animate-core.mjs';
 
@@ -48,6 +50,21 @@ export async function buildAnimated(root = ROOT) {
   const out = {};
   const regular = (name) => readFile(resolve(root, 'icons/regular', `${name}.svg`), 'utf8');
   const recipes = { ...spec.icons };
+  const reviewedMotion = {
+    ...deviceMotion,
+    ...Object.fromEntries(Object.entries(completionMotion).map(([name, [, motions]]) => [name, motions])),
+  };
+  const reviewedNames = new Set(spec.deviceMotion ?? []);
+  if (Object.keys(reviewedMotion).some((name) => !reviewedNames.has(name))) {
+    throw new Error('Unregistered reviewed motion target in metadata/animated.json');
+  }
+  for (const name of reviewedNames) {
+    const recipe = reviewedMotion[name];
+    if (!Object.hasOwn(reviewedMotion, name) || !compositions.has(name) || compositions.get(name) || Object.hasOwn(recipes, name)) {
+      throw new Error(`Unexpected reviewed motion target: ${name}`);
+    }
+    recipes[name] = { split: true, ...(Array.isArray(recipe) ? { motions: recipe } : recipe) };
+  }
   const detailNames = new Set(spec.detailMotion ?? []);
   if (Object.keys(detailMotion).some((name) => !detailNames.has(name))) {
     throw new Error('Unregistered detail motion target in metadata/animated.json');

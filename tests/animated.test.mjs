@@ -47,7 +47,14 @@ test('bad specs fail loudly', () => {
   assert.throws(() => animateSvg('x', svg, { motions: [{ type: 'wobble', parts: [0] }] }), /Unknown motion/);
   assert.throws(() => animateSvg('Bad Name', svg, { motions: [] }), /Invalid name/);
   assert.throws(() => parseParts('<svg><circle cx="12" cy="8" r="0"/></svg>'), /Unsupported circle geometry/);
-  assert.throws(() => parseParts('<svg><rect width="2" height="2"/></svg>'), /Unsupported artwork/);
+  assert.throws(() => parseParts('<svg><rect width="2" height="2" rx="50%"/></svg>'), /Unsupported rectangle geometry/);
+});
+
+test('unframed Pause retains both rounded bars as independent moving parts', () => {
+  const svg = built.pause;
+  assert.match(svg, /M7\.75 4\.5H9\.25A0\.75 0\.75/);
+  assert.match(svg, /fa-pause-0\{[^}]*animation:fa-pause-m0 /);
+  assert.match(svg, /fa-pause-1\{[^}]*animation:fa-pause-m1 /);
 });
 
 test('a filled circle stays one drawable part at its original center', () => {
@@ -59,6 +66,33 @@ test('a filled circle stays one drawable part at its original center', () => {
   }]);
   const output = animateSvg('info-test', svg, { motions: [{ type: 'pulse', parts: [0], origin: [12, 8.5] }] });
   assert.match(output, /<path pathLength="1" fill="currentColor" d="M14\.625 [^"]+" transform="translate\(-2 -3\)"\/>/);
+});
+
+test('Modem reboots its power light before the Wi-Fi arcs return from inside out', () => {
+  const svg = built.modem;
+  assert.deepEqual([...svg.matchAll(/\.fa-modem-(\d+)\{animation:/g)].map(([, part]) => Number(part)), [6, 4, 3]);
+  assert.match(svg, /-m0\{0%,24%,100%\{opacity:1\}8%,17%\{opacity:0\}/);
+  assert.match(svg, /-m1\{0%,24%,75%,100%\{opacity:1\}28%,35%\{opacity:\.25\}47%\{opacity:1\}/);
+  assert.match(svg, /-m2\{0%,24%,75%,100%\{opacity:1\}28%,46%\{opacity:\.25\}58%\{opacity:1\}/);
+  assert.doesNotMatch(svg.match(/<style>(.*?)<\/style>/)[1], /transform:/);
+});
+
+test('replacement motion has one timeline per part and keeps the original drawing at rest', async () => {
+  const pixels = (source) => new Resvg(source, { font: { loadSystemFonts: false } }).render().pixels;
+  for (const name of spec.deviceMotion) {
+    const svg = built[name];
+    const selectors = [...svg.matchAll(new RegExp(`\\.fa-${name}-(\\d+)(?=[,{])`, 'g'))].map(([, part]) => part);
+    // Draw presets can emit a dash rule in addition to the actual timeline.
+    const timelines = [...svg.matchAll(/([^}{]+)\{[^{}]*\banimation:[^{}]*\}/g)]
+      .flatMap(([, sel]) => sel.split(','));
+    assert.ok(selectors.length > 0, name);
+    assert.equal(new Set(timelines).size, timelines.length, `${name}: overlapping animation selectors`);
+    const regular = await readFile(new URL(`../icons/regular/${name}.svg`, import.meta.url), 'utf8');
+    const before = pixels(regular);
+    const after = pixels(svg);
+    const alphaDelta = before.reduce((total, value, i) => total + (i % 4 === 3 ? Math.abs(value - after[i]) : 0), 0);
+    assert.ok(alphaDelta / (before.length / 4) < 1, `${name}: rest pose differs from Regular`);
+  }
 });
 
 test('a retracting draw trims in either direction and returns to a full stroke', () => {

@@ -75,10 +75,10 @@ export function parseParts(svg, { split = false } = {}) {
     outer = [Number(group[1]), Number(group[2] ?? 0)];
     inner = group[3];
   }
-  const drawing = /<(path|circle)\b([^>]*)\/>/g;
+  const drawing = /<(path|circle|rect)\b([^>]*)\/>/g;
   const shapes = [...inner.matchAll(drawing)];
   const leftover = inner.replace(drawing, '');
-  if (!shapes.length || leftover.trim()) throw new Error('Unsupported artwork: only paths and circles, optionally in one translated group');
+  if (!shapes.length || leftover.trim()) throw new Error('Unsupported artwork: only paths, circles and rectangles, optionally in one translated group');
   const parts = [];
   for (const [, tag, attrs] of shapes) {
     const own = /\stransform="translate\(([-\d.]+)(?:[ ,]([-\d.]+))?\)"/.exec(attrs);
@@ -87,12 +87,32 @@ export function parseParts(svg, { split = false } = {}) {
     const ty = outer[1] + Number(own?.[2] ?? 0);
     let d;
     let rest;
+    const readNumber = (name, fallback = NaN) => {
+      const attr = new RegExp(`\\s${name}="([^"]*)"`).exec(attrs)?.[1];
+      return attr === undefined ? fallback : /^[-+]?(?:\d+(?:\.\d*)?|\.\d+)$/.test(attr) ? Number(attr) : NaN;
+    };
     if (tag === 'circle') {
-      const readNumber = (name) => Number(new RegExp(`\\s${name}="([-+]?(?:\\d+(?:\\.\\d+)?|\\.\\d+))"`).exec(attrs)?.[1]);
-      const [x, y, r] = ['cx', 'cy', 'r'].map(readNumber);
+      const [x, y, r] = ['cx', 'cy', 'r'].map((key) => readNumber(key));
       if (![x, y, r].every(Number.isFinite) || r <= 0) throw new Error('Unsupported circle geometry');
       d = `M${num(x + r)} ${num(y)}A${num(r)} ${num(r)} 0 1 1 ${num(x - r)} ${num(y)}A${num(r)} ${num(r)} 0 1 1 ${num(x + r)} ${num(y)}Z`;
       rest = attrs.replace(/\s(?:cx|cy|r|transform)="[^"]*"/g, '').trim();
+    } else if (tag === 'rect') {
+      const x = readNumber('x', 0);
+      const y = readNumber('y', 0);
+      const w = readNumber('width');
+      const h = readNumber('height');
+      const rx = readNumber('rx', readNumber('ry', 0));
+      const ry = readNumber('ry', rx);
+      if (![x, y, w, h, rx, ry].every(Number.isFinite) || w <= 0 || h <= 0 || rx < 0 || ry < 0) {
+        throw new Error('Unsupported rectangle geometry');
+      }
+      const a = Math.min(rx, w / 2);
+      const b = Math.min(ry, h / 2);
+      const arc = (cx, cy) => `A${num(a)} ${num(b)} 0 0 1 ${num(cx)} ${num(cy)}`;
+      d = a && b
+        ? `M${num(x + a)} ${num(y)}H${num(x + w - a)}${arc(x + w, y + b)}V${num(y + h - b)}${arc(x + w - a, y + h)}H${num(x + a)}${arc(x, y + h - b)}V${num(y + b)}${arc(x + a, y)}Z`
+        : `M${num(x)} ${num(y)}H${num(x + w)}V${num(y + h)}H${num(x)}Z`;
+      rest = attrs.replace(/\s(?:x|y|width|height|rx|ry|transform)="[^"]*"/g, '').trim();
     } else {
       d = /\sd="([^"]+)"/.exec(attrs)?.[1];
       if (!d) throw new Error('Unsupported path geometry');
