@@ -16,6 +16,7 @@ const num = (n) => {
 // the properties a motion needs, and nothing that could close the block.
 const FRAME_KEY_RE = /^(?:from|to|\d{1,3}(?:\.\d+)?%)(?:\s*,\s*(?:from|to|\d{1,3}(?:\.\d+)?%))*$/;
 const DECL_RE = /^(?:transform|opacity|stroke-dasharray|stroke-dashoffset)\s*:\s*[-\w\s.,()%+]+$/;
+const INSET_RE = /^clip-path:inset\((?:0|100%|\d{1,2}(?:\.\d+)?%)(?: (?:0|100%|\d{1,2}(?:\.\d+)?%)){0,3}\) view-box$/;
 const EASE_RE = /^(?:linear|ease|ease-in|ease-out|ease-in-out|cubic-bezier\(\s*-?[\d.]+\s*(?:,\s*-?[\d.]+\s*){3}\)|steps\(\d{1,3}(?:,\s*(?:start|end|jump-\w+))?\))$/;
 function safeFrames(frames) {
   if (!frames || typeof frames !== 'object' || Array.isArray(frames)) throw new Error('keyframes needs a frames object');
@@ -23,7 +24,7 @@ function safeFrames(frames) {
   for (const [at, decl] of Object.entries(frames)) {
     if (!FRAME_KEY_RE.test(at.trim())) throw new Error(`Invalid keyframe selector: ${at}`);
     const decls = String(decl).split(';').map((d) => d.trim()).filter(Boolean);
-    for (const d of decls) if (!DECL_RE.test(d)) throw new Error(`Unsupported keyframe declaration: ${d}`);
+    for (const d of decls) if (!DECL_RE.test(d) && !INSET_RE.test(d)) throw new Error(`Unsupported keyframe declaration: ${d}`);
     out[at.trim()] = decls.join(';');
   }
   return out;
@@ -241,8 +242,8 @@ function compileMotion(motion, sel, key, playback, name) {
         + parts.map((p, k) => `${sel(p)}{transform-origin:${px(origins[k])}${k ? `;animation-delay:${sec(delay + k * stagger)}` : ''}}`).join('');
     }
     case 'blink': {
-      const f = { '5%': 'transform:scaleY(.1)', '10%': 'transform:none' };
-      return block(all, f, box() + loop(key, 'ease-in-out'));
+      const f = { '0%,12%': 'opacity:1', '16%,19%': 'opacity:0', '26%,100%': 'opacity:1' };
+      return block(all, f, loop(key, 'ease-in-out'));
     }
     case 'flicker': {
       const f = { '10%': 'opacity:.2', '20%': 'opacity:1', '30%': 'opacity:.4', '40%': 'opacity:1' };

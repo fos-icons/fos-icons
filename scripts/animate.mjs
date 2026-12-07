@@ -32,6 +32,8 @@ import { commerceCategory, commerceMotion } from './data-commerce-motion.mjs';
 import { detailMotion } from './detail-motion.mjs';
 import { deviceMotion } from './device-motion.mjs';
 import { completionMotion } from './completion-motion.mjs';
+import { filesAndPackagesMotion } from './files-and-packages-motion.mjs';
+import { characterMotion } from './character-motion.mjs';
 
 export { animateSvg, parseParts, MOTION_TYPES } from './animate-core.mjs';
 
@@ -50,6 +52,17 @@ export async function buildAnimated(root = ROOT) {
   const out = {};
   const regular = (name) => readFile(resolve(root, 'icons/regular', `${name}.svg`), 'utf8');
   const recipes = { ...spec.icons };
+  for (const [name, motions] of Object.entries(filesAndPackagesMotion)) {
+    if (!compositions.has(name) || compositions.get(name) || Object.hasOwn(recipes, name)) {
+      throw new Error(`Unexpected file or package motion target: ${name}`);
+    }
+    recipes[name] = { split: true, motions };
+  }
+  for (const { name, category, composition } of icons) {
+    if (category === 'Characters' && !composition && !Object.hasOwn(recipes, name)) {
+      recipes[name] = characterMotion(name, await regular(name));
+    }
+  }
   const reviewedMotion = {
     ...deviceMotion,
     ...Object.fromEntries(Object.entries(completionMotion).map(([name, [, motions]]) => [name, motions])),

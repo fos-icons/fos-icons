@@ -64,8 +64,8 @@ not a generic wiggle:
   inside its hollow center.
 - Things that fill go from empty to full and hold. A battery adds its bars
   one by one (0 → 5, borrowed from `battery-full`). An hourglass starts with
-  the top full and the bottom empty. The top drains quickly toward the neck
-  while the bottom fills from the top down. Then the whole glass turns over
+  the top full and the bottom empty. Move the visible sand level with clipping,
+  not by rescaling its shape. Then the whole glass turns over
   (180°), so the full sand ends on top and the loop starts again seamlessly.
 - Things that open, open upward. A trash lid lifts from its right-hand hinge,
   just enough to read: about 9°, never past the icon's edge.
@@ -77,6 +77,11 @@ not a generic wiggle:
   the glass and base stay fixed. Do not add rays to variants drawn without them.
 - Standalone numbers use the calendar's downward counter roll. Keep the
   enclosing frame still and roll each complete digit rather than its strokes.
+- Characters never use a whole-icon zoom. Trace Greek strokes and letter pairs
+  in writing order, reveal filled glyphs without breaking their counters, and
+  draw only the slash on the disabled letter variants. Keep frames fixed.
+  Keep pending strokes invisible until they draw; round dash caps must not
+  appear as standalone dots.
 - Trace closed geometric outlines from start to finish, then hold the complete
   drawing. Do not retract partway and reverse.
   When a shape has an enclosing frame, trace the inner detail and keep the frame still.
@@ -94,11 +99,13 @@ not a generic wiggle:
   When a badge contains a line symbol, draw the symbol in writing order;
   do not scale the badge. A chat badge writes one line at a time.
 - Attention icons (bell, alert) swing from their natural pivot, with a decay.
+- Keep rigid silhouettes undistorted. Trace package seams in sealing order
+  and hinge open flaps independently; do not flatten the whole icon.
 - Weather is staged around the phenomenon: keep the cloud fixed, give
   lightning two flashes, and let precipitation fall independently of the
   sun's rays or the moon's tilt. At sunrise and sunset, animate the rays
   without reshaping the sun. On the umbrella, pivot the handle at its
-  attachment, then flex the scalloped lower edge without moving the dome.
+  attachment and keep the entire canopy still.
 - When a motion "doesn't look right", replace it; don't tune it. A mail flap
   flipping read as broken, so mail hops and wiggles instead.
 

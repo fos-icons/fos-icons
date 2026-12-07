@@ -22,8 +22,8 @@ const rock = (parts, origin, degrees) => frames(parts, {
   '36%,45%': `transform:rotate(${degrees}deg)`,
   '62%': `transform:rotate(${-Math.round(degrees / 4)}deg)`,
 }, { origin });
-const meter = (groups, baseline, axis = 'Y') => groups.map((parts, i) => change(parts, `scale${axis}(${[.63, .76, .64, .82][i % 4]})`, {
-  origin: axis === 'Y' ? [0, baseline] : [baseline, 0],
+const horizontalMeter = (groups, baseline) => groups.map((parts, i) => change(parts, `scaleX(${[.63, .76, .64, .82][i % 4]})`, {
+  origin: [baseline, 0],
   start: 8 + i * 7,
   hold: 33 + i * 9,
 }));
@@ -74,18 +74,18 @@ const recipes = {
   'currency-cent': [trace([0])],
   'currency-cent-circle': [trace([1])],
   'bank-note': focus([[2], [1], [3]]),
-  'bar-chart-circle': meter([[1], [2], [3]], 15.75),
-  'bar-chart-square': meter([[1], [2], [3]], 15.722),
-  'bar-chart-square-down': [...meter([[1], [2]], 15.722), shift([3, 4], 0, 1)],
-  'bar-chart-square-minus': [...meter([[1], [2]], 15.722), ...focus([[3]])],
-  'bar-chart-square-plus': [...meter([[1], [2]], 15.722), trace(span(3, 6), { span: .65 })],
-  'bar-chart-square-up': [...meter([[1], [2]], 15.722), shift([3, 4], 0, -1)],
+  'bar-chart-circle': [trace([1, 2, 3])],
+  'bar-chart-square': [trace([1, 2, 3])],
+  'bar-chart-square-down': [trace([1, 2], { span: .54 }), shift([3, 4], 0, 1)],
+  'bar-chart-square-minus': [trace([1, 2], { span: .54 }), ...focus([[3]])],
+  'bar-chart-square-plus': [trace([1, 2], { span: .54 }), trace(span(3, 6), { span: .65 })],
+  'bar-chart-square-up': [trace([1, 2], { span: .54 }), shift([3, 4], 0, -1)],
   barcode: focus([[0], [1], [2], [3], [4]], 10),
   'bill-tag': [frames([1], paperFeed), printLine(2, 59, 70), printLine(3, 73, 84)],
   'chart-area': [trace([1], { reverse: [1] })],
   'chart-area-stacked': [trace([1], { span: .69 }), ...focus([[2], [3]])],
-  'chart-bar-horizontal': meter([[3], [2], [1]], 6.417, 'X'),
-  'chart-bar-stacked': meter([[1, 2, 3], [4, 5, 6]], 17.5834),
+  'chart-bar-horizontal': horizontalMeter([[3], [2], [1]], 6.417),
+  'chart-bar-stacked': focus([[1, 2, 3], [4, 5, 6]], 17),
   'chart-boxplot': [
     change([5, 6, 7], 'scaleX(.75)', { origin: [7.312, 12] }),
     change([8, 9, 10], 'scaleX(.73)', { origin: [16.688, 12], hold: 49 }),
@@ -101,7 +101,7 @@ const recipes = {
     shift(span(0, 3), 0, -.95), shift(span(4, 7), 0, 1.15, { start: 16, hold: 47 }),
     shift(span(8, 11), 0, -.95, { start: 23, hold: 58 }),
   ],
-  'chart-combo': [trace([1], { span: .63 }), ...meter([[4], [3], [2]], 17.5832)],
+  'chart-combo': [trace([1], { span: .63 }), ...focus([[4], [3], [2]])],
   'chart-donut': [trace([1], { span: .93, retract: .98 })],
   'chart-funnel': focus([[2], [1], [0]]),
   'chart-gantt': [
