@@ -6,6 +6,10 @@ Changes are recorded under Unreleased until a release is tagged.
 
 ### Changed
 
+- **Building Bank redraw (2026-12-08).** building-bank now has a
+  pediment with a round medallion, five columns, a step and a rounded
+  plinth, at all five optical sizes. The animated version traces the
+  columns from left to right.
 - **Straight arrows and a Characters category (2026-12-07).** All 78
   arrow-* and arrows-* icons now have straight shafts and straight
   arrowheads, and their turns and U-turns use the library's 4.24 corner
@@ -49,6 +53,11 @@ Changes are recorded under Unreleased until a release is tagged.
 
 ### Added
 
+- **Money and commerce icons (2026-12-08).** Added Briefcase Dollar, Tag
+  Dollar, Tag Percent, Invoice, Coins Stacks and Credit Cards in Regular
+  and Filled at all five optical sizes, each with an animated version.
+  briefcase-dollar and both tags reuse the briefcase and tag outlines
+  exactly. The catalog now contains 1,809 icons.
 - **Greek letters, arrows and more (2026-12-07).** Added 177 icons in
   Regular and Filled at all five optical sizes:
   - Characters: the lowercase Greek alphabet (greek-alpha to

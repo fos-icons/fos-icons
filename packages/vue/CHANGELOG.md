@@ -4,6 +4,12 @@ Changes are recorded under Unreleased until a release is published to npm.
 
 ## Unreleased
 
+- Added Briefcase Dollar, Tag Dollar, Tag Percent, Invoice, Coins Stacks
+  and Credit Cards in Regular and Filled. The packages now contain 1,809
+  icons.
+- Redrew Building Bank with a pediment medallion, five columns and a
+  stepped base.
+
 ## 0.8.0
 
 - Added 177 icons in Regular and Filled: the lowercase Greek alphabet (also

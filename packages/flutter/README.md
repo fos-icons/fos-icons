@@ -1,6 +1,6 @@
 # Fos Icons for Flutter
 
-Fos Icons for Flutter provides 1,803 icons in the free Regular and Filled
+Fos Icons for Flutter provides 1,809 icons in the free Regular and Filled
 styles, for 3,236 glyphs. Duocolor and Duotone are Pro styles and are not part
 of this package. It requires Flutter 3.44 or later and is not published to
 pub.dev yet.

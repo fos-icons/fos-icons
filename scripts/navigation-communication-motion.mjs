@@ -128,7 +128,7 @@ function navigation(name, all) {
     'arrows-vertical-circle': trace([1, 2, 3]),
     'arrows-vertical-square': trace([1, 2, 3]),
     'beach-umbrella': [turn(all, 5, [12, 19])],
-    'building-bank': trace([0, 1, 2, 3], { span: .84, retract: .93, reverse: [0, 1, 2, 3] }),
+    'building-bank': trace([3, 5, 6, 7, 4], { span: .84, retract: .93 }),
     collapse: opposing([0, 2], [1, 3], 'down-right', 'up-left'),
     'collapse-circle': opposing([1, 3], [2, 4], 'down-right', 'up-left'),
     'collapse-circle-reverse': opposing([1, 3], [2, 4], 'up-left', 'down-right'),
