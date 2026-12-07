@@ -18,7 +18,7 @@ consistently, from design to code. Icon count is not the success metric.
 | Framework | Package | Source |
 | --- | --- | --- |
 | React | `@fos-icons/react` | [packages/react](packages/react/) |
-| React Native / Expo | `@fos-icons/react-native` (local build) | [packages/react-native](packages/react-native/) |
+| React Native / Expo | `@fos-icons/react-native` | [packages/react-native](packages/react-native/) |
 | Vue | `@fos-icons/vue` | [packages/vue](packages/vue/) |
 | Svelte | `@fos-icons/svelte` | [packages/svelte](packages/svelte/) |
 | SolidJS | `@fos-icons/solid` | [packages/solid](packages/solid/) |
@@ -55,7 +55,7 @@ install them from a downloaded file.
 Archives take each package's own version; pass `--version x.y.z` to override.
 Already released MIT versions keep their original license.
 
-**Publishing to npm:** build and audit the 0.7.0 free archives using the
+**Publishing to npm:** build and audit the 0.8.0 free archives using the
 [release workflow](PACKAGING.md). The framework folders are marked private to
 prevent direct publication.
 

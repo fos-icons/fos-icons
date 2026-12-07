@@ -7,12 +7,18 @@ optical sizes are not part of this package.
 
 ## Install a local build
 
-From `packages/react-native` in a checkout of this repository, run `npm ci`
-and `npm pack`. From your app directory, install the resulting tarball:
+From the repository root, build the free archive into an existing directory
+outside the checkout:
+
+```sh
+npm run pack:release --registry https://registry.npmjs.org -- --tier free --framework react-native --out /path/to/archives
+```
+
+From your app directory, install the resulting tarball:
 
 ```sh
 npx expo install react-native-svg
-npm install /path/to/fos-icons/packages/react-native/fos-icons-react-native-0.1.0.tgz
+npm install /path/to/archives/fos-icons-react-native-0.8.0.tgz --registry https://registry.npmjs.org
 ```
 
 In a bare React Native app, use `npm install react-native-svg` instead of Expo's
