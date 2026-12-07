@@ -11,8 +11,10 @@ Changes are recorded under Unreleased until a release is tagged.
   viewfinder, flash and layered lens. puzzle-piece is redrawn. edit-circle
   and edit-square now use the same pencil, breaking out of the container at
   the same corner. All 36 Food & drink icons are redrawn in one consistent
-  style. Every redraw ships at all five optical sizes, and the animated
-  camera, camera-plus, edit-circle and edit-square follow the new artwork.
+  style. rocket, missile and space-shuttle are redrawn as one family with
+  rounded fins and a flame. Every redraw ships at all five optical sizes,
+  and the animated camera, camera-plus, edit-circle, edit-square and rocket
+  follow the new artwork.
 - **Animations and Duotone for the December 4 icons (2026-12-05).** Road,
   Honeycomb, Radar Rings and Equal Circle are now animated, so every icon
   added on December 4 has an animated version. Duotone for Flame, Road,
