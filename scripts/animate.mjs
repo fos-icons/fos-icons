@@ -32,6 +32,8 @@ import { commerceCategory, commerceMotion } from './data-commerce-motion.mjs';
 import { detailMotion } from './detail-motion.mjs';
 import { deviceMotion } from './device-motion.mjs';
 import { completionMotion } from './completion-motion.mjs';
+import { filesAndPackagesMotion } from './files-and-packages-motion.mjs';
+import { characterMotion } from './character-motion.mjs';
 
 export { animateSvg, parseParts, MOTION_TYPES } from './animate-core.mjs';
 
@@ -50,6 +52,11 @@ export async function buildAnimated(root = ROOT) {
   const out = {};
   const regular = (name) => readFile(resolve(root, 'icons/regular', `${name}.svg`), 'utf8');
   const recipes = { ...spec.icons };
+  for (const { name, category, composition } of icons) {
+    if (spec.animateCharacters && category === 'Characters' && !composition && !Object.hasOwn(recipes, name)) {
+      recipes[name] = characterMotion(name, await regular(name));
+    }
+  }
   const reviewedMotion = {
     ...deviceMotion,
     ...Object.fromEntries(Object.entries(completionMotion).map(([name, [, motions]]) => [name, motions])),
@@ -65,13 +72,14 @@ export async function buildAnimated(root = ROOT) {
     }
     recipes[name] = { split: true, ...(Array.isArray(recipe) ? { motions: recipe } : recipe) };
   }
+  const detailRecipes = { ...detailMotion, ...filesAndPackagesMotion };
   const detailNames = new Set(spec.detailMotion ?? []);
-  if (Object.keys(detailMotion).some((name) => !detailNames.has(name))) {
+  if (Object.keys(detailRecipes).some((name) => !detailNames.has(name))) {
     throw new Error('Unregistered detail motion target in metadata/animated.json');
   }
   for (const name of detailNames) {
-    const motions = detailMotion[name];
-    if (!Object.hasOwn(detailMotion, name) || !compositions.has(name) || compositions.get(name) || Object.hasOwn(recipes, name)) {
+    const motions = detailRecipes[name];
+    if (!Object.hasOwn(detailRecipes, name) || !compositions.has(name) || compositions.get(name) || Object.hasOwn(recipes, name)) {
       throw new Error(`Unexpected detail motion target: ${name}`);
     }
     recipes[name] = { split: true, motions };

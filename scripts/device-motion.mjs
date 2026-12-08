@@ -116,7 +116,7 @@ export const deviceMotion = {
   'lightbulb-filament': [dim([3, 4], 8, 18, 40)],
   'lightbulb-off': [trace([3])],
   'lightbulb-sparkle': [press(3, [12, 9.35], .6)],
-  microphone: [move([0], 'scaleY(.86)', [12, 13.2])],
+  microphone: [blinkTwice([0], [8, 17, 30], [36, 44, 57], .4)],
   'mobile-phone': [dim([2], 7, 17, 40)],
   'mouse-scroll': [move([1], 'translateY(1.3px)'), dim([2], 17, 24, 45)],
   'fast-backward': [move([0, 1], 'translateX(-.6px)')],
@@ -139,13 +139,13 @@ export const deviceMotion = {
   'space-shuttle': rocketLift([0, 1, 2, 3], 4, 0, -1, [12, 18.7]),
 
   'beer-mug': [move([2], 'translateY(-.55px)'), ...chase([3, 4], 10)],
-  'glass-water': [move([1], 'scaleY(.85)', [12, 18])],
+  'glass-water': [move([1], 'rotate(3deg)', [12, 12])],
   tea: [frames([5, 6], {
     '0%,9%,58%,100%': 'transform:none;opacity:1',
     '27%,34%': 'transform:translateY(-.85px);opacity:.28',
   })],
   'wine-glass': [move([3], 'rotate(3deg)', [12, 8.3])],
-  bee: [move([1, 2], 'scaleY(.63)', [12, 9.2])],
+  bee: [move([1], 'rotate(13deg)', [8.4, 9.25]), move([2], 'rotate(-13deg)', [15.6, 9.25])],
   butterfly: [
     move([0, 1], 'scaleX(.58)', [11.4, 12]),
     move([2, 3], 'scaleX(.58)', [12.6, 12]),

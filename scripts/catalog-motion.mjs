@@ -83,20 +83,16 @@ export const lightbulbRays = [
   }, origin);
 });
 
-// Compress only the crease toward the fold hinge. The ink around the page stays pinned.
-const fold = cue([1], {
-  '8%,49%': 'transform:none', '26%': 'transform:scale(.44,.67)',
-}, [13.5, 3.5]);
+// Trace the crease without pulling it away from the page outline.
+const fold = traceStroke([1], .87, .41, [1]);
 const shell = {
   fold: [fold],
   label: [fold],
   add: [traceStroke([2, 3, 4, 5], .92, .64, [4])],
   attach: [pose([3], 'transform:translateY(1.25px)')],
-  bookmark: [cue([2], { '12%': 'transform:scaleY(.68)', '43%,100%': 'transform:none' }, [11.1, 3.7])],
+  bookmark: [traceStroke([2], .91, .63)],
   cancel: [cue([2], { '18%': 'opacity:.22', '42%,100%': 'opacity:1' })],
-  chart: [2, 3, 4].map((p, i) => cue([p], {
-    [`${10 + i * 5}%`]: 'transform:scaleY(.22)', [`${28 + i * 7}%,100%`]: 'transform:none',
-  }, [12, 17.6])),
+  chart: [traceStroke([2, 3, 4], .96, .72)],
   check: [traceStroke([2], .94)],
   code: [cue([2], { '14%': 'transform:translateX(1.65px)', '37%,100%': 'transform:none' }),
     cue([3], { '14%': 'transform:translateX(-1.65px)', '37%,100%': 'transform:none' }),

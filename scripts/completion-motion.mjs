@@ -15,9 +15,7 @@ const beat = (groups, step = 9) => groups.map((group, i) => light([group].flat()
 const ink = (parts, span = .65, reverse) => ({
   type: 'draw', parts, dur, span, retract: .91, ...(reverse && { reverse }),
 });
-const blink = (parts, origin) => frames(parts, {
-  '0%,15%,45%,100%': 'transform:none', '22%,26%': 'transform:scaleY(.16)',
-}, origin);
+const blink = (parts) => ({ type: 'blink', parts, dur });
 const steam = (parts) => parts.map((p, i) => frames([p], {
   [`0%,${8 + i * 6}%,${62 + i * 6}%,100%`]: 'transform:none;opacity:1',
   [`${28 + i * 6}%,${36 + i * 6}%`]: 'transform:translateY(-.8px);opacity:.2',
@@ -91,7 +89,7 @@ export const completionMotion = {
 
   cactus: ['The cactus traces upward from the ground and branches.', [ink([0], .74)]],
   cat: ['Both eyes blink together while the face stays still.', [
-    blink([1], [9.2, 12.5]), blink([2], [14.8, 12.5]),
+    blink([1, 2]),
   ]],
   crab: ['The claws flex at the end of their arms.', [
     turn([1], -9, [6.4, 9.4]), turn([2], 9, [17.6, 9.4], 5),
@@ -103,7 +101,7 @@ export const completionMotion = {
   elephant: ['The ear fans gently at its base.', [gesture([1], 'scaleX(.78)', [12.8, 7.3])]],
   fish: ['The fish swims forward in one shallow stroke.', [swim([0, 1, 2], -.9)]],
   flower: ['The petals open above a fixed stem and leaves.', [gesture([0, 1], 'scale(.86)', [12, 13.6]), light([2])]],
-  horse: ['The horse blinks while its outline stays still.', [blink([1], [12.1, 9.2])]],
+  horse: ['The horse blinks while its outline stays still.', [blink([1])]],
   ladybug: ['The antennae flex and the spots turn on in pairs.', [
     turn([2], -9, [10.6, 5.2]), turn([3], 9, [13.4, 5.2]), ...beat([[5, 6], [7, 8]], 12),
   ]],
@@ -157,10 +155,14 @@ export const completionMotion = {
   trombone: ['The slide grip moves along the tube without shifting the bell.', [
     gesture([2, 3], 'translateX(-1.35px)'),
   ]],
-  trumpet: ['The valve stems shorten as each piston is pressed.', [
-    gesture([6, 7, 8], 'scaleY(.58)', [7.5, 10]),
-    gesture([9, 10, 11], 'scaleY(.58)', [10.5, 10], 8),
-    gesture([12, 13, 14], 'scaleY(.58)', [13.5, 10], 16),
+  trumpet: ['Each valve cap drops as the exposed stem slips into the body.', [
+    ...[[6, 7, 8], [9, 10, 11], [12, 13, 14]].flatMap(([stem, ...cap], i) => [
+      gesture(cap, 'translateY(1.35px)', undefined, i * 8),
+      frames([stem], {
+        [`0%,${9 + i * 8}%,${58 + i * 8}%,100%`]: 'stroke-dasharray:1 2;stroke-dashoffset:0',
+        [`${27 + i * 8}%,${34 + i * 8}%`]: 'stroke-dasharray:1 2;stroke-dashoffset:-.386',
+      }),
+    ]),
   ]],
   violin: ['The bow moves lengthwise while the violin stays still.', [
     gesture([6, 7, 8, 9, 10, 11, 12], 'translateY(-.7px)'),

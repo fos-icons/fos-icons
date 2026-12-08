@@ -67,11 +67,12 @@ Every motion takes `parts`, `dur` (seconds), `delay`, and `ease`
 | `travel` | Leaves along x/y, re-enters from the other side | `x`, `y` |
 | `fade` | A wave of dimming across parts, in order | `stagger` (0.15), `min` (0.2) |
 | `twinkle` | Each part shrinks and returns, staggered | `origins`, `scale` (0.5), `stagger` |
-| `blink` | Squashes vertically and back | `origin` |
+| `blink` | Briefly hides and restores the selected detail | none |
 | `flicker` | Flashes opacity | none |
 | `keyframes` | Your own frames; the rest pose is implied at 0% and 100% | `frames` (`{"50%": "transform:scale(.8)"}`), `base` (resting style), `origin`, `stagger` |
 
-Frames may only set `transform`, `opacity` and `stroke-dashoffset`.
+Frames may only set `transform`, `opacity`, `stroke-dasharray`,
+`stroke-dashoffset`, and `clip-path` using `inset(…) view-box`.
 
 Example: a bell that rings, with the clapper a little behind.
 

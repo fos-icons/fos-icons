@@ -185,10 +185,27 @@ test('file format letters move separately from the page and badge; action icons 
   assert.match(pdf, /class="fa-file-pdf-2" mask="url\(#fa-file-pdf-letter-label\)"/);
   const css = (name) => /<style>([\s\S]+?)<\/style>/.exec(built[name])[1];
   assert.match(css('file-pdf'), /translateY\(-1\.35px\)/);
-  assert.match(css('file-pdf'), /scale\(\.44,\.67\)/);
+  assert.match(css('file-pdf'), /stroke-dashoffset:-0\.87/);
   assert.doesNotMatch(css('file-pdf'), /\.fa-file-pdf-[02]\{/);
   assert.match(css('file-lock'), /\.fa-file-lock-3\{/);
   assert.doesNotMatch(css('file-lock'), /\.fa-file-lock-[012]\{/);
+});
+
+test('the catalog has no vertical squash and Package keeps its shell still while the seams trace', () => {
+  for (const [name, svg] of Object.entries(built)) {
+    const css = /<style>([\s\S]*?)<\/style>/.exec(svg)[1];
+    assert.doesNotMatch(css, /scaleY\(/i, name);
+    for (const [, x, y] of css.matchAll(/scale\(([\d.]+),([\d.]+)\)/g)) {
+      assert.ok(+x === +y || +y === 1, `${name}: anisotropic vertical scaling`);
+    }
+  }
+  const css = /<style>([\s\S]*?)<\/style>/.exec(built.package)[1];
+  const moving = [...css.matchAll(/\.fa-package-(\d+)\{animation:/g)].map(([, part]) => Number(part));
+  assert.deepEqual(moving, [2, 1, 3, 4]);
+  assert.match(css, /stroke-dashoffset:/);
+  assert.match(built['package-open'], /transform-origin:4\.5px 10px/);
+  assert.match(built['package-open'], /transform-origin:19\.5px 10px/);
+  assert.match(built.hourglass, /clip-path:inset\([^{}]+view-box/);
 });
 
 test('modifier traces draw the actual knockout while the badge background stays still', () => {
@@ -264,7 +281,7 @@ test('weather moves the phenomenon instead of the cloud or instrument frame', ()
     ['sunrise', [2, 3, 4, 5, 6], /scale\(\.18\)/],
     ['sunset', [0, 1, 2], /scale\(\.18\)/],
     ['sunset-angle', [2, 3, 4], /scale\(\.18\)/],
-    ['umbrella', [1, 3], /rotate\(-12deg\)/],
+    ['umbrella', [3], /rotate\(-12deg\)/],
   ]) {
     const style = built[name].match(/<style>([\s\S]*?)<\/style>/)[1];
     const animated = [...style.matchAll(/([^{}]+)\{[^{}]*\banimation:/g)]
@@ -402,6 +419,36 @@ test('asterisk variants share the original cadence and turn one spoke', () => {
   }
 });
 
+test('Characters have authored motion with no whole-icon zoom', async () => {
+  const { icons } = JSON.parse(await readFile(new URL('../manifest.json', import.meta.url), 'utf8'));
+  for (const { name } of icons.filter(({ category }) => category === 'Characters')) {
+    const svg = built[name];
+    assert.match(svg, /@keyframes/, name);
+    assert.doesNotMatch(svg, /scale\(\.88\)|scale\(1\.035\)/, name);
+    if (/^greek-.*-(?:circle|square)$/.test(name)) {
+      const [style] = svg.split('</style>');
+      assert.doesNotMatch(style, new RegExp(`\\.fa-${name}-0\\{[^}]*animation:`), name);
+    }
+  }
+  assert.match(built['greek-beta'], /0%,5%\{clip-path:[^{}]+;opacity:0\}/);
+  assert.match(built['greek-phi-square'], /clip-path:inset\(/);
+  assert.match(built['asterisk-8-circle'], /35%,100%\{transform:rotate\(45deg\)\}/);
+  const [off] = built['letters-ab-off'].split('</style>');
+  assert.deepEqual([...off.matchAll(/\.fa-letters-ab-off-(\d+)\{[^}]*animation:/g)].map(([, n]) => Number(n)), [6, 7]);
+});
+
+test('character strokes stay invisible until there is a line to show', () => {
+  for (const name of ['greek-alpha', 'greek-epsilon-square', 'greek-mu-square', 'letters-no', 'letters-ab-off']) {
+    const [css] = built[name].split('</style>');
+    const strokes = [...css.matchAll(/@keyframes [\w-]+\{(0%\{[^{}]+\}|0%,\d+(?:\.\d+)?%\{[^{}]+\})(\d+(?:\.\d+)?%\{[^{}]+\})/g)];
+    assert.ok(strokes.length, name);
+    for (const [, start, beforeReveal] of strokes) {
+      assert.match(start, /stroke-dashoffset:-?1\.08;opacity:0/, name);
+      assert.match(beforeReveal, /stroke-dashoffset:-?0?\.82;opacity:0/, name);
+    }
+  }
+});
+
 test('infinity draws both lobes as one closed figure eight', () => {
   const svg = built.infinity;
   const path = /<path pathLength="1"[^>]+d="([^"]+)"/.exec(svg)[1];
@@ -422,7 +469,7 @@ test('save draws the label and moves the shutter latch while the shell and shutt
 test('replacement motion acts on the icon detail, not its supporting frame', () => {
   for (const [name, parts, cue] of [
     ['bookmark-check', [1], /stroke-dashoffset/],
-    ['crane', [4], /scaleY\(1\.25\)/],
+    ['crane', [4], /rotate\(9deg\)/],
     ['fingerprint-scan', [4, 5, 7, 8, 6], /stroke-dashoffset/],
     ['monitor-lock', [5], /stroke-dashoffset/],
     ['shield-tick', [1], /stroke-dashoffset/],

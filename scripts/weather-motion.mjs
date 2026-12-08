@@ -154,21 +154,14 @@ export const weatherChoreography = {
     motion([4, 5, 6, 7, 8, 9, 10, 11], { '0%,100%': 'opacity:1', '12%,38%': 'opacity:.08', '52%': 'opacity:1' }, { stagger: .05 }),
   ]],
   tornado: ['The vortex traces from the broad rim to its narrow tip.', [trace([0, 1, 2, 3, 4, 5], { span: .93, retract: .86 })]],
-  umbrella: ['The handle swings left, right, then left. The lower edge lifts and dips beneath a still canopy.', [
+  umbrella: ['The handle swings from its attachment while the canopy stays fixed.', [
     motion([3], {
-      '0%,55%,89%,100%': 'transform:translateY(0px) rotate(0deg)',
-      '14%': 'transform:translateY(0px) rotate(12deg)',
-      '29%': 'transform:translateY(0px) rotate(-12deg)',
-      '44%': 'transform:translateY(0px) rotate(9deg)',
-      '65%': 'transform:translateY(-.69px) rotate(0deg)',
-      '77%': 'transform:translateY(.713px) rotate(0deg)',
+      '0%,66%,100%': 'transform:rotate(0deg)',
+      '14%': 'transform:rotate(12deg)',
+      '29%': 'transform:rotate(-12deg)',
+      '44%': 'transform:rotate(7deg)',
+      '55%': 'transform:rotate(-3deg)',
     }, { origin: [12, 11.6], dur: 2.8, ease: drift }),
-    // Both rim tips share y=12.75; the handle follows the scallop at x=12.
-    motion([1], {
-      '0%,55%,89%,100%': 'transform:scaleY(1)',
-      '65%': 'transform:scaleY(1.6)',
-      '77%': 'transform:scaleY(.38)',
-    }, { origin: [12, 12.75], dur: 2.8, ease: drift }),
   ], { cuts: { 0: 5 } }],
   waves: ['Three crests roll across from left to right.', [trace([0, 1, 2], { span: .87, retract: .81, ease: drift })]],
   wind: ['Gusts travel from the line origins through their curls.', [trace([0, 1, 2], { span: .89, retract: .89 })]],
