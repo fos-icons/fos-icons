@@ -1,3 +1,5 @@
+<svelte:options namespace="svg" />
+
 <script lang="ts">
   import type { IconNode, IconProps } from './types.js';
   import { scopeAttributes } from './attributes.js';
