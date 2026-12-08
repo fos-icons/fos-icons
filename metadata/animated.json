@@ -5,6 +5,7 @@
   "animateWorkspace": true,
   "animateNavigationAndCommunication": true,
   "animateDataCommerce": true,
+  "animateCharacters": true,
   "deviceMotion": [
     "accordion", "airplay", "audio-focus", "battery-empty", "battery-full", "battery-low", "battery-mid",
     "bee", "beer-mug", "bird", "bluetooth-connect", "bluetooth-off", "bluetooth-on", "butterfly",
@@ -41,7 +42,10 @@
     "log-in-circle", "log-out-circle", "monitor-lock", "monitor-shield", "passcode-lock", "password",
     "password-manager", "phone-lock", "shield", "shield-alert", "shield-block", "shield-dollar",
     "shield-dots", "shield-keyhole", "shield-lock", "shield-off", "shield-plus", "shield-star",
-    "shield-tick", "shield-user", "shield-zap", "signature", "siren", "unlock", "usb-lock"
+    "shield-tick", "shield-user", "shield-zap", "signature", "siren", "unlock", "usb-lock",
+    "attachment", "book-bookmark", "bookmark-block", "bookmark-off", "bookmark-square", "bookmark-x",
+    "bookmarks", "box", "clipboard", "files", "folder", "folder-open", "note", "package", "package-open",
+    "package-search", "package-x", "paperclip", "sticker-circle", "sticker-square"
   ],
   "description": "Animated icons built from Regular artwork by scripts/animate.mjs. `source` builds from another Regular icon; `add` borrows parts from others. Parts are paths in source order (subpaths too when split is true), then added parts; origins are 24px-grid coordinates.",
   "icons": {
