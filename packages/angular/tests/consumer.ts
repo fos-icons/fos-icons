@@ -25,9 +25,9 @@ class Consumer {}
 
 export function render() {
   return renderApplication(
-    () => bootstrapApplication(Consumer, {
+    (context) => bootstrapApplication(Consumer, {
       providers: [provideServerRendering(), provideZonelessChangeDetection()],
-    }),
-    { document: '<icon-test></icon-test>', url: 'http://localhost/' },
+    }, context),
+    { document: '<icon-test></icon-test>', url: 'http://localhost/', allowedHosts: ['localhost'] },
   );
 }
