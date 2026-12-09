@@ -71,6 +71,10 @@ prevent direct publication.
 Setup for every agent, including one-click MCP installs for Cursor and VS Code,
 is at [fosicons.com/ai-agents](https://www.fosicons.com/ai-agents).
 
+The [MCP Registry manifest](server.json) lists the hosted server, not an npm
+package. To publish a listing version, run **Publish to MCP Registry** from
+`main` in GitHub Actions. Update `server.json` before publishing a new version.
+
 ## AI agent skills
 
 Three [Agent Skills](https://agentskills.io) teach coding agents to use Fos Icons
