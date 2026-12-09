@@ -101,6 +101,26 @@ function navigation(name, all) {
   if (/^arrow-(turn|uturn)-/.test(name)) return [accent([0], { span: .63 }), { ...mark(all.slice(1)), delay: .32 }];
 
   const motion = {
+
+    // Fluent batch (2026-12-10)
+    'arrow-squares-up-right': [follow([2, 3], 'up-right', 1)],
+    bed: [go([0], 0, -.6)],
+    broom: [turn(all, 10, [18.9, 3.2])],
+    'building-government': trace([4, 5, 6, 7]),
+    'caret-down': [follow(all, 'down', .8)],
+    'caret-left': [follow(all, 'left', .8)],
+    'caret-right': [follow(all, 'right', .8)],
+    'caret-up': [follow(all, 'up', .8)],
+    elevator: opposing([1], [2], 'up', 'down', .7),
+    'globe-americas': [turn(all, 10, [12, 12])],
+    'repeat-off': [mark([0, 1, 2, 3]), accent([4])],
+    'repeat-one': [...trace([0, 2, 1, 3]), mark([4])],
+    'shuffle-off': [mark([0, 1, 2, 3, 4]), accent([5])],
+    signpost: [turn([0], 4, [12, 5.75])],
+    'signpost-double': [turn([0], 4, [12, 5]), { ...turn([1], -4, [12, 11.25]), delay: .2 }],
+    sofa: [go([1], 0, -.5)],
+    toilet: trace([1]),
+    'washing-machine': [...sequence([2, 3]), accent([5])],
     anchor: [turn(all, 8, [12, 5.5])],
     'arrow-enter': [follow([1, 2], 'right', 1.4)],
     'arrow-exit': [follow([1, 2], 'right', 1.4)],
@@ -210,6 +230,22 @@ const fly = (parts, x, y) => frames(parts, {
 function communication(name, all) {
   if (Object.hasOwn(marks, name)) return trace(marks[name]);
   return {
+
+    // Fluent batch (2026-12-10)
+    'address-book': [...sequence([4, 5, 6]), go([2, 3], 0, -.5)],
+    'bell-snooze': trace([2]),
+    broadcast: sequence([0, 1, 2, 3]),
+    dialpad: hopDots([1, 4, 7]),
+    'face-angry': [blink([1, 2]), go([3, 4], 0, .4)],
+    'face-surprised': [blink([1, 2]), go([3], 0, .5)],
+    fax: sequence([4, 5, 6]),
+    'heart-broken': opposing([0], [1], 'left', 'right', .6),
+    mailbox: [turn([3], -25, [15.25, 11.15])],
+    messages: bubbles(0, 1),
+    newspaper: trace([2, 3, 4]),
+    'reply-all': [go(all, -1, 0)],
+    'user-fold': [go([1, 2], 0, -.6)],
+    'walkie-talkie': sequence([2, 3, 4]),
     annotation: [go([0], 0, -.85)],
     lectern: [accent([4]), { ...mark([2]), delay: .32 }],
     'annotation-alert': [accent([0]), mark([2])],

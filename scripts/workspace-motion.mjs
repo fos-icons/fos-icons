@@ -48,6 +48,27 @@ function cut(a, b, origin, degrees, guides = []) {
 }
 
 export const workspaceMotion = {
+  // Fluent batch (2026-12-10)
+  braces: [move([0], -.8, 0), move([1], .8, 0)],
+  bug: [turn([2], -12, [10.5, 5.1]), turn([3], 12, [13.5, 5.1])],
+  'case-sensitive': write([0, 1, 2, 3], { span: .8, retract: .9 }),
+  desk: [move([4], 0, .6)],
+  'git-compare': write([2, 3, 4, 5]),
+  'git-pull-request-closed': write([5, 6]),
+  'git-pull-request-draft': [step([4, 5, 6], .16)],
+  kanban: write([1, 2, 3]),
+  'list-unordered': write([0, 1, 2], { span: .8, retract: .9 }),
+  molecule: write([3, 4, 5]),
+  'pen-nib': [turn([0, 1, 2, 3], -8, [5, 19])],
+  'spell-check': write([4]),
+  'step-back': write([1, 2]),
+  'step-into': [move([1, 2], 0, 1)],
+  'step-out': [move([1, 2], 0, -1)],
+  'step-over': write([1, 2]),
+  'suite-fold': [step([0, 1], .16)],
+  tap: [step([1])],
+  'tap-double': [step([2, 1], .18)],
+
   abacus: [move([5], 2.4, 0), { ...move([13], 2.4, 0), delay: .3 }],
   'align-center': [move([1], -1, 0), move([3], 1, 0)],
   'align-justify': lines,

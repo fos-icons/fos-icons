@@ -6,6 +6,10 @@ Changes are recorded under Unreleased until a release is tagged.
 
 ### Changed
 
+- **Edit redraw (2026-12-10).** edit-square and edit-circle now place a
+  smaller frame in the bottom-left with a plain pencil breaking out to the
+  top-right and a wider gap between them, at all five optical sizes. The
+  animated versions wiggle the pencil.
 - **Building Bank redraw (2026-12-08).** building-bank now has a
   pediment with a round medallion, five columns, a step and a rounded
   plinth, at all five optical sizes. The animated version traces the
@@ -53,6 +57,17 @@ Changes are recorded under Unreleased until a release is tagged.
 
 ### Added
 
+- **Fluent gap batch (2026-12-10).** Added 181 icons in Regular and Filled
+  at all five optical sizes, closing gaps found in an audit against Fluent
+  UI's set and adding requested icons. They include table editing
+  (table-insert-row, table-freeze-column, table-cells-merge and others),
+  shape booleans (shape-union, shape-subtract, shape-intersect,
+  shape-exclude), skip-back and skip-forward by 10, 15 and 30 seconds,
+  debugger steps, carets, parking, ballots, clothing, kitchen appliances,
+  tap gestures, signature-pen, game-blocks, globe-americas, and the folded
+  suite-fold, user-fold, file-fold and calendar-fold. Icons in animated
+  categories have an animated version. The catalog now contains 1,990
+  icons.
 - **Money and commerce icons (2026-12-08).** Added Briefcase Dollar, Tag
   Dollar, Tag Percent, Invoice, Coins Stacks and Credit Cards in Regular
   and Filled at all five optical sizes, each with an animated version.

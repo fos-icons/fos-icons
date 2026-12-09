@@ -63,6 +63,8 @@ const terminator = (origin, scale) => motion([1], {
   '37%,49%': `transform:scaleX(${scale})`,
 }, { origin, dur: 2.8, ease: drift });
 export const weatherChoreography = {
+  humidity: ['The percent sign writes inside the drop.', [trace([1, 2, 3], { span: .8, retract: .82 })]],
+
   cloud: ['A cloud drifts across the sky and returns out of sight.', [
     current([0, 1], { from: [-.65, 0], to: [.7, 0], dur: 2.9, ease: drift }),
   ]],
