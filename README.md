@@ -55,7 +55,7 @@ install them from a downloaded file.
 Archives take each package's own version; pass `--version x.y.z` to override.
 Already released MIT versions keep their original license.
 
-**Publishing to npm:** build and audit the 0.8.0 free archives using the
+**Publishing to npm:** build and audit the 0.9.0 free archives using the
 [release workflow](PACKAGING.md). The framework folders are marked private to
 prevent direct publication.
 
