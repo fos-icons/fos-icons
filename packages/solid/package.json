@@ -1,6 +1,6 @@
 {
   "name": "@fos-icons/solid",
-  "version": "0.8.0",
+  "version": "0.9.0",
   "private": true,
   "description": "Fos Icons in four styles as typed, tree-shakeable SolidJS components.",
   "license": "MIT",

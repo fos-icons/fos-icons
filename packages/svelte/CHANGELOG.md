@@ -1,10 +1,11 @@
 # Changelog
 
-## Unreleased
+## 0.9.0
 
+- Added 181 icons in Regular and Filled, bringing both styles to 1,990 icons.
+- Redrew Edit Circle and Edit Square to match the library's pencil.
 - Added Briefcase Dollar, Tag Dollar, Tag Percent, Invoice, Coins Stacks
-  and Credit Cards in Regular and Filled. The packages now contain 1,809
-  icons.
+  and Credit Cards in Regular and Filled.
 - Redrew Building Bank with a pediment medallion, five columns and a
   stepped base.
 
