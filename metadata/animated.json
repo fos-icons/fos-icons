@@ -49,6 +49,1516 @@
   ],
   "description": "Animated icons built from Regular artwork by scripts/animate.mjs. `source` builds from another Regular icon; `add` borrows parts from others. Parts are paths in source order (subpaths too when split is true), then added parts; origins are 24px-grid coordinates.",
   "icons": {
+    "badge": {
+      "split": true,
+      "motions": [
+        {
+          "type": "keyframes",
+          "parts": [
+            0
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,12%,72%,100%": "transform:none",
+            "34%,48%": "transform:rotate(18deg)"
+          },
+          "origin": [
+            12,
+            12
+          ]
+        }
+      ]
+    },
+    "badge-plus": {
+      "split": true,
+      "motions": [
+        {
+          "type": "draw",
+          "parts": [
+            1,
+            2
+          ],
+          "dur": 2,
+          "span": 0.7,
+          "retract": 0.9
+        }
+      ]
+    },
+    "star-half": {
+      "split": true,
+      "motions": [
+        {
+          "type": "keyframes",
+          "parts": [
+            1
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,100%": "opacity:1",
+            "14%,24%": "opacity:.15",
+            "36%": "opacity:1"
+          }
+        }
+      ]
+    },
+    "trash-full": {
+      "split": true,
+      "motions": [
+        {
+          "type": "keyframes",
+          "parts": [
+            0,
+            1,
+            2
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,10%,70%,100%": "transform:none",
+            "30%,48%": "transform:translate(0px,-0.8px)"
+          }
+        }
+      ]
+    },
+    "zoom-fit": {
+      "split": true,
+      "motions": [
+        {
+          "type": "keyframes",
+          "parts": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,12%,62%,100%": "transform:none",
+            "30%,44%": "transform:scale(1.08)"
+          },
+          "origin": [
+            12,
+            12
+          ]
+        }
+      ]
+    },
+    "microwave": {
+      "split": true,
+      "motions": [
+        {
+          "type": "keyframes",
+          "parts": [
+            2
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,100%": "opacity:1",
+            "14%,24%": "opacity:.15",
+            "36%": "opacity:1"
+          },
+          "delay": 0.0
+        },
+        {
+          "type": "keyframes",
+          "parts": [
+            3
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,100%": "opacity:1",
+            "14%,24%": "opacity:.15",
+            "36%": "opacity:1"
+          },
+          "delay": 0.15
+        },
+        {
+          "type": "keyframes",
+          "parts": [
+            4
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,12%,72%,100%": "transform:none",
+            "34%,48%": "transform:rotate(90deg)"
+          },
+          "origin": [
+            17.5,
+            14.25
+          ]
+        }
+      ]
+    },
+    "oven": {
+      "split": true,
+      "motions": [
+        {
+          "type": "draw",
+          "parts": [
+            4,
+            5
+          ],
+          "dur": 2,
+          "span": 0.7,
+          "retract": 0.9
+        }
+      ]
+    },
+    "refrigerator": {
+      "split": true,
+      "motions": [
+        {
+          "type": "keyframes",
+          "parts": [
+            2
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,10%,70%,100%": "transform:none",
+            "30%,48%": "transform:translate(0px,-0.5px)"
+          }
+        },
+        {
+          "type": "keyframes",
+          "parts": [
+            3
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,10%,70%,100%": "transform:none",
+            "30%,48%": "transform:translate(0px,0.5px)"
+          }
+        }
+      ]
+    },
+    "stove": {
+      "split": true,
+      "motions": [
+        {
+          "type": "keyframes",
+          "parts": [
+            1
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,100%": "opacity:1",
+            "14%,24%": "opacity:.15",
+            "36%": "opacity:1"
+          },
+          "delay": 0.0
+        },
+        {
+          "type": "keyframes",
+          "parts": [
+            2
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,100%": "opacity:1",
+            "14%,24%": "opacity:.15",
+            "36%": "opacity:1"
+          },
+          "delay": 0.15
+        },
+        {
+          "type": "keyframes",
+          "parts": [
+            3
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,100%": "opacity:1",
+            "14%,24%": "opacity:.15",
+            "36%": "opacity:1"
+          },
+          "delay": 0.3
+        },
+        {
+          "type": "keyframes",
+          "parts": [
+            4
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,100%": "opacity:1",
+            "14%,24%": "opacity:.15",
+            "36%": "opacity:1"
+          },
+          "delay": 0.45
+        }
+      ]
+    },
+    "wheat": {
+      "split": true,
+      "motions": [
+        {
+          "type": "keyframes",
+          "parts": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,12%,72%,100%": "transform:none",
+            "34%,48%": "transform:rotate(5deg)"
+          },
+          "origin": [
+            10.4,
+            20.75
+          ]
+        }
+      ]
+    },
+    "album": {
+      "split": true,
+      "motions": [
+        {
+          "type": "draw",
+          "parts": [
+            2
+          ],
+          "dur": 2,
+          "span": 0.7,
+          "retract": 0.9
+        }
+      ]
+    },
+    "blur": {
+      "split": true,
+      "motions": [
+        {
+          "type": "keyframes",
+          "parts": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,100%": "opacity:1",
+            "14%,24%": "opacity:.15",
+            "36%": "opacity:1"
+          },
+          "delay": 0.0
+        },
+        {
+          "type": "keyframes",
+          "parts": [
+            6,
+            7,
+            8
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,100%": "opacity:1",
+            "14%,24%": "opacity:.15",
+            "36%": "opacity:1"
+          },
+          "delay": 0.15
+        },
+        {
+          "type": "keyframes",
+          "parts": [
+            9
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,100%": "opacity:1",
+            "14%,24%": "opacity:.15",
+            "36%": "opacity:1"
+          },
+          "delay": 0.3
+        }
+      ]
+    },
+    "camera-flip": {
+      "split": true,
+      "motions": [
+        {
+          "type": "keyframes",
+          "parts": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,12%,72%,100%": "transform:none",
+            "34%,48%": "transform:rotate(180deg)"
+          },
+          "origin": [
+            12,
+            13.3
+          ]
+        }
+      ]
+    },
+    "cast": {
+      "split": true,
+      "motions": [
+        {
+          "type": "keyframes",
+          "parts": [
+            3
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,100%": "opacity:1",
+            "14%,24%": "opacity:.15",
+            "36%": "opacity:1"
+          },
+          "delay": 0.0
+        },
+        {
+          "type": "keyframes",
+          "parts": [
+            2
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,100%": "opacity:1",
+            "14%,24%": "opacity:.15",
+            "36%": "opacity:1"
+          },
+          "delay": 0.15
+        },
+        {
+          "type": "keyframes",
+          "parts": [
+            1
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,100%": "opacity:1",
+            "14%,24%": "opacity:.15",
+            "36%": "opacity:1"
+          },
+          "delay": 0.3
+        }
+      ]
+    },
+    "eject": {
+      "split": true,
+      "motions": [
+        {
+          "type": "keyframes",
+          "parts": [
+            0
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,10%,70%,100%": "transform:none",
+            "30%,48%": "transform:translate(0px,-1px)"
+          }
+        }
+      ]
+    },
+    "flashlight": {
+      "split": true,
+      "motions": [
+        {
+          "type": "draw",
+          "parts": [
+            1,
+            2
+          ],
+          "dur": 2,
+          "span": 0.7,
+          "retract": 0.9
+        }
+      ]
+    },
+    "flashlight-on": {
+      "split": true,
+      "motions": [
+        {
+          "type": "keyframes",
+          "parts": [
+            3
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,100%": "opacity:1",
+            "14%,24%": "opacity:.15",
+            "36%": "opacity:1"
+          },
+          "delay": 0.0
+        },
+        {
+          "type": "keyframes",
+          "parts": [
+            4
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,100%": "opacity:1",
+            "14%,24%": "opacity:.15",
+            "36%": "opacity:1"
+          },
+          "delay": 0.15
+        },
+        {
+          "type": "keyframes",
+          "parts": [
+            5
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,100%": "opacity:1",
+            "14%,24%": "opacity:.15",
+            "36%": "opacity:1"
+          },
+          "delay": 0.3
+        }
+      ]
+    },
+    "game-blocks": {
+      "split": true,
+      "motions": [
+        {
+          "type": "keyframes",
+          "parts": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,10%,70%,100%": "transform:none",
+            "30%,48%": "transform:translate(0px,1.2px)"
+          }
+        }
+      ]
+    },
+    "game-console": {
+      "split": true,
+      "motions": [
+        {
+          "type": "keyframes",
+          "parts": [
+            5
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,100%": "opacity:1",
+            "14%,24%": "opacity:.15",
+            "36%": "opacity:1"
+          },
+          "delay": 0.0
+        },
+        {
+          "type": "keyframes",
+          "parts": [
+            6
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,100%": "opacity:1",
+            "14%,24%": "opacity:.15",
+            "36%": "opacity:1"
+          },
+          "delay": 0.15
+        },
+        {
+          "type": "keyframes",
+          "parts": [
+            7
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,100%": "opacity:1",
+            "14%,24%": "opacity:.15",
+            "36%": "opacity:1"
+          },
+          "delay": 0.3
+        }
+      ]
+    },
+    "images": {
+      "split": true,
+      "motions": [
+        {
+          "type": "keyframes",
+          "parts": [
+            3
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,10%,70%,100%": "transform:none",
+            "30%,48%": "transform:translate(0.6px,-0.6px)"
+          }
+        }
+      ]
+    },
+    "keyboard-shift": {
+      "split": true,
+      "motions": [
+        {
+          "type": "keyframes",
+          "parts": [
+            0
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,10%,70%,100%": "transform:none",
+            "30%,48%": "transform:translate(0px,-1px)"
+          }
+        }
+      ]
+    },
+    "keyboard-tab": {
+      "split": true,
+      "motions": [
+        {
+          "type": "keyframes",
+          "parts": [
+            0,
+            1
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,10%,70%,100%": "transform:none",
+            "30%,48%": "transform:translate(1px,0px)"
+          }
+        }
+      ]
+    },
+    "memory": {
+      "split": true,
+      "motions": [
+        {
+          "type": "keyframes",
+          "parts": [
+            7
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,100%": "opacity:1",
+            "14%,24%": "opacity:.15",
+            "36%": "opacity:1"
+          },
+          "delay": 0.0
+        },
+        {
+          "type": "keyframes",
+          "parts": [
+            8
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,100%": "opacity:1",
+            "14%,24%": "opacity:.15",
+            "36%": "opacity:1"
+          },
+          "delay": 0.15
+        },
+        {
+          "type": "keyframes",
+          "parts": [
+            9
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,100%": "opacity:1",
+            "14%,24%": "opacity:.15",
+            "36%": "opacity:1"
+          },
+          "delay": 0.3
+        }
+      ]
+    },
+    "playing-cards": {
+      "split": true,
+      "motions": [
+        {
+          "type": "keyframes",
+          "parts": [
+            1,
+            2
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,12%,72%,100%": "transform:none",
+            "34%,48%": "transform:rotate(8deg)"
+          },
+          "origin": [
+            12,
+            20
+          ]
+        }
+      ]
+    },
+    "projector": {
+      "split": true,
+      "motions": [
+        {
+          "type": "draw",
+          "parts": [
+            5
+          ],
+          "dur": 2,
+          "span": 0.7,
+          "retract": 0.9
+        }
+      ]
+    },
+    "remote-control": {
+      "split": true,
+      "motions": [
+        {
+          "type": "keyframes",
+          "parts": [
+            1
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,100%": "opacity:1",
+            "14%,24%": "opacity:.15",
+            "36%": "opacity:1"
+          },
+          "delay": 0.0
+        },
+        {
+          "type": "keyframes",
+          "parts": [
+            2
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,100%": "opacity:1",
+            "14%,24%": "opacity:.15",
+            "36%": "opacity:1"
+          },
+          "delay": 0.15
+        },
+        {
+          "type": "keyframes",
+          "parts": [
+            3,
+            4
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,100%": "opacity:1",
+            "14%,24%": "opacity:.15",
+            "36%": "opacity:1"
+          },
+          "delay": 0.3
+        },
+        {
+          "type": "keyframes",
+          "parts": [
+            5,
+            6
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,100%": "opacity:1",
+            "14%,24%": "opacity:.15",
+            "36%": "opacity:1"
+          },
+          "delay": 0.45
+        }
+      ]
+    },
+    "remote-control-off": {
+      "split": true,
+      "motions": [
+        {
+          "type": "draw",
+          "parts": [
+            7
+          ],
+          "dur": 2,
+          "span": 0.7,
+          "retract": 0.9
+        }
+      ]
+    },
+    "spacebar": {
+      "split": true,
+      "motions": [
+        {
+          "type": "keyframes",
+          "parts": [
+            0
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,10%,70%,100%": "transform:none",
+            "30%,48%": "transform:translate(0px,0.8px)"
+          }
+        }
+      ]
+    },
+    "usb": {
+      "split": true,
+      "motions": [
+        {
+          "type": "draw",
+          "parts": [
+            1,
+            2
+          ],
+          "dur": 2,
+          "span": 0.7,
+          "retract": 0.9
+        }
+      ]
+    },
+    "usb-off": {
+      "split": true,
+      "motions": [
+        {
+          "type": "draw",
+          "parts": [
+            11
+          ],
+          "dur": 2,
+          "span": 0.7,
+          "retract": 0.9
+        }
+      ]
+    },
+    "video-background-effect": {
+      "split": true,
+      "motions": [
+        {
+          "type": "keyframes",
+          "parts": [
+            0,
+            2,
+            4
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,100%": "opacity:1",
+            "14%,24%": "opacity:.15",
+            "36%": "opacity:1"
+          },
+          "delay": 0.0
+        },
+        {
+          "type": "keyframes",
+          "parts": [
+            1,
+            3,
+            5
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,100%": "opacity:1",
+            "14%,24%": "opacity:.15",
+            "36%": "opacity:1"
+          },
+          "delay": 0.15
+        },
+        {
+          "type": "keyframes",
+          "parts": [
+            6,
+            7
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,100%": "opacity:1",
+            "14%,24%": "opacity:.15",
+            "36%": "opacity:1"
+          },
+          "delay": 0.3
+        }
+      ]
+    },
+    "video-background-effect-horizontal": {
+      "split": true,
+      "motions": [
+        {
+          "type": "keyframes",
+          "parts": [
+            1,
+            3,
+            5,
+            7
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,100%": "opacity:1",
+            "14%,24%": "opacity:.15",
+            "36%": "opacity:1"
+          },
+          "delay": 0.0
+        },
+        {
+          "type": "keyframes",
+          "parts": [
+            2,
+            4,
+            6,
+            8
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,100%": "opacity:1",
+            "14%,24%": "opacity:.15",
+            "36%": "opacity:1"
+          },
+          "delay": 0.15
+        }
+      ]
+    },
+    "video-person": {
+      "split": true,
+      "motions": [
+        {
+          "type": "keyframes",
+          "parts": [
+            1,
+            2
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,10%,70%,100%": "transform:none",
+            "30%,48%": "transform:translate(0px,-0.6px)"
+          }
+        }
+      ]
+    },
+    "vr-headset": {
+      "split": true,
+      "motions": [
+        {
+          "type": "keyframes",
+          "parts": [
+            1,
+            2
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,10%,70%,100%": "transform:none",
+            "30%,48%": "transform:translate(0px,-0.5px)"
+          }
+        }
+      ]
+    },
+    "bench": {
+      "split": true,
+      "motions": [
+        {
+          "type": "draw",
+          "parts": [
+            2,
+            3
+          ],
+          "dur": 2,
+          "span": 0.7,
+          "retract": 0.9
+        }
+      ]
+    },
+    "clover": {
+      "split": true,
+      "motions": [
+        {
+          "type": "keyframes",
+          "parts": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,12%,72%,100%": "transform:none",
+            "34%,48%": "transform:rotate(45deg)"
+          },
+          "origin": [
+            12,
+            12
+          ]
+        }
+      ]
+    },
+    "mountain": {
+      "split": true,
+      "motions": [
+        {
+          "type": "draw",
+          "parts": [
+            1
+          ],
+          "dur": 2,
+          "span": 0.7,
+          "retract": 0.9
+        }
+      ]
+    },
+    "toolbox": {
+      "split": true,
+      "motions": [
+        {
+          "type": "keyframes",
+          "parts": [
+            1
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,10%,70%,100%": "transform:none",
+            "30%,48%": "transform:translate(0px,-0.8px)"
+          }
+        }
+      ]
+    },
+    "signature-pen": {
+      "split": true,
+      "motions": [
+        {
+          "type": "draw",
+          "parts": [
+            2
+          ],
+          "dur": 2,
+          "span": 0.8,
+          "retract": 0.93
+        }
+      ]
+    },
+    "align-space-between-horizontal": {
+      "split": true,
+      "motions": [
+        {
+          "type": "keyframes",
+          "parts": [
+            0
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,10%,70%,100%": "transform:none",
+            "30%,48%": "transform:translate(-1px,0px)"
+          }
+        },
+        {
+          "type": "keyframes",
+          "parts": [
+            1
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,10%,70%,100%": "transform:none",
+            "30%,48%": "transform:translate(1px,0px)"
+          }
+        }
+      ]
+    },
+    "align-space-around-horizontal": {
+      "split": true,
+      "motions": [
+        {
+          "type": "keyframes",
+          "parts": [
+            0
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,10%,70%,100%": "transform:none",
+            "30%,48%": "transform:translate(-0.8px,0px)"
+          }
+        },
+        {
+          "type": "keyframes",
+          "parts": [
+            1
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,10%,70%,100%": "transform:none",
+            "30%,48%": "transform:translate(0.8px,0px)"
+          }
+        }
+      ]
+    },
+    "align-space-evenly-horizontal": {
+      "split": true,
+      "motions": [
+        {
+          "type": "keyframes",
+          "parts": [
+            0
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,100%": "opacity:1",
+            "14%,24%": "opacity:.15",
+            "36%": "opacity:1"
+          }
+        },
+        {
+          "type": "keyframes",
+          "parts": [
+            1
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,100%": "opacity:1",
+            "14%,24%": "opacity:.15",
+            "36%": "opacity:1"
+          },
+          "delay": 0.2
+        },
+        {
+          "type": "keyframes",
+          "parts": [
+            2
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,100%": "opacity:1",
+            "14%,24%": "opacity:.15",
+            "36%": "opacity:1"
+          },
+          "delay": 0.4
+        }
+      ]
+    },
+    "align-stretch-horizontal": {
+      "split": true,
+      "motions": [
+        {
+          "type": "draw",
+          "parts": [
+            0,
+            1
+          ],
+          "dur": 2,
+          "span": 0.7,
+          "retract": 0.9
+        }
+      ]
+    },
+    "align-space-between-vertical": {
+      "split": true,
+      "motions": [
+        {
+          "type": "keyframes",
+          "parts": [
+            0
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,10%,70%,100%": "transform:none",
+            "30%,48%": "transform:translate(0px,-1px)"
+          }
+        },
+        {
+          "type": "keyframes",
+          "parts": [
+            1
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,10%,70%,100%": "transform:none",
+            "30%,48%": "transform:translate(0px,1px)"
+          }
+        }
+      ]
+    },
+    "align-space-around-vertical": {
+      "split": true,
+      "motions": [
+        {
+          "type": "keyframes",
+          "parts": [
+            0
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,10%,70%,100%": "transform:none",
+            "30%,48%": "transform:translate(0px,-0.8px)"
+          }
+        },
+        {
+          "type": "keyframes",
+          "parts": [
+            1
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,10%,70%,100%": "transform:none",
+            "30%,48%": "transform:translate(0px,0.8px)"
+          }
+        }
+      ]
+    },
+    "align-space-evenly-vertical": {
+      "split": true,
+      "motions": [
+        {
+          "type": "keyframes",
+          "parts": [
+            0
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,100%": "opacity:1",
+            "14%,24%": "opacity:.15",
+            "36%": "opacity:1"
+          }
+        },
+        {
+          "type": "keyframes",
+          "parts": [
+            1
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,100%": "opacity:1",
+            "14%,24%": "opacity:.15",
+            "36%": "opacity:1"
+          },
+          "delay": 0.2
+        },
+        {
+          "type": "keyframes",
+          "parts": [
+            2
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,100%": "opacity:1",
+            "14%,24%": "opacity:.15",
+            "36%": "opacity:1"
+          },
+          "delay": 0.4
+        }
+      ]
+    },
+    "align-stretch-vertical": {
+      "split": true,
+      "motions": [
+        {
+          "type": "draw",
+          "parts": [
+            0,
+            1
+          ],
+          "dur": 2,
+          "span": 0.7,
+          "retract": 0.9
+        }
+      ]
+    },
+    "border-outer": {
+      "split": true,
+      "motions": [
+        {
+          "type": "draw",
+          "parts": [
+            0
+          ],
+          "dur": 2,
+          "span": 0.8,
+          "retract": 0.93
+        }
+      ]
+    },
+    "form": {
+      "split": true,
+      "motions": [
+        {
+          "type": "draw",
+          "parts": [
+            1,
+            3
+          ],
+          "dur": 2,
+          "span": 0.7,
+          "retract": 0.9
+        }
+      ]
+    },
+    "rotate-3d": {
+      "split": true,
+      "motions": [
+        {
+          "type": "draw",
+          "parts": [
+            0,
+            1
+          ],
+          "dur": 2,
+          "span": 0.7,
+          "retract": 0.9
+        }
+      ]
+    },
+    "line-thickness": {
+      "split": true,
+      "motions": [
+        {
+          "type": "draw",
+          "parts": [
+            2,
+            0,
+            1
+          ],
+          "dur": 2,
+          "span": 0.8,
+          "retract": 0.9
+        }
+      ]
+    },
+    "line-style": {
+      "split": true,
+      "motions": [
+        {
+          "type": "draw",
+          "parts": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "dur": 2,
+          "span": 0.8,
+          "retract": 0.9
+        }
+      ]
+    },
+    "radio-button": {
+      "split": true,
+      "motions": [
+        {
+          "type": "keyframes",
+          "parts": [
+            1
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,12%,62%,100%": "transform:none",
+            "30%,44%": "transform:scale(.55)"
+          },
+          "origin": [
+            12,
+            12
+          ]
+        }
+      ]
+    },
+    "radio-button-off": {
+      "split": true,
+      "motions": [
+        {
+          "type": "draw",
+          "parts": [
+            0
+          ],
+          "dur": 2,
+          "span": 0.8,
+          "retract": 0.93
+        }
+      ]
+    },
+    "tabs": {
+      "split": true,
+      "motions": [
+        {
+          "type": "draw",
+          "parts": [
+            1
+          ],
+          "dur": 2,
+          "span": 0.7,
+          "retract": 0.9
+        }
+      ]
+    },
+    "window-apps": {
+      "split": true,
+      "motions": [
+        {
+          "type": "draw",
+          "parts": [
+            6,
+            7
+          ],
+          "dur": 2,
+          "span": 0.7,
+          "retract": 0.9
+        }
+      ]
+    },
+    "tab-copy": {
+      "split": true,
+      "motions": [
+        {
+          "type": "draw",
+          "parts": [
+            2
+          ],
+          "dur": 2,
+          "span": 0.7,
+          "retract": 0.9
+        }
+      ]
+    },
+    "archive-restore": {
+      "split": true,
+      "motions": [
+        {
+          "type": "keyframes",
+          "parts": [
+            2,
+            3
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,12%,70%,100%": "transform:none",
+            "30%,50%": "transform:translateY(-1.4px)"
+          }
+        }
+      ]
+    },
+    "download-off": {
+      "split": true,
+      "motions": [
+        {
+          "type": "draw",
+          "parts": [
+            3
+          ],
+          "dur": 2,
+          "span": 0.7,
+          "retract": 0.9
+        }
+      ]
+    },
+    "folder-zip": {
+      "split": true,
+      "motions": [
+        {
+          "type": "draw",
+          "parts": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "dur": 2,
+          "span": 0.8,
+          "retract": 0.9
+        }
+      ]
+    },
+    "folder-unzip": {
+      "split": true,
+      "motions": [
+        {
+          "type": "draw",
+          "parts": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "dur": 2,
+          "span": 0.8,
+          "retract": 0.9
+        }
+      ]
+    },
+    "script": {
+      "split": true,
+      "motions": [
+        {
+          "type": "draw",
+          "parts": [
+            3,
+            4
+          ],
+          "dur": 2,
+          "span": 0.7,
+          "retract": 0.9
+        }
+      ]
+    },
+    "file-fold": {
+      "split": true,
+      "motions": [
+        {
+          "type": "draw",
+          "parts": [
+            2,
+            3,
+            4
+          ],
+          "dur": 2,
+          "span": 0.8,
+          "retract": 0.9
+        }
+      ]
+    },
+    "calendar-fold": {
+      "split": true,
+      "motions": [
+        {
+          "type": "keyframes",
+          "parts": [
+            5
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,100%": "opacity:1",
+            "14%,24%": "opacity:.15",
+            "36%": "opacity:1"
+          }
+        },
+        {
+          "type": "keyframes",
+          "parts": [
+            7
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,100%": "opacity:1",
+            "14%,24%": "opacity:.15",
+            "36%": "opacity:1"
+          },
+          "delay": 0.15
+        },
+        {
+          "type": "keyframes",
+          "parts": [
+            6
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,100%": "opacity:1",
+            "14%,24%": "opacity:.15",
+            "36%": "opacity:1"
+          },
+          "delay": 0.3
+        },
+        {
+          "type": "keyframes",
+          "parts": [
+            8
+          ],
+          "dur": 2,
+          "frames": {
+            "0%,100%": "opacity:1",
+            "14%,24%": "opacity:.15",
+            "36%": "opacity:1"
+          },
+          "delay": 0.45
+        }
+      ]
+    },
     "triangle-square-circle": {
       "split": true,
       "motions": [
@@ -2165,13 +3675,11 @@
         {
           "type": "keyframes",
           "parts": [
-            1,
-            2,
-            3
+            1
           ],
           "origin": [
-            7.2,
-            16.8
+            8.4,
+            15.6
           ],
           "dur": 1.8,
           "frames": {
@@ -2207,13 +3715,11 @@
         {
           "type": "keyframes",
           "parts": [
-            1,
-            2,
-            3
+            1
           ],
           "origin": [
-            7.2,
-            16.8
+            8.4,
+            15.6
           ],
           "dur": 1.8,
           "frames": {

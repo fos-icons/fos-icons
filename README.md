@@ -1,6 +1,6 @@
 # Fos Icons
 
-1,809 icons in Regular and Filled, each drawn at five optical sizes (16, 24,
+1,990 icons in Regular and Filled, each drawn at five optical sizes (16, 24,
 32, 48, and 64px): **16,180 SVGs**, MIT licensed. Duocolor and Duotone are Pro
 styles maintained in a private repository; releases before December 3, 2026
 included them under MIT, and those copies stay MIT. The canonical 24 x 24

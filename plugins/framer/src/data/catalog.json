@@ -14,6 +14,32 @@
       "aliases": []
     },
     {
+      "name": "accessibility",
+      "category": "Health & medical",
+      "tags": [
+        "a11y",
+        "person",
+        "disability",
+        "inclusive",
+        "universal",
+        "human"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "accessibility-circle",
+      "category": "Health & medical",
+      "tags": [
+        "a11y",
+        "person",
+        "disability",
+        "inclusive",
+        "universal",
+        "settings"
+      ],
+      "aliases": []
+    },
+    {
       "name": "accordion",
       "category": "Music & instruments",
       "tags": [
@@ -61,6 +87,19 @@
         "heartbeat",
         "monitor",
         "waveform"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "address-book",
+      "category": "Communication",
+      "tags": [
+        "contacts",
+        "directory",
+        "people",
+        "phonebook",
+        "list",
+        "rolodex"
       ],
       "aliases": []
     },
@@ -311,6 +350,19 @@
       ]
     },
     {
+      "name": "album",
+      "category": "Media & devices",
+      "tags": [
+        "music",
+        "record",
+        "vinyl",
+        "collection",
+        "photos",
+        "gallery"
+      ],
+      "aliases": []
+    },
+    {
       "name": "alert-circle",
       "category": "Essentials",
       "tags": [
@@ -492,6 +544,110 @@
       "aliases": [
         "interface/align-right"
       ]
+    },
+    {
+      "name": "align-space-around-horizontal",
+      "category": "Interfaces",
+      "tags": [
+        "distribute",
+        "layout",
+        "justify",
+        "spacing",
+        "flex",
+        "padding"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "align-space-around-vertical",
+      "category": "Interfaces",
+      "tags": [
+        "distribute",
+        "layout",
+        "justify",
+        "spacing",
+        "flex",
+        "padding"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "align-space-between-horizontal",
+      "category": "Interfaces",
+      "tags": [
+        "distribute",
+        "layout",
+        "justify",
+        "spacing",
+        "flex",
+        "gap"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "align-space-between-vertical",
+      "category": "Interfaces",
+      "tags": [
+        "distribute",
+        "layout",
+        "justify",
+        "spacing",
+        "flex",
+        "gap"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "align-space-evenly-horizontal",
+      "category": "Interfaces",
+      "tags": [
+        "distribute",
+        "layout",
+        "justify",
+        "spacing",
+        "flex",
+        "equal"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "align-space-evenly-vertical",
+      "category": "Interfaces",
+      "tags": [
+        "distribute",
+        "layout",
+        "justify",
+        "spacing",
+        "flex",
+        "equal"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "align-stretch-horizontal",
+      "category": "Interfaces",
+      "tags": [
+        "fill",
+        "layout",
+        "expand",
+        "flex",
+        "width",
+        "full"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "align-stretch-vertical",
+      "category": "Interfaces",
+      "tags": [
+        "fill",
+        "layout",
+        "expand",
+        "flex",
+        "height",
+        "full"
+      ],
+      "aliases": []
     },
     {
       "name": "align-top",
@@ -867,6 +1023,19 @@
         "store",
         "old",
         "inbox"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "archive-restore",
+      "category": "Files",
+      "tags": [
+        "unarchive",
+        "box",
+        "recover",
+        "storage",
+        "bring back",
+        "retrieve"
       ],
       "aliases": []
     },
@@ -1981,6 +2150,19 @@
       "aliases": []
     },
     {
+      "name": "arrow-squares-up-right",
+      "category": "Navigation",
+      "tags": [
+        "open",
+        "external",
+        "new window",
+        "launch",
+        "link",
+        "copy"
+      ],
+      "aliases": []
+    },
+    {
       "name": "arrow-turn-down-left",
       "category": "Navigation",
       "tags": [
@@ -2978,6 +3160,19 @@
       "aliases": []
     },
     {
+      "name": "badge",
+      "category": "Essentials",
+      "tags": [
+        "seal",
+        "verified",
+        "award",
+        "certified",
+        "emblem",
+        "rosette"
+      ],
+      "aliases": []
+    },
+    {
       "name": "badge-minus",
       "category": "Essentials",
       "tags": [
@@ -2987,6 +3182,19 @@
         "subtract",
         "seal",
         "delete"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "badge-plus",
+      "category": "Essentials",
+      "tags": [
+        "seal",
+        "add",
+        "new",
+        "award",
+        "certify",
+        "emblem"
       ],
       "aliases": []
     },
@@ -3100,6 +3308,58 @@
         "net",
         "spike",
         "serve"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "balloon",
+      "category": "Sports & fitness",
+      "tags": [
+        "party",
+        "birthday",
+        "celebration",
+        "festive",
+        "event",
+        "fun"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "ballot",
+      "category": "Data & commerce",
+      "tags": [
+        "vote",
+        "election",
+        "box",
+        "poll",
+        "democracy",
+        "voting"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "ballot-off",
+      "category": "Data & commerce",
+      "tags": [
+        "vote",
+        "election",
+        "closed",
+        "poll",
+        "disabled",
+        "voting"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "ballot-x",
+      "category": "Data & commerce",
+      "tags": [
+        "vote",
+        "election",
+        "box",
+        "poll",
+        "reject",
+        "against"
       ],
       "aliases": []
     },
@@ -3393,6 +3653,19 @@
       "aliases": []
     },
     {
+      "name": "bed",
+      "category": "Navigation",
+      "tags": [
+        "sleep",
+        "hotel",
+        "bedroom",
+        "rest",
+        "night",
+        "accommodation"
+      ],
+      "aliases": []
+    },
+    {
       "name": "bee",
       "category": "Nature & animals",
       "tags": [
@@ -3485,6 +3758,32 @@
         "incoming",
         "chime",
         "active alert"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "bell-snooze",
+      "category": "Communication",
+      "tags": [
+        "notification",
+        "alarm",
+        "later",
+        "remind",
+        "sleep",
+        "pause"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "bench",
+      "category": "Nature & animals",
+      "tags": [
+        "park",
+        "seat",
+        "outdoor",
+        "rest",
+        "garden",
+        "sit"
       ],
       "aliases": []
     },
@@ -3699,6 +3998,19 @@
         "nearby",
         "discovery",
         "connectivity"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "blur",
+      "category": "Media & devices",
+      "tags": [
+        "soften",
+        "focus",
+        "effect",
+        "filter",
+        "photo",
+        "background"
       ],
       "aliases": []
     },
@@ -3948,6 +4260,19 @@
       ]
     },
     {
+      "name": "border-outer",
+      "category": "Interfaces",
+      "tags": [
+        "frame",
+        "outline",
+        "edge",
+        "table",
+        "cell",
+        "box"
+      ],
+      "aliases": []
+    },
+    {
       "name": "bot",
       "category": "AI & agents",
       "tags": [
@@ -3970,6 +4295,19 @@
         "container",
         "h2o",
         "refill"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "bow-tie",
+      "category": "Data & commerce",
+      "tags": [
+        "formal",
+        "tuxedo",
+        "clothing",
+        "fashion",
+        "suit",
+        "event"
       ],
       "aliases": []
     },
@@ -4011,6 +4349,19 @@
       "aliases": []
     },
     {
+      "name": "boxes",
+      "category": "Data & commerce",
+      "tags": [
+        "packages",
+        "inventory",
+        "stock",
+        "shipping",
+        "warehouse",
+        "storage"
+      ],
+      "aliases": []
+    },
+    {
       "name": "boxing-glove",
       "category": "Sports & fitness",
       "tags": [
@@ -4019,6 +4370,19 @@
         "sport",
         "mma",
         "combat"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "braces",
+      "category": "Workspace",
+      "tags": [
+        "curly",
+        "brackets",
+        "code",
+        "json",
+        "dictionary",
+        "syntax"
       ],
       "aliases": []
     },
@@ -4136,6 +4500,19 @@
       "aliases": []
     },
     {
+      "name": "brain-circuit",
+      "category": "AI & agents",
+      "tags": [
+        "neural",
+        "machine learning",
+        "intelligence",
+        "model",
+        "network",
+        "thinking"
+      ],
+      "aliases": []
+    },
+    {
       "name": "bread",
       "category": "Food & drink",
       "tags": [
@@ -4190,6 +4567,19 @@
       ]
     },
     {
+      "name": "briefcase-dollar",
+      "category": "Workspace",
+      "tags": [
+        "salary",
+        "income",
+        "business",
+        "finance",
+        "earnings",
+        "job"
+      ],
+      "aliases": []
+    },
+    {
       "name": "briefcase-lock",
       "category": "Workspace",
       "tags": [
@@ -4203,6 +4593,32 @@
       "aliases": [
         "interface/briefcase-lock"
       ]
+    },
+    {
+      "name": "broadcast",
+      "category": "Communication",
+      "tags": [
+        "signal",
+        "radio",
+        "transmit",
+        "live",
+        "stream",
+        "antenna"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "broom",
+      "category": "Navigation",
+      "tags": [
+        "clean",
+        "sweep",
+        "clear",
+        "housekeeping",
+        "tidy",
+        "remove"
+      ],
+      "aliases": []
     },
     {
       "name": "browser",
@@ -4274,6 +4690,19 @@
       "aliases": []
     },
     {
+      "name": "bug",
+      "category": "Workspace",
+      "tags": [
+        "defect",
+        "issue",
+        "debug",
+        "error",
+        "insect",
+        "problem"
+      ],
+      "aliases": []
+    },
+    {
       "name": "bug-shield",
       "category": "Security",
       "tags": [
@@ -4321,6 +4750,19 @@
         "museum",
         "courthouse",
         "columns"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "building-government",
+      "category": "Navigation",
+      "tags": [
+        "capitol",
+        "public",
+        "civic",
+        "parliament",
+        "institution",
+        "state"
       ],
       "aliases": []
     },
@@ -4624,6 +5066,19 @@
         "meeting",
         "time slot",
         "now line"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "calendar-fold",
+      "category": "Time & calendar",
+      "tags": [
+        "date",
+        "schedule",
+        "folded",
+        "planner",
+        "month",
+        "event"
       ],
       "aliases": []
     },
@@ -4964,6 +5419,19 @@
       "aliases": []
     },
     {
+      "name": "camera-flip",
+      "category": "Media & devices",
+      "tags": [
+        "switch",
+        "selfie",
+        "front",
+        "rear",
+        "rotate",
+        "photo"
+      ],
+      "aliases": []
+    },
+    {
       "name": "camera-lens",
       "category": "Media & devices",
       "tags": [
@@ -5080,6 +5548,58 @@
       "aliases": []
     },
     {
+      "name": "caret-down",
+      "category": "Navigation",
+      "tags": [
+        "triangle",
+        "dropdown",
+        "expand",
+        "chevron",
+        "menu",
+        "pointer"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "caret-left",
+      "category": "Navigation",
+      "tags": [
+        "triangle",
+        "back",
+        "previous",
+        "chevron",
+        "collapse",
+        "pointer"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "caret-right",
+      "category": "Navigation",
+      "tags": [
+        "triangle",
+        "forward",
+        "next",
+        "chevron",
+        "expand",
+        "pointer"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "caret-up",
+      "category": "Navigation",
+      "tags": [
+        "triangle",
+        "collapse",
+        "ascending",
+        "chevron",
+        "menu",
+        "pointer"
+      ],
+      "aliases": []
+    },
+    {
       "name": "carrot",
       "category": "Food & drink",
       "tags": [
@@ -5089,6 +5609,32 @@
         "veggie",
         "healthy",
         "produce"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "case-sensitive",
+      "category": "Workspace",
+      "tags": [
+        "uppercase",
+        "lowercase",
+        "letters",
+        "match case",
+        "text",
+        "aa"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "cast",
+      "category": "Media & devices",
+      "tags": [
+        "screen",
+        "mirror",
+        "stream",
+        "chromecast",
+        "tv",
+        "wireless"
       ],
       "aliases": []
     },
@@ -5472,6 +6018,19 @@
         "activity",
         "pulse",
         "statistics"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "chart-sunburst",
+      "category": "Data & commerce",
+      "tags": [
+        "radial",
+        "hierarchy",
+        "graph",
+        "ring",
+        "breakdown",
+        "analytics"
       ],
       "aliases": []
     },
@@ -6094,6 +6653,32 @@
         "faith",
         "building",
         "steeple"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "cigarette",
+      "category": "Health & medical",
+      "tags": [
+        "smoking",
+        "tobacco",
+        "smoke area",
+        "cigar",
+        "nicotine",
+        "lighter"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "cigarette-off",
+      "category": "Health & medical",
+      "tags": [
+        "no smoking",
+        "non-smoking",
+        "prohibited",
+        "tobacco",
+        "nicotine",
+        "forbidden"
       ],
       "aliases": []
     },
@@ -6725,6 +7310,19 @@
       "aliases": []
     },
     {
+      "name": "clover",
+      "category": "Nature & animals",
+      "tags": [
+        "luck",
+        "shamrock",
+        "irish",
+        "leaf",
+        "plant",
+        "fortune"
+      ],
+      "aliases": []
+    },
+    {
       "name": "cocktail",
       "category": "Food & drink",
       "tags": [
@@ -6909,6 +7507,19 @@
         "database",
         "wealth",
         "cash"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "coins-stacks",
+      "category": "Data & commerce",
+      "tags": [
+        "money",
+        "savings",
+        "cash",
+        "wealth",
+        "finance",
+        "currency"
       ],
       "aliases": []
     },
@@ -7417,6 +8028,19 @@
         "cancel",
         "delete card",
         "failed payment"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "credit-cards",
+      "category": "Data & commerce",
+      "tags": [
+        "payment",
+        "bank cards",
+        "debit",
+        "wallet",
+        "checkout",
+        "billing"
       ],
       "aliases": []
     },
@@ -8243,6 +8867,32 @@
       "aliases": []
     },
     {
+      "name": "decimal-decrease",
+      "category": "Data & commerce",
+      "tags": [
+        "precision",
+        "number",
+        "format",
+        "spreadsheet",
+        "digits",
+        "round"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "decimal-increase",
+      "category": "Data & commerce",
+      "tags": [
+        "precision",
+        "number",
+        "format",
+        "spreadsheet",
+        "digits",
+        "more"
+      ],
+      "aliases": []
+    },
+    {
       "name": "delete",
       "category": "Workspace",
       "tags": [
@@ -8256,6 +8906,32 @@
       "aliases": []
     },
     {
+      "name": "desk",
+      "category": "Workspace",
+      "tags": [
+        "office",
+        "table",
+        "work",
+        "furniture",
+        "study",
+        "workstation"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "device-rotate",
+      "category": "Media & devices",
+      "tags": [
+        "orientation",
+        "landscape",
+        "portrait",
+        "phone",
+        "turn",
+        "screen"
+      ],
+      "aliases": []
+    },
+    {
       "name": "dharma-wheel",
       "category": "Religion & spirituality",
       "tags": [
@@ -8265,6 +8941,19 @@
         "eightfold path",
         "ship wheel",
         "spiritual"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "dialpad",
+      "category": "Communication",
+      "tags": [
+        "keypad",
+        "phone",
+        "numbers",
+        "call",
+        "dial",
+        "keys"
       ],
       "aliases": []
     },
@@ -8659,6 +9348,19 @@
       ]
     },
     {
+      "name": "download-off",
+      "category": "Files",
+      "tags": [
+        "no download",
+        "disabled",
+        "blocked",
+        "save",
+        "offline",
+        "unavailable"
+      ],
+      "aliases": []
+    },
+    {
       "name": "download-square",
       "category": "Files",
       "tags": [
@@ -8713,6 +9415,19 @@
         "technical drawing",
         "draw circle",
         "design tool"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "dress",
+      "category": "Data & commerce",
+      "tags": [
+        "clothing",
+        "fashion",
+        "women",
+        "gown",
+        "apparel",
+        "outfit"
       ],
       "aliases": []
     },
@@ -8924,6 +9639,19 @@
       "aliases": []
     },
     {
+      "name": "eject",
+      "category": "Media & devices",
+      "tags": [
+        "remove",
+        "disc",
+        "unmount",
+        "drive",
+        "cd",
+        "open"
+      ],
+      "aliases": []
+    },
+    {
       "name": "elephant",
       "category": "Nature & animals",
       "tags": [
@@ -8934,6 +9662,19 @@
         "zoo",
         "wildlife",
         "tusk"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "elevator",
+      "category": "Navigation",
+      "tags": [
+        "lift",
+        "floor",
+        "building",
+        "up",
+        "down",
+        "accessibility"
       ],
       "aliases": []
     },
@@ -9097,6 +9838,19 @@
       ]
     },
     {
+      "name": "face-angry",
+      "category": "Communication",
+      "tags": [
+        "emoji",
+        "mad",
+        "upset",
+        "emotion",
+        "frown",
+        "annoyed"
+      ],
+      "aliases": []
+    },
+    {
       "name": "face-content",
       "category": "Communication",
       "tags": [
@@ -9207,6 +9961,19 @@
       "aliases": []
     },
     {
+      "name": "face-surprised",
+      "category": "Communication",
+      "tags": [
+        "emoji",
+        "shocked",
+        "wow",
+        "emotion",
+        "amazed",
+        "astonished"
+      ],
+      "aliases": []
+    },
+    {
       "name": "face-wink",
       "category": "Communication",
       "tags": [
@@ -9267,6 +10034,19 @@
         "next",
         "player",
         "speed up"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "fax",
+      "category": "Communication",
+      "tags": [
+        "printer",
+        "office",
+        "send",
+        "document",
+        "machine",
+        "telephone"
       ],
       "aliases": []
     },
@@ -9576,6 +10356,19 @@
         "format",
         "document",
         "design file"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "file-fold",
+      "category": "Files",
+      "tags": [
+        "document",
+        "page",
+        "folded",
+        "paper",
+        "sheet",
+        "stack"
       ],
       "aliases": []
     },
@@ -10355,6 +11148,32 @@
       "aliases": []
     },
     {
+      "name": "flag-checkered",
+      "category": "Sports & fitness",
+      "tags": [
+        "finish",
+        "race",
+        "goal",
+        "winner",
+        "end",
+        "motorsport"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "flag-golf",
+      "category": "Sports & fitness",
+      "tags": [
+        "flagstick",
+        "hole",
+        "course",
+        "green",
+        "pin",
+        "putt"
+      ],
+      "aliases": []
+    },
+    {
       "name": "flame",
       "category": "Essentials",
       "tags": [
@@ -10390,6 +11209,32 @@
         "disabled",
         "camera flash off",
         "power off"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "flashlight",
+      "category": "Media & devices",
+      "tags": [
+        "torch",
+        "light",
+        "lamp",
+        "dark",
+        "beam",
+        "off"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "flashlight-on",
+      "category": "Media & devices",
+      "tags": [
+        "torch",
+        "light",
+        "lamp",
+        "beam",
+        "bright",
+        "illuminate"
       ],
       "aliases": []
     },
@@ -10748,6 +11593,32 @@
       "aliases": []
     },
     {
+      "name": "folder-unzip",
+      "category": "Files",
+      "tags": [
+        "archive",
+        "extract",
+        "decompress",
+        "open",
+        "unpack",
+        "zipper"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "folder-zip",
+      "category": "Files",
+      "tags": [
+        "archive",
+        "compressed",
+        "zipped",
+        "package",
+        "bundle",
+        "zipper"
+      ],
+      "aliases": []
+    },
+    {
       "name": "folders",
       "category": "Files",
       "tags": [
@@ -10787,6 +11658,19 @@
       "aliases": []
     },
     {
+      "name": "footprints",
+      "category": "Health & medical",
+      "tags": [
+        "steps",
+        "walk",
+        "feet",
+        "track",
+        "trail",
+        "pedometer"
+      ],
+      "aliases": []
+    },
+    {
       "name": "fork",
       "category": "Food & drink",
       "tags": [
@@ -10796,6 +11680,19 @@
         "eat",
         "restaurant",
         "tableware"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "form",
+      "category": "Interfaces",
+      "tags": [
+        "input",
+        "fields",
+        "survey",
+        "fill in",
+        "submit",
+        "layout"
       ],
       "aliases": []
     },
@@ -10815,6 +11712,45 @@
         "petrol-pump",
         "gas-station"
       ]
+    },
+    {
+      "name": "function",
+      "category": "Data & commerce",
+      "tags": [
+        "formula",
+        "math",
+        "fx",
+        "spreadsheet",
+        "calculation",
+        "equation"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "game-blocks",
+      "category": "Media & devices",
+      "tags": [
+        "tetris",
+        "puzzle",
+        "bricks",
+        "tiles",
+        "arcade",
+        "falling"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "game-console",
+      "category": "Media & devices",
+      "tags": [
+        "handheld",
+        "gaming",
+        "portable",
+        "nintendo",
+        "play",
+        "video game"
+      ],
+      "aliases": []
     },
     {
       "name": "game-controller",
@@ -10940,6 +11876,19 @@
       "aliases": []
     },
     {
+      "name": "gift-card",
+      "category": "Data & commerce",
+      "tags": [
+        "voucher",
+        "present",
+        "coupon",
+        "credit",
+        "store credit",
+        "store"
+      ],
+      "aliases": []
+    },
+    {
       "name": "git-branch",
       "category": "Workspace",
       "tags": [
@@ -10966,6 +11915,19 @@
       "aliases": []
     },
     {
+      "name": "git-compare",
+      "category": "Workspace",
+      "tags": [
+        "diff",
+        "version control",
+        "changes",
+        "branches",
+        "review",
+        "code"
+      ],
+      "aliases": []
+    },
+    {
       "name": "git-merge",
       "category": "Workspace",
       "tags": [
@@ -10988,6 +11950,32 @@
         "source control",
         "merge request",
         "contribute"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "git-pull-request-closed",
+      "category": "Workspace",
+      "tags": [
+        "version control",
+        "merge",
+        "rejected",
+        "code review",
+        "declined",
+        "pr"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "git-pull-request-draft",
+      "category": "Workspace",
+      "tags": [
+        "version control",
+        "merge",
+        "work in progress",
+        "code review",
+        "wip",
+        "pr"
       ],
       "aliases": []
     },
@@ -11030,6 +12018,19 @@
         "internet",
         "web",
         "language"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "globe-americas",
+      "category": "Navigation",
+      "tags": [
+        "world",
+        "earth",
+        "planet",
+        "continents",
+        "america",
+        "global"
       ],
       "aliases": []
     },
@@ -12172,6 +13173,32 @@
       "aliases": []
     },
     {
+      "name": "hanger",
+      "category": "Data & commerce",
+      "tags": [
+        "clothes",
+        "wardrobe",
+        "closet",
+        "coat",
+        "fashion",
+        "laundry"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "hanger-shirt",
+      "category": "Data & commerce",
+      "tags": [
+        "clothes",
+        "wardrobe",
+        "fashion",
+        "apparel",
+        "closet",
+        "laundry"
+      ],
+      "aliases": []
+    },
+    {
       "name": "hard-drive",
       "category": "Media & devices",
       "tags": [
@@ -12407,6 +13434,19 @@
         "biology",
         "ventricle",
         "human heart"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "heart-broken",
+      "category": "Communication",
+      "tags": [
+        "breakup",
+        "sad",
+        "love",
+        "grief",
+        "hurt",
+        "heartbreak"
       ],
       "aliases": []
     },
@@ -13028,6 +14068,19 @@
       "aliases": []
     },
     {
+      "name": "humidity",
+      "category": "Weather",
+      "tags": [
+        "moisture",
+        "water",
+        "percent",
+        "climate",
+        "dew",
+        "damp"
+      ],
+      "aliases": []
+    },
+    {
       "name": "hurricane",
       "category": "Weather",
       "tags": [
@@ -13438,6 +14491,19 @@
       "aliases": []
     },
     {
+      "name": "images",
+      "category": "Media & devices",
+      "tags": [
+        "photos",
+        "gallery",
+        "pictures",
+        "album",
+        "stack",
+        "library"
+      ],
+      "aliases": []
+    },
+    {
       "name": "inbox",
       "category": "Communication",
       "tags": [
@@ -13602,6 +14668,19 @@
       "aliases": []
     },
     {
+      "name": "invoice",
+      "category": "Data & commerce",
+      "tags": [
+        "bill",
+        "billing",
+        "statement",
+        "payment due",
+        "receipt",
+        "accounting"
+      ],
+      "aliases": []
+    },
+    {
       "name": "iris-scan",
       "category": "Security",
       "tags": [
@@ -13662,6 +14741,19 @@
         "cardio",
         "workout",
         "exercise"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "kanban",
+      "category": "Workspace",
+      "tags": [
+        "board",
+        "columns",
+        "tasks",
+        "project",
+        "agile",
+        "workflow"
       ],
       "aliases": []
     },
@@ -13728,6 +14820,32 @@
         "computer",
         "peripheral",
         "qwerty"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "keyboard-shift",
+      "category": "Media & devices",
+      "tags": [
+        "uppercase",
+        "caps",
+        "key",
+        "modifier",
+        "capital",
+        "arrow"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "keyboard-tab",
+      "category": "Media & devices",
+      "tags": [
+        "indent",
+        "key",
+        "next",
+        "field",
+        "tabulator",
+        "tab key"
       ],
       "aliases": []
     },
@@ -14777,6 +15895,19 @@
       "aliases": []
     },
     {
+      "name": "letters-vip",
+      "category": "Data & commerce",
+      "tags": [
+        "very important",
+        "premium",
+        "exclusive",
+        "member",
+        "special",
+        "status"
+      ],
+      "aliases": []
+    },
+    {
       "name": "letters-xy",
       "category": "Characters",
       "tags": [
@@ -14971,6 +16102,32 @@
       "aliases": []
     },
     {
+      "name": "line-style",
+      "category": "Interfaces",
+      "tags": [
+        "stroke",
+        "dashed",
+        "dotted",
+        "border",
+        "pattern",
+        "stroke style"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "line-thickness",
+      "category": "Interfaces",
+      "tags": [
+        "stroke",
+        "weight",
+        "border",
+        "width",
+        "pen",
+        "stroke weight"
+      ],
+      "aliases": []
+    },
+    {
       "name": "link",
       "category": "Essentials",
       "tags": [
@@ -15037,6 +16194,19 @@
         "sequence",
         "text",
         "outline"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "list-unordered",
+      "category": "Workspace",
+      "tags": [
+        "bullets",
+        "items",
+        "text",
+        "outline",
+        "points",
+        "format"
       ],
       "aliases": []
     },
@@ -15372,6 +16542,19 @@
       "aliases": []
     },
     {
+      "name": "mailbox",
+      "category": "Communication",
+      "tags": [
+        "post",
+        "letters",
+        "delivery",
+        "inbox",
+        "postbox",
+        "mail"
+      ],
+      "aliases": []
+    },
+    {
       "name": "map",
       "category": "Navigation",
       "tags": [
@@ -15576,6 +16759,19 @@
       "aliases": [
         "interface/megaphone"
       ]
+    },
+    {
+      "name": "memory",
+      "category": "Media & devices",
+      "tags": [
+        "ram",
+        "chip",
+        "hardware",
+        "module",
+        "computer",
+        "storage"
+      ],
+      "aliases": []
     },
     {
       "name": "menorah",
@@ -16051,6 +17247,19 @@
       "aliases": []
     },
     {
+      "name": "messages",
+      "category": "Communication",
+      "tags": [
+        "chat",
+        "conversation",
+        "bubbles",
+        "talk",
+        "discussion",
+        "inbox"
+      ],
+      "aliases": []
+    },
+    {
       "name": "microphone",
       "category": "Media & devices",
       "tags": [
@@ -16105,6 +17314,19 @@
         "magnify",
         "medical",
         "analysis"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "microwave",
+      "category": "Food & drink",
+      "tags": [
+        "kitchen",
+        "appliance",
+        "heat",
+        "oven",
+        "cook",
+        "reheat"
       ],
       "aliases": []
     },
@@ -16261,6 +17483,19 @@
         "network",
         "cable",
         "dsl"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "molecule",
+      "category": "Workspace",
+      "tags": [
+        "chemistry",
+        "science",
+        "atoms",
+        "bond",
+        "structure",
+        "lab"
       ],
       "aliases": []
     },
@@ -16542,6 +17777,19 @@
       "aliases": []
     },
     {
+      "name": "mountain",
+      "category": "Nature & animals",
+      "tags": [
+        "peak",
+        "hiking",
+        "landscape",
+        "summit",
+        "outdoors",
+        "alps"
+      ],
+      "aliases": []
+    },
+    {
       "name": "mouse",
       "category": "Media & devices",
       "tags": [
@@ -16810,6 +18058,19 @@
         "graph",
         "artificial intelligence",
         "hub"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "newspaper",
+      "category": "Communication",
+      "tags": [
+        "news",
+        "press",
+        "article",
+        "headline",
+        "media",
+        "journal"
       ],
       "aliases": []
     },
@@ -17237,6 +18498,19 @@
       "aliases": []
     },
     {
+      "name": "oven",
+      "category": "Food & drink",
+      "tags": [
+        "kitchen",
+        "appliance",
+        "bake",
+        "cook",
+        "stove",
+        "roast"
+      ],
+      "aliases": []
+    },
+    {
       "name": "package",
       "category": "Files",
       "tags": [
@@ -17525,6 +18799,45 @@
       "aliases": []
     },
     {
+      "name": "parking",
+      "category": "Transport & space",
+      "tags": [
+        "car park",
+        "garage",
+        "lot",
+        "vehicle",
+        "p",
+        "sign"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "parking-circle",
+      "category": "Transport & space",
+      "tags": [
+        "car park",
+        "garage",
+        "lot",
+        "vehicle",
+        "p",
+        "sign"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "parking-off",
+      "category": "Transport & space",
+      "tags": [
+        "no parking",
+        "prohibited",
+        "car park",
+        "vehicle",
+        "forbidden",
+        "sign"
+      ],
+      "aliases": []
+    },
+    {
       "name": "passcode-lock",
       "category": "Security",
       "tags": [
@@ -17626,6 +18939,19 @@
         "footprint",
         "pawprint",
         "veterinary"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "pen-nib",
+      "category": "Workspace",
+      "tags": [
+        "fountain pen",
+        "write",
+        "design",
+        "vector",
+        "ink",
+        "calligraphy"
       ],
       "aliases": []
     },
@@ -18477,6 +19803,19 @@
       "aliases": []
     },
     {
+      "name": "playing-cards",
+      "category": "Media & devices",
+      "tags": [
+        "blackjack",
+        "poker",
+        "casino",
+        "game",
+        "deck",
+        "solitaire"
+      ],
+      "aliases": []
+    },
+    {
       "name": "plugin",
       "category": "Interfaces",
       "tags": [
@@ -18525,6 +19864,32 @@
         "increase",
         "positive",
         "addition"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "plus-minus",
+      "category": "Data & commerce",
+      "tags": [
+        "math",
+        "tolerance",
+        "approximately",
+        "sign",
+        "range",
+        "operator"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "plus-minus-circle",
+      "category": "Data & commerce",
+      "tags": [
+        "math",
+        "tolerance",
+        "sign",
+        "operator",
+        "toggle",
+        "range"
       ],
       "aliases": []
     },
@@ -18713,6 +20078,19 @@
         "incarceration",
         "crime",
         "detention"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "projector",
+      "category": "Media & devices",
+      "tags": [
+        "presentation",
+        "cinema",
+        "beamer",
+        "slides",
+        "screen",
+        "movie"
       ],
       "aliases": []
     },
@@ -18922,6 +20300,32 @@
       "aliases": []
     },
     {
+      "name": "radio-button",
+      "category": "Interfaces",
+      "tags": [
+        "option",
+        "selected",
+        "choice",
+        "form",
+        "input",
+        "checked"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "radio-button-off",
+      "category": "Interfaces",
+      "tags": [
+        "option",
+        "unselected",
+        "choice",
+        "form",
+        "input",
+        "empty"
+      ],
+      "aliases": []
+    },
+    {
       "name": "receipt",
       "category": "Data & commerce",
       "tags": [
@@ -19070,6 +20474,19 @@
       ]
     },
     {
+      "name": "refrigerator",
+      "category": "Food & drink",
+      "tags": [
+        "fridge",
+        "kitchen",
+        "appliance",
+        "cold",
+        "freezer",
+        "groceries"
+      ],
+      "aliases": []
+    },
+    {
       "name": "registered",
       "category": "Professions",
       "tags": [
@@ -19084,6 +20501,32 @@
       "aliases": []
     },
     {
+      "name": "remote-control",
+      "category": "Media & devices",
+      "tags": [
+        "tv",
+        "controller",
+        "buttons",
+        "channel",
+        "clicker",
+        "television"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "remote-control-off",
+      "category": "Media & devices",
+      "tags": [
+        "tv",
+        "controller",
+        "disabled",
+        "disconnected",
+        "clicker",
+        "television"
+      ],
+      "aliases": []
+    },
+    {
       "name": "repeat",
       "category": "Navigation",
       "tags": [
@@ -19093,6 +20536,45 @@
         "again",
         "shuffle",
         "recurring"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "repeat-off",
+      "category": "Navigation",
+      "tags": [
+        "loop",
+        "replay",
+        "music",
+        "disabled",
+        "no loop",
+        "playlist"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "repeat-one",
+      "category": "Navigation",
+      "tags": [
+        "loop",
+        "single",
+        "replay",
+        "music",
+        "track",
+        "once"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "reply-all",
+      "category": "Communication",
+      "tags": [
+        "email",
+        "respond",
+        "everyone",
+        "answer",
+        "message",
+        "thread"
       ],
       "aliases": []
     },
@@ -19229,6 +20711,19 @@
       "aliases": []
     },
     {
+      "name": "robot-taxi",
+      "category": "Transport & space",
+      "tags": [
+        "autonomous",
+        "self-driving",
+        "robotaxi",
+        "car",
+        "driverless",
+        "ride"
+      ],
+      "aliases": []
+    },
+    {
       "name": "rocket",
       "category": "Transport & space",
       "tags": [
@@ -19263,6 +20758,19 @@
         "first prize",
         "show",
         "star badge"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "rotate-3d",
+      "category": "Interfaces",
+      "tags": [
+        "three-dimensional",
+        "orbit",
+        "spin",
+        "view",
+        "model",
+        "turn"
       ],
       "aliases": []
     },
@@ -19400,6 +20908,19 @@
         "promotion",
         "price tag",
         "clearance"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "sandal",
+      "category": "Data & commerce",
+      "tags": [
+        "flip-flop",
+        "footwear",
+        "beach",
+        "summer",
+        "slipper",
+        "fashion"
       ],
       "aliases": []
     },
@@ -19696,6 +21217,19 @@
         "commute",
         "kick scooter",
         "charging"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "script",
+      "category": "Files",
+      "tags": [
+        "scroll",
+        "document",
+        "parchment",
+        "manuscript",
+        "screenplay",
+        "text"
       ],
       "aliases": []
     },
@@ -20038,6 +21572,19 @@
       "aliases": []
     },
     {
+      "name": "service-bell",
+      "category": "Data & commerce",
+      "tags": [
+        "concierge",
+        "reception",
+        "hotel",
+        "desk",
+        "ring",
+        "hospitality"
+      ],
+      "aliases": []
+    },
+    {
       "name": "settings",
       "category": "Interfaces",
       "tags": [
@@ -20144,6 +21691,19 @@
       ]
     },
     {
+      "name": "shape-exclude",
+      "category": "Shapes",
+      "tags": [
+        "boolean",
+        "xor",
+        "difference",
+        "overlap",
+        "remove",
+        "vector"
+      ],
+      "aliases": []
+    },
+    {
       "name": "shape-half-bottom",
       "category": "Shapes",
       "tags": [
@@ -20206,6 +21766,45 @@
       "aliases": [
         "interface/shape-half-top"
       ]
+    },
+    {
+      "name": "shape-intersect",
+      "category": "Shapes",
+      "tags": [
+        "boolean",
+        "overlap",
+        "common",
+        "both",
+        "and",
+        "vector"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "shape-subtract",
+      "category": "Shapes",
+      "tags": [
+        "boolean",
+        "minus",
+        "cut",
+        "remove",
+        "difference",
+        "vector"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "shape-union",
+      "category": "Shapes",
+      "tags": [
+        "boolean",
+        "combine",
+        "merge",
+        "join",
+        "add",
+        "vector"
+      ],
+      "aliases": []
     },
     {
       "name": "shapes",
@@ -20498,6 +22097,45 @@
       "aliases": []
     },
     {
+      "name": "shirt",
+      "category": "Data & commerce",
+      "tags": [
+        "t-shirt",
+        "clothes",
+        "apparel",
+        "fashion",
+        "top",
+        "tee"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "shoe",
+      "category": "Data & commerce",
+      "tags": [
+        "sneaker",
+        "footwear",
+        "trainer",
+        "running",
+        "fashion",
+        "shoes"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "shoe-high-heel",
+      "category": "Data & commerce",
+      "tags": [
+        "stiletto",
+        "pump",
+        "footwear",
+        "fashion",
+        "women",
+        "heels"
+      ],
+      "aliases": []
+    },
+    {
       "name": "shopping-bag",
       "category": "Data & commerce",
       "tags": [
@@ -20569,6 +22207,19 @@
       "aliases": []
     },
     {
+      "name": "shuffle-off",
+      "category": "Navigation",
+      "tags": [
+        "random",
+        "order",
+        "playlist",
+        "sequential",
+        "music",
+        "disabled"
+      ],
+      "aliases": []
+    },
+    {
       "name": "shuttlecock",
       "category": "Sports & fitness",
       "tags": [
@@ -20616,6 +22267,45 @@
         "agreement",
         "e-sign",
         "document"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "signature-pen",
+      "category": "Security",
+      "tags": [
+        "sign",
+        "autograph",
+        "contract",
+        "approve",
+        "write",
+        "e-signature"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "signpost",
+      "category": "Navigation",
+      "tags": [
+        "direction",
+        "sign",
+        "route",
+        "way",
+        "guide",
+        "trail"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "signpost-double",
+      "category": "Navigation",
+      "tags": [
+        "direction",
+        "crossroads",
+        "route",
+        "choice",
+        "way",
+        "trail"
       ],
       "aliases": []
     },
@@ -20687,6 +22377,45 @@
       "aliases": []
     },
     {
+      "name": "skip-back-10",
+      "category": "Media & devices",
+      "tags": [
+        "rewind",
+        "seconds",
+        "replay",
+        "video",
+        "podcast",
+        "go back"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "skip-back-15",
+      "category": "Media & devices",
+      "tags": [
+        "rewind",
+        "seconds",
+        "replay",
+        "video",
+        "podcast",
+        "go back"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "skip-back-30",
+      "category": "Media & devices",
+      "tags": [
+        "rewind",
+        "seconds",
+        "replay",
+        "video",
+        "podcast",
+        "go back"
+      ],
+      "aliases": []
+    },
+    {
       "name": "skip-forward",
       "category": "Media & devices",
       "tags": [
@@ -20696,6 +22425,45 @@
         "music",
         "advance",
         "ahead"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "skip-forward-10",
+      "category": "Media & devices",
+      "tags": [
+        "fast forward",
+        "seconds",
+        "ahead",
+        "video",
+        "podcast",
+        "jump"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "skip-forward-15",
+      "category": "Media & devices",
+      "tags": [
+        "fast forward",
+        "seconds",
+        "ahead",
+        "video",
+        "podcast",
+        "jump"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "skip-forward-30",
+      "category": "Media & devices",
+      "tags": [
+        "fast forward",
+        "seconds",
+        "ahead",
+        "video",
+        "podcast",
+        "jump"
       ],
       "aliases": []
     },
@@ -20894,6 +22662,19 @@
       "aliases": []
     },
     {
+      "name": "sofa",
+      "category": "Navigation",
+      "tags": [
+        "couch",
+        "furniture",
+        "living room",
+        "lounge",
+        "seat",
+        "home"
+      ],
+      "aliases": []
+    },
+    {
       "name": "sort-0-9-down",
       "category": "Interfaces",
       "tags": [
@@ -21052,6 +22833,19 @@
       "aliases": []
     },
     {
+      "name": "spacebar",
+      "category": "Media & devices",
+      "tags": [
+        "space",
+        "key",
+        "keyboard",
+        "blank",
+        "gap",
+        "whitespace"
+      ],
+      "aliases": []
+    },
+    {
       "name": "spacing-height",
       "category": "Interfaces",
       "tags": [
@@ -21130,6 +22924,19 @@
         "performance",
         "odometer",
         "fast"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "spell-check",
+      "category": "Workspace",
+      "tags": [
+        "spelling",
+        "proofread",
+        "grammar",
+        "text",
+        "correct",
+        "abc"
       ],
       "aliases": []
     },
@@ -21323,6 +23130,19 @@
       ]
     },
     {
+      "name": "star-half",
+      "category": "Essentials",
+      "tags": [
+        "rating",
+        "review",
+        "partial",
+        "score",
+        "favorite",
+        "3.5 stars"
+      ],
+      "aliases": []
+    },
+    {
       "name": "star-of-david",
       "category": "Religion & spirituality",
       "tags": [
@@ -21356,6 +23176,58 @@
         "night sky",
         "twinkle",
         "highlights"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "step-back",
+      "category": "Workspace",
+      "tags": [
+        "debug",
+        "debugger",
+        "code",
+        "breakpoint",
+        "previous",
+        "rewind"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "step-into",
+      "category": "Workspace",
+      "tags": [
+        "debug",
+        "debugger",
+        "code",
+        "breakpoint",
+        "function",
+        "enter"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "step-out",
+      "category": "Workspace",
+      "tags": [
+        "debug",
+        "debugger",
+        "code",
+        "breakpoint",
+        "return",
+        "exit"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "step-over",
+      "category": "Workspace",
+      "tags": [
+        "debug",
+        "debugger",
+        "code",
+        "breakpoint",
+        "skip",
+        "next"
       ],
       "aliases": []
     },
@@ -21460,6 +23332,19 @@
       ]
     },
     {
+      "name": "stove",
+      "category": "Food & drink",
+      "tags": [
+        "cooktop",
+        "kitchen",
+        "burner",
+        "hob",
+        "cook",
+        "range"
+      ],
+      "aliases": []
+    },
+    {
       "name": "strikethrough",
       "category": "Workspace",
       "tags": [
@@ -21506,6 +23391,19 @@
         "maths",
         "text format",
         "lowered"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "suite-fold",
+      "category": "Workspace",
+      "tags": [
+        "cards",
+        "collection",
+        "stack",
+        "set",
+        "folded",
+        "group"
       ],
       "aliases": []
     },
@@ -21686,6 +23584,19 @@
       "aliases": []
     },
     {
+      "name": "tab-copy",
+      "category": "Interfaces",
+      "tags": [
+        "duplicate",
+        "browser",
+        "new tab",
+        "window",
+        "clone",
+        "page"
+      ],
+      "aliases": []
+    },
+    {
       "name": "table",
       "category": "Data & commerce",
       "tags": [
@@ -21701,6 +23612,123 @@
       ]
     },
     {
+      "name": "table-bottom-row",
+      "category": "Data & commerce",
+      "tags": [
+        "spreadsheet",
+        "footer",
+        "totals",
+        "grid",
+        "summary",
+        "last"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "table-cell-select",
+      "category": "Data & commerce",
+      "tags": [
+        "spreadsheet",
+        "selected",
+        "focus",
+        "grid",
+        "active",
+        "cursor"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "table-cells-merge",
+      "category": "Data & commerce",
+      "tags": [
+        "spreadsheet",
+        "combine",
+        "join",
+        "grid",
+        "span",
+        "unite"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "table-cells-split",
+      "category": "Data & commerce",
+      "tags": [
+        "spreadsheet",
+        "divide",
+        "separate",
+        "grid",
+        "split cell",
+        "unmerge"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "table-freeze-column",
+      "category": "Data & commerce",
+      "tags": [
+        "spreadsheet",
+        "pin",
+        "sticky",
+        "lock",
+        "grid",
+        "first"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "table-freeze-row",
+      "category": "Data & commerce",
+      "tags": [
+        "spreadsheet",
+        "pin",
+        "header",
+        "sticky",
+        "lock",
+        "grid"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "table-insert-column",
+      "category": "Data & commerce",
+      "tags": [
+        "spreadsheet",
+        "add",
+        "new column",
+        "grid",
+        "plus",
+        "append"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "table-insert-row",
+      "category": "Data & commerce",
+      "tags": [
+        "spreadsheet",
+        "add",
+        "new row",
+        "grid",
+        "plus",
+        "append"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "table-move",
+      "category": "Data & commerce",
+      "tags": [
+        "spreadsheet",
+        "drag",
+        "reposition",
+        "grid",
+        "arrows",
+        "relocate"
+      ],
+      "aliases": []
+    },
+    {
       "name": "table-off",
       "category": "Data & commerce",
       "tags": [
@@ -21713,6 +23741,58 @@
       "aliases": [
         "interface/table-off"
       ]
+    },
+    {
+      "name": "table-resize",
+      "category": "Data & commerce",
+      "tags": [
+        "spreadsheet",
+        "scale",
+        "size",
+        "grid",
+        "expand",
+        "drag"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "table-simple",
+      "category": "Data & commerce",
+      "tags": [
+        "spreadsheet",
+        "grid",
+        "quadrants",
+        "cells",
+        "plain",
+        "basic"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "table-stack",
+      "category": "Data & commerce",
+      "tags": [
+        "spreadsheet",
+        "multiple",
+        "sheets",
+        "layers",
+        "grid",
+        "duplicate"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "table-switch",
+      "category": "Data & commerce",
+      "tags": [
+        "spreadsheet",
+        "swap",
+        "exchange",
+        "grid",
+        "transpose",
+        "arrows"
+      ],
+      "aliases": []
     },
     {
       "name": "table-tennis",
@@ -21740,6 +23820,19 @@
       "aliases": []
     },
     {
+      "name": "tabs",
+      "category": "Interfaces",
+      "tags": [
+        "browser",
+        "tab",
+        "window",
+        "page",
+        "navigation",
+        "panel"
+      ],
+      "aliases": []
+    },
+    {
       "name": "tag",
       "category": "Data & commerce",
       "tags": [
@@ -21753,6 +23846,32 @@
       "aliases": [
         "interface/tag"
       ]
+    },
+    {
+      "name": "tag-dollar",
+      "category": "Data & commerce",
+      "tags": [
+        "price",
+        "cost",
+        "label",
+        "sale",
+        "shopping",
+        "retail"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "tag-percent",
+      "category": "Data & commerce",
+      "tags": [
+        "discount",
+        "sale",
+        "offer",
+        "coupon",
+        "promo",
+        "markdown"
+      ],
+      "aliases": []
     },
     {
       "name": "tambourine",
@@ -21807,6 +23926,32 @@
       "aliases": []
     },
     {
+      "name": "tap",
+      "category": "Workspace",
+      "tags": [
+        "touch",
+        "click",
+        "press",
+        "finger",
+        "gesture",
+        "hand"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "tap-double",
+      "category": "Workspace",
+      "tags": [
+        "touch",
+        "double click",
+        "press",
+        "finger",
+        "gesture",
+        "hand"
+      ],
+      "aliases": []
+    },
+    {
       "name": "target",
       "category": "Essentials",
       "tags": [
@@ -21834,6 +23979,19 @@
       "aliases": []
     },
     {
+      "name": "taxi",
+      "category": "Transport & space",
+      "tags": [
+        "cab",
+        "car",
+        "ride",
+        "uber",
+        "vehicle",
+        "hail"
+      ],
+      "aliases": []
+    },
+    {
       "name": "tea",
       "category": "Food & drink",
       "tags": [
@@ -21856,6 +24014,19 @@
         "staff",
         "members",
         "collaboration"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "teddy-bear",
+      "category": "Sports & fitness",
+      "tags": [
+        "toy",
+        "kids",
+        "baby",
+        "plush",
+        "cuddly",
+        "child"
       ],
       "aliases": []
     },
@@ -22193,6 +24364,19 @@
       "aliases": []
     },
     {
+      "name": "toilet",
+      "category": "Navigation",
+      "tags": [
+        "restroom",
+        "bathroom",
+        "wc",
+        "lavatory",
+        "loo",
+        "facilities"
+      ],
+      "aliases": []
+    },
+    {
       "name": "tool",
       "category": "Workspace",
       "tags": [
@@ -22216,6 +24400,19 @@
         "maintenance",
         "settings",
         "hand tools"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "toolbox",
+      "category": "Professions",
+      "tags": [
+        "tools",
+        "repair",
+        "maintenance",
+        "kit",
+        "handyman",
+        "fix"
       ],
       "aliases": []
     },
@@ -22281,6 +24478,19 @@
         "logs",
         "monitoring",
         "timeline"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "tractor",
+      "category": "Transport & space",
+      "tags": [
+        "farm",
+        "agriculture",
+        "vehicle",
+        "field",
+        "harvest",
+        "rural"
       ],
       "aliases": []
     },
@@ -22401,6 +24611,19 @@
         "dustbin",
         "waste",
         "rubbish"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "trash-full",
+      "category": "Essentials",
+      "tags": [
+        "bin",
+        "garbage",
+        "waste",
+        "delete",
+        "rubbish",
+        "filled"
       ],
       "aliases": []
     },
@@ -22621,6 +24844,19 @@
         "cup",
         "prize",
         "first place"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "trousers",
+      "category": "Data & commerce",
+      "tags": [
+        "pants",
+        "jeans",
+        "clothing",
+        "fashion",
+        "apparel",
+        "legwear"
       ],
       "aliases": []
     },
@@ -22944,6 +25180,19 @@
       ]
     },
     {
+      "name": "usb",
+      "category": "Media & devices",
+      "tags": [
+        "port",
+        "connector",
+        "cable",
+        "plug",
+        "connection",
+        "universal serial bus"
+      ],
+      "aliases": []
+    },
+    {
       "name": "usb-flash-drive",
       "category": "Media & devices",
       "tags": [
@@ -22966,6 +25215,19 @@
         "storage",
         "thumb drive",
         "secure media"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "usb-off",
+      "category": "Media & devices",
+      "tags": [
+        "port",
+        "connector",
+        "disconnected",
+        "disabled",
+        "cable",
+        "unplugged"
       ],
       "aliases": []
     },
@@ -23113,6 +25375,19 @@
       "aliases": [
         "interface/user-focus"
       ]
+    },
+    {
+      "name": "user-fold",
+      "category": "Communication",
+      "tags": [
+        "person",
+        "profile",
+        "contact",
+        "folded",
+        "account",
+        "card"
+      ],
+      "aliases": []
     },
     {
       "name": "user-headset",
@@ -23423,6 +25698,32 @@
       "aliases": []
     },
     {
+      "name": "vapor",
+      "category": "Health & medical",
+      "tags": [
+        "vape",
+        "e-cigarette",
+        "vaping",
+        "smoke",
+        "nicotine",
+        "cloud"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "vapor-off",
+      "category": "Health & medical",
+      "tags": [
+        "no vaping",
+        "vape",
+        "e-cigarette",
+        "prohibited",
+        "nicotine",
+        "forbidden"
+      ],
+      "aliases": []
+    },
+    {
       "name": "variable",
       "category": "Workspace",
       "tags": [
@@ -23453,6 +25754,45 @@
       "aliases": [
         "interface/venn"
       ]
+    },
+    {
+      "name": "video-background-effect",
+      "category": "Media & devices",
+      "tags": [
+        "blur",
+        "backdrop",
+        "camera",
+        "call",
+        "filter",
+        "virtual"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "video-background-effect-horizontal",
+      "category": "Media & devices",
+      "tags": [
+        "blur",
+        "backdrop",
+        "camera",
+        "call",
+        "filter",
+        "virtual"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "video-person",
+      "category": "Media & devices",
+      "tags": [
+        "camera",
+        "webcam",
+        "call",
+        "meeting",
+        "user",
+        "presenter"
+      ],
+      "aliases": []
     },
     {
       "name": "video-recorder",
@@ -23598,6 +25938,32 @@
       "aliases": []
     },
     {
+      "name": "vr-headset",
+      "category": "Media & devices",
+      "tags": [
+        "virtual reality",
+        "goggles",
+        "metaverse",
+        "immersive",
+        "gaming",
+        "ar"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "walkie-talkie",
+      "category": "Communication",
+      "tags": [
+        "radio",
+        "two-way",
+        "transceiver",
+        "handheld",
+        "talk",
+        "push to talk"
+      ],
+      "aliases": []
+    },
+    {
       "name": "wallet",
       "category": "Data & commerce",
       "tags": [
@@ -23689,6 +26055,19 @@
       "aliases": []
     },
     {
+      "name": "washing-machine",
+      "category": "Navigation",
+      "tags": [
+        "laundry",
+        "washer",
+        "appliance",
+        "clothes",
+        "wash",
+        "home"
+      ],
+      "aliases": []
+    },
+    {
       "name": "watch-circle",
       "category": "Time & calendar",
       "tags": [
@@ -23769,6 +26148,19 @@
         "blue whale",
         "docker",
         "aquatic"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "wheat",
+      "category": "Food & drink",
+      "tags": [
+        "grain",
+        "gluten",
+        "farm",
+        "harvest",
+        "bread",
+        "agriculture"
       ],
       "aliases": []
     },
@@ -23876,6 +26268,19 @@
       ]
     },
     {
+      "name": "window-apps",
+      "category": "Interfaces",
+      "tags": [
+        "applications",
+        "grid",
+        "launcher",
+        "dashboard",
+        "widgets",
+        "add"
+      ],
+      "aliases": []
+    },
+    {
       "name": "wine-glass",
       "category": "Food & drink",
       "tags": [
@@ -23916,6 +26321,19 @@
         "remove",
         "fail",
         "wrong"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "x-ray",
+      "category": "Health & medical",
+      "tags": [
+        "radiology",
+        "scan",
+        "skeleton",
+        "bones",
+        "imaging",
+        "chest"
       ],
       "aliases": []
     },
@@ -24068,6 +26486,19 @@
       "aliases": []
     },
     {
+      "name": "zoom-fit",
+      "category": "Essentials",
+      "tags": [
+        "fit to screen",
+        "magnify",
+        "focus",
+        "frame",
+        "scale",
+        "view"
+      ],
+      "aliases": []
+    },
+    {
       "name": "zoom-in",
       "category": "Essentials",
       "tags": [
@@ -24105,7 +26536,7 @@
   "categories": [
     {
       "name": "AI & agents",
-      "count": 19
+      "count": 20
     },
     {
       "name": "Characters",
@@ -24113,35 +26544,35 @@
     },
     {
       "name": "Communication",
-      "count": 114
+      "count": 128
     },
     {
       "name": "Data & commerce",
-      "count": 112
+      "count": 152
     },
     {
       "name": "Essentials",
-      "count": 84
+      "count": 89
     },
     {
       "name": "Files",
-      "count": 115
+      "count": 121
     },
     {
       "name": "Food & drink",
-      "count": 37
+      "count": 42
     },
     {
       "name": "Health & medical",
-      "count": 47
+      "count": 55
     },
     {
       "name": "Interfaces",
-      "count": 154
+      "count": 172
     },
     {
       "name": "Media & devices",
-      "count": 131
+      "count": 162
     },
     {
       "name": "Music & instruments",
@@ -24149,15 +26580,15 @@
     },
     {
       "name": "Nature & animals",
-      "count": 26
+      "count": 29
     },
     {
       "name": "Navigation",
-      "count": 243
+      "count": 261
     },
     {
       "name": "Professions",
-      "count": 27
+      "count": 28
     },
     {
       "name": "Religion & spirituality",
@@ -24165,31 +26596,31 @@
     },
     {
       "name": "Security",
-      "count": 58
+      "count": 59
     },
     {
       "name": "Shapes",
-      "count": 61
-    },
-    {
-      "name": "Sports & fitness",
-      "count": 74
-    },
-    {
-      "name": "Time & calendar",
       "count": 65
     },
     {
+      "name": "Sports & fitness",
+      "count": 78
+    },
+    {
+      "name": "Time & calendar",
+      "count": 66
+    },
+    {
       "name": "Transport & space",
-      "count": 44
+      "count": 50
     },
     {
       "name": "Weather",
-      "count": 51
+      "count": 52
     },
     {
       "name": "Workspace",
-      "count": 166
+      "count": 186
     }
   ],
   "styles": [
