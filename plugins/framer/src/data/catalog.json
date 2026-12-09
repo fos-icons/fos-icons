@@ -4381,7 +4381,7 @@
         "brackets",
         "code",
         "json",
-        "object",
+        "dictionary",
         "syntax"
       ],
       "aliases": []
@@ -6029,7 +6029,7 @@
         "hierarchy",
         "graph",
         "ring",
-        "data",
+        "breakdown",
         "analytics"
       ],
       "aliases": []
@@ -9646,7 +9646,7 @@
         "disc",
         "unmount",
         "drive",
-        "media",
+        "cd",
         "open"
       ],
       "aliases": []
@@ -11164,7 +11164,7 @@
       "name": "flag-golf",
       "category": "Sports & fitness",
       "tags": [
-        "golf",
+        "flagstick",
         "hole",
         "course",
         "green",
@@ -11234,7 +11234,7 @@
         "lamp",
         "beam",
         "bright",
-        "on"
+        "illuminate"
       ],
       "aliases": []
     },
@@ -11883,7 +11883,7 @@
         "present",
         "coupon",
         "credit",
-        "card",
+        "store credit",
         "store"
       ],
       "aliases": []
@@ -14845,7 +14845,7 @@
         "next",
         "field",
         "tabulator",
-        "keyboard"
+        "tab key"
       ],
       "aliases": []
     },
@@ -15898,7 +15898,7 @@
       "name": "letters-vip",
       "category": "Data & commerce",
       "tags": [
-        "vip",
+        "very important",
         "premium",
         "exclusive",
         "member",
@@ -16110,7 +16110,7 @@
         "dotted",
         "border",
         "pattern",
-        "line"
+        "stroke style"
       ],
       "aliases": []
     },
@@ -16123,7 +16123,7 @@
         "border",
         "width",
         "pen",
-        "line"
+        "stroke weight"
       ],
       "aliases": []
     },
@@ -19806,7 +19806,7 @@
       "name": "playing-cards",
       "category": "Media & devices",
       "tags": [
-        "cards",
+        "blackjack",
         "poker",
         "casino",
         "game",
@@ -20482,7 +20482,7 @@
         "appliance",
         "cold",
         "freezer",
-        "food"
+        "groceries"
       ],
       "aliases": []
     },
@@ -20765,7 +20765,7 @@
       "name": "rotate-3d",
       "category": "Interfaces",
       "tags": [
-        "3d",
+        "three-dimensional",
         "orbit",
         "spin",
         "view",
@@ -22385,7 +22385,7 @@
         "replay",
         "video",
         "podcast",
-        "back"
+        "go back"
       ],
       "aliases": []
     },
@@ -22398,7 +22398,7 @@
         "replay",
         "video",
         "podcast",
-        "back"
+        "go back"
       ],
       "aliases": []
     },
@@ -22411,7 +22411,7 @@
         "replay",
         "video",
         "podcast",
-        "back"
+        "go back"
       ],
       "aliases": []
     },
@@ -23138,7 +23138,7 @@
         "partial",
         "score",
         "favorite",
-        "half star"
+        "3.5 stars"
       ],
       "aliases": []
     },
@@ -23589,7 +23589,7 @@
       "tags": [
         "duplicate",
         "browser",
-        "tab",
+        "new tab",
         "window",
         "clone",
         "page"
@@ -23619,7 +23619,7 @@
         "footer",
         "totals",
         "grid",
-        "row",
+        "summary",
         "last"
       ],
       "aliases": []
@@ -23645,8 +23645,8 @@
         "combine",
         "join",
         "grid",
-        "cells",
-        "span"
+        "span",
+        "unite"
       ],
       "aliases": []
     },
@@ -23658,7 +23658,7 @@
         "divide",
         "separate",
         "grid",
-        "cells",
+        "split cell",
         "unmerge"
       ],
       "aliases": []
@@ -23987,7 +23987,7 @@
         "ride",
         "uber",
         "vehicle",
-        "transport"
+        "hail"
       ],
       "aliases": []
     },
@@ -25760,7 +25760,7 @@
       "category": "Media & devices",
       "tags": [
         "blur",
-        "background",
+        "backdrop",
         "camera",
         "call",
         "filter",
@@ -25773,7 +25773,7 @@
       "category": "Media & devices",
       "tags": [
         "blur",
-        "background",
+        "backdrop",
         "camera",
         "call",
         "filter",
