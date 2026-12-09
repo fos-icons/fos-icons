@@ -17026,7 +17026,7 @@
         "brackets",
         "code",
         "json",
-        "object",
+        "dictionary",
         "syntax"
       ],
       "aliases": [],
@@ -23526,7 +23526,7 @@
         "hierarchy",
         "graph",
         "ring",
-        "data",
+        "breakdown",
         "analytics"
       ],
       "aliases": [],
@@ -37695,7 +37695,7 @@
         "disc",
         "unmount",
         "drive",
-        "media",
+        "cd",
         "open"
       ],
       "aliases": [],
@@ -43865,7 +43865,7 @@
       "name": "flag-golf",
       "category": "Sports & fitness",
       "tags": [
-        "golf",
+        "flagstick",
         "hole",
         "course",
         "green",
@@ -44125,7 +44125,7 @@
         "lamp",
         "beam",
         "bright",
-        "on"
+        "illuminate"
       ],
       "aliases": [],
       "componentSet": "620:104579",
@@ -46676,7 +46676,7 @@
         "present",
         "coupon",
         "credit",
-        "card",
+        "store credit",
         "store"
       ],
       "aliases": [],
@@ -58736,7 +58736,7 @@
         "next",
         "field",
         "tabulator",
-        "keyboard"
+        "tab key"
       ],
       "aliases": [],
       "componentSet": "620:107465",
@@ -62677,7 +62677,7 @@
       "name": "letters-vip",
       "category": "Data & commerce",
       "tags": [
-        "vip",
+        "very important",
         "premium",
         "exclusive",
         "member",
@@ -63535,7 +63535,7 @@
         "dotted",
         "border",
         "pattern",
-        "line"
+        "stroke style"
       ],
       "aliases": [],
       "componentSet": "620:106577",
@@ -63586,7 +63586,7 @@
         "border",
         "width",
         "pen",
-        "line"
+        "stroke weight"
       ],
       "aliases": [],
       "componentSet": "620:106466",
@@ -77666,7 +77666,7 @@
       "name": "playing-cards",
       "category": "Media & devices",
       "tags": [
-        "cards",
+        "blackjack",
         "poker",
         "casino",
         "game",
@@ -80292,7 +80292,7 @@
         "appliance",
         "cold",
         "freezer",
-        "food"
+        "groceries"
       ],
       "aliases": [],
       "componentSet": "620:108575",
@@ -81411,7 +81411,7 @@
       "name": "rotate-3d",
       "category": "Interfaces",
       "tags": [
-        "3d",
+        "three-dimensional",
         "orbit",
         "spin",
         "view",
@@ -87499,7 +87499,7 @@
         "replay",
         "video",
         "podcast",
-        "back"
+        "go back"
       ],
       "aliases": [],
       "componentSet": "620:116123",
@@ -87550,7 +87550,7 @@
         "replay",
         "video",
         "podcast",
-        "back"
+        "go back"
       ],
       "aliases": [],
       "componentSet": "620:116234",
@@ -87601,7 +87601,7 @@
         "replay",
         "video",
         "podcast",
-        "back"
+        "go back"
       ],
       "aliases": [],
       "componentSet": "620:116345",
@@ -90342,7 +90342,7 @@
         "partial",
         "score",
         "favorite",
-        "half star"
+        "3.5 stars"
       ],
       "aliases": [],
       "componentSet": "620:109352",
@@ -92123,7 +92123,7 @@
       "tags": [
         "duplicate",
         "browser",
-        "tab",
+        "new tab",
         "window",
         "clone",
         "page"
@@ -92229,7 +92229,7 @@
         "footer",
         "totals",
         "grid",
-        "row",
+        "summary",
         "last"
       ],
       "aliases": [],
@@ -92331,8 +92331,8 @@
         "combine",
         "join",
         "grid",
-        "cells",
-        "span"
+        "span",
+        "unite"
       ],
       "aliases": [],
       "componentSet": "620:114236",
@@ -92382,7 +92382,7 @@
         "divide",
         "separate",
         "grid",
-        "cells",
+        "split cell",
         "unmerge"
       ],
       "aliases": [],
@@ -93661,7 +93661,7 @@
         "ride",
         "uber",
         "vehicle",
-        "transport"
+        "hail"
       ],
       "aliases": [],
       "componentSet": "620:111905",
@@ -100482,7 +100482,7 @@
       "category": "Media & devices",
       "tags": [
         "blur",
-        "background",
+        "backdrop",
         "camera",
         "call",
         "filter",
@@ -100533,7 +100533,7 @@
       "category": "Media & devices",
       "tags": [
         "blur",
-        "background",
+        "backdrop",
         "camera",
         "call",
         "filter",
