@@ -86,6 +86,9 @@ packages.
     frame corner (over 65° within 7 units), but only where both sides are
     straight for at least 1.8. Smooth curves such as bells, circles, clouds
     and gear teeth stay smooth.
+  - The crossing point must stay within 1.6 of the corner it replaces. Where
+    the sides would only meet far away, as with the radiation blades, the
+    bow tie's knot or a camera aperture, keep the Regular corner.
   - If the crossing point would leave the live area, keep the Regular corner.
     Shorten an overshoot that would leave the live area instead of bending it.
 - **Where the hatching goes.** Hatch the shape that Duotone tints. Leave
@@ -113,6 +116,11 @@ packages.
   are.
 - **Live area.** Everything stays inside 2–22, or no further out than the
   Regular icon already reaches.
+- **Sizes.** Build 16, 32, 48 and 64 from that size's Regular and Duotone
+  icons, with the same rules in 24-unit terms, so spacing, overshoots and
+  the live area scale with the icon. Line weights follow the size's stroke
+  instead: the hatch, the ticks and the white gap scale by the size's stroke
+  relative to 1.25 at 24. At 16 px, for example, the hatch is 0.4 px wide.
 - **Color.** The hatching has its own color and opacity:
   `fill="var(--fos-hatch, currentColor)"` and
   `opacity="var(--fos-hatch-opacity, 0.6)"`. By default it's the stroke
