@@ -4,7 +4,7 @@ import { copyFile, cp, mkdir, readFile, realpath, stat, symlink, writeFile } fro
 import path from 'node:path';
 
 const digest = data => createHash('sha256').update(data).digest('hex');
-const PRO_STYLES = ['duocolor', 'duotone'];
+const PRO_STYLES = ['duocolor', 'duotone', 'shaded'];
 const FREE_STYLES = ['regular', 'filled'];
 const sha256 = /^[0-9a-f]{64}$/;
 const iconName = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
@@ -21,7 +21,7 @@ async function readAsset(root, file, expected) {
 
 /**
  * Merges the public Regular/Filled manifest with the private fos-icons-pro checkout
- * (pro-manifest.json) into the four-style input a Pro package build needs.
+ * (pro-manifest.json) into the full-style input a Pro package build needs.
  */
 export async function loadProBuildInput(publicRoot, proRoot) {
   const [base, overlay] = await Promise.all([realpath(publicRoot), realpath(proRoot)]);

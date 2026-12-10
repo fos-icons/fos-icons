@@ -60,6 +60,16 @@
         "default": "./dist/cjs/duotone/index.cjs"
       }
     },
+    "./shaded": {
+      "import": {
+        "types": "./dist/types/shaded/index.d.ts",
+        "default": "./dist/esm/shaded/index.js"
+      },
+      "require": {
+        "types": "./dist/types/shaded/index.d.cts",
+        "default": "./dist/cjs/shaded/index.cjs"
+      }
+    },
     "./*": {
       "import": {
         "types": "./dist/types/*.d.ts",

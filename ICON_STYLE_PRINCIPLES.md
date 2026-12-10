@@ -64,6 +64,70 @@ a 1.25 px default stroke for line styles at 24 px.
 - Keep color and stroke controls editable so users can adapt icons without
   manually changing individual paths.
 
+## Shaded style
+
+Shaded is a playful, hand-drawn take on the line icons: the outline shades its
+main shape with diagonal lines, like a quick pen sketch. It's an Advanced
+style: its artwork lives in the private Pro repository and ships only in the
+Pro packages, never in the public ones.
+
+- **Outline.** Start from the Regular icon: the same paths, 1.25 stroke, round
+  caps and currentColor. Filled details, such as dots and piano keys, stay
+  filled, with the same fill rule, so the counters in letters such as β and
+  "ab" stay open.
+- **Modifiers.** In an icon with a modifier badge, draw the base layer the
+  same way as the base icon on its own, at the badge layout's position and
+  scale. Keep the badge solid and exactly as in Regular. Hatching, overshoots
+  and ticks never enter the badge or its clearance gap, so the badge stays
+  easy to read.
+- **Corners.** Shaded corners are sharper than Regular, and the two sides
+  cross and run about 1.4 past the corner.
+  - This applies to a tight turn (over 45° within 2 units) and to a rounded
+    frame corner (over 65° within 7 units), but only where both sides are
+    straight for at least 1.8. Smooth curves such as bells, circles, clouds
+    and gear teeth stay smooth.
+  - The crossing point must stay within 1.6 of the corner it replaces. Where
+    the sides would only meet far away, as with the radiation blades, the
+    bow tie's knot or a camera aperture, keep the Regular corner.
+  - If the crossing point would leave the live area, keep the Regular corner.
+    Shorten an overshoot that would leave the live area instead of bending it.
+- **Where the hatching goes.** Hatch the shape that Duotone tints. Leave
+  details such as clock hands, the pin's center and calendar dots clear.
+  - Icons that share a base shade it the same way. For example, users-check,
+    users-edit and users-up all hatch both heads and the body.
+  - The hatching fills the sharpened corners too, so a crossed corner never
+    leaves an empty wedge.
+  - Where Duotone tints only a plate's frame, as with the clipboard family
+    and airplay, Shaded fills the whole plate. Openings that are part of
+    the drawing, such as letter counters, hourglass bulbs and the eye, stay
+    clear.
+- **Hatch lines.** "/" diagonals at 45°, 0.5 wide and 1.75 apart at 24 px.
+  Drop pieces shorter than 1.0, except in corners, where pieces down to 0.5
+  stay so the corner reads as shaded. Never leave a short piece in a narrow
+  gap. About 1 in 7 lines runs up to 0.7 past the outline, staying clear of
+  inner details.
+- **White around strokes.** Keep the hatching 0.6 away from every stroke, so
+  outlines and inner details stay easy to read.
+- **Icons with nothing to hatch.** If the tinted shape leaves fewer than 4
+  hatch pieces, as with arrows, sunrise or a snowflake, add light ticks across
+  the strokes instead: 0.45 wide and 2.7 long, crossing the stroke at 60°,
+  about every 3.2 along it, with no ticks within 1.1 of a stroke's ends.
+  Icons drawn only as solid shapes, such as the sport figures, stay as they
+  are.
+- **Live area.** Everything stays inside 2–22, or no further out than the
+  Regular icon already reaches.
+- **Sizes.** Build 16, 32, 48 and 64 from that size's Regular and Duotone
+  icons, with the same rules in 24-unit terms, so spacing, overshoots and
+  the live area scale with the icon. Line weights follow the size's stroke
+  instead: the hatch, the ticks and the white gap scale by the size's stroke
+  relative to 1.25 at 24. At 16 px, for example, the hatch is 0.4 px wide.
+- **Color.** The hatching has its own color and opacity:
+  `fill="var(--fos-shade, currentColor)"` and
+  `opacity="var(--fos-shade-opacity, 0.6)"`. By default it's the stroke
+  color at 60%. In Figma, the hatch layer's opacity is bound to the Theme
+  variable `icon/shade-opacity`, as Duotone's tinted body is bound to
+  `icon/duotone-opacity`.
+
 ## Animated icons
 
 Animated icons are Regular icons that move. They are generated, never drawn

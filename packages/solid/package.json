@@ -28,6 +28,10 @@
       "types": "./dist/duotone/index.d.ts",
       "default": "./dist/duotone/index.js"
     },
+    "./shaded": {
+      "types": "./dist/shaded/index.d.ts",
+      "default": "./dist/shaded/index.js"
+    },
     "./*": {
       "types": "./dist/*.d.ts",
       "default": "./dist/*.js"

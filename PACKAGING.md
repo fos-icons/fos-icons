@@ -10,23 +10,26 @@ the fosicons.com repository.
 | Style | Tier | Where it ships |
 | --- | --- | --- |
 | Regular, Filled | Free, MIT | Public npm: `@fos-icons/{react,vue,svelte,solid,angular,react-native}` |
-| Duocolor, Duotone | Pro (Pro and Advanced plans) | `@fos-icons-pro/*` archives, downloaded from Polar. **Never on npm.** |
+| Duocolor, Duotone | Pro (Pro plan) | `@fos-icons-pro/*` archives, downloaded from Polar. **Never on npm.** |
+| Duocolor, Duotone, Shaded | Advanced (Advanced plan) | `@fos-icons-advanced/*` archives, downloaded from Polar. **Never on npm.** |
 | Animated Regular | Free | Website only |
 | Animated Duotone | Advanced | Website only, through the authenticated artwork API |
 
-- Public packages must never contain Duocolor, Duotone or Animated artwork.
+- Public packages must never contain Duocolor, Duotone, Shaded or Animated artwork.
   That includes file paths, exports, types and the root barrel.
-- Animated artwork stays out of the Pro archives as well. The website requires
+- Animated artwork stays out of the Pro and Advanced archives as well. Shaded
+  stays out of the Pro archives. The website requires
   a paid styles entitlement for Duocolor and Duotone and an Advanced plan for
   Animated Duotone.
 - Pro archives are not a re-export of the free packages, and the free
   packages do not depend on them. Import paths stay the same apart from the
-  scope, for example `@fos-icons/react/regular` and `@fos-icons-pro/react/duotone`.
+  scope, for example `@fos-icons/react/regular`, `@fos-icons-pro/react/duotone`
+  and `@fos-icons-advanced/react/shaded`.
 - Flutter (`fos_icons`) is not on pub and gets no paid release. Its generator
   (`packages/flutter/tool/generate.py`) emits only Regular and Filled
   (`PACKAGE_STYLES`) and fails if a Pro style would be generated. Do not add
-  Duocolor or Duotone back to it.
-- Duocolor and Duotone artwork lives only in the private
+  Duocolor, Duotone or Shaded to it.
+- Duocolor, Duotone and Shaded artwork lives only in the private
   `fos-icons/fos-icons-pro` repository. Never add it to this public repository:
   anything merged here is MIT. `scripts/validate.py` fails if a duo folder
   appears, and the Figma importers write only Regular and Filled here.
@@ -48,8 +51,8 @@ export paths that `pack:release` needs. To stop that build from being published:
 - The only publishable artifact is a free archive staged by `pack:release`.
   The packer writes a fresh manifest with only the chosen tier's exports and
   files, and it fails if a file from the other tier is packed.
-- Pro archives are always `"private": true`, and production Pro builds
-  require a final (non-draft) `PRO-LICENSE.md`.
+- Pro and Advanced archives are always `"private": true`, and their production
+  builds require a final (non-draft) `PRO-LICENSE.md`.
 
 ## Releasing the free packages
 
@@ -97,27 +100,30 @@ export paths that `pack:release` needs. To stop that build from being published:
    step 6 shows the new version as `latest`. Package code snippets on the site
    and in its MCP server must only import Regular and Filled.
 
-## Releasing Pro archives
+## Releasing Pro and Advanced archives
 
-Pro archives are not released yet. When they are:
+Pro and Advanced archives are not released yet. When they are:
 
 ```sh
 npm run pack:release -- --tier pro --pro-source /path/to/fos-icons-pro --out /path/outside/git            # production
+npm run pack:release -- --tier advanced --pro-source /path/to/fos-icons-pro --out /path/outside/git       # production
 npm run pack:release -- --tier pro --preview --pro-source /path/to/fos-icons-pro --out /path/outside/repo  # local test
 ```
 
 - Upload the versioned archives and their checksums to the Polar File
-  Downloads benefit. Never replace a released file with different bytes at
+  Downloads benefit: `@fos-icons-pro/*` to the Pro plan and
+  `@fos-icons-advanced/*` to the Advanced plan. Never replace a released file with different bytes at
   the same version.
-- Never `npm publish` a Pro archive, and never commit one to a public repo.
-- Every Pro build, preview included, reads Duocolor and Duotone from a
+- Never `npm publish` a Pro or Advanced archive, and never commit one to a public repo.
+- Every Pro and Advanced build, preview included, reads Duocolor, Duotone
+  and Shaded from a
   checkout of the private `fos-icons-pro` repository (`--pro-source`). Its
   `pro-manifest.json` must list exactly the icons in this repository's
-  `manifest.json`, with a SHA-256 for each duo SVG. The build refuses a
+  `manifest.json`, with a SHA-256 for each of its SVGs. The build refuses a
   missing or extra icon, a wrong digest or a symbolic link; production builds
   also refuse a dirty public checkout. Run `node scripts/verify.mjs` in
   `fos-icons-pro` first.
-- Production Pro archives must be written outside any Git worktree.
+- Production Pro and Advanced archives must be written outside any Git worktree.
 
 ## When something goes wrong
 
