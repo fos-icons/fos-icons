@@ -67,29 +67,37 @@ a 1.25 px default stroke for line styles at 24 px.
 ## Hatched style (in development)
 
 Hatched is a playful, hand-drawn take on the line icons: the outline shades its
-main shape with diagonal lines, like a pen sketch. It's a sample on the Figma
-Scratchpad and isn't released yet.
+main shape with diagonal lines, like a quick pen sketch. It's an Advanced
+style, so it ships only from the private Pro repository, never in the public
+packages.
 
 - **Outline.** Start from the Regular icon: the same paths, 1.25 stroke, round
-  caps and currentColor. Small solid details, such as dots, stay filled.
+  caps and currentColor. Filled details, such as dots and piano keys, stay
+  filled. Icons that use masks, such as modifier badges, keep their Regular
+  outline exactly.
+- **Corners.** Hatched corners are sharper than Regular, and the two sides
+  cross and run about 1.4 past the corner.
+  - This applies to a tight turn (over 45° within 2 units) and to a rounded
+    frame corner (over 65° within 7 units), but only where both sides are
+    straight for at least 1.8. Smooth curves such as bells, circles, clouds
+    and gear teeth stay smooth.
+  - If the crossing point would leave the live area, keep the Regular corner.
+    Shorten an overshoot that would leave the live area instead of bending it.
 - **Where the hatching goes.** Hatch the shape that Duotone tints. Leave
-  details, such as clock hands, the pin's center and calendar dots, clear. If
-  an icon has no tinted shape, such as sunrise or wind, leave it as an outline.
+  details such as clock hands, the pin's center and calendar dots clear.
 - **Hatch lines.** "/" diagonals at 45°, 0.5 wide and 1.75 apart at 24 px.
-  Drop any piece shorter than 1.0.
+  Drop pieces shorter than 1.0. About 1 in 7 lines runs up to 0.7 past the
+  outline, staying clear of inner details.
 - **White around strokes.** Keep the hatching 0.6 away from every stroke, so
   outlines and inner details stay easy to read.
-- **Corners.** Hatched corners are less rounded than Regular:
-  - A tight turn (over 45° within 2 units) or a rounded frame corner (over 65°
-    within 7 units) becomes a sharp corner, but only where both sides are
-    straight. Smooth curves such as bells, circles and clouds stay smooth.
-  - In the playful version the two sides cross at the corner and run about
-    1.4 past it, like a quick pen sketch.
-- **Lines past the outline.** In the playful version, about 1 in 7 hatch lines
-  runs up to 0.7 past the outline. They still leave the white gap around
-  inner details.
-- **Live area.** Overshoots and loose hatch lines stay inside 2–22. Shorten
-  an overshoot instead of bending it.
+- **Icons with nothing to hatch.** If the tinted shape leaves fewer than 4
+  hatch pieces, as with arrows, sunrise or a snowflake, add light ticks across
+  the strokes instead: 0.45 wide and 2.7 long, crossing the stroke at 60°,
+  about every 3.2 along it, with no ticks within 1.1 of a stroke's ends.
+  Icons drawn only as solid shapes, such as the sport figures, stay as they
+  are.
+- **Live area.** Everything stays inside 2–22, or no further out than the
+  Regular icon already reaches.
 - **Color.** The hatching has its own color and opacity:
   `fill="var(--fos-hatch, currentColor)"` and
   `opacity="var(--fos-hatch-opacity, 0.75)"`. By default it's the stroke
