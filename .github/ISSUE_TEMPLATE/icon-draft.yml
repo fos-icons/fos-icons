@@ -1,0 +1,74 @@
+name: Submit an icon draft
+description: Suggest your Regular SVG for possible inclusion in a future Fos Icons release.
+title: "Icon draft: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public. Share only artwork you have permission to contribute under the [MIT license](https://github.com/fos-icons/fos-icons/blob/main/LICENSE). The Fos Icons team may adapt or decline submissions. Submitting a draft does not guarantee inclusion or a release date.
+  - type: input
+    id: name
+    attributes:
+      label: Proposed name
+      description: Lowercase kebab-case, following Fos names such as `calendar-plus`, `bell-off` or `alert-circle`.
+      placeholder: repair-appointment
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      description: The existing category the icon fits best.
+      options:
+        - "AI & agents"
+        - "Characters"
+        - "Communication"
+        - "Data & commerce"
+        - "Essentials"
+        - "Files"
+        - "Food & drink"
+        - "Health & medical"
+        - "Interfaces"
+        - "Media & devices"
+        - "Music & instruments"
+        - "Nature & animals"
+        - "Navigation"
+        - "Professions"
+        - "Religion & spirituality"
+        - "Security"
+        - "Shapes"
+        - "Sports & fitness"
+        - "Time & calendar"
+        - "Transport & space"
+        - "Weather"
+        - "Workspace"
+        - "Not sure"
+    validations:
+      required: false
+  - type: textarea
+    id: use-case
+    attributes:
+      label: Meaning and intended use
+      description: What does the icon represent, where would you use it, and why don't existing Fos Icons fit?
+    validations:
+      required: true
+  - type: textarea
+    id: svg
+    attributes:
+      label: Regular SVG draft
+      description: Paste the self-contained 24 px Regular SVG without the drawing grid.
+      render: xml
+    validations:
+      required: true
+  - type: input
+    id: references
+    attributes:
+      label: Fos Icons used as references
+      description: List the neighboring icons you compared your draft with, if any.
+  - type: checkboxes
+    id: permission
+    attributes:
+      label: Contribution permission
+      options:
+        - label: I have permission to contribute this SVG under the MIT license.
+          required: true

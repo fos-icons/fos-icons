@@ -1,6 +1,6 @@
 ---
 name: fos-icons
-description: Add or change icons in UI code with Fos Icons (React, Vue, Svelte, SolidJS, Angular, Flutter, or plain SVG). Use when a task adds an icon, icon button, or icon-labeled control and the project uses @fos-icons/* or fos_icons, when the user asks for Fos Icons, or when a UI needs icons and the project has no icon library yet. Resolves every icon name through the Fos Icons tools instead of guessing, and never hand-draws SVG.
+description: Add or change icons in UI code with Fos Icons (React, Vue, Svelte, SolidJS, Angular, Flutter, or plain SVG). Use when a task adds an icon, icon button, or icon-labeled control and the project uses @fos-icons/* or fos_icons, when the user asks for Fos Icons, or when a UI needs icons and the project has no icon library yet. Resolves catalog names through the Fos Icons tools and uses the MCP drawing guide to draft a Regular SVG only when no existing icon fits and the user explicitly asks for one.
 ---
 
 # Fos Icons
@@ -14,8 +14,9 @@ they are not in the open-source packages, so don't import them.
 1. **Never guess an icon name.** Every name you write must come from
    `search_icons` or pass `check_icon_names`. Names from memory, from another
    library, or already in the code count as guesses until checked.
-2. **Never draw or edit SVG paths.** Use the package component, or the SVG
-   that `get_icon_code` returns. If no icon fits, say so. Don't draw one.
+2. **Never redraw existing icons.** Use the package component or the SVG that
+   `get_icon_code` returns. If no existing icon fits, say so. Draw only when
+   the user explicitly asks for a custom draft.
 
 ## Pick the library first
 
@@ -48,6 +49,26 @@ one of those.
    `FuelPumpRegular`). Flutter: `FosIcons.fuelPumpRegular`.
 4. **Check before you finish.** Run `check_icon_names` on every component or
    constant you wrote. Fix any that come back invalid.
+
+## Draw a missing icon
+
+Search the concept and synonyms before drawing. If nothing fits and the user
+asks for a custom icon, call `get_icon_drawing_guide` and follow its grid and
+review instructions. Return one unofficial 24 px Regular SVG draft, not a
+package export. The user can optionally submit it through the linked public
+backlog form for possible inclusion in a future release. Do not submit it or
+modify the catalog. If the tool isn't available, say so rather than claiming
+to have used the Fos template.
+
+If the icon builds on an existing Fos base, such as calendar, burst, file,
+folder or user, fetch that base with `get_icon_code` and copy its paths with
+the same coordinates. Only add or clear the details the new meaning needs;
+never redraw, rescale or move the base.
+
+The guide's keylines are 1.25-stroke centerlines. Keep the painted ink inside
+2–22, use the Fos squircle for `*-circle` and the rounded square for
+`*-square`, and measure the painted bounds from a render before returning the
+draft.
 
 ## Style
 

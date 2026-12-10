@@ -1,5 +1,5 @@
 ---
-description: Use when adding or changing icons in UI code with Fos Icons (@fos-icons/react, @fos-icons/vue, Svelte, SolidJS, Angular, or fos_icons for Flutter). Never guess icon names or draw SVG.
+description: Use when adding or changing icons in UI code with Fos Icons (@fos-icons/react, @fos-icons/vue, Svelte, SolidJS, Angular, or fos_icons for Flutter). Never guess catalog names. Use the MCP drawing guide only for an explicitly requested missing-icon draft.
 globs:
 alwaysApply: false
 ---
@@ -17,8 +17,12 @@ Fos Icons is an MIT icon library: about 2,000 icons in Regular and Filled on a
    (`search_icons`, `check_icon_names`) when they're connected. Otherwise look it
    up in `node_modules/@fos-icons/react/dist/types/index.d.ts`, or check that
    `https://www.fosicons.com/icons/<name>` exists.
-2. **Never draw or edit SVG paths.** Use the package component. If no icon
-   fits, say so.
+2. **Never redraw existing icons.** Use the package component or the SVG from
+   `get_icon_code`. If no icon fits after searching and the user explicitly
+   asks for a custom draft, call `get_icon_drawing_guide`. Return one
+   unofficial 24 px Regular SVG, not a catalog icon or package export. The
+   user may submit it through the linked public backlog form; do not submit
+   it on their behalf.
 3. **Keep the project's icon library.** Only switch to Fos Icons when the user
    asks, or when the project has no icon library.
 
