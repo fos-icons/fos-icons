@@ -64,6 +64,37 @@ a 1.25 px default stroke for line styles at 24 px.
 - Keep color and stroke controls editable so users can adapt icons without
   manually changing individual paths.
 
+## Hatched style (in development)
+
+Hatched is a playful, hand-drawn take on the line icons: the outline shades its
+main shape with diagonal lines, like a pen sketch. It's a sample on the Figma
+Scratchpad and isn't released yet.
+
+- **Outline.** Start from the Regular icon: the same paths, 1.25 stroke, round
+  caps and currentColor. Small solid details, such as dots, stay filled.
+- **Where the hatching goes.** Hatch the shape that Duotone tints. Leave
+  details, such as clock hands, the pin's center and calendar dots, clear. If
+  an icon has no tinted shape, such as sunrise or wind, leave it as an outline.
+- **Hatch lines.** "/" diagonals at 45°, 0.5 wide and 1.75 apart at 24 px.
+  Drop any piece shorter than 1.0.
+- **White around strokes.** Keep the hatching 0.6 away from every stroke, so
+  outlines and inner details stay easy to read.
+- **Corners.** Hatched corners are less rounded than Regular:
+  - A tight turn (over 45° within 2 units) or a rounded frame corner (over 65°
+    within 7 units) becomes a sharp corner, but only where both sides are
+    straight. Smooth curves such as bells, circles and clouds stay smooth.
+  - In the playful version the two sides cross at the corner and run about
+    1.4 past it, like a quick pen sketch.
+- **Lines past the outline.** In the playful version, about 1 in 7 hatch lines
+  runs up to 0.7 past the outline. They still leave the white gap around
+  inner details.
+- **Live area.** Overshoots and loose hatch lines stay inside 2–22. Shorten
+  an overshoot instead of bending it.
+- **Color.** The hatching has its own color and opacity:
+  `fill="var(--fos-hatch, currentColor)"` and
+  `opacity="var(--fos-hatch-opacity, 0.75)"`. By default it's the stroke
+  color at 75%.
+
 ## Animated icons
 
 Animated icons are Regular icons that move. They are generated, never drawn
