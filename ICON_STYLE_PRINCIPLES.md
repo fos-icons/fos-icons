@@ -64,12 +64,12 @@ a 1.25 px default stroke for line styles at 24 px.
 - Keep color and stroke controls editable so users can adapt icons without
   manually changing individual paths.
 
-## Hatched style (in development)
+## Shaded style
 
-Hatched is a playful, hand-drawn take on the line icons: the outline shades its
+Shaded is a playful, hand-drawn take on the line icons: the outline shades its
 main shape with diagonal lines, like a quick pen sketch. It's an Advanced
-style, so it ships only from the private Pro repository, never in the public
-packages.
+style: its artwork lives in the private Pro repository and ships only in the
+Pro packages, never in the public ones.
 
 - **Outline.** Start from the Regular icon: the same paths, 1.25 stroke, round
   caps and currentColor. Filled details, such as dots and piano keys, stay
@@ -80,7 +80,7 @@ packages.
   scale. Keep the badge solid and exactly as in Regular. Hatching, overshoots
   and ticks never enter the badge or its clearance gap, so the badge stays
   easy to read.
-- **Corners.** Hatched corners are sharper than Regular, and the two sides
+- **Corners.** Shaded corners are sharper than Regular, and the two sides
   cross and run about 1.4 past the corner.
   - This applies to a tight turn (over 45° within 2 units) and to a rounded
     frame corner (over 65° within 7 units), but only where both sides are
@@ -98,7 +98,7 @@ packages.
   - The hatching fills the sharpened corners too, so a crossed corner never
     leaves an empty wedge.
   - Where Duotone tints only a plate's frame, as with the clipboard family
-    and airplay, Hatched shades the whole plate. Openings that are part of
+    and airplay, Shaded fills the whole plate. Openings that are part of
     the drawing, such as letter counters, hourglass bulbs and the eye, stay
     clear.
 - **Hatch lines.** "/" diagonals at 45°, 0.5 wide and 1.75 apart at 24 px.
@@ -122,10 +122,11 @@ packages.
   instead: the hatch, the ticks and the white gap scale by the size's stroke
   relative to 1.25 at 24. At 16 px, for example, the hatch is 0.4 px wide.
 - **Color.** The hatching has its own color and opacity:
-  `fill="var(--fos-hatch, currentColor)"` and
-  `opacity="var(--fos-hatch-opacity, 0.6)"`. By default it's the stroke
-  color at 60%. In Figma, the hatch layer's opacity is bound to the Icon
-  Style opacity variable, as Duotone's tinted body is.
+  `fill="var(--fos-shade, currentColor)"` and
+  `opacity="var(--fos-shade-opacity, 0.6)"`. By default it's the stroke
+  color at 60%. In Figma, the hatch layer's opacity is bound to the Theme
+  variable `icon/shade-opacity`, as Duotone's tinted body is bound to
+  `icon/duotone-opacity`.
 
 ## Animated icons
 

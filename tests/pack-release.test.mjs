@@ -8,7 +8,7 @@ import { test } from 'node:test';
 import { stagePackage } from '../scripts/pack-release.mjs';
 import { loadProBuildInput } from '../scripts/pro-build-input.mjs';
 
-test('a Pro build merges the private Duocolor/Duotone artwork with the public free styles', async (t) => {
+test('a Pro build merges the private Duocolor/Duotone/Shaded artwork with the public free styles', async (t) => {
   const scratch = await mkdtemp(path.join(tmpdir(), 'fos-test-overlay-'));
   t.after(() => rm(scratch, { recursive: true, force: true }));
   const base = path.join(scratch, 'public');
@@ -19,7 +19,7 @@ test('a Pro build merges the private Duocolor/Duotone artwork with the public fr
     await mkdir(path.join(base, 'icons', style), { recursive: true });
     await writeFile(path.join(base, `icons/${style}/camera.svg`), art(style));
   }
-  for (const style of ['duocolor', 'duotone']) {
+  for (const style of ['duocolor', 'duotone', 'shaded']) {
     await mkdir(path.join(overlay, 'icons', style), { recursive: true });
     await writeFile(path.join(overlay, `icons/${style}/camera.svg`), art(style));
   }
@@ -29,14 +29,15 @@ test('a Pro build merges the private Duocolor/Duotone artwork with the public fr
     icons: [{ name: 'camera', files: free, sha256: { regular: hash(art('regular')), filled: hash(art('filled')) } }],
   }));
   const configure = (icons) => writeFile(path.join(overlay, 'pro-manifest.json'),
-    JSON.stringify({ schemaVersion: 1, styles: ['duocolor', 'duotone'], icons }));
+    JSON.stringify({ schemaVersion: 1, styles: ['duocolor', 'duotone', 'shaded'], icons }));
   const entry = (duotone = hash(art('duotone'))) => ({ camera: {
-    files: { duocolor: 'icons/duocolor/camera.svg', duotone: 'icons/duotone/camera.svg' },
-    sha256: { duocolor: hash(art('duocolor')), duotone },
+    files: { duocolor: 'icons/duocolor/camera.svg', duotone: 'icons/duotone/camera.svg', shaded: 'icons/shaded/camera.svg' },
+    sha256: { duocolor: hash(art('duocolor')), duotone, shaded: hash(art('shaded')) },
   } });
   await configure(entry());
   const { manifest, artwork, snapshot } = await loadProBuildInput(base, overlay);
-  assert.deepEqual(manifest.styles, ['regular', 'filled', 'duocolor', 'duotone']);
+  assert.deepEqual(manifest.styles, ['regular', 'filled', 'duocolor', 'duotone', 'shaded']);
+  assert.equal(artwork.get('icons/shaded/camera.svg'), art('shaded'));
   assert.equal(artwork.get('icons/regular/camera.svg'), art('regular'));
   assert.equal(artwork.get('icons/duotone/camera.svg'), art('duotone'));
   assert.equal(JSON.parse(snapshot).icons[0].sha256.duotone, hash(art('duotone')));
@@ -51,7 +52,7 @@ test('a Pro build merges the private Duocolor/Duotone artwork with the public fr
   await assert.rejects(loadProBuildInput(base, overlay), /regular file inside its source/);
 });
 
-test('packs installable free and Pro packages without exposing the other tier', async (t) => {
+test('packs installable free, Pro and Advanced packages without exposing another tier', async (t) => {
   const scratch = await mkdtemp(path.join(tmpdir(), 'fos-test-release-'));
   t.after(() => rm(scratch, { recursive: true, force: true }));
   const source = path.join(scratch, 'source');
@@ -60,7 +61,7 @@ test('packs installable free and Pro packages without exposing the other tier', 
   const types = path.join(source, 'dist/types');
   for (const dir of [esm, cjs, types]) await mkdir(dir, { recursive: true });
 
-  const styles = ['regular', 'filled', 'duocolor', 'duotone'];
+  const styles = ['regular', 'filled', 'duocolor', 'duotone', 'shaded'];
   const exports = {
     '.': { import: './dist/esm/index.js', require: './dist/cjs/index.cjs' },
     './*': { import: './dist/esm/*.js', require: './dist/cjs/*.cjs' },
@@ -90,17 +91,17 @@ test('packs installable free and Pro packages without exposing the other tier', 
   const proLicense = await readFile(new URL('../PRO-LICENSE.md', import.meta.url), 'utf8');
   const mitLicense = await readFile(new URL('../LICENSE', import.meta.url), 'utf8');
   const dependencies = {};
-  for (const tier of ['free', 'pro']) {
+  for (const tier of ['free', 'pro', 'advanced']) {
     const target = path.join(scratch, tier);
     await mkdir(target);
     const options = { framework: 'react', tier, source, target, version: '0.5.0' };
-    if (tier === 'pro') {
+    if (tier !== 'free') {
       await assert.rejects(stagePackage(options), /commercial license is required/);
       await assert.rejects(stagePackage({ ...options, license: 'Status: Draft for review.\n' }), /draft commercial license/);
     }
     await stagePackage({ ...options, license: proLicense });
     const manifest = JSON.parse(await readFile(path.join(target, 'package.json'), 'utf8'));
-    if (tier === 'pro') {
+    if (tier !== 'free') {
       assert.equal(manifest.private, true);
       assert.equal(manifest.license, 'SEE LICENSE IN LICENSE');
     } else {
@@ -112,7 +113,7 @@ test('packs installable free and Pro packages without exposing the other tier', 
       cwd: target, encoding: 'utf8',
     }));
     assert(!files.some(({ path: file }) => file.includes('private-source')));
-    const absent = tier === 'pro' ? ['regular', 'filled'] : ['duocolor', 'duotone'];
+    const absent = { free: ['duocolor', 'duotone', 'shaded'], pro: ['regular', 'filled', 'shaded'], advanced: ['regular', 'filled'] }[tier];
     assert(!files.some(({ path: file }) => absent.some((style) => file.includes(`/${style}/`))));
     await copyFile(path.join(target, filename), path.join(vendor, filename));
     dependencies[manifest.name] = 'file:vendor/' + filename;
@@ -126,20 +127,32 @@ test('packs installable free and Pro packages without exposing the other tier', 
   assert.equal(await readFile(path.join(app, 'package-lock.json'), 'utf8'), lock);
   const free = path.join(app, 'node_modules/@fos-icons/react');
   const pro = path.join(app, 'node_modules/@fos-icons-pro/react');
+  const advanced = path.join(app, 'node_modules/@fos-icons-advanced/react');
   assert.equal(await readFile(path.join(free, 'LICENSE'), 'utf8'), mitLicense);
   assert.equal(await readFile(path.join(pro, 'LICENSE'), 'utf8'), proLicense);
   assert.equal(await readFile(path.join(pro, 'NOTICE'), 'utf8'), mitLicense);
+  assert.equal(await readFile(path.join(advanced, 'LICENSE'), 'utf8'), proLicense);
+  assert.equal(await readFile(path.join(advanced, 'NOTICE'), 'utf8'), mitLicense);
   execFileSync(process.execPath, ['--input-type=module', '-e', `
     import assert from 'node:assert/strict';
     import { createRequire } from 'node:module';
     import { icon as regular } from '@fos-icons/react/regular/camera';
     import { icon as duotone } from '@fos-icons-pro/react/duotone/camera';
+    import { icon as shaded } from '@fos-icons-advanced/react/shaded/camera';
+    import { icon as advancedDuotone } from '@fos-icons-advanced/react/duotone/camera';
     const require = createRequire(import.meta.url);
     assert.equal(regular, 'regular');
     assert.equal(duotone, 'duotone');
+    assert.equal(shaded, 'shaded');
+    assert.equal(advancedDuotone, 'duotone');
+    assert.equal(require('@fos-icons-advanced/react').shaded, 'shaded');
+    assert.equal(require('@fos-icons-pro/react').shaded, undefined);
     assert.equal(require('@fos-icons/react').filled, 'filled');
     assert.equal(require('@fos-icons-pro/react').duocolor, 'duocolor');
     await assert.rejects(import('@fos-icons/react/duotone'), { code: 'ERR_PACKAGE_PATH_NOT_EXPORTED' });
+    await assert.rejects(import('@fos-icons/react/shaded'), { code: 'ERR_PACKAGE_PATH_NOT_EXPORTED' });
+    await assert.rejects(import('@fos-icons-pro/react/shaded'), { code: 'ERR_PACKAGE_PATH_NOT_EXPORTED' });
+    await assert.rejects(import('@fos-icons-advanced/react/regular'), { code: 'ERR_PACKAGE_PATH_NOT_EXPORTED' });
     await assert.rejects(import('@fos-icons-pro/react/regular'), { code: 'ERR_PACKAGE_PATH_NOT_EXPORTED' });
   `], { cwd: app, encoding: 'utf8' });
 });

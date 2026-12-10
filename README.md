@@ -1,9 +1,10 @@
 # Fos Icons
 
 1,990 icons in Regular and Filled, each drawn at five optical sizes (16, 24,
-32, 48, and 64px): **16,180 SVGs**, MIT licensed. Duocolor and Duotone are Pro
-styles maintained in a private repository; releases before December 3, 2026
-included them under MIT, and those copies stay MIT. The canonical 24 x 24
+32, 48, and 64px): **16,180 SVGs**, MIT licensed. Duocolor and Duotone (Pro)
+and Shaded (Advanced) are paid styles maintained in a private repository.
+Releases before December 3, 2026 included Duocolor and Duotone under MIT, and
+those copies stay MIT. The canonical 24 x 24
 grid uses 1.25px strokes; each other size has its own grid and stroke (see
 [Optical sizes](#optical-sizes)). Negative space and modifier clearances are
 transparent.
@@ -41,11 +42,11 @@ npm run pack:release -- --tier pro --framework react --preview --pro-source /pat
 ```
 
 Free builds contain Regular and Filled; Pro builds contain Duocolor and
-Duotone. The packer does not include Animated or Flutter. Omit `--framework`
-to pack every npm framework. Every Pro build needs `--pro-source`, a checkout
+Duotone; Advanced builds (`--tier advanced`) add Shaded. The packer does not include Animated or Flutter. Omit `--framework`
+to pack every npm framework. Every Pro and Advanced build needs `--pro-source`, a checkout
 of the private `fos-icons/fos-icons-pro` repository: its `pro-manifest.json`
 must list exactly the icons in this repository's `manifest.json`, with a
-SHA-256 for each Duocolor and Duotone SVG. The packer merges the two in
+SHA-256 for each Duocolor, Duotone and Shaded SVG. The packer merges the two in
 temporary storage. For a production Pro build, omit `--preview` and run from
 a clean checkout.
 The downloaded `.tgz` includes the [Pro terms](PRO-LICENSE.md) as `LICENSE`

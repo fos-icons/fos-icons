@@ -41,6 +41,10 @@
       "types": "./dist/duotone/index.d.ts",
       "default": "./dist/duotone/index.js"
     },
+    "./shaded": {
+      "types": "./dist/shaded/index.d.ts",
+      "default": "./dist/shaded/index.js"
+    },
     "./regular/*": {
       "types": "./dist/regular/*.d.ts",
       "default": "./dist/regular/*.js"
@@ -56,6 +60,10 @@
     "./duotone/*": {
       "types": "./dist/duotone/*.d.ts",
       "default": "./dist/duotone/*.js"
+    },
+    "./shaded/*": {
+      "types": "./dist/shaded/*.d.ts",
+      "default": "./dist/shaded/*.js"
     },
     "./package.json": "./package.json"
   },
