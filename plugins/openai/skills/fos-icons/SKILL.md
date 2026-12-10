@@ -60,6 +60,16 @@ backlog form for possible inclusion in a future release. Do not submit it or
 modify the catalog. If the tool isn't available, say so rather than claiming
 to have used the Fos template.
 
+If the icon builds on an existing Fos base, such as calendar, burst, file,
+folder or user, fetch that base with `get_icon_code` and copy its paths with
+the same coordinates. Only add or clear the details the new meaning needs;
+never redraw, rescale or move the base.
+
+The guide's keylines are 1.25-stroke centerlines. Keep the painted ink inside
+2–22, use the Fos squircle for `*-circle` and the rounded square for
+`*-square`, and measure the painted bounds from a render before returning the
+draft.
+
 ## Style
 
 - **Regular** is the default. Keep one style per UI. Use Filled for a selected

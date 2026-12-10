@@ -23,6 +23,24 @@ a 1.25 px default stroke for line styles at 24 px.
   not only enlarged.
 - Use outside references to understand a metaphor, then adapt custom icons to
   Fos's visual language rather than copying an unrelated style.
+- At 24 px, Regular uses a 1.25 stroke with round caps and joins, and the
+  painted ink stays inside the 2–22 live area. Keylines are stroke
+  centerlines, 0.625 inside the ink, so a full-size shape runs 2.625–21.375.
+  Center the silhouette on the 9, 12 and 15 guides.
+- Containers share one shape per family:
+  - `*-circle` icons use the Fos squircle (2.625–21.375, handle 0.68), not a
+    true circle.
+  - `*-square` icons use a rounded square (3.625–20.375, corner radius 4.2368).
+  - Frames such as windows, tables and calendars use corner radius 4.2368.
+  - Triangles use 2.0 fillets.
+  - Corners are rounded unless the idea needs a point. Arrows use straight
+    shafts and straight chevron heads.
+- A new icon that builds on an existing base, such as calendar, burst, file,
+  folder or user, reuses that base's exact paths and measurements. Only the
+  added or cleared details change.
+- `*-off` icons draw the slash from 3.625,3.625 to 20.375,20.375 over the
+  base icon. Modifier badges sit in the bottom-right zone from 11.5, with a
+  1.25 gap cut into the base icon.
 
 ## Stroke and detail quality
 
