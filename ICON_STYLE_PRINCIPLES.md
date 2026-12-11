@@ -71,6 +71,25 @@ main shape with diagonal lines, like a quick pen sketch. It's an Advanced
 style: its artwork lives in the private Pro repository and ships only in the
 Pro packages, never in the public ones.
 
+Three marks set Shaded apart from Regular. An icon that has the hatching
+without all three is not Shaded yet:
+
+1. **Crossed corners.** At sharp corners, the two sides run straight past
+   each other and cross like a quick pen stroke, instead of turning a
+   rounded corner. See **Corners**.
+2. **Overshooting lines.** About 1 in 7 hatch lines runs past the outline,
+   and crossed corners overshoot by about 1.4. See **Hatch lines**.
+3. **Filled hatch shapes.** The hatch lines are thin filled shapes, cut off
+   square where they meet the white gap. They are not stroked lines with
+   round caps. See **Hatch shapes**.
+
+**Generate, don't hand-draw.** In the private Pro repository,
+`scripts/shaded/shaded.py` applies every rule below. It takes the Regular
+outline and the shape Duotone tints, at body opacity 0.35. For a new icon,
+run it and adjust the result instead of drawing the hatching by hand. If a
+draft Duotone uses gradient fills, the light tint layer is the shape to
+hatch. Run `scripts/shaded/check.mjs` on the output.
+
 - **Outline.** Start from the Regular icon: the same paths, 1.25 stroke, round
   caps and currentColor. Filled details, such as dots and piano keys, stay
   filled, with the same fill rule, so the counters in letters such as β and
@@ -91,6 +110,11 @@ Pro packages, never in the public ones.
     bow tie's knot or a camera aperture, keep the Regular corner.
   - If the crossing point would leave the live area, keep the Regular corner.
     Shorten an overshoot that would leave the live area instead of bending it.
+  - If an overshoot would touch or come within 0.6 of another part of the
+    drawing, keep the Regular corner. For example, the serif of an "i" runs
+    up into its dot.
+  - Each side runs on in a straight line past the crossing and ends in a
+    round cap, like the rest of the outline.
 - **Where the hatching goes.** Hatch the shape that Duotone tints. Leave
   details such as clock hands, the pin's center and calendar dots clear.
   - Icons that share a base shade it the same way. For example, users-check,
@@ -106,6 +130,15 @@ Pro packages, never in the public ones.
   stay so the corner reads as shaded. Never leave a short piece in a narrow
   gap. About 1 in 7 lines runs up to 0.7 past the outline, staying clear of
   inner details.
+- **Hatch shapes.** Draw the hatching as one filled path of thin strips,
+  not as stroked lines. Each strip is a closed shape 0.5 wide. Its ends
+  follow the boundary they're cut against: the shape's white gap, or the
+  overshoot limit. So the ends are angled where the lines meet the outline,
+  never rounded. All strips of an icon go in a single `<path>` with the
+  hatch fill and opacity. In Figma that's one vector layer named `Shade`,
+  with a fill and no stroke, and its opacity bound to `icon/shade-opacity`.
+  The outline layers are named `Vector`, with their stroke weight bound to
+  the size's stroke variable.
 - **White around strokes.** Keep the hatching 0.6 away from every stroke, so
   outlines and inner details stay easy to read.
 - **Icons with nothing to hatch.** If the tinted shape leaves fewer than 4
