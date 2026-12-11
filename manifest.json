@@ -75563,25 +75563,25 @@
         "filled": "icons/filled/percent-up-right.svg"
       },
       "sha256": {
-        "regular": "b050e437c123a2ef1feedd86a08b5e3a450e5d2087ca7b2b907c83da5c152c29",
-        "filled": "502da83d335ae09c3198071922533b17808011d751916bd9cf47cda4d09da0ed"
+        "regular": "e918fb81e014474811d89d4ecd8bef4a8d95dd77e2e906c84a05dcb0cc2ac46f",
+        "filled": "abb778df8ca31ac9bcea2312e05a0dce5ce660ca8c620b2d060ab4467d3c7b09"
       },
       "sizes": {
         "16": {
-          "regular": "e26e4f23b6dca8d48b408f159320df206feb396e2596234232ebdfdb0c0e6e15",
-          "filled": "0479d302ca07806db40d45d14e721c5c55209249bead34e8f54c1539f09edc88"
+          "regular": "bfa1c07ee4b7eefcfe2ff41a0fb14612c9dac586722f1f8930bb37306706d2da",
+          "filled": "dfd2cf99f979367b5f6a8c431f76352b338ea222d6c62b625895cb70f8264fa5"
         },
         "32": {
-          "regular": "a5c63f383780c24bfbd3be359410e6a5c65153d40d0508d874f69773f488756c",
-          "filled": "858fb1d3d01784b84e295690c9a6c77da0238abdfcf3b240778a30f466466087"
+          "regular": "7337c5651bf8dc888fae7c3cacc0bb27c6676efe056e9a208deeb633c0fedb05",
+          "filled": "1a0dc56b9fe7efa7ef6f077149a74becb7d9cc17d4906dde215c9e8a2af46106"
         },
         "48": {
-          "regular": "e693d9af2f16a32a3921eb0db1fc1330abc24aa374c78107c574eebbcce0b941",
-          "filled": "a1cae5147760b54edc0cdf192b173ec9b7203e6e5fc5136339eb9a05ef5e5f4c"
+          "regular": "b60f0ebff8b35c8bc660768e1f772ce11eb955505c1d6be5b0fa1b6cdedfa343",
+          "filled": "8ac8f8bb56de29fe698a71198843a8f8213cbbfd6857b83cc15e6f7b2807b18e"
         },
         "64": {
-          "regular": "081209f331a355ce4cb3d303d689faa0949a999286fb21cd2035689e740703f2",
-          "filled": "a3073575a5cfc78f121ef0175d8789afad827f46e7196b4ec7f078e179ef7166"
+          "regular": "316b61ad568fde2d51633cd1bd7510dcd578013273f99f1ed79e5d9eb92583c8",
+          "filled": "47e4cd3e203095713143243f2b3d6c993cd51e9fa5c46709f618a9039df2dbda"
         }
       }
     },
