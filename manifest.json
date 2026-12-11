@@ -8,12 +8,12 @@
     "regular",
     "filled"
   ],
-  "iconCount": 1990,
+  "iconCount": 2005,
   "source": {
     "type": "figma",
     "fileKey": "5zcUV9E4Bu8FSssDfhyOWw",
-    "exportedOn": "2026-12-05",
-    "componentPairs": 1551,
+    "exportedOn": "2026-12-11",
+    "componentPairs": 1566,
     "excludedBrands": [
       "chrome-cast",
       "figma",
@@ -11792,6 +11792,54 @@
         "64": {
           "regular": "c283cc38437997a271781272a5ab1c74700ceeb804c4f756b14d9bfbd5a1815e",
           "filled": "79882677d64823a2d001dd348a4981043f0d68caa5df16397d11d23707d7caff"
+        }
+      }
+    },
+    {
+      "name": "asterisk-shape",
+      "category": "Shapes",
+      "tags": [
+        "wildcard",
+        "footnote",
+        "required field"
+      ],
+      "aliases": [],
+      "componentSet": "650:92387",
+      "source": {
+        "regular": "650:92312",
+        "filled": "650:92327"
+      },
+      "keyline": {
+        "key": "Custom",
+        "width": 18.5,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/asterisk-shape.svg",
+        "filled": "icons/filled/asterisk-shape.svg"
+      },
+      "sha256": {
+        "regular": "9468648ab322be18ecf0f9dd9679e951b65a651df474bd8c50ce5132198737be",
+        "filled": "7fa9586214c493d078f444bf7795bb68c4a1ff77eecba613fe370c53ce01ad19"
+      },
+      "sizes": {
+        "16": {
+          "regular": "7587f45bdc02233b5e05691472b62b7bed0fd5d7e2519cf2fba063f08d56fefa",
+          "filled": "01de4bf74dd7931f6f7183596d1fccad5c5748da9be205e09b3c4f994fae46af"
+        },
+        "32": {
+          "regular": "a57ab3459e578a82112e35eabfb8461916999c4f3194033b036ece822d7a0a91",
+          "filled": "f32f24528d3a50a61b151fb92f71f49936f816258872918c0d82cb6e7031fb11"
+        },
+        "48": {
+          "regular": "9655f185c295b00079e09b481b0938e0b37e818e9f16d9ee97083d64811ef158",
+          "filled": "c959063eb32767740b8184d83a5c176c19173a3942dbb42f62a82c935c24f1b7"
+        },
+        "64": {
+          "regular": "ce03c483f20a0840108a1482d9c492bec10429c0b5fdf29bc9c36457da3d7344",
+          "filled": "992c8fcb5814f46cd601eedfbb0df5ed416fa3773a5b03180ef4018affb215d9"
         }
       }
     },
@@ -46565,6 +46613,151 @@
       }
     },
     {
+      "name": "gender-female",
+      "category": "Essentials",
+      "tags": [
+        "venus",
+        "woman",
+        "sex"
+      ],
+      "aliases": [],
+      "componentSet": "650:92478",
+      "source": {
+        "regular": "650:92393",
+        "filled": "650:92408"
+      },
+      "keyline": {
+        "key": "Custom",
+        "width": 13,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/gender-female.svg",
+        "filled": "icons/filled/gender-female.svg"
+      },
+      "sha256": {
+        "regular": "16d9383b5fdf515e6ee48e65898f3eeaf47647c681a32decee496d32288fa81c",
+        "filled": "99f83ef5528e8040cbe6ad288ac7eaa800a6edd7f21a3a22d91ec7cfc1d253f3"
+      },
+      "sizes": {
+        "16": {
+          "regular": "9dd6b4fec35c95f3610cd51ff91e57a1734c677e018b74b02df3be61669e7bfd",
+          "filled": "d7414d81aca8042eb40d8ce7eb8db179102ade6ec609eebce7e6710bc6d53d32"
+        },
+        "32": {
+          "regular": "5abaf897f37659b62d4c0b3b15b65352b0299ba3bc1fd7d77f06adbaa15a7515",
+          "filled": "9964af4b969627819d9adc1ac471918de38d74e33d836abfd753b90aec0c1e75"
+        },
+        "48": {
+          "regular": "9b1fa7fe8a49ec3c7a5d12f13ed74b0d88876f8488d8a198d0eaac97db450217",
+          "filled": "65eefdc05344377a691e51b5e0fcb6898a32443073a374a9e4939377b38c1ca5"
+        },
+        "64": {
+          "regular": "f86a799c3ff2f2e79748a2b40f91848add0c6befe773e93fc9ba6bd6c5bd336e",
+          "filled": "5b4e705cc580f06e9ba93de92be48a7e013faa8a84795786f2073ee402a14339"
+        }
+      }
+    },
+    {
+      "name": "gender-female-male",
+      "category": "Essentials",
+      "tags": [
+        "venus",
+        "mars",
+        "couple",
+        "sex"
+      ],
+      "aliases": [],
+      "componentSet": "650:92569",
+      "source": {
+        "regular": "650:92484",
+        "filled": "650:92499"
+      },
+      "keyline": {
+        "key": "Custom",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/gender-female-male.svg",
+        "filled": "icons/filled/gender-female-male.svg"
+      },
+      "sha256": {
+        "regular": "921a77228c52d9aa9944ecbeefba1ee81fa245b0670cc29c3818780c1a103f39",
+        "filled": "533d32bffcd64d8a1e67b45944d96a93cfa57bd5eed843dc50aa127aed303940"
+      },
+      "sizes": {
+        "16": {
+          "regular": "ceeaf48a8efc6ce2bc115d7f23953e8155a34fa13b12a2563b821dd1ae33d276",
+          "filled": "bc8c1a0bbb1113d9505fc85c2ece16082c3b6cfabcb266e29b2d5b62c0dbb887"
+        },
+        "32": {
+          "regular": "e0b98c26a76fb2edf03495d7a7bb026c2e0855fc0c74ba71cca5aa9544fd121a",
+          "filled": "7740dc1ffea71d8c629509311792c6c7061c0f10e2a8d673d2464a694f1d9758"
+        },
+        "48": {
+          "regular": "23eb602781412cf8c589b5c397180541dfd7fc269e7c90fffe9780b9fdb6dea3",
+          "filled": "750795f6170876dd788c3d20930c7d0ceed1511277ba8e7c20027c0225956de9"
+        },
+        "64": {
+          "regular": "4594639de3c2f26e8f07d684720bba11c213b2e33a736007fad1204d723390ad",
+          "filled": "8455c47fd2fcf6613b933b11a98e03e5cf2b3997a1aa673f9addbe0d44fd95e9"
+        }
+      }
+    },
+    {
+      "name": "gender-male",
+      "category": "Essentials",
+      "tags": [
+        "mars",
+        "man",
+        "sex"
+      ],
+      "aliases": [],
+      "componentSet": "650:92660",
+      "source": {
+        "regular": "650:92575",
+        "filled": "650:92590"
+      },
+      "keyline": {
+        "key": "Custom",
+        "width": 17,
+        "height": 17,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/gender-male.svg",
+        "filled": "icons/filled/gender-male.svg"
+      },
+      "sha256": {
+        "regular": "1fdf6ecf36f93df83503e83e0a2fc84de0431cd0f48a3905c4e80fb67ec67bc3",
+        "filled": "d3a818418b97ecc555b3d5d1806a1c9dc7e17d0549746c78ee10bdb32c2e9ab0"
+      },
+      "sizes": {
+        "16": {
+          "regular": "cf0274f932f27dfe8862832f945af74eb169b5257b6cc0bc5800a15d7961dfdf",
+          "filled": "80384423ae8f41666eaf02553427650020f24c65007746b835bef9cdf6e820a0"
+        },
+        "32": {
+          "regular": "05fc4b0e4d79d5675a2b6f8a3ba65ae8bf6a8d90c68e5e2bd02250a429c9c67f",
+          "filled": "3163bde9699d277575fbb22351a3b64f7f766018d91907f7baa6a4f514b33f36"
+        },
+        "48": {
+          "regular": "0bebe3ec184709e8e9939406145c5d66e9c3279f881a319411365dfffeb30112",
+          "filled": "ad3b910a671e4dd6313947fa8f6d1112c616dc8f613425d896da43f276335f62"
+        },
+        "64": {
+          "regular": "13011a8ebd453d695b016ceabb41c9b7b92cb27a8a48b92a943b731a968aa02c",
+          "filled": "8440e9957aa558f091d14b1fcc13557b261a7f068fbd683b87997a4c570c0bb4"
+        }
+      }
+    },
+    {
       "name": "gift",
       "category": "Data & commerce",
       "tags": [
@@ -66771,6 +66964,55 @@
       }
     },
     {
+      "name": "message-check-side",
+      "category": "Communication",
+      "tags": [
+        "read receipt",
+        "delivered",
+        "verified",
+        "confirmed"
+      ],
+      "aliases": [],
+      "componentSet": "650:92766",
+      "source": {
+        "regular": "650:92668",
+        "filled": "650:92686"
+      },
+      "keyline": {
+        "key": "Custom",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/message-check-side.svg",
+        "filled": "icons/filled/message-check-side.svg"
+      },
+      "sha256": {
+        "regular": "9441ca17865f24c19fd96e8e15169269c2b0618514b9c6a41d147036943ddd38",
+        "filled": "25555463fa20789d88743530cec188029b65fa5fbd8e763565a35d114687e870"
+      },
+      "sizes": {
+        "16": {
+          "regular": "5eb5678aee3c3bab341aa3ccb5dbc7ad74fbdc136c486b2c1c2f3c10bb03c0ae",
+          "filled": "9522e8fee54f57f4a015b0d96620185e726a2eac9a31d82f8535f4bf25a460ce"
+        },
+        "32": {
+          "regular": "b9ac133bfad30456c629a27b25e3df4d541fe38c5c42c899aa689ce4a889ca0d",
+          "filled": "339e2b987b3b30d86bf04b5010f9779dcba9dd38fb5098ba4b85a1092e89f563"
+        },
+        "48": {
+          "regular": "2d428cdf4f38144c250291d1c7ebfedc65b5412215a2a257c7783af1550d4f31",
+          "filled": "3902d1afbda107133f25d6eef66ece374343b37844310ae663b702e1574403b6"
+        },
+        "64": {
+          "regular": "db6c77e42133239ec865af4e96d9eb8ff75eef092a029ef42054bd3dd74d37c3",
+          "filled": "0411bc78e75780d874e7aa3ed844d82ac91e84ffeaccbf664e0777ba58355e10"
+        }
+      }
+    },
+    {
       "name": "message-check-square",
       "category": "Communication",
       "tags": [
@@ -67142,6 +67384,55 @@
       }
     },
     {
+      "name": "message-heart-side",
+      "category": "Communication",
+      "tags": [
+        "like",
+        "reaction",
+        "love",
+        "favorite"
+      ],
+      "aliases": [],
+      "componentSet": "650:92872",
+      "source": {
+        "regular": "650:92774",
+        "filled": "650:92792"
+      },
+      "keyline": {
+        "key": "Custom",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/message-heart-side.svg",
+        "filled": "icons/filled/message-heart-side.svg"
+      },
+      "sha256": {
+        "regular": "e79f59347f062845553dbf54390e74a702eb2cd81feeed2000c841d8d9327ed9",
+        "filled": "6205c8bbdde2d082144a1629f8e8ad0823c383572dbf085af44b0fb7f0a317ea"
+      },
+      "sizes": {
+        "16": {
+          "regular": "aabd6e99c5d1ff6352d6476f2fedb126e1c6ade28c63cc6d46011c2dd1a44deb",
+          "filled": "2d1168c93c7fc7deab1cc84b3a7c338ab2f77c92ae8736f2cbe37ea46d3813c5"
+        },
+        "32": {
+          "regular": "df1062764463cf78e7f98e3a65bfab38ee8947365f56e79b82ccb6f628463146",
+          "filled": "de898c88dd6107e18e125d47e4cee805f684e4861a77e429f3df87b93cbfa361"
+        },
+        "48": {
+          "regular": "854076e3f8c9e2be6b859119b6eb155256e5b64bfb3d90355d7fc1cf2de5f437",
+          "filled": "c7b7b0a5fb6d58a4b059dd44e5207e8b2c93f702fcd7d3ff02ceb801b6e3434f"
+        },
+        "64": {
+          "regular": "3529c18abcbc5f7840bb0feeb0dc5ba98941c24c8f68d68dfb80add123bcc6b8",
+          "filled": "017b74b4bc3fc9ef84e469eb5b1af6af2a4a3a5f081425fccf75a312b8138f7d"
+        }
+      }
+    },
+    {
       "name": "message-heart-square",
       "category": "Communication",
       "tags": [
@@ -67191,6 +67482,55 @@
         "64": {
           "regular": "93026c2e6b5ec0975c2b4edf7e8b31b70fcf400fcbebd97ef860081e1fdffcd9",
           "filled": "7707e57a482a34c54bd016af74c42ef87a1c7c13be6a97fe5f5ce0234872a40d"
+        }
+      }
+    },
+    {
+      "name": "message-info-side",
+      "category": "Communication",
+      "tags": [
+        "help",
+        "information",
+        "notice",
+        "support"
+      ],
+      "aliases": [],
+      "componentSet": "650:92998",
+      "source": {
+        "regular": "650:92882",
+        "filled": "650:92903"
+      },
+      "keyline": {
+        "key": "Custom",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/message-info-side.svg",
+        "filled": "icons/filled/message-info-side.svg"
+      },
+      "sha256": {
+        "regular": "7742ca8bef879710d404cd1511d0ca85b0ce4a4581a1668fb128e5fcd7ddb026",
+        "filled": "36f8f0b352afac64fe7176bb08bdb9c70c3c612cbd2df3b3e2adbf4835dcd8cb"
+      },
+      "sizes": {
+        "16": {
+          "regular": "7216c7e794281a74310a7224dbb45536d440b4c1d96ed28e2290f89003fbb5e5",
+          "filled": "c36528b34810f7d30eedd91c589b4e6ea3de595cd836722e902316bf7e5af33b"
+        },
+        "32": {
+          "regular": "7595565612b7cf83fa910e261517f2245d8934a9f2e0d0ea065e1c84f7aa7cbf",
+          "filled": "f851b921081f2e7ce229319ce4b3d619ae8fb41d1fd30de097c8c3c948e9ac2e"
+        },
+        "48": {
+          "regular": "f6ac29acd57aab5415c634fb66dace4ed1f506dead5ab9d606f32cfc179a897f",
+          "filled": "96d426798c33e21a35d6dd0eba4375f5e281522b7a11e294d249c122dc51be68"
+        },
+        "64": {
+          "regular": "42e1732f4c37fc7711a110f455c8a00c9efc9f6ddc71fd727485f2efd7840c35",
+          "filled": "32d60a3d976e4615c893f917935c42d0deb285c38868573d23c5e438ba70a73c"
         }
       }
     },
@@ -67401,6 +67741,55 @@
         "64": {
           "regular": "56b8eb1013bd4f68eb90563477546370feda8eee83b02b09533ac4c6c414710a",
           "filled": "8ce0e697b849e115cd13cd34fa4c1a2b7b0cff7d974be3f832318245b6fc289a"
+        }
+      }
+    },
+    {
+      "name": "message-side",
+      "category": "Communication",
+      "tags": [
+        "comment",
+        "speech bubble",
+        "conversation",
+        "feedback"
+      ],
+      "aliases": [],
+      "componentSet": "650:93084",
+      "source": {
+        "regular": "650:93004",
+        "filled": "650:93019"
+      },
+      "keyline": {
+        "key": "Custom",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/message-side.svg",
+        "filled": "icons/filled/message-side.svg"
+      },
+      "sha256": {
+        "regular": "3116ab49b6c05a13f56b0cc9a4f19a57c50908885b08425a36d4f98647ed3206",
+        "filled": "c4542435ca79dfc86bbc31de638f22812411ae9f4249be8928e2b405f772a03a"
+      },
+      "sizes": {
+        "16": {
+          "regular": "2d5bbfadcf1fa03b4cb3d699e1f6d5fb6ad091ba1d6bc3c99024d400e7b10dd1",
+          "filled": "a1a9271f78b7232848096935f78806af33186f59d720a8bbd76dae1349d75545"
+        },
+        "32": {
+          "regular": "7d78c2c4f5b0ce5a4aef38da90dac1490b866c67f82e4beb10af73b9c177b221",
+          "filled": "e8eac78eb2dbd60d3d4b4f8d8d86da9437daa3f367b8913a4373b945db6d1997"
+        },
+        "48": {
+          "regular": "84bf006065b93d7336213055f6291af09f4a5d980eb45d546c6042ddec4296a6",
+          "filled": "79ef01b095ac4b65ba98fb92dabc17bad6373555c2ed3cd06f9ffb4b8f03f547"
+        },
+        "64": {
+          "regular": "d620ad53b21d9851b79c95b94494bae4cb7e676ea7511a871eb03fc8a8523eb1",
+          "filled": "23e28308a2cfd687d7913c2b53e1e67b2697ffce955b2c7336f34a3a5b7af9fb"
         }
       }
     },
@@ -67674,6 +68063,55 @@
       }
     },
     {
+      "name": "message-text-side",
+      "category": "Communication",
+      "tags": [
+        "comment",
+        "speech bubble",
+        "conversation",
+        "note"
+      ],
+      "aliases": [],
+      "componentSet": "650:93180",
+      "source": {
+        "regular": "650:93090",
+        "filled": "650:93105"
+      },
+      "keyline": {
+        "key": "Custom",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/message-text-side.svg",
+        "filled": "icons/filled/message-text-side.svg"
+      },
+      "sha256": {
+        "regular": "c20701eb4db8e65b0619c5897e60175a1b9ccea6b44e0c083e1df21515caf279",
+        "filled": "8e126e99d4241262b121752c2b58387d4cf4404f5769a6c42ad1a46fe7b99bfa"
+      },
+      "sizes": {
+        "16": {
+          "regular": "9f1cefe8432d3fc96971e1a1f11df295d425a0038371815e7df4a6e1f90b4b5e",
+          "filled": "1c0a01ffbe70aa7a521d93223b8f163d2b3dacbc4cf2574234d47162d17974e8"
+        },
+        "32": {
+          "regular": "c748f5e133a547df987b0cf9704efcd7cf780cebbbdb8ec6df97f120bf6d1401",
+          "filled": "adf804f1582bb431364d0e4f4d01f0e5f96854187bd3899e02d1301791a8ee6c"
+        },
+        "48": {
+          "regular": "79063c50241b37f5855304a60c0739110f3fe5cce4b78f91f5e0aa2fbe5716d5",
+          "filled": "e12d06191fa6a74a4d812fe3df25069d9a4bc1ed822e8836e14a0763309be1d0"
+        },
+        "64": {
+          "regular": "aa850e5ea1bc9d2c4f47fe6064e8bc37b54c7ad0c6938068f52eb03b3234e592",
+          "filled": "79a895c37e98c4b07b799a9cda7e8ab49db2d6dbdb587b9ae39245d1d82e6efa"
+        }
+      }
+    },
+    {
       "name": "message-text-square",
       "category": "Communication",
       "tags": [
@@ -67889,6 +68327,55 @@
         "64": {
           "regular": "fd1a43f86b3f3f5826d536e5664e130af6a35b2621a9be85dd50419185c22d20",
           "filled": "81e56d5625367a7e78a6d9954a27a25f37c043e0bdd53ebe90217b582f6e62b6"
+        }
+      }
+    },
+    {
+      "name": "messages-side",
+      "category": "Communication",
+      "tags": [
+        "conversation",
+        "discussion",
+        "inbox",
+        "speech bubble"
+      ],
+      "aliases": [],
+      "componentSet": "650:93281",
+      "source": {
+        "regular": "650:93186",
+        "filled": "650:93203"
+      },
+      "keyline": {
+        "key": "Custom",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/messages-side.svg",
+        "filled": "icons/filled/messages-side.svg"
+      },
+      "sha256": {
+        "regular": "4f8bcf7f038a0b7f64b903ea005e387bec40ac909888a7b049c1b6a9297432d3",
+        "filled": "0a1dda75f9c79526328942c5896e0f17d5ae6e6e202e5bbbb72ce4667a06dff2"
+      },
+      "sizes": {
+        "16": {
+          "regular": "3722e120957823dd0af18994a004a7fc2bfc538957b043ba7d26e8b2bdae2552",
+          "filled": "66b791afb8fa52e03be05d11f0536f605f324e14e4503edebb0b0ff9d445d749"
+        },
+        "32": {
+          "regular": "c14de028edfda05d64487374d8ce176c2fb4ca4a01e554a3eb59ac4037bb9cc2",
+          "filled": "dc89ea1904cd0e0fd8c5c14e7511f2e941fba84060a566b4e37e62a60ba74025"
+        },
+        "48": {
+          "regular": "b1201e92bce77efb561ada8e3026faa5ac20b0f61fc8035cf2f27a3dd929cb02",
+          "filled": "0133ae83ee4f94713618791d86e9ce4d5ee6d1a757fab9bdef9746e07181d204"
+        },
+        "64": {
+          "regular": "ba8a79e9458610ce69d0450a9995109fdc0b008528158e3261e7d6238a3e3bdc",
+          "filled": "2365599f26d1d143c241ae2ccf3f502dd020c9c8ebd88e0d614089208fd96e35"
         }
       }
     },
@@ -70910,6 +71397,104 @@
         "64": {
           "regular": "30d81f311dbb2f207a7ce1539e320dafeb100df4a270ce22dc518c60264bd60a",
           "filled": "ae4cd0cc53353134370af01f94b3e6b2f6a5a3a3b8b024e6b798679c8c31dcb8"
+        }
+      }
+    },
+    {
+      "name": "network-cloud",
+      "category": "Media & devices",
+      "tags": [
+        "server",
+        "hosting",
+        "infrastructure",
+        "topology"
+      ],
+      "aliases": [],
+      "componentSet": "650:93377",
+      "source": {
+        "regular": "650:93287",
+        "filled": "650:93302"
+      },
+      "keyline": {
+        "key": "Custom",
+        "width": 20,
+        "height": 19,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/network-cloud.svg",
+        "filled": "icons/filled/network-cloud.svg"
+      },
+      "sha256": {
+        "regular": "6d2d000a066325f3e74604e7b8977d584ea7377d525965eb4f29f05c2c609034",
+        "filled": "c519f953edd25161962e1323715acf6d98355cffeadcb72e27565823f01764a4"
+      },
+      "sizes": {
+        "16": {
+          "regular": "28279afe39be1e03ab7c8b343d3e7d42675b52bcc32438cb3ea63df262eeda35",
+          "filled": "ca97a16173724c347d48cb717bbc557ea3e52d3983db0155c5a39e49b5e40492"
+        },
+        "32": {
+          "regular": "b88c51792499772fdc5b88cb0a72be1eaaee605cce416b1220459176b6c6eb61",
+          "filled": "4f512c3c026ae5713db06e28a840300ca2c16cf59eaa4aca9809521982bbf80e"
+        },
+        "48": {
+          "regular": "6c47528eff9ac4a8235efeacabe696da0b0894754069b416028e717c562af8c5",
+          "filled": "870528aa3fbcf1c37d3c031e74cdd83aa3fb1a0563346717be1871a02ebe0c1e"
+        },
+        "64": {
+          "regular": "bae176ca5dab42baaca6a4eadb174336252fb0e9057394cee0155078f8cf9634",
+          "filled": "83e179d11edb8a8b6c46509b445fe89c214e6c2f49954f9b1da758f0c5885187"
+        }
+      }
+    },
+    {
+      "name": "network-drive",
+      "category": "Media & devices",
+      "tags": [
+        "nas",
+        "shared storage",
+        "disk",
+        "topology"
+      ],
+      "aliases": [],
+      "componentSet": "650:93488",
+      "source": {
+        "regular": "650:93383",
+        "filled": "650:93398"
+      },
+      "keyline": {
+        "key": "Custom",
+        "width": 20,
+        "height": 19,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/network-drive.svg",
+        "filled": "icons/filled/network-drive.svg"
+      },
+      "sha256": {
+        "regular": "3e8d128f3eb0af0c0c429bae372664c8cf82d6ed20935161f6f1498c8624ccde",
+        "filled": "a7e5f8e2cee01321085c4af37c8d1845354ff1a49a1bf412d39cf2601d3a4307"
+      },
+      "sizes": {
+        "16": {
+          "regular": "01bb3b1505b34686ae45fd9da85c8b8a9b5bc7641e550b203d58fe8edcc3182a",
+          "filled": "aa69e289bd0298c24797599afbe1e2d6bb448aa003196eab8c2692eb24ec8a02"
+        },
+        "32": {
+          "regular": "af991f39ce397243d0e6d401ed90b01de915422d54900f364060ef6e17a42963",
+          "filled": "d6a64a57e07b5cc69b6b4312994a77a74cf47efdb676db377d11e668790de4ab"
+        },
+        "48": {
+          "regular": "6c3e783d98722bea2f8f0110cfe65a28bdf7024fa49359914c1eb1b2e6411425",
+          "filled": "7f5d58c33a43375a2e6ea98542d4d24258cfa4a65387dc6927ea0df31f3880e3"
+        },
+        "64": {
+          "regular": "c671eabb0e6b5c17d2d3f556e4d9f1a353bbeea6d3c244b8c020935e223da81d",
+          "filled": "8194f145a09146d6962b4fca8a690ac23e686ccdbfbeaf465571508a9b930175"
         }
       }
     },
@@ -74952,6 +75537,55 @@
       }
     },
     {
+      "name": "percent-up-right",
+      "category": "Data & commerce",
+      "tags": [
+        "rate increase",
+        "interest",
+        "growth",
+        "yield"
+      ],
+      "aliases": [],
+      "componentSet": "650:93589",
+      "source": {
+        "regular": "650:93494",
+        "filled": "650:93509"
+      },
+      "keyline": {
+        "key": "Custom",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/percent-up-right.svg",
+        "filled": "icons/filled/percent-up-right.svg"
+      },
+      "sha256": {
+        "regular": "b050e437c123a2ef1feedd86a08b5e3a450e5d2087ca7b2b907c83da5c152c29",
+        "filled": "fb94628f7e673bf7965a557ff1c8d53755611c76e5a251af6329c1587faf3f8e"
+      },
+      "sizes": {
+        "16": {
+          "regular": "e26e4f23b6dca8d48b408f159320df206feb396e2596234232ebdfdb0c0e6e15",
+          "filled": "77cc880905c30e2ecc2566393373ebe93ca78c3e63452a5024b1073179257e70"
+        },
+        "32": {
+          "regular": "a5c63f383780c24bfbd3be359410e6a5c65153d40d0508d874f69773f488756c",
+          "filled": "c580d1d198451699a990644c76c69723244804403e1225af9134ba637f273038"
+        },
+        "48": {
+          "regular": "e693d9af2f16a32a3921eb0db1fc1330abc24aa374c78107c574eebbcce0b941",
+          "filled": "275a30a11db071a1a278a4322c97ee4e255418368ba828b458de897f91fcb8b8"
+        },
+        "64": {
+          "regular": "081209f331a355ce4cb3d303d689faa0949a999286fb21cd2035689e740703f2",
+          "filled": "d30126b62814e4ab0e7c3d7d83aadc367aeaad2b58d937788cf951c0954d0de5"
+        }
+      }
+    },
+    {
       "name": "person-boxing",
       "category": "Sports & fitness",
       "tags": [
@@ -78016,6 +78650,55 @@
         "64": {
           "regular": "c2ddf54e067eb5bc48b000757c47d059cdd67949ec4634c14838c6a240084f7e",
           "filled": "ddca2d4fc516a59fc1480dbd312b83d08510c0324a7c3018d1d61317350edecc"
+        }
+      }
+    },
+    {
+      "name": "plus-shape",
+      "category": "Shapes",
+      "tags": [
+        "add",
+        "cross",
+        "positive",
+        "addition"
+      ],
+      "aliases": [],
+      "componentSet": "650:93670",
+      "source": {
+        "regular": "650:93595",
+        "filled": "650:93610"
+      },
+      "keyline": {
+        "key": "Custom",
+        "width": 19.5,
+        "height": 19.5,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/plus-shape.svg",
+        "filled": "icons/filled/plus-shape.svg"
+      },
+      "sha256": {
+        "regular": "b8072e708b2ada87d5b2524b0cacc4c3bff187bfcdbd7b749fd95896282fd69e",
+        "filled": "0243180554ec806d8c3bbb1af621dcec3691d1def0d0430e0b0a7edc0540f566"
+      },
+      "sizes": {
+        "16": {
+          "regular": "1d8c8df32db372f473c3e83fc642c402ed20360812aa05c907bdc99adc39b778",
+          "filled": "a7b22c12c910405487f149649634b67621d62c2057d7d478e091b6ebc14c9ba7"
+        },
+        "32": {
+          "regular": "0822f2dab018e0a9b1ad6cf63259eafd99ed5704c1afcb2ec521eed02c50f7e0",
+          "filled": "04d53cf86933b1a27b486b0714da03aac1c3814c8bea35003c165c112f91c5f8"
+        },
+        "48": {
+          "regular": "a5849154dca03f37264e2bb97e45de2e76d27d692579ec9514b9f99e4fbd4525",
+          "filled": "cdca560bd5f0cf9a8faeedca0f8308836a5787f0460e277bb1c71fb0fc6da90e"
+        },
+        "64": {
+          "regular": "382f7cb7b61ecab9b4c93497e372e720fe956c17e60a631c406eec7eb500b562",
+          "filled": "77f04be06ea56a861af10963a72bc8ca529a81b190b33a1ea77793413f3930b4"
         }
       }
     },
@@ -89492,6 +90175,55 @@
         "64": {
           "regular": "ae88da380f19cf21d68859cf0025d8c03a6744db4e6ecab95fec24f142603cb8",
           "filled": "3bc21a40e6837ac0674098e212ff062417dc3786c746d7fd82e7db8c098c8cd9"
+        }
+      }
+    },
+    {
+      "name": "sparkles-scattered",
+      "category": "AI & agents",
+      "tags": [
+        "twinkle",
+        "magic",
+        "glitter",
+        "stars"
+      ],
+      "aliases": [],
+      "componentSet": "650:93761",
+      "source": {
+        "regular": "650:93676",
+        "filled": "650:93691"
+      },
+      "keyline": {
+        "key": "Custom",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/sparkles-scattered.svg",
+        "filled": "icons/filled/sparkles-scattered.svg"
+      },
+      "sha256": {
+        "regular": "2e1c45f6a5e4570cb9361e88242dbd11c45e949fd609ab0e305fa525e6ec7c38",
+        "filled": "2e1c45f6a5e4570cb9361e88242dbd11c45e949fd609ab0e305fa525e6ec7c38"
+      },
+      "sizes": {
+        "16": {
+          "regular": "25f23fea0f8c2f88b10bec137eed7c11c6adb03a5fc212fd74d8a77f1da83f3c",
+          "filled": "3e048b5f8613d02fdfaabf7824003cbc8956ccb518a67920d1b5b93d4329a2a8"
+        },
+        "32": {
+          "regular": "48568a2e9a1677f9dc549fd46beaec21b4112fcdeb4827b35561fcf385b5140c",
+          "filled": "48568a2e9a1677f9dc549fd46beaec21b4112fcdeb4827b35561fcf385b5140c"
+        },
+        "48": {
+          "regular": "50e0bcc9f96e627354cb92545ffa231c67ecb322ca6b8b70c91c9603b677fd8d",
+          "filled": "50e0bcc9f96e627354cb92545ffa231c67ecb322ca6b8b70c91c9603b677fd8d"
+        },
+        "64": {
+          "regular": "118ae37fc812430b54df6b3a61ba7f2d0d2816a359ad1366159390221ecc0891",
+          "filled": "118ae37fc812430b54df6b3a61ba7f2d0d2816a359ad1366159390221ecc0891"
         }
       }
     },
