@@ -3027,6 +3027,16 @@
       "aliases": []
     },
     {
+      "name": "asterisk-shape",
+      "category": "Shapes",
+      "tags": [
+        "wildcard",
+        "footnote",
+        "required field"
+      ],
+      "aliases": []
+    },
+    {
       "name": "asterisk-square",
       "category": "Characters",
       "tags": [
@@ -11848,6 +11858,37 @@
       "aliases": []
     },
     {
+      "name": "gender-female",
+      "category": "Essentials",
+      "tags": [
+        "venus",
+        "woman",
+        "sex"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "gender-female-male",
+      "category": "Essentials",
+      "tags": [
+        "venus",
+        "mars",
+        "couple",
+        "sex"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "gender-male",
+      "category": "Essentials",
+      "tags": [
+        "mars",
+        "man",
+        "sex"
+      ],
+      "aliases": []
+    },
+    {
       "name": "gift",
       "category": "Data & commerce",
       "tags": [
@@ -16954,6 +16995,17 @@
       "aliases": []
     },
     {
+      "name": "message-check-side",
+      "category": "Communication",
+      "tags": [
+        "read receipt",
+        "delivered",
+        "verified",
+        "confirmed"
+      ],
+      "aliases": []
+    },
+    {
       "name": "message-check-square",
       "category": "Communication",
       "tags": [
@@ -17059,6 +17111,17 @@
       "aliases": []
     },
     {
+      "name": "message-heart-side",
+      "category": "Communication",
+      "tags": [
+        "like",
+        "reaction",
+        "love",
+        "favorite"
+      ],
+      "aliases": []
+    },
+    {
       "name": "message-heart-square",
       "category": "Communication",
       "tags": [
@@ -17070,6 +17133,17 @@
         "romantic",
         "care",
         "feedback"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "message-info-side",
+      "category": "Communication",
+      "tags": [
+        "help",
+        "information",
+        "notice",
+        "support"
       ],
       "aliases": []
     },
@@ -17128,6 +17202,17 @@
         "comment",
         "speech bubble",
         "inquiry"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "message-side",
+      "category": "Communication",
+      "tags": [
+        "comment",
+        "speech bubble",
+        "conversation",
+        "feedback"
       ],
       "aliases": []
     },
@@ -17205,6 +17290,17 @@
       "aliases": []
     },
     {
+      "name": "message-text-side",
+      "category": "Communication",
+      "tags": [
+        "comment",
+        "speech bubble",
+        "conversation",
+        "note"
+      ],
+      "aliases": []
+    },
+    {
       "name": "message-text-square",
       "category": "Communication",
       "tags": [
@@ -17256,6 +17352,17 @@
         "talk",
         "discussion",
         "inbox"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "messages-side",
+      "category": "Communication",
+      "tags": [
+        "conversation",
+        "discussion",
+        "inbox",
+        "speech bubble"
       ],
       "aliases": []
     },
@@ -18045,6 +18152,28 @@
         "generation",
         "carrier",
         "connectivity"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "network-cloud",
+      "category": "Media & devices",
+      "tags": [
+        "server",
+        "hosting",
+        "infrastructure",
+        "topology"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "network-drive",
+      "category": "Media & devices",
+      "tags": [
+        "nas",
+        "shared storage",
+        "disk",
+        "topology"
       ],
       "aliases": []
     },
@@ -19106,6 +19235,17 @@
       "aliases": []
     },
     {
+      "name": "percent-up-right",
+      "category": "Data & commerce",
+      "tags": [
+        "rate increase",
+        "interest",
+        "growth",
+        "yield"
+      ],
+      "aliases": []
+    },
+    {
       "name": "person-boxing",
       "category": "Sports & fitness",
       "tags": [
@@ -19890,6 +20030,17 @@
         "operator",
         "toggle",
         "range"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "plus-shape",
+      "category": "Shapes",
+      "tags": [
+        "add",
+        "cross",
+        "positive",
+        "addition"
       ],
       "aliases": []
     },
@@ -22896,6 +23047,17 @@
         "glitter",
         "effect",
         "new"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "sparkles-scattered",
+      "category": "AI & agents",
+      "tags": [
+        "twinkle",
+        "magic",
+        "glitter",
+        "stars"
       ],
       "aliases": []
     },
@@ -26536,7 +26698,7 @@
   "categories": [
     {
       "name": "AI & agents",
-      "count": 20
+      "count": 21
     },
     {
       "name": "Characters",
@@ -26544,15 +26706,15 @@
     },
     {
       "name": "Communication",
-      "count": 128
+      "count": 134
     },
     {
       "name": "Data & commerce",
-      "count": 152
+      "count": 153
     },
     {
       "name": "Essentials",
-      "count": 89
+      "count": 92
     },
     {
       "name": "Files",
@@ -26572,7 +26734,7 @@
     },
     {
       "name": "Media & devices",
-      "count": 162
+      "count": 164
     },
     {
       "name": "Music & instruments",
@@ -26600,7 +26762,7 @@
     },
     {
       "name": "Shapes",
-      "count": 65
+      "count": 67
     },
     {
       "name": "Sports & fitness",

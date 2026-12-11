@@ -181,6 +181,7 @@ const recipes = {
   handshake: [trace([6, 5, 4], { span: .66 })],
   money: [trace([1], { span: .88 })],
   'money-square': [trace([1, 2], { span: .88 })],
+  'percent-up-right': [trace([0, 1]), ...focus([[2], [3]])],
   'piggy-bank': [rock([1], [4.527, 11.6], -13), ...focus([[3]])],
   'presentation-chart': [trace([5], { span: .94 })],
   receipt: [trace([1, 2, 3], { span: .91, retract: .98 })],
