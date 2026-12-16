@@ -19,7 +19,7 @@
   },
   "devDependencies": {
     "@resvg/resvg-js": "2.6.2",
-    "motion": "14.14.0",
+    "motion": "15.0.3",
     "svgo": "4.1.0"
   },
   "version": ""
