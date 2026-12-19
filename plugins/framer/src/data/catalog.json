@@ -6261,6 +6261,82 @@
       "aliases": []
     },
     {
+      "name": "chess-bishop",
+      "category": "Media & devices",
+      "tags": [
+        "chess",
+        "bishop",
+        "board game",
+        "strategy",
+        "piece"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "chess-king",
+      "category": "Media & devices",
+      "tags": [
+        "chess",
+        "king",
+        "checkmate",
+        "board game",
+        "strategy",
+        "piece"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "chess-knight",
+      "category": "Media & devices",
+      "tags": [
+        "chess",
+        "knight",
+        "horse",
+        "board game",
+        "strategy",
+        "piece"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "chess-pawn",
+      "category": "Media & devices",
+      "tags": [
+        "chess",
+        "pawn",
+        "board game",
+        "strategy",
+        "piece"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "chess-queen",
+      "category": "Media & devices",
+      "tags": [
+        "chess",
+        "queen",
+        "board game",
+        "strategy",
+        "piece"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "chess-rook",
+      "category": "Media & devices",
+      "tags": [
+        "chess",
+        "rook",
+        "castle",
+        "tower",
+        "board game",
+        "strategy",
+        "piece"
+      ],
+      "aliases": []
+    },
+    {
       "name": "chevron-circle-down",
       "category": "Navigation",
       "tags": [
@@ -26825,7 +26901,7 @@
     },
     {
       "name": "Media & devices",
-      "count": 164
+      "count": 170
     },
     {
       "name": "Music & instruments",
