@@ -72,6 +72,10 @@ Changes are recorded under Unreleased until a release is tagged.
 
 ### Added
 
+- **Chess pieces (2026-12-19).** chess-king, chess-queen, chess-rook,
+  chess-bishop, chess-knight and chess-pawn in Media & devices, on one shared
+  base, with all styles and sizes. When animated, the piece lifts off its
+  base.
 - **Block arrows with lines, triple chevrons and stage chain
   (2026-12-19).** Added arrow-block-up-lines, arrow-block-down-lines,
   arrow-block-left-lines, arrow-block-right-lines, chevrons-triple-left,

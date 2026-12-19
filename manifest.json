@@ -8,7 +8,7 @@
     "regular",
     "filled"
   ],
-  "iconCount": 2012,
+  "iconCount": 2018,
   "source": {
     "type": "figma",
     "fileKey": "5zcUV9E4Bu8FSssDfhyOWw",
@@ -24438,6 +24438,310 @@
         "64": {
           "regular": "02ce4908f6e86416e4769cad32e4fe462d971f00be08aee45a2552b119d10908",
           "filled": "c6411a00824444a6466ec3b29c4cfa6639511b3b9d713732d93f2e347c788c81"
+        }
+      }
+    },
+    {
+      "name": "chess-bishop",
+      "category": "Media & devices",
+      "tags": [
+        "chess",
+        "bishop",
+        "board game",
+        "strategy",
+        "piece"
+      ],
+      "aliases": [],
+      "componentSet": "664:109258",
+      "source": {
+        "regular": "664:109268",
+        "filled": "664:109306"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/chess-bishop.svg",
+        "filled": "icons/filled/chess-bishop.svg"
+      },
+      "sha256": {
+        "regular": "ae97b5996c0bdf925f9c9b0f210c181e42b3c73b79034435f3c975c6d416fbe4",
+        "filled": "517bf41ea6caff58141632ff99283c8d5a4322e4a6285b45f625476d1b00c430"
+      },
+      "sizes": {
+        "16": {
+          "regular": "31c7de2aa0dac463067ceaa0b619c745f7d0080394fd436bb2f3ba14a84ea031",
+          "filled": "ad163f0d7070b57e9aa6f15b6ef7cbb531426560f69822dc56475442095a427f"
+        },
+        "32": {
+          "regular": "78c983486bbd178d15279bd63d6f344a6189ef12b9063e06989306f3799f354a",
+          "filled": "c3871d8eb4b2bdc249373040e8ab5e76a1e95c0558a3c2aa15d340be92ea12c8"
+        },
+        "48": {
+          "regular": "2062f136d1780bdb674dd9b236229a3bbe996f634e4ba2cbb57087c395f0181a",
+          "filled": "0cb56c5da2b808bb0bf0d56316caeba566760f97e4434f2b0f481552f521d27b"
+        },
+        "64": {
+          "regular": "a1e4ad622789a134422a8af93630edbf2e45688fab4a4c303cce92987c6af5b2",
+          "filled": "20d671005a8bee135d81f34a8491926bd922520d5dd59de3dc039d86fee4e86b"
+        }
+      }
+    },
+    {
+      "name": "chess-king",
+      "category": "Media & devices",
+      "tags": [
+        "chess",
+        "king",
+        "checkmate",
+        "board game",
+        "strategy",
+        "piece"
+      ],
+      "aliases": [],
+      "componentSet": "664:108340",
+      "source": {
+        "regular": "664:108350",
+        "filled": "664:108388"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/chess-king.svg",
+        "filled": "icons/filled/chess-king.svg"
+      },
+      "sha256": {
+        "regular": "361eb985f5df1f35d09e4bac99ce28ef446f420f3fab44315776d810f0eb365e",
+        "filled": "17e84582bcb8ad4ea5cb6791a5cbdd73c69aa48f51fa0132f3daf01b0a69ca0e"
+      },
+      "sizes": {
+        "16": {
+          "regular": "77c6bbac51abb6eeac7a33fe83252caf34c04bf3d3ab6529dbb0e4ffbc6e6d33",
+          "filled": "1a2053a0744e9ad56db37628091f984770a7296df93c52acec5e439cda83e224"
+        },
+        "32": {
+          "regular": "4309390cf0f3e2f33ad75463fa0f11e6296065d88d541deb6b63a0ab26a9c005",
+          "filled": "96913a4d8268824d42d737b124cfe069f1ffaebf2a31c03ca6e6bc56aeb9ef42"
+        },
+        "48": {
+          "regular": "82a0767a478bb38738e2f8f7fc77928aa58ca85109b757f1e23a316c4212703f",
+          "filled": "bbe9abdec40d1d1146c60fb5a4f4631899cc5ea67488bb1d4c0b9da0d2d1e8bb"
+        },
+        "64": {
+          "regular": "e55f13b55601e945b958a4aa7a7194a2471f3a2aa28588aa7765a9e07fab34cd",
+          "filled": "81bdb8156f80920846ff40276b57c3de64e71e3fb5a19ac9c2f31be7e0fba5a1"
+        }
+      }
+    },
+    {
+      "name": "chess-knight",
+      "category": "Media & devices",
+      "tags": [
+        "chess",
+        "knight",
+        "horse",
+        "board game",
+        "strategy",
+        "piece"
+      ],
+      "aliases": [],
+      "componentSet": "664:109574",
+      "source": {
+        "regular": "664:109584",
+        "filled": "664:109622"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/chess-knight.svg",
+        "filled": "icons/filled/chess-knight.svg"
+      },
+      "sha256": {
+        "regular": "fe6a46a4cb8dd227a51bbf35891cae1134f5b6e55181bacbc7b7db7e23e5d158",
+        "filled": "d6b8026383191c3fda65dcb046a039770a499ab5512150900314ef48c26e9625"
+      },
+      "sizes": {
+        "16": {
+          "regular": "c1a8cb5019709313eeb650cdfe440583b20af2912bb19d8811582e7178271011",
+          "filled": "4c21db638b9f32b3cd7391cf2f6fc7e4b08f0bd4bccdd7a4090f7b7f490ea978"
+        },
+        "32": {
+          "regular": "42d7b1e0e8ef7488559195e92d3bba67fb3c338dac7e878b0d6de3c4ff719f4f",
+          "filled": "3f933fdf88f6119f17a901feaeadc14093d2df3cb4a5ce6683a699e6689603c9"
+        },
+        "48": {
+          "regular": "8b979015c2c0506f686d5f0f301358cb39395b3ba9bbe0cccb3cbfcd05563769",
+          "filled": "ed6649028f608b866c4ebc967b970044766a57c0288a11c818b85ca0376c75fa"
+        },
+        "64": {
+          "regular": "757184d3bdc141fa797466d83b53fd08db413c23da7efaf8041834d95b05d855",
+          "filled": "998ed800a76b85adbe2b2836aadc50e12005ad556611d6a59ea7c23661f5adbd"
+        }
+      }
+    },
+    {
+      "name": "chess-pawn",
+      "category": "Media & devices",
+      "tags": [
+        "chess",
+        "pawn",
+        "board game",
+        "strategy",
+        "piece"
+      ],
+      "aliases": [],
+      "componentSet": "664:109875",
+      "source": {
+        "regular": "664:109885",
+        "filled": "664:109923"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/chess-pawn.svg",
+        "filled": "icons/filled/chess-pawn.svg"
+      },
+      "sha256": {
+        "regular": "3ab27af8608c82a30112dba8333bbda75de24638cc964918f22529b6ebffa510",
+        "filled": "88be6d4ff1df32c9902679e73d178e71f1bdf75be5fc4ed81ac73dfe5351e050"
+      },
+      "sizes": {
+        "16": {
+          "regular": "1285d9ce7a141513991717bb1baf8c9a6a58fc38c91e4070c1b476654e78d5d1",
+          "filled": "d252e8579c36d66170756faa6ff15b47a68d41212d54b8ba94c01965063399bf"
+        },
+        "32": {
+          "regular": "503b8ca886248109d5dce406fc7a316f445c1d2942ee29894e8c8582b1c17419",
+          "filled": "985736621b3e7299f18d1a2a06e9610afaaaafded2c3fce755f80065a6dc6c46"
+        },
+        "48": {
+          "regular": "0e01b6c0828e7730118161a11499cf5aaa8de977895b5572c3a062505cbcc506",
+          "filled": "3bb8c89292241a58d69bf1ec73232b739d12adf6bc095b7e1d0d9b7cb95ade14"
+        },
+        "64": {
+          "regular": "6a8e7d7afb4a5f26da5c6f1f876dbc70da96202e38a80794ff757b8c507dcd34",
+          "filled": "3324152d0b87458540332e31ebe951fc13a252170dfa86ddbb4887880f696fcf"
+        }
+      }
+    },
+    {
+      "name": "chess-queen",
+      "category": "Media & devices",
+      "tags": [
+        "chess",
+        "queen",
+        "board game",
+        "strategy",
+        "piece"
+      ],
+      "aliases": [],
+      "componentSet": "664:108671",
+      "source": {
+        "regular": "664:108681",
+        "filled": "664:108719"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/chess-queen.svg",
+        "filled": "icons/filled/chess-queen.svg"
+      },
+      "sha256": {
+        "regular": "bc9fdd299a7e6fd7a359ba63c7cff6526983bfe2c92daf0eb7c0246e27612ce4",
+        "filled": "794cce474023b837cb04fcb6ee52728619877bc4f62e5ccff51428199556c286"
+      },
+      "sizes": {
+        "16": {
+          "regular": "b18b5d7c637cb46f2b7602e451981148087a9bdca6251a975839a8613ad277b6",
+          "filled": "e8e53aa6acce1001f605b424cc291359d44b8cfdc270cbeecab4680d5624e87f"
+        },
+        "32": {
+          "regular": "a40ef86cfddd553107e9fc997d29146364d5273f7a812e2ad357f70495e8fdde",
+          "filled": "2171d250f0b624c494ed37de8241648a5f08b746954c9448e8233efb9f8c96f7"
+        },
+        "48": {
+          "regular": "38714fc9abf6b56a2ea02e138021803814146630b028b1e2825e682f7ed273c0",
+          "filled": "153939177c2ae9dd44f891c4a79767f28147a05a3b9018c34b3f6d748ffb4565"
+        },
+        "64": {
+          "regular": "20cb9accd4fe324487f9d919549d27ea057303cc2260c59533c54c099216f467",
+          "filled": "3e6bc890fe1f459611f51a96e2bcc6fe91bc7d457a94c674cb0498b65f24e479"
+        }
+      }
+    },
+    {
+      "name": "chess-rook",
+      "category": "Media & devices",
+      "tags": [
+        "chess",
+        "rook",
+        "castle",
+        "tower",
+        "board game",
+        "strategy",
+        "piece"
+      ],
+      "aliases": [],
+      "componentSet": "664:108972",
+      "source": {
+        "regular": "664:108982",
+        "filled": "664:109020"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/chess-rook.svg",
+        "filled": "icons/filled/chess-rook.svg"
+      },
+      "sha256": {
+        "regular": "d006b9fcf07d30bec6342fc97462d60e4cb2484133b6de86205a9adf6d8767fe",
+        "filled": "0b6fb15eb69ab54e983869110ce5bbcc1498fb67680c897ba5d601b363e7a3fa"
+      },
+      "sizes": {
+        "16": {
+          "regular": "44eee6c695ceedbfddf9459af682da48c91d20897f5903e67b3d56150a06c82b",
+          "filled": "d476cfa898f17a13b0c877c326b1776836999c26cc9b90f97afe104b0b24f97c"
+        },
+        "32": {
+          "regular": "97393627b7ec7761a5ed577dec5dba81cf15dc2a21529c47886f303378f044ce",
+          "filled": "2b7f2052fe3075349976a3152055a0e1668a1992600f089c20df3122c1123519"
+        },
+        "48": {
+          "regular": "b1fffe68922ce3451e001519ec6f1d701f8d6761486c73f6f8135f0b7bc9511b",
+          "filled": "af719c40cc7f0a10c1fe955011b4ff23b11a846a3087a3da42b3f30e6497a0d3"
+        },
+        "64": {
+          "regular": "54debf65b79e485515aea5d92513115049e84aaf826cb0fd3717607b6a7e1951",
+          "filled": "8e7273e3ed127410f6a9e4cfe7a4a6782a46dbf1953249244e7142951329a96e"
         }
       }
     },

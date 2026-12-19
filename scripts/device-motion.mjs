@@ -162,4 +162,11 @@ export const deviceMotion = {
   'music-sharp': [trace([0, 1, 2, 3])],
   tambourine: chase([2, 5, 3, 4], 8),
   xylophone: { split: false, motions: [move([1], 'translateY(.65px)')] },
+  // Chess batch (2026-12-19): the piece lifts off its base and sets down.
+  'chess-bishop': [move([0, 1, 3, 4], 'translateY(-1px)')],
+  'chess-king': [move([0, 1, 3, 4, 5], 'translateY(-1px)')],
+  'chess-knight': [move([0, 2, 3], 'translateY(-1px)')],
+  'chess-pawn': [move([0, 1, 3], 'translateY(-1px)')],
+  'chess-queen': [move([0, 1, 3], 'translateY(-1px)')],
+  'chess-rook': [move([0, 2], 'translateY(-1px)')],
 };
