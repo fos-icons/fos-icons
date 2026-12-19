@@ -17,7 +17,7 @@ npm run pack:release -- --tier free --framework angular --out /path/to/archives
 npm install /path/to/archives/fos-icons-angular-0.9.0.tgz --registry https://registry.npmjs.org
 ```
 
-The package targets Angular 20 through 22 and is tested with Angular 20. It
+The package targets Angular 22 and is tested with Angular 22. It
 ships typed ESM with partial Ivy compilation for the Angular linker.
 Angular CLI applications link it automatically.
 

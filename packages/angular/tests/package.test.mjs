@@ -47,7 +47,8 @@ test('Angular AOT consumers link and render native, accessible SVGs on the serve
     await writeFile(config, JSON.stringify({
       compilerOptions: {
         target: 'ES2022', module: 'ES2022', moduleResolution: 'bundler',
-        experimentalDecorators: true, strict: true, outDir: temporary,
+        experimentalDecorators: true, strict: true,
+        rootDir: path.join(root, 'tests'), outDir: temporary,
       },
       angularCompilerOptions: { strictTemplates: true },
       files: [path.join(root, 'tests/consumer.ts')],
