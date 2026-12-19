@@ -230,7 +230,8 @@ def validate_library(root):
         if spec.get("animateWorkspace"):
             animated.update(row.get("name") for row in icons if row.get("category") == "Workspace")
         if spec.get("animateNavigationAndCommunication"):
-            animated.update(row.get("name") for row in icons if row.get("category") in {"Navigation", "Communication"})
+            animated.update(row.get("name") for row in icons if row.get("category") in {"Arrows", "Communication"})
+            animated.update(spec.get("navigationPlaceMotion", []))
         if spec.get("animateDataCommerce"):
             animated.update(row.get("name") for row in icons if row.get("category") == "Data & commerce")
         if spec.get("animateCharacters"):
