@@ -274,6 +274,12 @@ Hover-test on the site's Animated tab before calling it done.
 ## Product and workflow instructions
 
 - Prioritize coverage of real user needs over increasing the icon count.
+- Draw every new icon in all five styles: Regular, Filled, Duocolor, Duotone
+  and Shaded. Shaded is part of the drawing, not a later pass: generate it
+  with `scripts/shaded/shaded.py` from the new Regular and Duotone (see
+  **Shaded style**), and show all five side by side when the icon is
+  presented for review. Build each style at all five sizes (16, 24, 32, 48
+  and 64) before the icon ships.
 - Make icons easy to find with predictable names, sensible categories, useful
   previews, and relevant synonyms.
 - Keep design and code aligned: preserve canonical names and geometry across
@@ -292,5 +298,6 @@ Hover-test on the site's Animated tab before calling it done.
 - Are its stroke weight, rounding, and optical balance consistent with the set?
 - Are all internal details contained and free of accidental overlaps?
 - Do its style variants preserve the same recognizable structure?
+- Is it drawn in all five styles, Shaded included, at every size?
 - If it's animated: does the motion tell the icon's story, does it rest as the
   still icon, and does every frame stay inside the icon?

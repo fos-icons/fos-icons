@@ -6,6 +6,21 @@ Changes are recorded under Unreleased until a release is tagged.
 
 ### Changed
 
+- **navigation-pointer-off stroke (2026-12-19).** The Regular pointer is
+  drawn with strokes instead of an outline, so it follows the stroke width
+  like every other icon and no longer looks heavier at 16 px in Figma.
+- **One house base (2026-12-19).** All house icons share the home
+  outline: the same roof with overhanging eaves, walls and size in every
+  style. home-user, home-garage, home-database, home-cabin, home-open and
+  warehouse are redrawn onto it, home-wifi's Filled and Duotone match the
+  home silhouette, and home, home-door, home-smile and home-profile now
+  use round line ends like the rest of the library.
+- **Straight arrowheads beyond the arrow family (2026-12-19).** 43 icons
+  outside arrow-* now use straight arrowheads with sharp tips, like
+  arrow-diagonal: collapse, expand, move, redo, undo, refresh, repeat,
+  rotate, shuffle, trend, resize, the sort icons and the download and
+  upload squares. Nearly straight shafts are now straight lines, and the
+  Filled style is rebuilt from the new lines, at all five optical sizes.
 - **Edit redraw (2026-12-10).** edit-square and edit-circle now place a
   smaller frame in the bottom-left with a plain pencil breaking out to the
   top-right and a wider gap between them, at all five optical sizes. The
@@ -57,6 +72,15 @@ Changes are recorded under Unreleased until a release is tagged.
 
 ### Added
 
+- **Chess pieces (2026-12-19).** chess-king, chess-queen, chess-rook,
+  chess-bishop, chess-knight and chess-pawn in Media & devices, on one shared
+  base, with all styles and sizes. When animated, the piece lifts off its
+  base.
+- **Block arrows with lines, triple chevrons and stage chain
+  (2026-12-19).** Added arrow-block-up-lines, arrow-block-down-lines,
+  arrow-block-left-lines, arrow-block-right-lines, chevrons-triple-left,
+  chevrons-triple-right and stage-chain in Regular and Filled at all five
+  optical sizes, with animated versions.
 - **Fluent gap batch (2026-12-10).** Added 181 icons in Regular and Filled
   at all five optical sizes, closing gaps found in an audit against Fluent
   UI's set and adding requested icons. They include table editing

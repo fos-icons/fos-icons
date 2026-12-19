@@ -9,7 +9,8 @@
   "deviceMotion": [
     "accordion", "airplay", "audio-focus", "battery-empty", "battery-full", "battery-low", "battery-mid",
     "bee", "beer-mug", "bird", "bluetooth-connect", "bluetooth-off", "bluetooth-on", "butterfly",
-    "camera-lens", "camera-off", "clapperboard", "cpu-chip", "disc", "drum", "drum-kit", "fast-backward",
+    "camera-lens", "camera-off", "chess-bishop", "chess-king", "chess-knight", "chess-pawn", "chess-queen",
+    "chess-rook", "clapperboard", "cpu-chip", "disc", "drum", "drum-kit", "fast-backward",
     "film", "flash", "flash-off", "game-controller", "gaming-pad", "glass-water", "hard-drive",
     "headphones-audio", "headset-mic", "image", "keyboard", "lightbulb-ai", "lightbulb-bolt",
     "lightbulb-classic-sparkle", "lightbulb-filament", "lightbulb-off", "lightbulb-sparkle", "microphone",
@@ -3290,6 +3291,44 @@
           "stagger": 0.12,
           "frames": {
             "40%": "transform:translate(-1.25px,0.0px)",
+            "80%": "transform:none"
+          }
+        }
+      ]
+    },
+    "chevrons-triple-left": {
+      "split": true,
+      "motions": [
+        {
+          "type": "keyframes",
+          "parts": [
+            0,
+            1,
+            2
+          ],
+          "dur": 1.2,
+          "stagger": 0.12,
+          "frames": {
+            "40%": "transform:translate(-1.25px,0.0px)",
+            "80%": "transform:none"
+          }
+        }
+      ]
+    },
+    "chevrons-triple-right": {
+      "split": true,
+      "motions": [
+        {
+          "type": "keyframes",
+          "parts": [
+            0,
+            1,
+            2
+          ],
+          "dur": 1.2,
+          "stagger": 0.12,
+          "frames": {
+            "40%": "transform:translate(1.25px,0.0px)",
             "80%": "transform:none"
           }
         }

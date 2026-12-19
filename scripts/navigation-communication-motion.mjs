@@ -94,6 +94,8 @@ function navigation(name, all) {
     const fixed = frame === 'block' ? 0 : frame === 'circle-broken' ? 2 : 1;
     return [follow(all.slice(fixed), diagonal ? `${axis}-${diagonal}` : axis, fixed ? 1.25 : 1.05)];
   }
+  match = /^arrow-block-(down|left|right|up)-lines$/.exec(name);
+  if (match) return [follow([0], match[1], 1.05)];
   match = /^arrow-(up|right|down|left)-to-line$/.exec(name);
   if (match) return [follow([0, 1], match[1], 1.4)];
   match = /^arrows-(up|right|down|left)$/.exec(name);
@@ -172,14 +174,14 @@ function navigation(name, all) {
       '36%,63%': 'transform:skewY(5deg)',
     }, { origin: [4.796, 8] })],
     home: trace([0]),
-    'home-cabin': trace([0, 13]),
-    'home-database': [follow([1], 'up', .7)],
+    'home-cabin': trace([0, 8]),
+    'home-database': [follow([2], 'up', .7)],
     'home-door': trace([2, 3, 4]),
-    'home-garage': [follow([2], 'up', 1.05)],
+    'home-garage': [follow([3], 'up', 1.05)],
     'home-open': trace([1]),
     'home-signal': [...sequence([2, 3, 4])],
     'home-smile': trace([2]),
-    'home-user': trace([1, 2]),
+    'home-user': trace([2, 3]),
     'home-wifi': wifiSignal([4, 3, 2]),
     lighthouse: [mark([4, 5]), { ...mark([6, 7]), delay: .26 }],
     map: trace([3, 1]),

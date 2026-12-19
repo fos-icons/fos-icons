@@ -48,6 +48,8 @@ function cut(a, b, origin, degrees, guides = []) {
 }
 
 export const workspaceMotion = {
+  // Arrow batch (2026-12-19)
+  'stage-chain': [step([0, 1], .3)],
   // Fluent batch (2026-12-10)
   braces: [move([0], -.8, 0), move([1], .8, 0)],
   bug: [turn([2], -12, [10.5, 5.1]), turn([3], 12, [13.5, 5.1])],
