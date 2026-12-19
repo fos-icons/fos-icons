@@ -8,7 +8,7 @@
     "regular",
     "filled"
   ],
-  "iconCount": 2005,
+  "iconCount": 2012,
   "source": {
     "type": "figma",
     "fileKey": "5zcUV9E4Bu8FSssDfhyOWw",
@@ -4457,6 +4457,57 @@
       }
     },
     {
+      "name": "arrow-block-down-lines",
+      "category": "Navigation",
+      "tags": [
+        "download",
+        "lower",
+        "decrease",
+        "sink",
+        "fat arrow",
+        "south"
+      ],
+      "aliases": [],
+      "componentSet": "663:57607",
+      "source": {
+        "regular": "663:57610",
+        "filled": "663:57620"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/arrow-block-down-lines.svg",
+        "filled": "icons/filled/arrow-block-down-lines.svg"
+      },
+      "sha256": {
+        "regular": "01d75bae0869cddbed64a3d89276f29a72db920c0bcaec654005cf585973ed7d",
+        "filled": "ee6532644cd34d70553043e271ad38ec2e3420458c4b19d005355b16f2d1a86f"
+      },
+      "sizes": {
+        "16": {
+          "regular": "4ce309d3bc670ee6c0087fdc82a84ef5dc8ea9344d703d497b6f98a7930f01a6",
+          "filled": "63788a77f530ee366e2295c872b778d0756d36d1b278d98f1af9a573515e1e6f"
+        },
+        "32": {
+          "regular": "72f6b1da833e7b0a51131bd9c586bfd4fdbb5594803b0a5819cfa46ca1f3eff7",
+          "filled": "8e73c729c85ee483acab8d0810a2c4e49824d540bd0264acd3c8038ea3751546"
+        },
+        "48": {
+          "regular": "9f58f02f33bb13086f02e22168e2a5686ef7420639f107e65940dcb2d2503e5a",
+          "filled": "63cac898b50f55849be710886131817a3a8c79b39d77b32cf5e5f5cd43c6188e"
+        },
+        "64": {
+          "regular": "280fd47773c25a7a1869943088ef19e10bd0e7cab86275de64f633441a44d59a",
+          "filled": "3048615ecca903904b6862ead5e1a481d90245cc1ffa29ce9bbde872556071f6"
+        }
+      }
+    },
+    {
       "name": "arrow-block-left",
       "category": "Navigation",
       "tags": [
@@ -4505,6 +4556,57 @@
         "64": {
           "regular": "b4a82a5ff26ba1e354e9e97cfa1e7318be326a63cd41c1a019dfd3506f432ba3",
           "filled": "a2520f58679e107a9d5bc6abb6049296c735b72f9c2c7368faceeabe6dfd01d2"
+        }
+      }
+    },
+    {
+      "name": "arrow-block-left-lines",
+      "category": "Navigation",
+      "tags": [
+        "back",
+        "previous",
+        "return",
+        "rewind",
+        "fat arrow",
+        "west"
+      ],
+      "aliases": [],
+      "componentSet": "663:57688",
+      "source": {
+        "regular": "663:57691",
+        "filled": "663:57701"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/arrow-block-left-lines.svg",
+        "filled": "icons/filled/arrow-block-left-lines.svg"
+      },
+      "sha256": {
+        "regular": "4cb320563282669a76b753a15b3c002f9ebebf0d47db35023ad2695a62c810d8",
+        "filled": "6628799e70f2c117e04c835f12a9860076e7ec22c92cdfe6233966bb09517732"
+      },
+      "sizes": {
+        "16": {
+          "regular": "b3f7820d42b7fca2c6ba2697910bb5ee5449422ac43c673f0c72b90ccc855499",
+          "filled": "37f2452c65ff781446966c1311e44e53c343a8d9d18a6c9883752bf1465297c2"
+        },
+        "32": {
+          "regular": "e8896f5a3cc83c7cb31e57da05a929d9d529cc1a906accd43c6b60c585aba358",
+          "filled": "c71134e6e6daaec0fcfa4d9e0a58260868cdb2ad46d81a7bea4736c2ee6f29eb"
+        },
+        "48": {
+          "regular": "4b15535df0336166710acc2cbea6e3053e077858cf92d9989c75f2960d213f9b",
+          "filled": "a20230f9d060792660d75b2dd1d9868c2d38fe1961630dab00c1b63e54dd5513"
+        },
+        "64": {
+          "regular": "1ca775fad98730c37797a823a89bb8914d4748990d948451648dcb7d6896ef1c",
+          "filled": "99444956609065def599e7d78c849f3f532e91b2028d7bbfd565813132947181"
         }
       }
     },
@@ -4561,6 +4663,57 @@
       }
     },
     {
+      "name": "arrow-block-right-lines",
+      "category": "Navigation",
+      "tags": [
+        "forward",
+        "next",
+        "proceed",
+        "skip",
+        "fat arrow",
+        "east"
+      ],
+      "aliases": [],
+      "componentSet": "663:57769",
+      "source": {
+        "regular": "663:57772",
+        "filled": "663:57782"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/arrow-block-right-lines.svg",
+        "filled": "icons/filled/arrow-block-right-lines.svg"
+      },
+      "sha256": {
+        "regular": "aa2305d3a8ac0e0541f2d48f44c63187c94a893c5da1cad1b767f9b2aab61080",
+        "filled": "3707751f6aa3b41df078ab21f878d0290896023bb211374bd8d5e5decf099292"
+      },
+      "sizes": {
+        "16": {
+          "regular": "e5b50819ffabc2bc9eba0644e8a2fcadacb3ab05ed0e9c4839d3fb73b5647325",
+          "filled": "126e0c5ee5ec99dc3bf7e1198d93e5442b9cf7972507785f75969cadbf0b2613"
+        },
+        "32": {
+          "regular": "20b8c45732004608c1a2e122932f67c1a069e1867001d41c643049934bb6e416",
+          "filled": "129c9cfce090b6d75cf2117d3798e6f0d5775cbe9b851854584344b0c7ad9999"
+        },
+        "48": {
+          "regular": "dc4798e2d6ad37f15891a69f829e8d6a3b27820159d6b46e6d9da60145e1a212",
+          "filled": "1c9d469d2ef75e6ba36a884e7a6734d485637cf221de45f76303bbdc019a28cf"
+        },
+        "64": {
+          "regular": "21a212249b2cbadcf3e63ecb3f84ca6a533036c7c845965aa1a00cdefe22785e",
+          "filled": "758651bde11dbb2fcd57e77d9d4ffa98cb9ab2d1b374a5781736f4db7f47eb41"
+        }
+      }
+    },
+    {
       "name": "arrow-block-up",
       "category": "Navigation",
       "tags": [
@@ -4609,6 +4762,57 @@
         "64": {
           "regular": "f4212056778c9ceca17245f27d90205e1cfb4daedca4fea8a97a9f44236d0a38",
           "filled": "675ef70854e1b8eba47151085d4b2a85fe2ea70ebcb07af53aa899e38e3d5c9f"
+        }
+      }
+    },
+    {
+      "name": "arrow-block-up-lines",
+      "category": "Navigation",
+      "tags": [
+        "upload",
+        "raise",
+        "increase",
+        "priority",
+        "fat arrow",
+        "north"
+      ],
+      "aliases": [],
+      "componentSet": "663:57526",
+      "source": {
+        "regular": "663:57529",
+        "filled": "663:57539"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/arrow-block-up-lines.svg",
+        "filled": "icons/filled/arrow-block-up-lines.svg"
+      },
+      "sha256": {
+        "regular": "75c40620eb94d9c44af5d934c5ca14a5d3460ed8835fbedd89c6b5b7596c673b",
+        "filled": "a263c719cc92ca726d5aa328497fa0d777f1c839ed24ca26a731698f62cbec47"
+      },
+      "sizes": {
+        "16": {
+          "regular": "52d9f1ded43ee83ac835a01a76c2ec642c82a7dbb416d5145de55c21654d2a45",
+          "filled": "da5fd8cf4a48d1fae59cfb6fee637f613227e639c98a7f01a0137dfe15f6b15d"
+        },
+        "32": {
+          "regular": "a9fbc1d4dd0bcb20523e6b2a9f9aa53224c82027a002c7d291ac3f20e81bd57a",
+          "filled": "e78634f3ff954295a9ec8d767933d943682770be87826ac891b1b7edfbdb7ea5"
+        },
+        "48": {
+          "regular": "eb8708d9fed88da43e54983d4790291a11c1f7041e4cf33235b05fa71509826b",
+          "filled": "a275919bec4ba2d5aa113f0d3b6b1798f2b9965bada3fc44c4413412337bed8b"
+        },
+        "64": {
+          "regular": "6e4d95a6f29abba4454223db52b0c1d9f58cd5cefc21e74087ca09efd6ce0cc4",
+          "filled": "9b691dfdaa07e0991dfd8db7752a0e5a2d147f12c235d0dd5e4975dc183ed53e"
         }
       }
     },
@@ -25780,6 +25984,108 @@
         "64": {
           "regular": "b4de1cd87b810d270ef488a72cb1885089198187383ddf4502b9648e7450ad27",
           "filled": "50d7e3c8e2a34611dd558cd5f66808b7311917eba55fa561f0a9255f38c99474"
+        }
+      }
+    },
+    {
+      "name": "chevrons-triple-left",
+      "category": "Navigation",
+      "tags": [
+        "rewind",
+        "fast back",
+        "first",
+        "skip back",
+        "caret",
+        "arrow head"
+      ],
+      "aliases": [],
+      "componentSet": "663:57850",
+      "source": {
+        "regular": "663:57854",
+        "filled": "663:57868"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/chevrons-triple-left.svg",
+        "filled": "icons/filled/chevrons-triple-left.svg"
+      },
+      "sha256": {
+        "regular": "0328b4ba2f9b70a7d9cf1c757f62cff73dd78e7aed7d3d8817bf81188e6911fc",
+        "filled": "20f43f6883b8a0a1e179966649815e2df77d79f2d2d3b5cc08702c9343c37099"
+      },
+      "sizes": {
+        "16": {
+          "regular": "56f492af0baa0874a46cf9b29f5052a69856f04cbfbf6b77e11993f1ac7e1240",
+          "filled": "70b3e1717ca8dd0b06855e4ac321022c9b874fd0069a436e815e27ed26b19250"
+        },
+        "32": {
+          "regular": "5f171fbca491bc1ae536b179dfaa910f326757f5d56b6f5ec3d820c67cfc2b7c",
+          "filled": "2d5176e7ef85894689319bf3a8babe788a40f141f2c39807035701688f2964ef"
+        },
+        "48": {
+          "regular": "0865be81ddc998daeab87c7663b2942c837cc80a1787e7af8727ec18005838c1",
+          "filled": "7755d224dfb32b08cec864c99bfd8148c8afd2efeffb92242107f7366c765d8b"
+        },
+        "64": {
+          "regular": "81a42eb99357516dad73c68392873b20817ea79a169fa7071553790af1319105",
+          "filled": "825c0a9e9d954c0099e2fc6174f2d0411a9bd9912a28974ab30c37edb4e16b23"
+        }
+      }
+    },
+    {
+      "name": "chevrons-triple-right",
+      "category": "Navigation",
+      "tags": [
+        "fast forward",
+        "last",
+        "skip",
+        "next",
+        "caret",
+        "arrow head"
+      ],
+      "aliases": [],
+      "componentSet": "663:57936",
+      "source": {
+        "regular": "663:57940",
+        "filled": "663:57954"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/chevrons-triple-right.svg",
+        "filled": "icons/filled/chevrons-triple-right.svg"
+      },
+      "sha256": {
+        "regular": "5918f2c552ab267b1fa40d0cb603bbe126b030782e5957ef4c37f04547d8ce33",
+        "filled": "e6fe09f3205e77990d3ed7e0a7868f281953eb62c16eac58ca82c9a70eae19b0"
+      },
+      "sizes": {
+        "16": {
+          "regular": "f11f7b3f15d102ddecd7aa32a7461cda76474b568da046d88f435a80589f8c53",
+          "filled": "9be3730a3a6891ad02715d938e8df3922fb521057cb3036d8ce22a30ef5ea807"
+        },
+        "32": {
+          "regular": "56fbb1366aed43d13a223f977831e77d294c5499d504e5b1708a66079a36b459",
+          "filled": "5d9b33372f03d9a05cc36650576d5eab07da2e15239a990100eed432816d57d2"
+        },
+        "48": {
+          "regular": "1b97f34aa259308e12b6d2d916ee93ceba5617a8b861881bff4ab8519c6cd134",
+          "filled": "5f21cfe22278c841fffbbecded5f8e8874cb314964358cfe5d172319e2927c96"
+        },
+        "64": {
+          "regular": "c6f2115a01149ee02bab0542ad757a750410a6a64f2a0c2788f87ea1582de1ab",
+          "filled": "72ff847ab4ad5274ef724d0504c309f0452886c7b727257080ff914bc84b93e9"
         }
       }
     },
@@ -90902,6 +91208,57 @@
         "64": {
           "regular": "34306bc81a53a4a044da419a40e68fb2f9e8461136838e22a06ce70052363ddd",
           "filled": "aca7294ef8e60a01adddc46fe03332f66a18d48efba8ea3de0dd5240700f1ce0"
+        }
+      }
+    },
+    {
+      "name": "stage-chain",
+      "category": "Workspace",
+      "tags": [
+        "pipeline",
+        "workflow",
+        "process",
+        "steps",
+        "milestone",
+        "phase"
+      ],
+      "aliases": [],
+      "componentSet": "663:58023",
+      "source": {
+        "regular": "663:58026",
+        "filled": "663:58036"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/stage-chain.svg",
+        "filled": "icons/filled/stage-chain.svg"
+      },
+      "sha256": {
+        "regular": "904cceeff9f2349689ea9c2145a107d15c600c986ec0f383c815a24bdef504f2",
+        "filled": "c4d8dd2ead86423b4fa1e5fca71c216f4779d6f24529b6102580ac47955bb5b0"
+      },
+      "sizes": {
+        "16": {
+          "regular": "0bc5e4911378f468acb72279d7cec683b69f42d843661451c974d0d14c13ddd4",
+          "filled": "f5ac007569fe747e8585a23349b7a21f7679868b5c91267376dda6423981c92b"
+        },
+        "32": {
+          "regular": "d557267374a08e0f18d1cf5595ca530e7340eb19a244b76672a16995145d36b7",
+          "filled": "d79069e0fc16c4d2399d4d65bae69f62afc9207d5ca38a51f885d5f2f9c986bc"
+        },
+        "48": {
+          "regular": "6334af3aef771b04f17b63f4a65f292e09a2400e76050cf03f47c9b5e3bad148",
+          "filled": "67f6d1e6071196516d0f542115a1bce86b1257913126c8b6cdf2f29f4f684832"
+        },
+        "64": {
+          "regular": "9c90cb4bbc4ce3891c3ca84646f70d629748039e2190d755a23fc8c6f8d70389",
+          "filled": "e718e2b5c85af37a28623c13431b75160635f6afa296b9b63f4d07b9066244a5"
         }
       }
     },

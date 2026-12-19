@@ -94,6 +94,8 @@ function navigation(name, all) {
     const fixed = frame === 'block' ? 0 : frame === 'circle-broken' ? 2 : 1;
     return [follow(all.slice(fixed), diagonal ? `${axis}-${diagonal}` : axis, fixed ? 1.25 : 1.05)];
   }
+  match = /^arrow-block-(down|left|right|up)-lines$/.exec(name);
+  if (match) return [follow([0], match[1], 1.05)];
   match = /^arrow-(up|right|down|left)-to-line$/.exec(name);
   if (match) return [follow([0, 1], match[1], 1.4)];
   match = /^arrows-(up|right|down|left)$/.exec(name);
