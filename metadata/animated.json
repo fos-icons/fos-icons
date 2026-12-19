@@ -4,6 +4,7 @@
   "animateWeather": true,
   "animateWorkspace": true,
   "animateNavigationAndCommunication": true,
+  "navigationPlaceMotion": ["anchor", "barn", "beach-umbrella", "bed", "bridge", "broom", "building", "building-apartment", "building-bank", "building-government", "building-office", "building-store", "buildings", "castle", "compass", "compass-square", "door", "elevator", "factory", "fence", "ferris-wheel", "flag", "globe", "globe-americas", "globe-slated", "home", "home-cabin", "home-database", "home-door", "home-garage", "home-open", "home-profile", "home-signal", "home-smile", "home-user", "home-wifi", "home-window", "hotel", "lighthouse", "map", "marker-pin", "marker-pin-add", "monument", "pin", "route", "school", "signpost", "signpost-double", "sofa", "stadium", "tent", "toilet", "unpin", "warehouse", "washing-machine", "water-tower"],
   "animateDataCommerce": true,
   "animateCharacters": true,
   "deviceMotion": [
