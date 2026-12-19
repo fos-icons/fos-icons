@@ -105,7 +105,7 @@ export async function buildAnimated(root = ROOT) {
         out[name] = animateModifiers(name, source, composition);
         continue;
       }
-      const { svg, motions, artwork, roll } = directionMotion(name, spec.navigationPlaceMotion?.includes(name) ? 'Navigation Arrows' : category, source);
+      const { svg, motions, artwork, roll } = directionMotion(name, spec.navigationPlaceMotion?.includes(name) ? 'Arrows' : category, source);
       const animated = artwork ?? animateSvg(name, svg, { split: true, motions, roll }, {}, { speed: true, easing: catalogEasing });
       out[name] = name === 'inbox-full' || name === 'mail-letter' ? clipPaper(animated, name)
         : name === 'at-sign' || name === 'voicemail' ? holdPenDrawing(animated, source, name) : animated;

@@ -4,7 +4,7 @@ import { scopeArtworkIds } from './animate-modifiers.mjs';
 import { catalogEasing } from './catalog-motion.mjs';
 import { wifiSignal } from './wifi-motion.mjs';
 
-export const directionCategories = ['Navigation Arrows', 'Communication'];
+export const directionCategories = ['Arrows', 'Communication'];
 
 const dur = 2.4;
 const ease = 'cubic-bezier(.26,.65,.38,1)';
@@ -366,7 +366,7 @@ export function directionMotion(name, category, regular) {
     : penPaths[name] ? singleStroke(regular, penPaths[name]) : regular;
   const parts = parseParts(svg, { split: true });
   const all = parts.map((_, i) => i);
-  const motions = category === 'Navigation Arrows' ? navigation(name, all) : communication(name, all);
+  const motions = category === 'Arrows' ? navigation(name, all) : communication(name, all);
   if (!motions?.length || motions.some(({ parts: indices, type }) => !indices.length
     || indices.some((index) => !parts[index] || (type === 'draw' && !/\bstroke=/.test(parts[index].attrs))))) {
     throw new Error(`Missing or invalid ${category} motion for ${name}`);

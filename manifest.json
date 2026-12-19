@@ -4100,7 +4100,7 @@
     },
     {
       "name": "arrow-autofit-down",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "direction",
         "south",
@@ -4151,7 +4151,7 @@
     },
     {
       "name": "arrow-autofit-height",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "direction",
         "resize",
@@ -4202,7 +4202,7 @@
     },
     {
       "name": "arrow-autofit-left",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "direction",
         "west",
@@ -4253,7 +4253,7 @@
     },
     {
       "name": "arrow-autofit-right",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "direction",
         "east",
@@ -4304,7 +4304,7 @@
     },
     {
       "name": "arrow-autofit-up",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "direction",
         "north",
@@ -4355,7 +4355,7 @@
     },
     {
       "name": "arrow-autofit-width",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "direction",
         "resize",
@@ -4406,7 +4406,7 @@
     },
     {
       "name": "arrow-block-down",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "download",
         "descend",
@@ -4458,7 +4458,7 @@
     },
     {
       "name": "arrow-block-down-lines",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "download",
         "lower",
@@ -4509,7 +4509,7 @@
     },
     {
       "name": "arrow-block-left",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "back",
         "previous",
@@ -4561,7 +4561,7 @@
     },
     {
       "name": "arrow-block-left-lines",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "back",
         "previous",
@@ -4612,7 +4612,7 @@
     },
     {
       "name": "arrow-block-right",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "next",
         "forward",
@@ -4664,7 +4664,7 @@
     },
     {
       "name": "arrow-block-right-lines",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "forward",
         "next",
@@ -4715,7 +4715,7 @@
     },
     {
       "name": "arrow-block-up",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "upload",
         "ascend",
@@ -4767,7 +4767,7 @@
     },
     {
       "name": "arrow-block-up-lines",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "upload",
         "raise",
@@ -4818,7 +4818,7 @@
     },
     {
       "name": "arrow-circle-broken-down",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "download",
         "descend",
@@ -4868,7 +4868,7 @@
     },
     {
       "name": "arrow-circle-broken-down-left",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "southwest",
         "diagonal",
@@ -4918,7 +4918,7 @@
     },
     {
       "name": "arrow-circle-broken-down-right",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "southeast",
         "diagonal",
@@ -4968,7 +4968,7 @@
     },
     {
       "name": "arrow-circle-broken-left",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "back",
         "previous",
@@ -5018,7 +5018,7 @@
     },
     {
       "name": "arrow-circle-broken-right",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "next",
         "forward",
@@ -5068,7 +5068,7 @@
     },
     {
       "name": "arrow-circle-broken-up",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "upload",
         "ascend",
@@ -5118,7 +5118,7 @@
     },
     {
       "name": "arrow-circle-broken-up-left",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "northwest",
         "diagonal",
@@ -5168,7 +5168,7 @@
     },
     {
       "name": "arrow-circle-broken-up-right",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "northeast",
         "diagonal",
@@ -5218,7 +5218,7 @@
     },
     {
       "name": "arrow-circle-down",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "download",
         "descend",
@@ -5268,7 +5268,7 @@
     },
     {
       "name": "arrow-circle-down-left",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "southwest",
         "diagonal",
@@ -5318,7 +5318,7 @@
     },
     {
       "name": "arrow-circle-down-right",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "southeast",
         "diagonal",
@@ -5368,7 +5368,7 @@
     },
     {
       "name": "arrow-circle-left",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "back",
         "previous",
@@ -5418,7 +5418,7 @@
     },
     {
       "name": "arrow-circle-right",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "next",
         "forward",
@@ -5468,7 +5468,7 @@
     },
     {
       "name": "arrow-circle-up",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "upload",
         "ascend",
@@ -5518,7 +5518,7 @@
     },
     {
       "name": "arrow-circle-up-left",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "northwest",
         "diagonal",
@@ -5568,7 +5568,7 @@
     },
     {
       "name": "arrow-circle-up-right",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "northeast",
         "diagonal",
@@ -5618,7 +5618,7 @@
     },
     {
       "name": "arrow-down",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "download",
         "descend",
@@ -5670,7 +5670,7 @@
     },
     {
       "name": "arrow-down-dashed",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "direction",
         "south",
@@ -5722,7 +5722,7 @@
     },
     {
       "name": "arrow-down-left",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "southwest",
         "diagonal",
@@ -5773,7 +5773,7 @@
     },
     {
       "name": "arrow-down-right",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "southeast",
         "diagonal",
@@ -5824,7 +5824,7 @@
     },
     {
       "name": "arrow-down-to-line",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "bottom",
         "end",
@@ -5875,7 +5875,7 @@
     },
     {
       "name": "arrow-enter",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "sign in",
         "log in",
@@ -5926,7 +5926,7 @@
     },
     {
       "name": "arrow-exit",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "sign out",
         "log out",
@@ -5978,7 +5978,7 @@
     },
     {
       "name": "arrow-left",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "back",
         "previous",
@@ -6029,7 +6029,7 @@
     },
     {
       "name": "arrow-left-dashed",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "direction",
         "west",
@@ -6081,7 +6081,7 @@
     },
     {
       "name": "arrow-left-to-line",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "start",
         "beginning",
@@ -6132,7 +6132,7 @@
     },
     {
       "name": "arrow-merge",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "combine",
         "join",
@@ -6184,7 +6184,7 @@
     },
     {
       "name": "arrow-move-down",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "direction",
         "south",
@@ -6235,7 +6235,7 @@
     },
     {
       "name": "arrow-move-down-x",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "direction",
         "south",
@@ -6286,7 +6286,7 @@
     },
     {
       "name": "arrow-move-left",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "direction",
         "west",
@@ -6337,7 +6337,7 @@
     },
     {
       "name": "arrow-move-left-x",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "direction",
         "west",
@@ -6388,7 +6388,7 @@
     },
     {
       "name": "arrow-move-right",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "direction",
         "east",
@@ -6439,7 +6439,7 @@
     },
     {
       "name": "arrow-move-right-x",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "direction",
         "east",
@@ -6490,7 +6490,7 @@
     },
     {
       "name": "arrow-move-up",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "direction",
         "north",
@@ -6541,7 +6541,7 @@
     },
     {
       "name": "arrow-move-up-x",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "direction",
         "north",
@@ -6592,7 +6592,7 @@
     },
     {
       "name": "arrow-ramp-left",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "direction",
         "west",
@@ -6644,7 +6644,7 @@
     },
     {
       "name": "arrow-ramp-left-2",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "direction",
         "west",
@@ -6696,7 +6696,7 @@
     },
     {
       "name": "arrow-ramp-left-3",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "direction",
         "west",
@@ -6748,7 +6748,7 @@
     },
     {
       "name": "arrow-ramp-right",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "direction",
         "east",
@@ -6800,7 +6800,7 @@
     },
     {
       "name": "arrow-ramp-right-2",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "direction",
         "east",
@@ -6852,7 +6852,7 @@
     },
     {
       "name": "arrow-ramp-right-3",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "direction",
         "east",
@@ -6904,7 +6904,7 @@
     },
     {
       "name": "arrow-right",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "next",
         "forward",
@@ -6955,7 +6955,7 @@
     },
     {
       "name": "arrow-right-bar",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "direction",
         "east",
@@ -7006,7 +7006,7 @@
     },
     {
       "name": "arrow-right-circle",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "direction",
         "east",
@@ -7058,7 +7058,7 @@
     },
     {
       "name": "arrow-right-dashed",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "direction",
         "east",
@@ -7110,7 +7110,7 @@
     },
     {
       "name": "arrow-right-from-arc",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "direction",
         "east",
@@ -7161,7 +7161,7 @@
     },
     {
       "name": "arrow-right-rhombus",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "direction",
         "east",
@@ -7213,7 +7213,7 @@
     },
     {
       "name": "arrow-right-square",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "direction",
         "east",
@@ -7265,7 +7265,7 @@
     },
     {
       "name": "arrow-right-tail",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "direction",
         "east",
@@ -7316,7 +7316,7 @@
     },
     {
       "name": "arrow-right-to-arc",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "direction",
         "east",
@@ -7367,7 +7367,7 @@
     },
     {
       "name": "arrow-right-to-line",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "end",
         "last",
@@ -7418,7 +7418,7 @@
     },
     {
       "name": "arrow-rotary-first-left",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "direction",
         "west",
@@ -7470,7 +7470,7 @@
     },
     {
       "name": "arrow-rotary-first-right",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "direction",
         "east",
@@ -7522,7 +7522,7 @@
     },
     {
       "name": "arrow-rotary-last-left",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "direction",
         "west",
@@ -7574,7 +7574,7 @@
     },
     {
       "name": "arrow-rotary-last-right",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "direction",
         "east",
@@ -7626,7 +7626,7 @@
     },
     {
       "name": "arrow-rotary-left",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "direction",
         "west",
@@ -7678,7 +7678,7 @@
     },
     {
       "name": "arrow-rotary-right",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "direction",
         "east",
@@ -7730,7 +7730,7 @@
     },
     {
       "name": "arrow-rotary-straight",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "direction",
         "roundabout",
@@ -7780,7 +7780,7 @@
     },
     {
       "name": "arrow-roundabout-left",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "direction",
         "west",
@@ -7832,7 +7832,7 @@
     },
     {
       "name": "arrow-roundabout-right",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "direction",
         "east",
@@ -7884,7 +7884,7 @@
     },
     {
       "name": "arrow-sharp-turn-left",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "direction",
         "west",
@@ -7934,7 +7934,7 @@
     },
     {
       "name": "arrow-sharp-turn-right",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "direction",
         "east",
@@ -7984,7 +7984,7 @@
     },
     {
       "name": "arrow-sort-down",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "descending",
         "order",
@@ -8036,7 +8036,7 @@
     },
     {
       "name": "arrow-sort-up",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "ascending",
         "order",
@@ -8088,7 +8088,7 @@
     },
     {
       "name": "arrow-split",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "branch",
         "fork",
@@ -8140,7 +8140,7 @@
     },
     {
       "name": "arrow-square-down",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "download",
         "descend",
@@ -8190,7 +8190,7 @@
     },
     {
       "name": "arrow-square-down-left",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "southwest",
         "diagonal",
@@ -8240,7 +8240,7 @@
     },
     {
       "name": "arrow-square-down-right",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "southeast",
         "diagonal",
@@ -8290,7 +8290,7 @@
     },
     {
       "name": "arrow-square-left",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "back",
         "previous",
@@ -8340,7 +8340,7 @@
     },
     {
       "name": "arrow-square-right",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "next",
         "forward",
@@ -8390,7 +8390,7 @@
     },
     {
       "name": "arrow-square-up",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "upload",
         "ascend",
@@ -8440,7 +8440,7 @@
     },
     {
       "name": "arrow-square-up-left",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "northwest",
         "diagonal",
@@ -8490,7 +8490,7 @@
     },
     {
       "name": "arrow-square-up-right",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "northeast",
         "diagonal",
@@ -8540,7 +8540,7 @@
     },
     {
       "name": "arrow-squares-up-right",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "open",
         "external",
@@ -8591,7 +8591,7 @@
     },
     {
       "name": "arrow-turn-down-left",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "return",
         "enter key",
@@ -8643,7 +8643,7 @@
     },
     {
       "name": "arrow-turn-down-right",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "corner",
         "elbow",
@@ -8695,7 +8695,7 @@
     },
     {
       "name": "arrow-turn-left-down",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "corner",
         "elbow",
@@ -8746,7 +8746,7 @@
     },
     {
       "name": "arrow-turn-left-up",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "corner",
         "elbow",
@@ -8797,7 +8797,7 @@
     },
     {
       "name": "arrow-turn-right-down",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "corner",
         "elbow",
@@ -8848,7 +8848,7 @@
     },
     {
       "name": "arrow-turn-right-up",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "corner",
         "elbow",
@@ -8899,7 +8899,7 @@
     },
     {
       "name": "arrow-turn-up-left",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "corner",
         "elbow",
@@ -8950,7 +8950,7 @@
     },
     {
       "name": "arrow-turn-up-right",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "corner",
         "elbow",
@@ -9001,7 +9001,7 @@
     },
     {
       "name": "arrow-up",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "north",
         "upload",
@@ -9053,7 +9053,7 @@
     },
     {
       "name": "arrow-up-bar",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "direction",
         "north",
@@ -9104,7 +9104,7 @@
     },
     {
       "name": "arrow-up-circle",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "direction",
         "north",
@@ -9156,7 +9156,7 @@
     },
     {
       "name": "arrow-up-dashed",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "direction",
         "north",
@@ -9208,7 +9208,7 @@
     },
     {
       "name": "arrow-up-from-arc",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "direction",
         "north",
@@ -9259,7 +9259,7 @@
     },
     {
       "name": "arrow-up-left",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "north west",
         "diagonal",
@@ -9309,7 +9309,7 @@
     },
     {
       "name": "arrow-up-left-circle",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "direction",
         "north",
@@ -9360,7 +9360,7 @@
     },
     {
       "name": "arrow-up-rhombus",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "direction",
         "north",
@@ -9412,7 +9412,7 @@
     },
     {
       "name": "arrow-up-right",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "north east",
         "diagonal",
@@ -9464,7 +9464,7 @@
     },
     {
       "name": "arrow-up-right-circle",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "direction",
         "north",
@@ -9515,7 +9515,7 @@
     },
     {
       "name": "arrow-up-square",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "direction",
         "north",
@@ -9567,7 +9567,7 @@
     },
     {
       "name": "arrow-up-tail",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "direction",
         "north",
@@ -9618,7 +9618,7 @@
     },
     {
       "name": "arrow-up-to-arc",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "direction",
         "north",
@@ -9669,7 +9669,7 @@
     },
     {
       "name": "arrow-up-to-line",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "top",
         "start",
@@ -9720,7 +9720,7 @@
     },
     {
       "name": "arrow-uturn-down",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "turn back",
         "return",
@@ -9770,7 +9770,7 @@
     },
     {
       "name": "arrow-uturn-left",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "undo",
         "reverse",
@@ -9821,7 +9821,7 @@
     },
     {
       "name": "arrow-uturn-right",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "redo",
         "reverse",
@@ -9872,7 +9872,7 @@
     },
     {
       "name": "arrow-uturn-up",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "turn back",
         "return",
@@ -9922,7 +9922,7 @@
     },
     {
       "name": "arrow-wave-left-down",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "direction",
         "west",
@@ -9973,7 +9973,7 @@
     },
     {
       "name": "arrow-wave-left-up",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "direction",
         "west",
@@ -10024,7 +10024,7 @@
     },
     {
       "name": "arrow-wave-right",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "squiggle",
         "flow",
@@ -10075,7 +10075,7 @@
     },
     {
       "name": "arrow-wave-right-down",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "direction",
         "east",
@@ -10126,7 +10126,7 @@
     },
     {
       "name": "arrow-wave-right-up",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "direction",
         "east",
@@ -10177,7 +10177,7 @@
     },
     {
       "name": "arrow-zig-zag",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "direction",
         "zigzag",
@@ -10226,7 +10226,7 @@
     },
     {
       "name": "arrows-cross",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "arrow",
         "direction",
@@ -10275,7 +10275,7 @@
     },
     {
       "name": "arrows-diagonal",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "expand",
         "resize",
@@ -10326,7 +10326,7 @@
     },
     {
       "name": "arrows-diagonal-minimize",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "arrow",
         "direction",
@@ -10376,7 +10376,7 @@
     },
     {
       "name": "arrows-diagonal-minimize-2",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "arrow",
         "direction",
@@ -10426,7 +10426,7 @@
     },
     {
       "name": "arrows-diagonal-reverse",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "expand",
         "resize",
@@ -10477,7 +10477,7 @@
     },
     {
       "name": "arrows-diagonal-square",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "expand",
         "resize",
@@ -10527,7 +10527,7 @@
     },
     {
       "name": "arrows-diff",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "arrow",
         "direction",
@@ -10576,7 +10576,7 @@
     },
     {
       "name": "arrows-double-ne-sw",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "arrow",
         "direction",
@@ -10626,7 +10626,7 @@
     },
     {
       "name": "arrows-double-nw-se",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "arrow",
         "direction",
@@ -10676,7 +10676,7 @@
     },
     {
       "name": "arrows-double-se-nw",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "arrow",
         "direction",
@@ -10726,7 +10726,7 @@
     },
     {
       "name": "arrows-double-sw-ne",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "arrow",
         "direction",
@@ -10776,7 +10776,7 @@
     },
     {
       "name": "arrows-down",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "south",
         "double arrow",
@@ -10827,7 +10827,7 @@
     },
     {
       "name": "arrows-fit-horizontal",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "resize",
         "shrink",
@@ -10879,7 +10879,7 @@
     },
     {
       "name": "arrows-fit-vertical",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "resize",
         "shrink",
@@ -10931,7 +10931,7 @@
     },
     {
       "name": "arrows-horizontal",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "left right",
         "resize",
@@ -10983,7 +10983,7 @@
     },
     {
       "name": "arrows-left",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "west",
         "double arrow",
@@ -11034,7 +11034,7 @@
     },
     {
       "name": "arrows-right",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "east",
         "double arrow",
@@ -11085,7 +11085,7 @@
     },
     {
       "name": "arrows-swap-horizontal",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "exchange",
         "switch",
@@ -11136,7 +11136,7 @@
     },
     {
       "name": "arrows-swap-vertical",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "exchange",
         "switch",
@@ -11187,7 +11187,7 @@
     },
     {
       "name": "arrows-swap-vertical-circle",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "sort",
         "reorder",
@@ -11237,7 +11237,7 @@
     },
     {
       "name": "arrows-swap-vertical-square",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "sort",
         "reorder",
@@ -11287,7 +11287,7 @@
     },
     {
       "name": "arrows-to-circle",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "focus",
         "converge",
@@ -11338,7 +11338,7 @@
     },
     {
       "name": "arrows-triangle",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "recycle",
         "recycling",
@@ -11390,7 +11390,7 @@
     },
     {
       "name": "arrows-up",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "north",
         "double arrow",
@@ -11441,7 +11441,7 @@
     },
     {
       "name": "arrows-vertical",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "up down",
         "resize",
@@ -11493,7 +11493,7 @@
     },
     {
       "name": "arrows-vertical-circle",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "resize",
         "height",
@@ -11543,7 +11543,7 @@
     },
     {
       "name": "arrows-vertical-square",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "resize",
         "height",
@@ -21892,7 +21892,7 @@
     },
     {
       "name": "caret-down",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "triangle",
         "dropdown",
@@ -21943,7 +21943,7 @@
     },
     {
       "name": "caret-left",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "triangle",
         "back",
@@ -21994,7 +21994,7 @@
     },
     {
       "name": "caret-right",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "triangle",
         "forward",
@@ -22045,7 +22045,7 @@
     },
     {
       "name": "caret-up",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "triangle",
         "collapse",
@@ -24735,7 +24735,7 @@
     },
     {
       "name": "chevron-circle-down",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "caret",
         "expand",
@@ -24786,7 +24786,7 @@
     },
     {
       "name": "chevron-circle-left",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "caret",
         "back",
@@ -24836,7 +24836,7 @@
     },
     {
       "name": "chevron-circle-right",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "caret",
         "next",
@@ -24886,7 +24886,7 @@
     },
     {
       "name": "chevron-circle-up",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "caret",
         "collapse",
@@ -24937,7 +24937,7 @@
     },
     {
       "name": "chevron-down",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "caret",
         "angle bracket",
@@ -24989,7 +24989,7 @@
     },
     {
       "name": "chevron-large-down",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "caret",
         "arrow head",
@@ -25042,7 +25042,7 @@
     },
     {
       "name": "chevron-large-left",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "caret",
         "arrow head",
@@ -25095,7 +25095,7 @@
     },
     {
       "name": "chevron-large-right",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "caret",
         "arrow head",
@@ -25148,7 +25148,7 @@
     },
     {
       "name": "chevron-large-up",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "caret",
         "arrow head",
@@ -25201,7 +25201,7 @@
     },
     {
       "name": "chevron-left",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "caret",
         "angle bracket",
@@ -25253,7 +25253,7 @@
     },
     {
       "name": "chevron-outline-down",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "caret",
         "arrow head",
@@ -25306,7 +25306,7 @@
     },
     {
       "name": "chevron-outline-left",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "caret",
         "arrow head",
@@ -25359,7 +25359,7 @@
     },
     {
       "name": "chevron-outline-right",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "caret",
         "arrow head",
@@ -25412,7 +25412,7 @@
     },
     {
       "name": "chevron-outline-up",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "caret",
         "arrow head",
@@ -25465,7 +25465,7 @@
     },
     {
       "name": "chevron-right",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "caret",
         "angle bracket",
@@ -25517,7 +25517,7 @@
     },
     {
       "name": "chevron-selector-horizontal",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "caret",
         "angle brackets",
@@ -25569,7 +25569,7 @@
     },
     {
       "name": "chevron-selector-vertical",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "caret",
         "up down",
@@ -25621,7 +25621,7 @@
     },
     {
       "name": "chevron-square-down",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "caret",
         "expand",
@@ -25672,7 +25672,7 @@
     },
     {
       "name": "chevron-square-left",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "caret",
         "back",
@@ -25722,7 +25722,7 @@
     },
     {
       "name": "chevron-square-right",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "caret",
         "next",
@@ -25772,7 +25772,7 @@
     },
     {
       "name": "chevron-square-up",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "caret",
         "collapse",
@@ -25823,7 +25823,7 @@
     },
     {
       "name": "chevron-up",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "caret",
         "angle bracket",
@@ -25875,7 +25875,7 @@
     },
     {
       "name": "chevrons-circle-down",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "scroll down",
         "expand",
@@ -25925,7 +25925,7 @@
     },
     {
       "name": "chevrons-collapse-horizontal",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "shrink",
         "narrow",
@@ -25975,7 +25975,7 @@
     },
     {
       "name": "chevrons-collapse-vertical",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "merge",
         "fold",
@@ -26026,7 +26026,7 @@
     },
     {
       "name": "chevrons-down",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "double chevron",
         "double caret",
@@ -26077,7 +26077,7 @@
     },
     {
       "name": "chevrons-left",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "double chevron",
         "double caret",
@@ -26129,7 +26129,7 @@
     },
     {
       "name": "chevrons-right",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "double chevron",
         "double caret",
@@ -26181,7 +26181,7 @@
     },
     {
       "name": "chevrons-square-down",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "scroll down",
         "expand",
@@ -26231,7 +26231,7 @@
     },
     {
       "name": "chevrons-square-left",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "rewind",
         "previous",
@@ -26281,7 +26281,7 @@
     },
     {
       "name": "chevrons-triple-left",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "rewind",
         "fast back",
@@ -26332,7 +26332,7 @@
     },
     {
       "name": "chevrons-triple-right",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "fast forward",
         "last",
@@ -26383,7 +26383,7 @@
     },
     {
       "name": "chevrons-up",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "double chevron",
         "double caret",
@@ -30053,7 +30053,7 @@
     },
     {
       "name": "collapse",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "shrink",
         "minimize",
@@ -30105,7 +30105,7 @@
     },
     {
       "name": "collapse-circle",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "minimize",
         "shrink",
@@ -30155,7 +30155,7 @@
     },
     {
       "name": "collapse-circle-reverse",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "expand",
         "fullscreen",
@@ -30205,7 +30205,7 @@
     },
     {
       "name": "collapse-dot",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "focus",
         "center",
@@ -30256,7 +30256,7 @@
     },
     {
       "name": "collapse-four",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "minimize",
         "shrink",
@@ -30306,7 +30306,7 @@
     },
     {
       "name": "collapse-reverse",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "expand",
         "fullscreen",
@@ -30356,7 +30356,7 @@
     },
     {
       "name": "collapse-square",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "minimize",
         "shrink",
@@ -30406,7 +30406,7 @@
     },
     {
       "name": "collapse-square-reverse",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "expand",
         "fullscreen",
@@ -38895,7 +38895,7 @@
     },
     {
       "name": "expand",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "enlarge",
         "fullscreen",
@@ -71260,7 +71260,7 @@
     },
     {
       "name": "move",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "drag",
         "pan",
@@ -71642,7 +71642,7 @@
     },
     {
       "name": "navigation-pointer",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "compass",
         "gps",
@@ -71694,7 +71694,7 @@
     },
     {
       "name": "navigation-pointer-off",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "gps off",
         "location off",
@@ -81303,7 +81303,7 @@
     },
     {
       "name": "redo",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "forward",
         "repeat",
@@ -81405,7 +81405,7 @@
     },
     {
       "name": "refresh",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "reload",
         "sync",
@@ -81456,7 +81456,7 @@
     },
     {
       "name": "refresh-off",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "sync disabled",
         "reload",
@@ -81771,7 +81771,7 @@
     },
     {
       "name": "repeat",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "loop",
         "replay",
@@ -81822,7 +81822,7 @@
     },
     {
       "name": "repeat-off",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "loop",
         "replay",
@@ -81873,7 +81873,7 @@
     },
     {
       "name": "repeat-one",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "loop",
         "single",
@@ -81975,7 +81975,7 @@
     },
     {
       "name": "resize-horizontal",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "width",
         "column",
@@ -82026,7 +82026,7 @@
     },
     {
       "name": "resize-vertical",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "height",
         "row",
@@ -82741,7 +82741,7 @@
     },
     {
       "name": "rotate-clockwise",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "turn right",
         "spin",
@@ -82792,7 +82792,7 @@
     },
     {
       "name": "rotate-counterclockwise",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "turn left",
         "spin",
@@ -88057,7 +88057,7 @@
     },
     {
       "name": "shuffle",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "random",
         "randomize",
@@ -88109,7 +88109,7 @@
     },
     {
       "name": "shuffle-off",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "random",
         "order",
@@ -97801,7 +97801,7 @@
     },
     {
       "name": "trend-down",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "decrease",
         "decline",
@@ -97853,7 +97853,7 @@
     },
     {
       "name": "trend-up",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "increase",
         "growth",
@@ -99137,7 +99137,7 @@
     },
     {
       "name": "undo",
-      "category": "Navigation Arrows",
+      "category": "Arrows",
       "tags": [
         "revert",
         "back",

@@ -534,7 +534,7 @@ test('Navigation and Communication are fully animated and retain the Regular pos
     fitTo: { mode: 'width', value: 72 },
   }).render().pixels;
   const { navigationPlaceMotion } = JSON.parse(await readFile(new URL('../metadata/animated.json', import.meta.url), 'utf8'));
-  for (const { name } of icons.filter(({ category, name }) => ['Navigation Arrows', 'Communication'].includes(category) || navigationPlaceMotion.includes(name))) {
+  for (const { name } of icons.filter(({ category, name }) => ['Arrows', 'Communication'].includes(category) || navigationPlaceMotion.includes(name))) {
     const svg = built[name];
     assert.match(svg, new RegExp(`@keyframes fa-${name}-`), name);
     assert.match(svg, /prefers-reduced-motion:reduce/, name);
