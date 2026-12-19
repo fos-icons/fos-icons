@@ -212,7 +212,7 @@
     },
     {
       "name": "air-balloon",
-      "category": "Transport & space",
+      "category": "Transport & Buildings",
       "tags": [
         "hot air balloon",
         "travel",
@@ -238,7 +238,7 @@
     },
     {
       "name": "aircraft-carrier",
-      "category": "Transport & space",
+      "category": "Transport & Buildings",
       "tags": [
         "warship",
         "navy",
@@ -434,7 +434,7 @@
     },
     {
       "name": "alien",
-      "category": "Transport & space",
+      "category": "Transport & Buildings",
       "tags": [
         "ufo",
         "extraterrestrial",
@@ -679,7 +679,7 @@
     },
     {
       "name": "anchor",
-      "category": "Navigation",
+      "category": "Transport & Buildings",
       "tags": [
         "ship",
         "boat",
@@ -1055,7 +1055,7 @@
     },
     {
       "name": "armored-vehicle",
-      "category": "Transport & space",
+      "category": "Transport & Buildings",
       "tags": [
         "tank",
         "military",
@@ -1069,7 +1069,7 @@
     },
     {
       "name": "arrow-autofit-down",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "direction",
         "south",
@@ -1082,7 +1082,7 @@
     },
     {
       "name": "arrow-autofit-height",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "direction",
         "resize",
@@ -1095,7 +1095,7 @@
     },
     {
       "name": "arrow-autofit-left",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "direction",
         "west",
@@ -1108,7 +1108,7 @@
     },
     {
       "name": "arrow-autofit-right",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "direction",
         "east",
@@ -1121,7 +1121,7 @@
     },
     {
       "name": "arrow-autofit-up",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "direction",
         "north",
@@ -1134,7 +1134,7 @@
     },
     {
       "name": "arrow-autofit-width",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "direction",
         "resize",
@@ -1147,7 +1147,7 @@
     },
     {
       "name": "arrow-block-down",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "download",
         "descend",
@@ -1161,7 +1161,7 @@
     },
     {
       "name": "arrow-block-down-lines",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "download",
         "lower",
@@ -1174,7 +1174,7 @@
     },
     {
       "name": "arrow-block-left",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "back",
         "previous",
@@ -1188,7 +1188,7 @@
     },
     {
       "name": "arrow-block-left-lines",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "back",
         "previous",
@@ -1201,7 +1201,7 @@
     },
     {
       "name": "arrow-block-right",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "next",
         "forward",
@@ -1215,7 +1215,7 @@
     },
     {
       "name": "arrow-block-right-lines",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "forward",
         "next",
@@ -1228,7 +1228,7 @@
     },
     {
       "name": "arrow-block-up",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "upload",
         "ascend",
@@ -1242,7 +1242,7 @@
     },
     {
       "name": "arrow-block-up-lines",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "upload",
         "raise",
@@ -1255,7 +1255,7 @@
     },
     {
       "name": "arrow-circle-broken-down",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "download",
         "descend",
@@ -1267,7 +1267,7 @@
     },
     {
       "name": "arrow-circle-broken-down-left",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "southwest",
         "diagonal",
@@ -1279,7 +1279,7 @@
     },
     {
       "name": "arrow-circle-broken-down-right",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "southeast",
         "diagonal",
@@ -1291,7 +1291,7 @@
     },
     {
       "name": "arrow-circle-broken-left",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "back",
         "previous",
@@ -1303,7 +1303,7 @@
     },
     {
       "name": "arrow-circle-broken-right",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "next",
         "forward",
@@ -1315,7 +1315,7 @@
     },
     {
       "name": "arrow-circle-broken-up",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "upload",
         "ascend",
@@ -1327,7 +1327,7 @@
     },
     {
       "name": "arrow-circle-broken-up-left",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "northwest",
         "diagonal",
@@ -1339,7 +1339,7 @@
     },
     {
       "name": "arrow-circle-broken-up-right",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "northeast",
         "diagonal",
@@ -1351,7 +1351,7 @@
     },
     {
       "name": "arrow-circle-down",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "download",
         "descend",
@@ -1363,7 +1363,7 @@
     },
     {
       "name": "arrow-circle-down-left",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "southwest",
         "diagonal",
@@ -1375,7 +1375,7 @@
     },
     {
       "name": "arrow-circle-down-right",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "southeast",
         "diagonal",
@@ -1387,7 +1387,7 @@
     },
     {
       "name": "arrow-circle-left",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "back",
         "previous",
@@ -1399,7 +1399,7 @@
     },
     {
       "name": "arrow-circle-right",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "next",
         "forward",
@@ -1411,7 +1411,7 @@
     },
     {
       "name": "arrow-circle-up",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "upload",
         "ascend",
@@ -1423,7 +1423,7 @@
     },
     {
       "name": "arrow-circle-up-left",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "northwest",
         "diagonal",
@@ -1435,7 +1435,7 @@
     },
     {
       "name": "arrow-circle-up-right",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "northeast",
         "diagonal",
@@ -1447,7 +1447,7 @@
     },
     {
       "name": "arrow-down",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "download",
         "descend",
@@ -1461,7 +1461,7 @@
     },
     {
       "name": "arrow-down-dashed",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "direction",
         "south",
@@ -1475,7 +1475,7 @@
     },
     {
       "name": "arrow-down-left",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "southwest",
         "diagonal",
@@ -1488,7 +1488,7 @@
     },
     {
       "name": "arrow-down-right",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "southeast",
         "diagonal",
@@ -1501,7 +1501,7 @@
     },
     {
       "name": "arrow-down-to-line",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "bottom",
         "end",
@@ -1514,7 +1514,7 @@
     },
     {
       "name": "arrow-enter",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "sign in",
         "log in",
@@ -1527,7 +1527,7 @@
     },
     {
       "name": "arrow-exit",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "sign out",
         "log out",
@@ -1541,7 +1541,7 @@
     },
     {
       "name": "arrow-left",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "back",
         "previous",
@@ -1554,7 +1554,7 @@
     },
     {
       "name": "arrow-left-dashed",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "direction",
         "west",
@@ -1568,7 +1568,7 @@
     },
     {
       "name": "arrow-left-to-line",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "start",
         "beginning",
@@ -1581,7 +1581,7 @@
     },
     {
       "name": "arrow-merge",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "combine",
         "join",
@@ -1595,7 +1595,7 @@
     },
     {
       "name": "arrow-move-down",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "direction",
         "south",
@@ -1608,7 +1608,7 @@
     },
     {
       "name": "arrow-move-down-x",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "direction",
         "south",
@@ -1621,7 +1621,7 @@
     },
     {
       "name": "arrow-move-left",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "direction",
         "west",
@@ -1634,7 +1634,7 @@
     },
     {
       "name": "arrow-move-left-x",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "direction",
         "west",
@@ -1647,7 +1647,7 @@
     },
     {
       "name": "arrow-move-right",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "direction",
         "east",
@@ -1660,7 +1660,7 @@
     },
     {
       "name": "arrow-move-right-x",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "direction",
         "east",
@@ -1673,7 +1673,7 @@
     },
     {
       "name": "arrow-move-up",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "direction",
         "north",
@@ -1686,7 +1686,7 @@
     },
     {
       "name": "arrow-move-up-x",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "direction",
         "north",
@@ -1699,7 +1699,7 @@
     },
     {
       "name": "arrow-ramp-left",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "direction",
         "west",
@@ -1713,7 +1713,7 @@
     },
     {
       "name": "arrow-ramp-left-2",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "direction",
         "west",
@@ -1727,7 +1727,7 @@
     },
     {
       "name": "arrow-ramp-left-3",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "direction",
         "west",
@@ -1741,7 +1741,7 @@
     },
     {
       "name": "arrow-ramp-right",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "direction",
         "east",
@@ -1755,7 +1755,7 @@
     },
     {
       "name": "arrow-ramp-right-2",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "direction",
         "east",
@@ -1769,7 +1769,7 @@
     },
     {
       "name": "arrow-ramp-right-3",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "direction",
         "east",
@@ -1783,7 +1783,7 @@
     },
     {
       "name": "arrow-right",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "next",
         "forward",
@@ -1796,7 +1796,7 @@
     },
     {
       "name": "arrow-right-bar",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "direction",
         "east",
@@ -1809,7 +1809,7 @@
     },
     {
       "name": "arrow-right-circle",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "direction",
         "east",
@@ -1823,7 +1823,7 @@
     },
     {
       "name": "arrow-right-dashed",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "direction",
         "east",
@@ -1837,7 +1837,7 @@
     },
     {
       "name": "arrow-right-from-arc",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "direction",
         "east",
@@ -1850,7 +1850,7 @@
     },
     {
       "name": "arrow-right-rhombus",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "direction",
         "east",
@@ -1864,7 +1864,7 @@
     },
     {
       "name": "arrow-right-square",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "direction",
         "east",
@@ -1878,7 +1878,7 @@
     },
     {
       "name": "arrow-right-tail",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "direction",
         "east",
@@ -1891,7 +1891,7 @@
     },
     {
       "name": "arrow-right-to-arc",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "direction",
         "east",
@@ -1904,7 +1904,7 @@
     },
     {
       "name": "arrow-right-to-line",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "end",
         "last",
@@ -1917,7 +1917,7 @@
     },
     {
       "name": "arrow-rotary-first-left",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "direction",
         "west",
@@ -1931,7 +1931,7 @@
     },
     {
       "name": "arrow-rotary-first-right",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "direction",
         "east",
@@ -1945,7 +1945,7 @@
     },
     {
       "name": "arrow-rotary-last-left",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "direction",
         "west",
@@ -1959,7 +1959,7 @@
     },
     {
       "name": "arrow-rotary-last-right",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "direction",
         "east",
@@ -1973,7 +1973,7 @@
     },
     {
       "name": "arrow-rotary-left",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "direction",
         "west",
@@ -1987,7 +1987,7 @@
     },
     {
       "name": "arrow-rotary-right",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "direction",
         "east",
@@ -2001,7 +2001,7 @@
     },
     {
       "name": "arrow-rotary-straight",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "direction",
         "roundabout",
@@ -2013,7 +2013,7 @@
     },
     {
       "name": "arrow-roundabout-left",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "direction",
         "west",
@@ -2027,7 +2027,7 @@
     },
     {
       "name": "arrow-roundabout-right",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "direction",
         "east",
@@ -2041,7 +2041,7 @@
     },
     {
       "name": "arrow-sharp-turn-left",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "direction",
         "west",
@@ -2053,7 +2053,7 @@
     },
     {
       "name": "arrow-sharp-turn-right",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "direction",
         "east",
@@ -2065,7 +2065,7 @@
     },
     {
       "name": "arrow-sort-down",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "descending",
         "order",
@@ -2079,7 +2079,7 @@
     },
     {
       "name": "arrow-sort-up",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "ascending",
         "order",
@@ -2093,7 +2093,7 @@
     },
     {
       "name": "arrow-split",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "branch",
         "fork",
@@ -2107,7 +2107,7 @@
     },
     {
       "name": "arrow-square-down",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "download",
         "descend",
@@ -2119,7 +2119,7 @@
     },
     {
       "name": "arrow-square-down-left",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "southwest",
         "diagonal",
@@ -2131,7 +2131,7 @@
     },
     {
       "name": "arrow-square-down-right",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "southeast",
         "diagonal",
@@ -2143,7 +2143,7 @@
     },
     {
       "name": "arrow-square-left",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "back",
         "previous",
@@ -2155,7 +2155,7 @@
     },
     {
       "name": "arrow-square-right",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "next",
         "forward",
@@ -2167,7 +2167,7 @@
     },
     {
       "name": "arrow-square-up",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "upload",
         "ascend",
@@ -2179,7 +2179,7 @@
     },
     {
       "name": "arrow-square-up-left",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "northwest",
         "diagonal",
@@ -2191,7 +2191,7 @@
     },
     {
       "name": "arrow-square-up-right",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "northeast",
         "diagonal",
@@ -2203,7 +2203,7 @@
     },
     {
       "name": "arrow-squares-up-right",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "open",
         "external",
@@ -2216,7 +2216,7 @@
     },
     {
       "name": "arrow-turn-down-left",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "return",
         "enter key",
@@ -2230,7 +2230,7 @@
     },
     {
       "name": "arrow-turn-down-right",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "corner",
         "elbow",
@@ -2244,7 +2244,7 @@
     },
     {
       "name": "arrow-turn-left-down",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "corner",
         "elbow",
@@ -2257,7 +2257,7 @@
     },
     {
       "name": "arrow-turn-left-up",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "corner",
         "elbow",
@@ -2270,7 +2270,7 @@
     },
     {
       "name": "arrow-turn-right-down",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "corner",
         "elbow",
@@ -2283,7 +2283,7 @@
     },
     {
       "name": "arrow-turn-right-up",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "corner",
         "elbow",
@@ -2296,7 +2296,7 @@
     },
     {
       "name": "arrow-turn-up-left",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "corner",
         "elbow",
@@ -2309,7 +2309,7 @@
     },
     {
       "name": "arrow-turn-up-right",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "corner",
         "elbow",
@@ -2322,7 +2322,7 @@
     },
     {
       "name": "arrow-up",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "north",
         "upload",
@@ -2336,7 +2336,7 @@
     },
     {
       "name": "arrow-up-bar",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "direction",
         "north",
@@ -2349,7 +2349,7 @@
     },
     {
       "name": "arrow-up-circle",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "direction",
         "north",
@@ -2363,7 +2363,7 @@
     },
     {
       "name": "arrow-up-dashed",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "direction",
         "north",
@@ -2377,7 +2377,7 @@
     },
     {
       "name": "arrow-up-from-arc",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "direction",
         "north",
@@ -2390,7 +2390,7 @@
     },
     {
       "name": "arrow-up-left",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "north west",
         "diagonal",
@@ -2402,7 +2402,7 @@
     },
     {
       "name": "arrow-up-left-circle",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "direction",
         "north",
@@ -2415,7 +2415,7 @@
     },
     {
       "name": "arrow-up-rhombus",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "direction",
         "north",
@@ -2429,7 +2429,7 @@
     },
     {
       "name": "arrow-up-right",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "north east",
         "diagonal",
@@ -2443,7 +2443,7 @@
     },
     {
       "name": "arrow-up-right-circle",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "direction",
         "north",
@@ -2456,7 +2456,7 @@
     },
     {
       "name": "arrow-up-square",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "direction",
         "north",
@@ -2470,7 +2470,7 @@
     },
     {
       "name": "arrow-up-tail",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "direction",
         "north",
@@ -2483,7 +2483,7 @@
     },
     {
       "name": "arrow-up-to-arc",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "direction",
         "north",
@@ -2496,7 +2496,7 @@
     },
     {
       "name": "arrow-up-to-line",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "top",
         "start",
@@ -2509,7 +2509,7 @@
     },
     {
       "name": "arrow-uturn-down",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "turn back",
         "return",
@@ -2521,7 +2521,7 @@
     },
     {
       "name": "arrow-uturn-left",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "undo",
         "reverse",
@@ -2534,7 +2534,7 @@
     },
     {
       "name": "arrow-uturn-right",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "redo",
         "reverse",
@@ -2547,7 +2547,7 @@
     },
     {
       "name": "arrow-uturn-up",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "turn back",
         "return",
@@ -2559,7 +2559,7 @@
     },
     {
       "name": "arrow-wave-left-down",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "direction",
         "west",
@@ -2572,7 +2572,7 @@
     },
     {
       "name": "arrow-wave-left-up",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "direction",
         "west",
@@ -2585,7 +2585,7 @@
     },
     {
       "name": "arrow-wave-right",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "squiggle",
         "flow",
@@ -2598,7 +2598,7 @@
     },
     {
       "name": "arrow-wave-right-down",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "direction",
         "east",
@@ -2611,7 +2611,7 @@
     },
     {
       "name": "arrow-wave-right-up",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "direction",
         "east",
@@ -2624,7 +2624,7 @@
     },
     {
       "name": "arrow-zig-zag",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "direction",
         "zigzag",
@@ -2635,7 +2635,7 @@
     },
     {
       "name": "arrows-cross",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "arrow",
         "direction",
@@ -2646,7 +2646,7 @@
     },
     {
       "name": "arrows-diagonal",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "expand",
         "resize",
@@ -2659,7 +2659,7 @@
     },
     {
       "name": "arrows-diagonal-minimize",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "arrow",
         "direction",
@@ -2671,7 +2671,7 @@
     },
     {
       "name": "arrows-diagonal-minimize-2",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "arrow",
         "direction",
@@ -2683,7 +2683,7 @@
     },
     {
       "name": "arrows-diagonal-reverse",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "expand",
         "resize",
@@ -2696,7 +2696,7 @@
     },
     {
       "name": "arrows-diagonal-square",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "expand",
         "resize",
@@ -2708,7 +2708,7 @@
     },
     {
       "name": "arrows-diff",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "arrow",
         "direction",
@@ -2719,7 +2719,7 @@
     },
     {
       "name": "arrows-double-ne-sw",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "arrow",
         "direction",
@@ -2731,7 +2731,7 @@
     },
     {
       "name": "arrows-double-nw-se",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "arrow",
         "direction",
@@ -2743,7 +2743,7 @@
     },
     {
       "name": "arrows-double-se-nw",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "arrow",
         "direction",
@@ -2755,7 +2755,7 @@
     },
     {
       "name": "arrows-double-sw-ne",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "arrow",
         "direction",
@@ -2767,7 +2767,7 @@
     },
     {
       "name": "arrows-down",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "south",
         "double arrow",
@@ -2780,7 +2780,7 @@
     },
     {
       "name": "arrows-fit-horizontal",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "resize",
         "shrink",
@@ -2794,7 +2794,7 @@
     },
     {
       "name": "arrows-fit-vertical",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "resize",
         "shrink",
@@ -2808,7 +2808,7 @@
     },
     {
       "name": "arrows-horizontal",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "left right",
         "resize",
@@ -2822,7 +2822,7 @@
     },
     {
       "name": "arrows-left",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "west",
         "double arrow",
@@ -2835,7 +2835,7 @@
     },
     {
       "name": "arrows-right",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "east",
         "double arrow",
@@ -2848,7 +2848,7 @@
     },
     {
       "name": "arrows-swap-horizontal",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "exchange",
         "switch",
@@ -2861,7 +2861,7 @@
     },
     {
       "name": "arrows-swap-vertical",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "exchange",
         "switch",
@@ -2874,7 +2874,7 @@
     },
     {
       "name": "arrows-swap-vertical-circle",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "sort",
         "reorder",
@@ -2886,7 +2886,7 @@
     },
     {
       "name": "arrows-swap-vertical-square",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "sort",
         "reorder",
@@ -2898,7 +2898,7 @@
     },
     {
       "name": "arrows-to-circle",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "focus",
         "converge",
@@ -2911,7 +2911,7 @@
     },
     {
       "name": "arrows-triangle",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "recycle",
         "recycling",
@@ -2925,7 +2925,7 @@
     },
     {
       "name": "arrows-up",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "north",
         "double arrow",
@@ -2938,7 +2938,7 @@
     },
     {
       "name": "arrows-vertical",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "up down",
         "resize",
@@ -2952,7 +2952,7 @@
     },
     {
       "name": "arrows-vertical-circle",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "resize",
         "height",
@@ -2964,7 +2964,7 @@
     },
     {
       "name": "arrows-vertical-square",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "resize",
         "height",
@@ -3209,7 +3209,7 @@
     },
     {
       "name": "backpack",
-      "category": "Transport & space",
+      "category": "Transport & Buildings",
       "tags": [
         "bag",
         "rucksack",
@@ -3584,7 +3584,7 @@
     },
     {
       "name": "barn",
-      "category": "Navigation",
+      "category": "Transport & Buildings",
       "tags": [
         "farm",
         "agriculture",
@@ -3689,7 +3689,7 @@
     },
     {
       "name": "beach-umbrella",
-      "category": "Navigation",
+      "category": "Transport & Buildings",
       "tags": [
         "parasol",
         "summer",
@@ -3716,7 +3716,7 @@
     },
     {
       "name": "bed",
-      "category": "Navigation",
+      "category": "Transport & Buildings",
       "tags": [
         "sleep",
         "hotel",
@@ -3878,7 +3878,7 @@
     },
     {
       "name": "bicycle",
-      "category": "Transport & space",
+      "category": "Transport & Buildings",
       "tags": [
         "bike",
         "cycling",
@@ -4078,7 +4078,7 @@
     },
     {
       "name": "boat-sail",
-      "category": "Transport & space",
+      "category": "Transport & Buildings",
       "tags": [
         "sailing",
         "yacht",
@@ -4092,7 +4092,7 @@
     },
     {
       "name": "boat-speed",
-      "category": "Transport & space",
+      "category": "Transport & Buildings",
       "tags": [
         "speedboat",
         "motorboat",
@@ -4602,7 +4602,7 @@
     },
     {
       "name": "bridge",
-      "category": "Navigation",
+      "category": "Transport & Buildings",
       "tags": [
         "crossing",
         "suspension",
@@ -4671,7 +4671,7 @@
     },
     {
       "name": "broom",
-      "category": "Navigation",
+      "category": "Transport & Buildings",
       "tags": [
         "clean",
         "sweep",
@@ -4778,7 +4778,7 @@
     },
     {
       "name": "building",
-      "category": "Navigation",
+      "category": "Transport & Buildings",
       "tags": [
         "office",
         "company",
@@ -4791,7 +4791,7 @@
     },
     {
       "name": "building-apartment",
-      "category": "Navigation",
+      "category": "Transport & Buildings",
       "tags": [
         "flats",
         "residential",
@@ -4804,7 +4804,7 @@
     },
     {
       "name": "building-bank",
-      "category": "Navigation",
+      "category": "Transport & Buildings",
       "tags": [
         "finance",
         "money",
@@ -4817,7 +4817,7 @@
     },
     {
       "name": "building-government",
-      "category": "Navigation",
+      "category": "Transport & Buildings",
       "tags": [
         "capitol",
         "public",
@@ -4830,7 +4830,7 @@
     },
     {
       "name": "building-office",
-      "category": "Navigation",
+      "category": "Transport & Buildings",
       "tags": [
         "company",
         "headquarters",
@@ -4843,7 +4843,7 @@
     },
     {
       "name": "building-store",
-      "category": "Navigation",
+      "category": "Transport & Buildings",
       "tags": [
         "shop",
         "market",
@@ -4856,7 +4856,7 @@
     },
     {
       "name": "buildings",
-      "category": "Navigation",
+      "category": "Transport & Buildings",
       "tags": [
         "city",
         "skyline",
@@ -4882,7 +4882,7 @@
     },
     {
       "name": "bus",
-      "category": "Transport & space",
+      "category": "Transport & Buildings",
       "tags": [
         "transit",
         "public transport",
@@ -5573,7 +5573,7 @@
     },
     {
       "name": "car",
-      "category": "Transport & space",
+      "category": "Transport & Buildings",
       "tags": [
         "automobile",
         "vehicle",
@@ -5585,7 +5585,7 @@
     },
     {
       "name": "car-electric",
-      "category": "Transport & space",
+      "category": "Transport & Buildings",
       "tags": [
         "ev",
         "charging",
@@ -5598,7 +5598,7 @@
     },
     {
       "name": "car-flying",
-      "category": "Transport & space",
+      "category": "Transport & Buildings",
       "tags": [
         "flying vehicle",
         "air taxi",
@@ -5611,7 +5611,7 @@
     },
     {
       "name": "caret-down",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "triangle",
         "dropdown",
@@ -5624,7 +5624,7 @@
     },
     {
       "name": "caret-left",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "triangle",
         "back",
@@ -5637,7 +5637,7 @@
     },
     {
       "name": "caret-right",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "triangle",
         "forward",
@@ -5650,7 +5650,7 @@
     },
     {
       "name": "caret-up",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "triangle",
         "collapse",
@@ -5702,7 +5702,7 @@
     },
     {
       "name": "castle",
-      "category": "Navigation",
+      "category": "Transport & Buildings",
       "tags": [
         "fortress",
         "palace",
@@ -5740,7 +5740,7 @@
     },
     {
       "name": "cement-mixer",
-      "category": "Transport & space",
+      "category": "Transport & Buildings",
       "tags": [
         "construction",
         "concrete",
@@ -6326,7 +6326,7 @@
     },
     {
       "name": "chevron-circle-down",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "caret",
         "expand",
@@ -6339,7 +6339,7 @@
     },
     {
       "name": "chevron-circle-left",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "caret",
         "back",
@@ -6351,7 +6351,7 @@
     },
     {
       "name": "chevron-circle-right",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "caret",
         "next",
@@ -6363,7 +6363,7 @@
     },
     {
       "name": "chevron-circle-up",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "caret",
         "collapse",
@@ -6376,7 +6376,7 @@
     },
     {
       "name": "chevron-down",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "caret",
         "angle bracket",
@@ -6390,7 +6390,7 @@
     },
     {
       "name": "chevron-large-down",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "caret",
         "arrow head",
@@ -6405,7 +6405,7 @@
     },
     {
       "name": "chevron-large-left",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "caret",
         "arrow head",
@@ -6420,7 +6420,7 @@
     },
     {
       "name": "chevron-large-right",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "caret",
         "arrow head",
@@ -6435,7 +6435,7 @@
     },
     {
       "name": "chevron-large-up",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "caret",
         "arrow head",
@@ -6450,7 +6450,7 @@
     },
     {
       "name": "chevron-left",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "caret",
         "angle bracket",
@@ -6464,7 +6464,7 @@
     },
     {
       "name": "chevron-outline-down",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "caret",
         "arrow head",
@@ -6479,7 +6479,7 @@
     },
     {
       "name": "chevron-outline-left",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "caret",
         "arrow head",
@@ -6494,7 +6494,7 @@
     },
     {
       "name": "chevron-outline-right",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "caret",
         "arrow head",
@@ -6509,7 +6509,7 @@
     },
     {
       "name": "chevron-outline-up",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "caret",
         "arrow head",
@@ -6524,7 +6524,7 @@
     },
     {
       "name": "chevron-right",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "caret",
         "angle bracket",
@@ -6538,7 +6538,7 @@
     },
     {
       "name": "chevron-selector-horizontal",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "caret",
         "angle brackets",
@@ -6552,7 +6552,7 @@
     },
     {
       "name": "chevron-selector-vertical",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "caret",
         "up down",
@@ -6566,7 +6566,7 @@
     },
     {
       "name": "chevron-square-down",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "caret",
         "expand",
@@ -6579,7 +6579,7 @@
     },
     {
       "name": "chevron-square-left",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "caret",
         "back",
@@ -6591,7 +6591,7 @@
     },
     {
       "name": "chevron-square-right",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "caret",
         "next",
@@ -6603,7 +6603,7 @@
     },
     {
       "name": "chevron-square-up",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "caret",
         "collapse",
@@ -6616,7 +6616,7 @@
     },
     {
       "name": "chevron-up",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "caret",
         "angle bracket",
@@ -6630,7 +6630,7 @@
     },
     {
       "name": "chevrons-circle-down",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "scroll down",
         "expand",
@@ -6642,7 +6642,7 @@
     },
     {
       "name": "chevrons-collapse-horizontal",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "shrink",
         "narrow",
@@ -6654,7 +6654,7 @@
     },
     {
       "name": "chevrons-collapse-vertical",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "merge",
         "fold",
@@ -6667,7 +6667,7 @@
     },
     {
       "name": "chevrons-down",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "double chevron",
         "double caret",
@@ -6680,7 +6680,7 @@
     },
     {
       "name": "chevrons-left",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "double chevron",
         "double caret",
@@ -6694,7 +6694,7 @@
     },
     {
       "name": "chevrons-right",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "double chevron",
         "double caret",
@@ -6708,7 +6708,7 @@
     },
     {
       "name": "chevrons-square-down",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "scroll down",
         "expand",
@@ -6720,7 +6720,7 @@
     },
     {
       "name": "chevrons-square-left",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "rewind",
         "previous",
@@ -6732,7 +6732,7 @@
     },
     {
       "name": "chevrons-triple-left",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "rewind",
         "fast back",
@@ -6745,7 +6745,7 @@
     },
     {
       "name": "chevrons-triple-right",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "fast forward",
         "last",
@@ -6758,7 +6758,7 @@
     },
     {
       "name": "chevrons-up",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "double chevron",
         "double caret",
@@ -7690,7 +7690,7 @@
     },
     {
       "name": "collapse",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "shrink",
         "minimize",
@@ -7704,7 +7704,7 @@
     },
     {
       "name": "collapse-circle",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "minimize",
         "shrink",
@@ -7716,7 +7716,7 @@
     },
     {
       "name": "collapse-circle-reverse",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "expand",
         "fullscreen",
@@ -7728,7 +7728,7 @@
     },
     {
       "name": "collapse-dot",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "focus",
         "center",
@@ -7741,7 +7741,7 @@
     },
     {
       "name": "collapse-four",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "minimize",
         "shrink",
@@ -7753,7 +7753,7 @@
     },
     {
       "name": "collapse-reverse",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "expand",
         "fullscreen",
@@ -7765,7 +7765,7 @@
     },
     {
       "name": "collapse-square",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "minimize",
         "shrink",
@@ -7777,7 +7777,7 @@
     },
     {
       "name": "collapse-square-reverse",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "expand",
         "fullscreen",
@@ -7818,7 +7818,7 @@
     },
     {
       "name": "compass",
-      "category": "Navigation",
+      "category": "Transport & Buildings",
       "tags": [
         "direction",
         "navigate",
@@ -7832,7 +7832,7 @@
     },
     {
       "name": "compass-square",
-      "category": "Navigation",
+      "category": "Transport & Buildings",
       "tags": [
         "explore",
         "direction",
@@ -9348,7 +9348,7 @@
     },
     {
       "name": "door",
-      "category": "Navigation",
+      "category": "Transport & Buildings",
       "tags": [
         "entrance",
         "exit",
@@ -9598,7 +9598,7 @@
     },
     {
       "name": "drone",
-      "category": "Transport & space",
+      "category": "Transport & Buildings",
       "tags": [
         "quadcopter",
         "uav",
@@ -9819,7 +9819,7 @@
     },
     {
       "name": "elevator",
-      "category": "Navigation",
+      "category": "Transport & Buildings",
       "tags": [
         "lift",
         "floor",
@@ -9934,15 +9934,14 @@
     },
     {
       "name": "expand",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "enlarge",
         "fullscreen",
         "maximize",
         "grow",
         "scale",
-        "resize",
-        "arrows"
+        "resize"
       ],
       "aliases": []
     },
@@ -10141,7 +10140,7 @@
     },
     {
       "name": "factory",
-      "category": "Navigation",
+      "category": "Transport & Buildings",
       "tags": [
         "industry",
         "manufacturing",
@@ -10218,7 +10217,7 @@
     },
     {
       "name": "fence",
-      "category": "Navigation",
+      "category": "Transport & Buildings",
       "tags": [
         "boundary",
         "enclosure",
@@ -10245,7 +10244,7 @@
     },
     {
       "name": "ferris-wheel",
-      "category": "Navigation",
+      "category": "Transport & Buildings",
       "tags": [
         "amusement",
         "fair",
@@ -10258,7 +10257,7 @@
     },
     {
       "name": "ferry",
-      "category": "Transport & space",
+      "category": "Transport & Buildings",
       "tags": [
         "boat",
         "ship",
@@ -10272,7 +10271,7 @@
     },
     {
       "name": "fighter-jet",
-      "category": "Transport & space",
+      "category": "Transport & Buildings",
       "tags": [
         "warplane",
         "military",
@@ -11288,7 +11287,7 @@
     },
     {
       "name": "flag",
-      "category": "Navigation",
+      "category": "Transport & Buildings",
       "tags": [
         "banner",
         "report",
@@ -11850,7 +11849,7 @@
     },
     {
       "name": "fuel-pump",
-      "category": "Transport & space",
+      "category": "Transport & Buildings",
       "tags": [
         "refuel",
         "petrol",
@@ -12191,7 +12190,7 @@
     },
     {
       "name": "globe",
-      "category": "Navigation",
+      "category": "Transport & Buildings",
       "tags": [
         "world",
         "earth",
@@ -12206,7 +12205,7 @@
     },
     {
       "name": "globe-americas",
-      "category": "Navigation",
+      "category": "Transport & Buildings",
       "tags": [
         "world",
         "earth",
@@ -12219,7 +12218,7 @@
     },
     {
       "name": "globe-slated",
-      "category": "Navigation",
+      "category": "Transport & Buildings",
       "tags": [
         "world",
         "earth",
@@ -13741,7 +13740,7 @@
     },
     {
       "name": "helicopter",
-      "category": "Transport & space",
+      "category": "Transport & Buildings",
       "tags": [
         "chopper",
         "aircraft",
@@ -13931,7 +13930,7 @@
     },
     {
       "name": "home",
-      "category": "Navigation",
+      "category": "Transport & Buildings",
       "tags": [
         "house",
         "homepage",
@@ -13944,7 +13943,7 @@
     },
     {
       "name": "home-cabin",
-      "category": "Navigation",
+      "category": "Transport & Buildings",
       "tags": [
         "house",
         "log cabin",
@@ -13957,7 +13956,7 @@
     },
     {
       "name": "home-database",
-      "category": "Navigation",
+      "category": "Transport & Buildings",
       "tags": [
         "house",
         "local storage",
@@ -13970,7 +13969,7 @@
     },
     {
       "name": "home-door",
-      "category": "Navigation",
+      "category": "Transport & Buildings",
       "tags": [
         "house",
         "entrance",
@@ -13983,7 +13982,7 @@
     },
     {
       "name": "home-garage",
-      "category": "Navigation",
+      "category": "Transport & Buildings",
       "tags": [
         "vehicle storage",
         "house",
@@ -13996,7 +13995,7 @@
     },
     {
       "name": "home-open",
-      "category": "Navigation",
+      "category": "Transport & Buildings",
       "tags": [
         "house",
         "homepage",
@@ -14011,7 +14010,7 @@
     },
     {
       "name": "home-profile",
-      "category": "Navigation",
+      "category": "Transport & Buildings",
       "tags": [
         "house",
         "resident",
@@ -14026,7 +14025,7 @@
     },
     {
       "name": "home-signal",
-      "category": "Navigation",
+      "category": "Transport & Buildings",
       "tags": [
         "house",
         "signal bars",
@@ -14039,7 +14038,7 @@
     },
     {
       "name": "home-smile",
-      "category": "Navigation",
+      "category": "Transport & Buildings",
       "tags": [
         "house",
         "happy",
@@ -14052,7 +14051,7 @@
     },
     {
       "name": "home-user",
-      "category": "Navigation",
+      "category": "Transport & Buildings",
       "tags": [
         "house",
         "resident",
@@ -14067,7 +14066,7 @@
     },
     {
       "name": "home-wifi",
-      "category": "Navigation",
+      "category": "Transport & Buildings",
       "tags": [
         "smart home",
         "internet",
@@ -14080,7 +14079,7 @@
     },
     {
       "name": "home-window",
-      "category": "Navigation",
+      "category": "Transport & Buildings",
       "tags": [
         "house",
         "building",
@@ -14160,7 +14159,7 @@
     },
     {
       "name": "hotel",
-      "category": "Navigation",
+      "category": "Transport & Buildings",
       "tags": [
         "lodging",
         "accommodation",
@@ -16259,7 +16258,7 @@
     },
     {
       "name": "lighthouse",
-      "category": "Navigation",
+      "category": "Transport & Buildings",
       "tags": [
         "beacon",
         "coast",
@@ -16615,7 +16614,7 @@
     },
     {
       "name": "luggage",
-      "category": "Transport & space",
+      "category": "Transport & Buildings",
       "tags": [
         "suitcase",
         "baggage",
@@ -16739,7 +16738,7 @@
     },
     {
       "name": "map",
-      "category": "Navigation",
+      "category": "Transport & Buildings",
       "tags": [
         "location",
         "directions",
@@ -16782,7 +16781,7 @@
     },
     {
       "name": "marker-pin",
-      "category": "Navigation",
+      "category": "Transport & Buildings",
       "tags": [
         "location",
         "map pin",
@@ -16796,7 +16795,7 @@
     },
     {
       "name": "marker-pin-add",
-      "category": "Navigation",
+      "category": "Transport & Buildings",
       "tags": [
         "map pin",
         "location",
@@ -17658,7 +17657,7 @@
     },
     {
       "name": "missile",
-      "category": "Transport & space",
+      "category": "Transport & Buildings",
       "tags": [
         "rocket",
         "weapon",
@@ -17811,7 +17810,7 @@
     },
     {
       "name": "monument",
-      "category": "Navigation",
+      "category": "Transport & Buildings",
       "tags": [
         "obelisk",
         "memorial",
@@ -18014,7 +18013,7 @@
     },
     {
       "name": "motorcycle",
-      "category": "Transport & space",
+      "category": "Transport & Buildings",
       "tags": [
         "motorbike",
         "bike",
@@ -18101,7 +18100,7 @@
     },
     {
       "name": "move",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "drag",
         "pan",
@@ -18207,7 +18206,7 @@
     },
     {
       "name": "navigation-pointer",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "compass",
         "gps",
@@ -18221,7 +18220,7 @@
     },
     {
       "name": "navigation-pointer-off",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "gps off",
         "location off",
@@ -19071,7 +19070,7 @@
     },
     {
       "name": "parking",
-      "category": "Transport & space",
+      "category": "Transport & Buildings",
       "tags": [
         "car park",
         "garage",
@@ -19084,7 +19083,7 @@
     },
     {
       "name": "parking-circle",
-      "category": "Transport & space",
+      "category": "Transport & Buildings",
       "tags": [
         "car park",
         "garage",
@@ -19097,7 +19096,7 @@
     },
     {
       "name": "parking-off",
-      "category": "Transport & space",
+      "category": "Transport & Buildings",
       "tags": [
         "no parking",
         "prohibited",
@@ -19123,7 +19122,7 @@
     },
     {
       "name": "passport",
-      "category": "Transport & space",
+      "category": "Transport & Buildings",
       "tags": [
         "travel document",
         "id",
@@ -19938,7 +19937,7 @@
     },
     {
       "name": "pin",
-      "category": "Navigation",
+      "category": "Transport & Buildings",
       "tags": [
         "thumbtack",
         "pushpin",
@@ -19974,7 +19973,7 @@
     },
     {
       "name": "plane",
-      "category": "Transport & space",
+      "category": "Transport & Buildings",
       "tags": [
         "airplane",
         "aircraft",
@@ -19988,7 +19987,7 @@
     },
     {
       "name": "plane-landing",
-      "category": "Transport & space",
+      "category": "Transport & Buildings",
       "tags": [
         "arrival",
         "flight",
@@ -20001,7 +20000,7 @@
     },
     {
       "name": "plane-takeoff",
-      "category": "Transport & space",
+      "category": "Transport & Buildings",
       "tags": [
         "departure",
         "flight",
@@ -20014,7 +20013,7 @@
     },
     {
       "name": "planet",
-      "category": "Transport & space",
+      "category": "Transport & Buildings",
       "tags": [
         "world",
         "globe",
@@ -20026,7 +20025,7 @@
     },
     {
       "name": "planet-ringed",
-      "category": "Transport & space",
+      "category": "Transport & Buildings",
       "tags": [
         "saturn",
         "astronomy",
@@ -20701,7 +20700,7 @@
     },
     {
       "name": "redo",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "forward",
         "repeat",
@@ -20727,7 +20726,7 @@
     },
     {
       "name": "refresh",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "reload",
         "sync",
@@ -20740,7 +20739,7 @@
     },
     {
       "name": "refresh-off",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "sync disabled",
         "reload",
@@ -20821,7 +20820,7 @@
     },
     {
       "name": "repeat",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "loop",
         "replay",
@@ -20834,7 +20833,7 @@
     },
     {
       "name": "repeat-off",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "loop",
         "replay",
@@ -20847,7 +20846,7 @@
     },
     {
       "name": "repeat-one",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "loop",
         "single",
@@ -20873,7 +20872,7 @@
     },
     {
       "name": "resize-horizontal",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "width",
         "column",
@@ -20886,7 +20885,7 @@
     },
     {
       "name": "resize-vertical",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "height",
         "row",
@@ -20954,7 +20953,7 @@
     },
     {
       "name": "road",
-      "category": "Transport & space",
+      "category": "Transport & Buildings",
       "tags": [
         "highway",
         "roadway",
@@ -21005,7 +21004,7 @@
     },
     {
       "name": "robot-taxi",
-      "category": "Transport & space",
+      "category": "Transport & Buildings",
       "tags": [
         "autonomous",
         "self-driving",
@@ -21018,7 +21017,7 @@
     },
     {
       "name": "rocket",
-      "category": "Transport & space",
+      "category": "Transport & Buildings",
       "tags": [
         "launch",
         "spaceship",
@@ -21069,7 +21068,7 @@
     },
     {
       "name": "rotate-clockwise",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "turn right",
         "spin",
@@ -21082,7 +21081,7 @@
     },
     {
       "name": "rotate-counterclockwise",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "turn left",
         "spin",
@@ -21095,7 +21094,7 @@
     },
     {
       "name": "route",
-      "category": "Navigation",
+      "category": "Transport & Buildings",
       "tags": [
         "path",
         "directions",
@@ -21108,7 +21107,7 @@
     },
     {
       "name": "rover",
-      "category": "Transport & space",
+      "category": "Transport & Buildings",
       "tags": [
         "mars rover",
         "space vehicle",
@@ -21231,7 +21230,7 @@
     },
     {
       "name": "satellite",
-      "category": "Transport & space",
+      "category": "Transport & Buildings",
       "tags": [
         "orbit",
         "spacecraft",
@@ -21341,7 +21340,7 @@
     },
     {
       "name": "school",
-      "category": "Navigation",
+      "category": "Transport & Buildings",
       "tags": [
         "education",
         "learning",
@@ -21488,7 +21487,7 @@
     },
     {
       "name": "scooter",
-      "category": "Transport & space",
+      "category": "Transport & Buildings",
       "tags": [
         "kick scooter",
         "push scooter",
@@ -21501,7 +21500,7 @@
     },
     {
       "name": "scooter-electric",
-      "category": "Transport & space",
+      "category": "Transport & Buildings",
       "tags": [
         "e scooter",
         "escooter",
@@ -22377,7 +22376,7 @@
     },
     {
       "name": "ship",
-      "category": "Transport & space",
+      "category": "Transport & Buildings",
       "tags": [
         "boat",
         "vessel",
@@ -22487,7 +22486,7 @@
     },
     {
       "name": "shuffle",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "random",
         "randomize",
@@ -22501,7 +22500,7 @@
     },
     {
       "name": "shuffle-off",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "random",
         "order",
@@ -22578,7 +22577,7 @@
     },
     {
       "name": "signpost",
-      "category": "Navigation",
+      "category": "Transport & Buildings",
       "tags": [
         "direction",
         "sign",
@@ -22591,7 +22590,7 @@
     },
     {
       "name": "signpost-double",
-      "category": "Navigation",
+      "category": "Transport & Buildings",
       "tags": [
         "direction",
         "crossroads",
@@ -22956,7 +22955,7 @@
     },
     {
       "name": "sofa",
-      "category": "Navigation",
+      "category": "Transport & Buildings",
       "tags": [
         "couch",
         "furniture",
@@ -23113,7 +23112,7 @@
     },
     {
       "name": "space-shuttle",
-      "category": "Transport & space",
+      "category": "Transport & Buildings",
       "tags": [
         "rocket",
         "spacecraft",
@@ -23376,7 +23375,7 @@
     },
     {
       "name": "stadium",
-      "category": "Navigation",
+      "category": "Transport & Buildings",
       "tags": [
         "arena",
         "sports",
@@ -23448,7 +23447,7 @@
     },
     {
       "name": "star-half",
-      "category": "Essentials",
+      "category": "Shapes",
       "tags": [
         "rating",
         "review",
@@ -23687,7 +23686,7 @@
     },
     {
       "name": "submarine",
-      "category": "Transport & space",
+      "category": "Transport & Buildings",
       "tags": [
         "sub",
         "underwater",
@@ -24205,7 +24204,7 @@
     },
     {
       "name": "tank",
-      "category": "Transport & space",
+      "category": "Transport & Buildings",
       "tags": [
         "military",
         "armored vehicle",
@@ -24218,7 +24217,7 @@
     },
     {
       "name": "tanker-ship",
-      "category": "Transport & space",
+      "category": "Transport & Buildings",
       "tags": [
         "oil",
         "cargo",
@@ -24231,7 +24230,7 @@
     },
     {
       "name": "tanker-truck",
-      "category": "Transport & space",
+      "category": "Transport & Buildings",
       "tags": [
         "fuel",
         "oil",
@@ -24297,7 +24296,7 @@
     },
     {
       "name": "taxi",
-      "category": "Transport & space",
+      "category": "Transport & Buildings",
       "tags": [
         "cab",
         "car",
@@ -24414,7 +24413,7 @@
     },
     {
       "name": "tent",
-      "category": "Navigation",
+      "category": "Transport & Buildings",
       "tags": [
         "camping",
         "outdoors",
@@ -24627,7 +24626,7 @@
     },
     {
       "name": "ticket",
-      "category": "Transport & space",
+      "category": "Transport & Buildings",
       "tags": [
         "admission",
         "pass",
@@ -24682,7 +24681,7 @@
     },
     {
       "name": "toilet",
-      "category": "Navigation",
+      "category": "Transport & Buildings",
       "tags": [
         "restroom",
         "bathroom",
@@ -24800,7 +24799,7 @@
     },
     {
       "name": "tractor",
-      "category": "Transport & space",
+      "category": "Transport & Buildings",
       "tags": [
         "farm",
         "agriculture",
@@ -24840,7 +24839,7 @@
     },
     {
       "name": "train",
-      "category": "Transport & space",
+      "category": "Transport & Buildings",
       "tags": [
         "railway",
         "rail",
@@ -24853,7 +24852,7 @@
     },
     {
       "name": "tram",
-      "category": "Transport & space",
+      "category": "Transport & Buildings",
       "tags": [
         "streetcar",
         "trolley",
@@ -25011,7 +25010,7 @@
     },
     {
       "name": "trend-down",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "decrease",
         "decline",
@@ -25025,7 +25024,7 @@
     },
     {
       "name": "trend-up",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "increase",
         "growth",
@@ -25192,7 +25191,7 @@
     },
     {
       "name": "truck",
-      "category": "Transport & space",
+      "category": "Transport & Buildings",
       "tags": [
         "delivery",
         "lorry",
@@ -25285,7 +25284,7 @@
     },
     {
       "name": "ufo",
-      "category": "Transport & space",
+      "category": "Transport & Buildings",
       "tags": [
         "alien",
         "flying saucer",
@@ -25353,7 +25352,7 @@
     },
     {
       "name": "undo",
-      "category": "Navigation",
+      "category": "Arrows",
       "tags": [
         "revert",
         "back",
@@ -25398,7 +25397,7 @@
     },
     {
       "name": "unpin",
-      "category": "Navigation",
+      "category": "Transport & Buildings",
       "tags": [
         "detach",
         "unfix",
@@ -26360,7 +26359,7 @@
     },
     {
       "name": "warehouse",
-      "category": "Navigation",
+      "category": "Transport & Buildings",
       "tags": [
         "storage",
         "depot",
@@ -26373,7 +26372,7 @@
     },
     {
       "name": "washing-machine",
-      "category": "Navigation",
+      "category": "Transport & Buildings",
       "tags": [
         "laundry",
         "washer",
@@ -26412,7 +26411,7 @@
     },
     {
       "name": "water-tower",
-      "category": "Navigation",
+      "category": "Transport & Buildings",
       "tags": [
         "tank",
         "reservoir",
@@ -26856,6 +26855,10 @@
       "count": 21
     },
     {
+      "name": "Arrows",
+      "count": 211
+    },
+    {
       "name": "Characters",
       "count": 134
     },
@@ -26869,7 +26872,7 @@
     },
     {
       "name": "Essentials",
-      "count": 92
+      "count": 91
     },
     {
       "name": "Files",
@@ -26900,10 +26903,6 @@
       "count": 29
     },
     {
-      "name": "Navigation",
-      "count": 267
-    },
-    {
       "name": "Professions",
       "count": 28
     },
@@ -26917,7 +26916,7 @@
     },
     {
       "name": "Shapes",
-      "count": 67
+      "count": 68
     },
     {
       "name": "Sports & fitness",
@@ -26928,8 +26927,8 @@
       "count": 66
     },
     {
-      "name": "Transport & space",
-      "count": 50
+      "name": "Transport & Buildings",
+      "count": 106
     },
     {
       "name": "Weather",
