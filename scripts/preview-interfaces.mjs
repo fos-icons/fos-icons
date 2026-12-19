@@ -33,7 +33,7 @@ const redrawn = new Set(redrawBase ? execFileSync('git', [
   .flatMap((file) => /^icons\/regular\/([a-z0-9-]+)\.svg$/.exec(file)?.[1] ?? []) : []);
 const redrawCount = icons.filter(({ name }) => redrawn.has(name)).length;
 const selected = icons.filter(({ name, category }) => reviewed ? reviewSet.has(name) || redrawn.has(name) : commerce ? category === commerceCategory
-  : directions ? ['Navigation', 'Communication'].includes(category)
+  : directions ? ['Navigation Arrows', 'Communication'].includes(category)
   : workspace ? category === 'Workspace'
   : shapes ? category === 'Shapes'
   : weather ? category === 'Weather'
@@ -46,7 +46,7 @@ const families = (reviewed ? [
   ['food', 'Food & drink', 'Steam rises, candles flicker, and ingredients settle into place.', ({ category }) => category === 'Food & drink'],
   ['nature', 'Nature & animals', 'Eyes blink, fins glide, and fronds bend at their stems.', ({ category }) => category === 'Nature & animals'],
   ['music', 'Music & instruments', 'Keys press, strings sound in sequence, and the bow moves.', ({ category }) => category === 'Music & instruments'],
-  ['transport', 'Transport & space', 'Rocket, Space Shuttle, and Missile share the same lift and flicker cadence.', ({ category }) => category === 'Transport & space'],
+  ['transport', 'Transport & Buildings', 'Rocket, Space Shuttle, and Missile share the same lift and flicker cadence.', ({ category }) => category === 'Transport & Buildings'],
   ...['Essentials', 'Communication', 'Files', 'Interfaces', 'Workspace'].map((group) => [
     group.toLowerCase(), group, '', ({ category }) => category === group,
   ]),
@@ -57,7 +57,7 @@ const families = (reviewed ? [
   ['retail', 'Shopping & receipts', 'Receipt lines print, tags swing, and checks mark a finished transaction.', () => true],
 ] : directions ? [
   ['arrows', 'Arrows & direction', 'Arrowheads follow the direction they point. Circular and square frames stay still.', ({ name }) => /^(arrow|chevron|collapse|expand|move|resize|rotate|redo|undo|shuffle|refresh|repeat|trend)/.test(name)],
-  ['places', 'Maps & places', 'Routes trace between stops, map pins land, and houses put the emphasis on their signals and details.', ({ category }) => category === 'Navigation'],
+  ['places', 'Maps & places', 'Routes trace between stops, map pins land, and houses put the emphasis on their signals and details.', ({ category }) => category === 'Transport & Buildings'],
   ['messages', 'Messages & mail', 'Typing dots take turns, text writes in, and paper planes leave in the direction they point.', ({ name }) => /^(annotation|inbox|mail|message|send|sms)/.test(name)],
   ['calls', 'Calls & notifications', 'Rings, call arrows, and badges signal what happened without shifting the whole icon.', ({ name }) => /^(bell|megaphone|notification|phone|voicemail)/.test(name)],
   ['people', 'People & expressions', 'Faces blink and smile, and profile badges act on a still base.', () => true],

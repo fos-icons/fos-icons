@@ -99,13 +99,13 @@ export async function buildAnimated(root = ROOT) {
   }
   if (spec.animateNavigationAndCommunication) {
     for (const { name, category, composition } of icons) {
-      if (!directionCategories.includes(category) || Object.hasOwn(recipes, name)) continue;
+      if ((!directionCategories.includes(category) && !spec.navigationPlaceMotion?.includes(name)) || Object.hasOwn(recipes, name)) continue;
       const source = await regular(name);
       if (composition) {
         out[name] = animateModifiers(name, source, composition);
         continue;
       }
-      const { svg, motions, artwork, roll } = directionMotion(name, category, source);
+      const { svg, motions, artwork, roll } = directionMotion(name, spec.navigationPlaceMotion?.includes(name) ? 'Navigation Arrows' : category, source);
       const animated = artwork ?? animateSvg(name, svg, { split: true, motions, roll }, {}, { speed: true, easing: catalogEasing });
       out[name] = name === 'inbox-full' || name === 'mail-letter' ? clipPaper(animated, name)
         : name === 'at-sign' || name === 'voicemail' ? holdPenDrawing(animated, source, name) : animated;
