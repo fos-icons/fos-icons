@@ -38902,8 +38902,7 @@
         "maximize",
         "grow",
         "scale",
-        "resize",
-        "arrows"
+        "resize"
       ],
       "aliases": [],
       "componentSet": "45:37813",
