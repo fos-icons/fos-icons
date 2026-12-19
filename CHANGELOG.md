@@ -6,6 +6,12 @@ Changes are recorded under Unreleased until a release is tagged.
 
 ### Changed
 
+- **One house base (2026-12-19).** All house icons share the home
+  outline: the same roof with overhanging eaves, walls and size in every
+  style. home-user, home-garage, home-database, home-cabin, home-open and
+  warehouse are redrawn onto it, home-wifi's Filled and Duotone match the
+  home silhouette, and home, home-door, home-smile and home-profile now
+  use round line ends like the rest of the library.
 - **Straight arrowheads beyond the arrow family (2026-12-19).** 43 icons
   outside arrow-* now use straight arrowheads with sharp tips, like
   arrow-diagonal: collapse, expand, move, redo, undo, refresh, repeat,
