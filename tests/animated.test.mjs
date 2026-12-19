@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import test from 'node:test';
 import { animateSvg, buildAnimated, loadSpec, parseParts } from '../scripts/animate.mjs';
+import { buildStateful } from '../scripts/stateful-motion.mjs';
 import { interfaceChoreography } from '../scripts/catalog-motion.mjs';
 import { Resvg } from '@resvg/resvg-js';
 
@@ -13,6 +14,20 @@ test('every animated icon is generated and committed', async () => {
   for (const [name, svg] of Object.entries(built)) {
     assert.equal(await readFile(new URL(`../icons/animated/${name}.svg`, import.meta.url), 'utf8'), svg, `${name} is stale: npm run animate`);
   }
+});
+
+test('stateful Copy shares the loop geometry and holds its authored translated pose', async () => {
+  const { copy } = buildStateful(built, spec);
+  assert.equal(await readFile(new URL('../icons/stateful/copy.svg', import.meta.url), 'utf8'), copy);
+  assert.match(copy, /data-state="active"\]\{--fos-active:1\}/);
+  assert.match(copy, /data-state="inactive"\]\{--fos-active:0\}/);
+  assert.match(copy, /translate\(calc\(-1px \* var\(--fos-active,0\)\),calc\(-1px \* var\(--fos-active,0\)\)\)/);
+  assert.match(copy, /translate\(calc\(1px \* var\(--fos-active,0\)\),calc\(1px \* var\(--fos-active,0\)\)\)/);
+  assert.match(copy, /prefers-reduced-motion:reduce/);
+  assert.doesNotMatch(copy, /@keyframes|animation:/);
+  const drawing = svg => svg.replace(/<style>.*?<\/style>/s, '').replaceAll('fa-copy-state', 'fa-copy');
+  assert.equal(drawing(copy), drawing(built.copy));
+  assert.match(built.copy, /infinite/);
 });
 
 test('styles are scoped to the icon, so several can share one page', () => {
