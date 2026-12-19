@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.10.0
+
+- Added 28 icons in Regular and Filled, bringing both styles to 2,018
+  icons: six chess pieces (King, Queen, Rook, Bishop, Knight and Pawn),
+  Arrow Block Up, Down, Left and Right Lines, Chevrons Triple Left and
+  Right, Stage Chain, and 15 side chat and symbol icons such as Message
+  Side, Messages Side, Gender Male, Gender Female, Network Cloud, Plus
+  Shape and Sparkles Scattered.
+- Redrew 43 icons outside the arrow family with straight arrowheads,
+  including Collapse, Expand, Move, Undo, Redo, Refresh, Repeat, Shuffle,
+  Trend Up and Trend Down and the sort icons.
+- All house icons now share one base: the same roof, walls and size.
+  Warehouse and the Home icons are redrawn onto it.
+- Navigation Pointer Off is drawn with strokes, so it matches the weight
+  of the other icons.
+
 ## 0.9.0
 
 - Added 181 icons in Regular and Filled, bringing both styles to 1,990 icons.
