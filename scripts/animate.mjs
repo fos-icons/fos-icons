@@ -23,6 +23,7 @@ import { mkdir, readFile, readdir, writeFile } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { animateSvg } from './animate-core.mjs';
+import { buildStateful } from './stateful-motion.mjs';
 import { catalogEasing, interfaceChoreography, fileMotion, lightbulbRays } from './catalog-motion.mjs';
 import { animateModifiers } from './animate-modifiers.mjs';
 import { weatherChoreography } from './weather-motion.mjs';
@@ -171,7 +172,12 @@ async function main() {
     process.exit(2);
   }
   const built = await buildAnimated();
-  const dir = resolve(ROOT, 'icons/animated');
+  await writeArtwork(built, 'animated', mode);
+  await writeArtwork(buildStateful(built, await loadSpec()), 'stateful', mode);
+}
+
+async function writeArtwork(built, kind, mode) {
+  const dir = resolve(ROOT, `icons/${kind}`);
   await mkdir(dir, { recursive: true });
   const existing = new Set((await readdir(dir)).filter((f) => f.endsWith('.svg')));
   const drift = [];
@@ -186,11 +192,11 @@ async function main() {
   }
   const stray = [...existing];
   if (mode === '--check' && (drift.length || stray.length)) {
-    console.error(`Animated icons out of date: ${[...drift, ...stray.map((f) => `${f} (not in spec)`)].join(', ')}\nRun: npm run animate`);
+    console.error(`${kind} icons out of date: ${[...drift, ...stray.map((f) => `${f} (not in spec)`)].join(', ')}\nRun: npm run animate`);
     process.exit(1);
   }
   if (stray.length) console.warn(`Not in metadata/animated.json: ${stray.join(', ')}`);
-  console.log(`${Object.keys(built).length} animated icons ${mode === '--write' ? `written (${drift.length} changed)` : 'up to date'}`);
+  console.log(`${Object.keys(built).length} ${kind} icons ${mode === '--write' ? `written (${drift.length} changed)` : 'up to date'}`);
 }
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) await main();

@@ -237,6 +237,10 @@ def validate_library(root):
         if spec.get("animateCharacters"):
             animated.update(row.get("name") for row in icons if row.get("category") == "Characters" and not row.get("composition"))
         names = {row.get("name") for row in icons}
+        for name in spec.get("stateful", {}):
+            if name not in animated:
+                errors.append(f"Stateful icon has no animated source: {name}")
+            expected.add(f"icons/stateful/{name}.svg")
         for name in animated:
             if name not in names:
                 errors.append(f"Animated icon has no Regular source: {name}")

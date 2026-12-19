@@ -1,5 +1,6 @@
 {
   "schemaVersion": 1,
+  "stateful": { "copy": "32.5%" },
   "animateCompositions": true,
   "animateWeather": true,
   "animateWorkspace": true,
