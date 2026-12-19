@@ -24445,8 +24445,6 @@
       "name": "chess-bishop",
       "category": "Media & devices",
       "tags": [
-        "chess",
-        "bishop",
         "board game",
         "strategy",
         "piece"
@@ -24495,8 +24493,6 @@
       "name": "chess-king",
       "category": "Media & devices",
       "tags": [
-        "chess",
-        "king",
         "checkmate",
         "board game",
         "strategy",
@@ -24546,8 +24542,6 @@
       "name": "chess-knight",
       "category": "Media & devices",
       "tags": [
-        "chess",
-        "knight",
         "horse",
         "board game",
         "strategy",
@@ -24597,8 +24591,6 @@
       "name": "chess-pawn",
       "category": "Media & devices",
       "tags": [
-        "chess",
-        "pawn",
         "board game",
         "strategy",
         "piece"
@@ -24647,8 +24639,6 @@
       "name": "chess-queen",
       "category": "Media & devices",
       "tags": [
-        "chess",
-        "queen",
         "board game",
         "strategy",
         "piece"
@@ -24697,8 +24687,6 @@
       "name": "chess-rook",
       "category": "Media & devices",
       "tags": [
-        "chess",
-        "rook",
         "castle",
         "tower",
         "board game",
