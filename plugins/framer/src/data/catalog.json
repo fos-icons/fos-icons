@@ -1160,6 +1160,19 @@
       "aliases": []
     },
     {
+      "name": "arrow-block-down-lines",
+      "category": "Navigation",
+      "tags": [
+        "download",
+        "lower",
+        "decrease",
+        "sink",
+        "fat arrow",
+        "south"
+      ],
+      "aliases": []
+    },
+    {
       "name": "arrow-block-left",
       "category": "Navigation",
       "tags": [
@@ -1170,6 +1183,19 @@
         "fat arrow",
         "chunky arrow",
         "prev"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-block-left-lines",
+      "category": "Navigation",
+      "tags": [
+        "back",
+        "previous",
+        "return",
+        "rewind",
+        "fat arrow",
+        "west"
       ],
       "aliases": []
     },
@@ -1188,6 +1214,19 @@
       "aliases": []
     },
     {
+      "name": "arrow-block-right-lines",
+      "category": "Navigation",
+      "tags": [
+        "forward",
+        "next",
+        "proceed",
+        "skip",
+        "fat arrow",
+        "east"
+      ],
+      "aliases": []
+    },
+    {
       "name": "arrow-block-up",
       "category": "Navigation",
       "tags": [
@@ -1197,6 +1236,19 @@
         "increase",
         "fat arrow",
         "chunky arrow",
+        "north"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-block-up-lines",
+      "category": "Navigation",
+      "tags": [
+        "upload",
+        "raise",
+        "increase",
+        "priority",
+        "fat arrow",
         "north"
       ],
       "aliases": []
@@ -6611,6 +6663,32 @@
         "back",
         "double",
         "box"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "chevrons-triple-left",
+      "category": "Navigation",
+      "tags": [
+        "rewind",
+        "fast back",
+        "first",
+        "skip back",
+        "caret",
+        "arrow head"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "chevrons-triple-right",
+      "category": "Navigation",
+      "tags": [
+        "fast forward",
+        "last",
+        "skip",
+        "next",
+        "caret",
+        "arrow head"
       ],
       "aliases": []
     },
@@ -23246,6 +23324,19 @@
       "aliases": []
     },
     {
+      "name": "stage-chain",
+      "category": "Workspace",
+      "tags": [
+        "pipeline",
+        "workflow",
+        "process",
+        "steps",
+        "milestone",
+        "phase"
+      ],
+      "aliases": []
+    },
+    {
       "name": "stamp",
       "category": "Workspace",
       "tags": [
@@ -26746,7 +26837,7 @@
     },
     {
       "name": "Navigation",
-      "count": 261
+      "count": 267
     },
     {
       "name": "Professions",
@@ -26782,7 +26873,7 @@
     },
     {
       "name": "Workspace",
-      "count": 186
+      "count": 187
     }
   ],
   "styles": [
