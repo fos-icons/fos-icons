@@ -5,9 +5,12 @@ Licensor: Motif Foundry LTD
 ## Scope
 
 These terms are for new proprietary artwork distributed in paid Fos Icons
-packages (`@fos-icons-pro/*`). They do not change the license on any artwork,
-package version, or code already released under MIT. The MIT notices shipped
-with a Pro package still apply to its MIT-licensed material.
+packages: the Pro packages (`@fos-icons-pro/*`) and the Advanced packages
+(`@fos-icons-advanced/*`). In these terms, "Pro artwork" means that artwork
+in either package family, and "Pro archive" means any of those packages.
+They do not change the license on any artwork, package version, or code
+already released under MIT. The MIT notices shipped with a Pro or Advanced
+package still apply to its MIT-licensed material.
 
 ## Terms
 
