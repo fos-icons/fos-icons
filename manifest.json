@@ -71429,24 +71429,24 @@
         "filled": "icons/filled/navigation-pointer-off.svg"
       },
       "sha256": {
-        "regular": "668d9ba76ed5d7c6c046c2ff574196a81cfffc507b74d16661f9e4281fcae802",
+        "regular": "06832be44a15d2fb50643d97c8340ef51dfaebaa2486b2ce1cbdaf382bb3d5f0",
         "filled": "c5766eaa707786b1a9949d8c79ff07b47c36c67d9c79f00f81cbddcb08971529"
       },
       "sizes": {
         "16": {
-          "regular": "814aefbfa005d5290026735f0601aea21b164b3cf09192b66e8cb09c9726efe1",
+          "regular": "4a031de6c353c35f5ef9ef0b5946204866c102c7164f2eb75f17a20c31dd18eb",
           "filled": "d3d0ae98bffaf02e7270c2a9a5a878b460d21845f6ec2213acea6d37ce96a950"
         },
         "32": {
-          "regular": "13d5279d7388a31496c59c09aae3a7ec8fde00687f014c0cd6b4568296484162",
+          "regular": "db76de4b8737f1978f557fdec94c814494273deca76e012a411273be3382f598",
           "filled": "5b0edf09522772e38e51e94c29040e56a3afb27774aefe79117b95cac655a77b"
         },
         "48": {
-          "regular": "1f843302ebbedf472d93ce3103fca6c524f9fac3652b1de71f78d25b4ea6b262",
+          "regular": "54a88d10f8988e12a38e9d030662dea4056a2f47fa1ced42605bbc7afc28ed2b",
           "filled": "2b0df660e584dbb656df3effdd96c0d1f22f0e9e1ffd0f93aac6223bc5576f36"
         },
         "64": {
-          "regular": "14845606284c02457f4051486cc4bffc04a5cf40382f631e8463eff3cf6cb3ba",
+          "regular": "b7dc034541c0f9f636c87534f2b3df760c0bb05d148db82b20c2db262bb397e4",
           "filled": "48b83936a7b8633a9b02b127939a716559957affb57dc6b13614f678926e1d50"
         }
       }

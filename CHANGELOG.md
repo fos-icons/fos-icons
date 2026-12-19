@@ -6,6 +6,9 @@ Changes are recorded under Unreleased until a release is tagged.
 
 ### Changed
 
+- **navigation-pointer-off stroke (2026-12-19).** The Regular pointer is
+  drawn with strokes instead of an outline, so it follows the stroke width
+  like every other icon and no longer looks heavier at 16 px in Figma.
 - **One house base (2026-12-19).** All house icons share the home
   outline: the same roof with overhanging eaves, walls and size in every
   style. home-user, home-garage, home-database, home-cabin, home-open and
