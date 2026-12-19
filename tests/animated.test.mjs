@@ -434,6 +434,23 @@ test('asterisk variants share the original cadence and turn one spoke', () => {
   }
 });
 
+test('corrected Regular outlines and Greek glyphs use adjustable strokes at every optical size', async () => {
+  const names = ['arrow-squares-up-right', 'user-fold', 'video-background-effect',
+    'video-background-effect-horizontal', 'table-off', 'orbit',
+    ...['beta', 'zeta', 'phi', 'psi', 'xi'].flatMap(letter => ['', '-circle', '-square'].map(frame => `greek-${letter}${frame}`))];
+  for (const name of names) {
+    for (const [size, width] of [[16, 1], [24, 1.25], [32, 1.5], [48, 2], [64, 2.5]]) {
+      const dir = size === 24 ? 'regular' : `${size}/regular`;
+      const svg = await readFile(new URL(`../icons/${dir}/${name}.svg`, import.meta.url), 'utf8');
+      const paths = [...svg.matchAll(/<path\b[^>]*\/>/g)].map(match => match[0]);
+      const strokes = paths.filter(path => path.includes('stroke="currentColor"'));
+      assert.ok(strokes.length, `${name} ${size}: missing strokes`);
+      assert.equal(strokes.length, paths.length - (name === 'orbit' ? 1 : 0), `${name} ${size}: outlined ink must use strokes`);
+      assert.ok(strokes.every(path => Number(path.match(/stroke-width="([^"]+)"/)?.[1] ?? 1) === width), `${name} ${size}: incorrect stroke width`);
+    }
+  }
+});
+
 test('Characters have authored motion with no whole-icon zoom', async () => {
   const { icons } = JSON.parse(await readFile(new URL('../manifest.json', import.meta.url), 'utf8'));
   for (const { name } of icons.filter(({ category }) => category === 'Characters')) {
@@ -445,8 +462,8 @@ test('Characters have authored motion with no whole-icon zoom', async () => {
       assert.doesNotMatch(style, new RegExp(`\\.fa-${name}-0\\{[^}]*animation:`), name);
     }
   }
-  assert.match(built['greek-beta'], /0%,5%\{clip-path:[^{}]+;opacity:0\}/);
-  assert.match(built['greek-phi-square'], /clip-path:inset\(/);
+  assert.match(built['greek-beta'], /stroke-dashoffset:/);
+  assert.match(built['greek-phi-square'], /stroke-dashoffset:/);
   assert.match(built['asterisk-8-circle'], /35%,100%\{transform:rotate\(45deg\)\}/);
   const [off] = built['letters-ab-off'].split('</style>');
   assert.deepEqual([...off.matchAll(/\.fa-letters-ab-off-(\d+)\{[^}]*animation:/g)].map(([, n]) => Number(n)), [6, 7]);

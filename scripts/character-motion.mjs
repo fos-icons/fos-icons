@@ -36,7 +36,8 @@ export function characterMotion(name, svg) {
   const greek = /^greek-([a-z]+)(?:-circle|-square)?$/.exec(name);
   const pair = /^letters-([a-z]{2})(-off)?$/.exec(name);
   const star = /^asterisk(?:-(8|12))?-(?:square|circle)$/.exec(name);
-  const split = !(greek && filledGreek.has(greek[1]));
+  const filledLetter = greek && filledGreek.has(greek[1]) && !/stroke=/.test(parseParts(svg).at(-1)?.attrs ?? '');
+  const split = !filledLetter;
   const parts = parseParts(svg, { split });
   let motions;
   if (greek && !split) {
