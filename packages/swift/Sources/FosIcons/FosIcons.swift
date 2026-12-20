@@ -37,7 +37,7 @@ public struct FosIcon: View {
 
     public var body: some View {
         let artwork = Artwork.load(icon: icon, style: style)
-        Canvas { context, dimension in
+        let drawing = Canvas { context, dimension in
             let side = min(dimension.width, dimension.height)
             guard side > 0 else { return }
             var context = context
@@ -48,7 +48,14 @@ public struct FosIcon: View {
         .aspectRatio(1, contentMode: .fit)
         .frame(width: size, height: size)
         .frame(idealWidth: size ?? 24, idealHeight: size ?? 24)
-        .accessibilityHidden(label == nil)
-        .accessibilityLabel(Text(label ?? ""))
+
+        if let label {
+            drawing
+                .accessibilityElement(children: .ignore)
+                .accessibilityLabel(Text(label))
+                .accessibilityAddTraits(.isImage)
+        } else {
+            drawing.accessibilityHidden(true)
+        }
     }
 }
