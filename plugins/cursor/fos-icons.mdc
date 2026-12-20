@@ -38,8 +38,7 @@ Component = icon name in PascalCase + style suffix:
 
 - React: `npm install @fos-icons/react`, then `import { CameraRegular } from '@fos-icons/react'`
 - Vue 3, Svelte, SolidJS, Angular, React Native: `npm install @fos-icons/<framework>`, same names
-- Flutter isn't on pub.dev yet; see https://www.fosicons.com/docs for setup,
-  and tell the user before installing.
+- Flutter: `flutter pub add fos_icons`; widgets are `FosIcon(FosIcons.cameraRegular)`.
 
 ## Usage
 

@@ -25,7 +25,8 @@ the fosicons.com repository.
   packages do not depend on them. Import paths stay the same apart from the
   scope, for example `@fos-icons/react/regular`, `@fos-icons-pro/react/duotone`
   and `@fos-icons-advanced/react/shaded`.
-- Flutter (`fos_icons`) is not on pub and gets no paid release. Its generator
+- Flutter (`fos_icons`) is published to pub.dev with the free packages (see
+  [Releasing the free packages](#releasing-the-free-packages)) and gets no paid release. Its generator
   (`packages/flutter/tool/generate.py`) emits only Regular and Filled
   (`PACKAGE_STYLES`) and fails if a Pro style would be generated. Do not add
   Duocolor, Duotone or Shaded to it.
@@ -95,9 +96,26 @@ export paths that `pack:release` needs. To stop that build from being published:
    to appear after `+ @fos-icons/<pkg>@<version>`. Check
    `npm view @fos-icons/<pkg> dist-tags.latest --prefer-online --registry https://registry.npmjs.org`
    for all six.
-7. **Then update the website** (fosicons.com): version badge
+7. **Publish Flutter to pub.dev** at the same version. Bump `version` in
+   `packages/flutter/pubspec.yaml` and add a `packages/flutter/CHANGELOG.md`
+   entry in the release PR. From a clean `main`, check what would be uploaded
+   (only `lib`, `example`, README, CHANGELOG, LICENSE and pubspec; no duo or
+   shaded glyphs), then publish from the maintainer's own terminal, which
+   signs in to the fosicons.com publisher through the browser:
+
+   ```sh
+   cd packages/flutter
+   python3 tool/generate.py --check
+   dart pub publish --dry-run
+   dart pub publish
+   ```
+
+   A pub.dev version can't be deleted (only retracted within 7 days), so check
+   the dry run first. Verify with
+   `curl -s https://pub.dev/api/packages/fos_icons | jq -r .latest.version`.
+8. **Then update the website** (fosicons.com): version badge
    (`REACT_PACKAGE_VERSION`), changelog and docs. Merge that PR only after
-   step 6 shows the new version as `latest`. Package code snippets on the site
+   steps 6 and 7 show the new version as latest. Package code snippets on the site
    and in its MCP server must only import Regular and Filled.
 
 ## Releasing Pro and Advanced archives

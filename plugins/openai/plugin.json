@@ -64,7 +64,7 @@
               "description": "Use a specific style in Flutter",
               "prompt": "Show me how to use the filled telescope icon in Flutter at 32px",
               "tools_triggered": "get_icon_code",
-              "expected_behavior": "Shows the pubspec.yaml path dependency (the package is not on pub.dev yet) and FosIcon(FosIcons.telescopeFilled, size: 32) code."
+              "expected_behavior": "Shows flutter pub add fos_icons and FosIcon(FosIcons.telescopeFilled, size: 32) code."
             },
             {
               "description": "Browse a category",

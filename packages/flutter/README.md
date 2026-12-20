@@ -1,16 +1,13 @@
 # Fos Icons for Flutter
 
-Fos Icons for Flutter provides <!-- fact:icons -->2,018<!-- /fact --> icons in the free Regular and Filled
-styles, for 3,236 glyphs. Duocolor and Duotone are Pro styles and are not part
-of this package. It requires Flutter 3.44 or later and is not published to
-pub.dev yet.
+Fos Icons for Flutter provides <!-- fact:icons -->2,018<!-- /fact --> icons, each in the free Regular and
+Filled styles, under the MIT license. Duocolor, Duotone and Shaded are paid
+styles and are not part of this package. It requires Flutter 3.44 or later.
 
-Add a path dependency in your Flutter app's `pubspec.yaml`:
+Add it to your app:
 
-```yaml
-dependencies:
-  fos_icons:
-    path: ../fos-icons/packages/flutter
+```sh
+flutter pub add fos_icons
 ```
 
 Use `FosIcon` with a constant from `FosIcons`. Names are lower camel case with
