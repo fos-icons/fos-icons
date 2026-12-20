@@ -64,8 +64,10 @@ jobs:
           distribution: temurin
           java-version: '21'
       - uses: gradle/actions/setup-gradle@v4
-      - uses: android-actions/setup-android@v3
-      - run: sdkmanager 'platforms;android-36' 'build-tools;36.0.0'
+      - name: Use the runner's Android SDK
+        run: |
+          export PATH="$ANDROID_HOME/cmdline-tools/latest/bin:$PATH"
+          sdkmanager 'platforms;android-36' 'build-tools;36.0.0'
       - name: Build Android and iOS libraries
         working-directory: packages/kotlin
         run: ./gradlew assembleRelease compileKotlinIosSimulatorArm64 compileKotlinIosArm64 --console=plain
