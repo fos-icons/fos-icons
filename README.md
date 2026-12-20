@@ -6,8 +6,8 @@ in <!-- fact:categories -->22<!-- /fact --> categories. Regular and Filled are
 free under the MIT license, each drawn at <!-- fact:sizes -->5<!-- /fact -->
 optical sizes (16, 24, 32, 48 and 64px): <!-- fact:svgs -->20,180<!-- /fact -->
 SVGs in this repository. Components cover React, React Native, Vue, Svelte,
-Solid, Angular, Flutter, SwiftUI and Kotlin Compose, and an MCP server lets coding agents find and
-import icons. Browse, customize and download them at
+Solid, Angular, Flutter, SwiftUI and Kotlin Compose. An MCP server lets coding
+agents find and import icons. Browse, customize and download them at
 [fosicons.com](https://www.fosicons.com).
 
 The goal is to help people find the right icon quickly and ship it
@@ -43,9 +43,13 @@ See [CHANGELOG.md](CHANGELOG.md) for what changed in each release.
 | Svelte | `@fos-icons/svelte` | [packages/svelte](packages/svelte/) |
 | SolidJS | `@fos-icons/solid` | [packages/solid](packages/solid/) |
 | Angular | `@fos-icons/angular` | [packages/angular](packages/angular/) |
-| Flutter | `fos_icons` | [packages/flutter](packages/flutter/) |
-| SwiftUI | `FosIcons` (Swift Package Manager) | [packages/swift](packages/swift/) |
-| Compose | `com.fosicons:fos-icons-compose` (development) | [packages/kotlin](packages/kotlin/) |
+| Flutter | [`fos_icons`](https://pub.dev/packages/fos_icons) | [packages/flutter](packages/flutter/) |
+| SwiftUI | [`FosIcons` 0.10.1](https://github.com/fos-icons/fos-icons/releases/tag/v0.10.1) (Swift Package Manager) | [packages/swift](packages/swift/) |
+| Kotlin Compose | `com.fosicons:fos-icons-compose` (local Maven build) | [packages/kotlin](packages/kotlin/) |
+
+Flutter is available on pub.dev, SwiftUI through Swift Package Manager, and Kotlin
+Compose as a local Gradle/Maven build. Each native package includes Regular and
+Filled artwork. See the package READMEs or the [SwiftUI setup guide](https://www.fosicons.com/docs/swift).
 
 ### Preparing downloadable releases
 
