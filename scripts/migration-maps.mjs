@@ -71,6 +71,12 @@ const CURATED = {
     'loader': 'loader-rays', 'loader-circle': 'loader-spinner', 'loader-2': 'loader-spinner',
     'map-pin': 'marker-pin', 'video': 'video-recorder', 'user-plus': 'user-add', 'lock-open': 'unlock', 'house': 'home',
     'refresh-cw': 'refresh', 'rotate-cw': 'rotate-clockwise', 'rotate-ccw': 'rotate-counterclockwise',
+    // Compared side by side 2026-12-20 for the Lucide migration page.
+    'pencil': 'edit', 'square-pen': 'edit-square', 'chevrons-up-down': 'chevron-selector-vertical',
+    'panel-left': 'layout-sidebar-left', 'smartphone': 'mobile-phone', 'dollar-sign': 'currency-dollar',
+    'badge-check': 'badge-verified', 'thumbs-up': 'thumb-up', 'thumbs-down': 'thumb-down', 'mic': 'microphone',
+    'list': 'list-unordered', 'layout-grid': 'grid-2x2', 'columns-2': 'layout-columns-two',
+    'sliders-horizontal': 'settings-sliders', 'navigation': 'navigation-pointer', 'user-round': 'user',
   },
   heroicons: {
     'x-mark': 'x', 'magnifying-glass': 'search', 'cog-6-tooth': 'settings', 'cog-8-tooth': 'settings', 'bars-3': 'menu',
