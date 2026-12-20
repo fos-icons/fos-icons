@@ -17,10 +17,13 @@ includeBuild("../fos-icons/packages/kotlin")
 Add the dependency to your shared Compose source set or Android app module:
 
 ```kotlin
-implementation("com.fosicons:fos-icons-compose:0.1.0")
+implementation("com.fosicons:fos-icons-compose:0.10.1")
 ```
 
-The library builds for Android, JVM desktop and iOS. Maven Central publication is pending: until the first release, build it locally (below).
+The library builds for Android, JVM desktop and iOS. Its version matches the
+Fos Icons release whose artwork it carries, like the npm, pub.dev and SwiftUI
+packages. Maven Central publication is pending: until the first release, build
+it locally (below).
 
 ## Usage
 
@@ -71,7 +74,7 @@ FOS_KOTLIN_AUDIT_DIR=/tmp/fos-compose-audit packages/kotlin/gradlew -p packages/
 
 `./gradlew publishAllPublicationsToLocalBuildRepository` builds the multiplatform
 Maven artifacts, with sources and javadoc jars, into `build/repository`.
-`python3 tool/check-publication.py --version 0.1.0` then audits them: complete
+`python3 tool/check-publication.py --version 0.10.1` then audits them: complete
 POMs, only Regular and Filled artwork, and the MIT license. Builds without a
 signing key stay unsigned and need no credentials. Releases to Maven Central
 follow "Releasing Kotlin Compose" in the repository's `PACKAGING.md`.
@@ -81,5 +84,5 @@ follow "Releasing Kotlin Compose" in the repository's `PACKAGING.md`.
 All 4,036 vector renderings passed comparison against the canonical SVGs in
 Compose desktop. CI builds the Android release and iOS targets and generates
 local Maven publications. An independent desktop consumer has resolved the
-0.1.0 Maven artifact and loaded its artwork successfully. The desktop JAR is
+locally published Maven artifact and loaded its artwork successfully. The desktop JAR is
 approximately 3.49 MB and includes the complete free catalog and MIT license.

@@ -160,8 +160,9 @@ after it is published, so audit the signed artifacts first.
 
 **Each release:**
 
-1. Bump `version` in `packages/kotlin/build.gradle.kts`, update the README
-   install line and the changelog, and merge after CI passes.
+1. Set `version` in `packages/kotlin/build.gradle.kts` to the library release
+   whose artwork it ships (it matches npm, pub.dev and the SwiftUI tag), update
+   the README install line and the changelog, and merge after CI passes.
 2. From a clean `main`, in the maintainer's own terminal, stage and audit the
    signed artifacts:
 
