@@ -70,7 +70,7 @@ prevent direct publication.
 | Cursor | A rule file for agents without MCP: names, packages, and accessibility | [plugins/cursor](plugins/cursor/fos-icons.mdc) |
 
 Setup for every agent, including one-click MCP installs for Cursor and VS Code,
-is at [fosicons.com/ai-agents](https://www.fosicons.com/ai-agents).
+is at [fosicons.com/docs/ai-agents](https://www.fosicons.com/docs/ai-agents).
 
 The [MCP Registry manifest](server.json) lists the hosted server, not an npm
 package. To publish a listing version, run **Publish to MCP Registry** from
