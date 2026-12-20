@@ -2,6 +2,7 @@ name: Validate SwiftUI package
 
 on:
   push:
+    branches: [main]
     paths:
       - 'Package.swift'
       - 'packages/swift/**'
@@ -78,7 +79,7 @@ jobs:
           xcodebuild test -scheme FosIcons -configuration Release \
             -destination "platform=iOS Simulator,id=$FOS_SIMULATOR_ID" \
             -derivedDataPath "$RUNNER_TEMP/fos-swift-package" \
-            -parallel-testing-enabled NO CODE_SIGNING_ALLOWED=NO
+            -parallel-testing-enabled NO CODE_SIGNING_ALLOWED=NO ENABLE_TESTABILITY=YES
       - name: Generate consumer demo project
         run: |
           brew install xcodegen
