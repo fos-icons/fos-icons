@@ -1,19 +1,19 @@
 {
   "library": "lucide",
-  "source": "lucide-static@1.75.0",
+  "source": "lucide-static@1.94.0",
   "fosIcons": {
-    "iconCount": 1589,
-    "manifestSha256": "ddac308c89c2f3c97d9f1c6a7ceecb4a152ece3251c7c235144e04cc0177c168"
+    "iconCount": 2018,
+    "manifestSha256": "ef4ed08a603cfac5e257b8e17c36928352d4827743a872d9654d5b316abc6954"
   },
   "usage": "Keys are lucide names (kebab-case). `component` is the PascalCase name used by lucide-react, lucide-vue-next, lucide-svelte and lucide-angular (also with an Icon suffix or Lucide prefix), and by react-icons/lu with an Lu prefix.",
   "counts": {
-    "exact": 477,
-    "alias": 1,
-    "curated": 23,
-    "normalized": 46,
-    "reordered": 93,
-    "suggested": 293,
-    "unmapped": 1470
+    "exact": 568,
+    "alias": 2,
+    "curated": 39,
+    "normalized": 47,
+    "reordered": 100,
+    "suggested": 322,
+    "unmapped": 1446
   },
   "map": {
     "a-arrow-down": {
@@ -26,6 +26,11 @@
       "to": "arrow-sort-up",
       "match": "suggested"
     },
+    "accessibility": {
+      "component": "Accessibility",
+      "to": "accessibility",
+      "match": "exact"
+    },
     "activity": {
       "component": "Activity",
       "to": "activity",
@@ -35,6 +40,11 @@
       "component": "ActivitySquare",
       "to": "activity-square",
       "match": "exact"
+    },
+    "ad": {
+      "component": "Ad",
+      "to": "letters-ad",
+      "match": "suggested"
     },
     "airplay": {
       "component": "Airplay",
@@ -81,6 +91,11 @@
       "to": "alarm-clock-plus",
       "match": "suggested"
     },
+    "album": {
+      "component": "Album",
+      "to": "album",
+      "match": "exact"
+    },
     "alert-circle": {
       "component": "AlertCircle",
       "to": "alert-circle",
@@ -111,6 +126,16 @@
       "to": "align-center-vertical",
       "match": "exact"
     },
+    "align-horizontal-space-around": {
+      "component": "AlignHorizontalSpaceAround",
+      "to": "align-space-around-horizontal",
+      "match": "reordered"
+    },
+    "align-horizontal-space-between": {
+      "component": "AlignHorizontalSpaceBetween",
+      "to": "align-space-between-horizontal",
+      "match": "reordered"
+    },
     "align-justify": {
       "component": "AlignJustify",
       "to": "align-justify",
@@ -125,6 +150,16 @@
       "component": "AlignRight",
       "to": "align-right",
       "match": "exact"
+    },
+    "align-vertical-space-around": {
+      "component": "AlignVerticalSpaceAround",
+      "to": "align-space-around-vertical",
+      "match": "reordered"
+    },
+    "align-vertical-space-between": {
+      "component": "AlignVerticalSpaceBetween",
+      "to": "align-space-between-vertical",
+      "match": "reordered"
     },
     "ambulance": {
       "component": "Ambulance",
@@ -141,6 +176,11 @@
       "to": "angle",
       "match": "exact"
     },
+    "angry": {
+      "component": "Angry",
+      "to": "face-angry",
+      "match": "suggested"
+    },
     "app-window": {
       "component": "AppWindow",
       "to": "window",
@@ -154,6 +194,11 @@
     "archive": {
       "component": "Archive",
       "to": "archive",
+      "match": "exact"
+    },
+    "archive-restore": {
+      "component": "ArchiveRestore",
+      "to": "archive-restore",
       "match": "exact"
     },
     "area-chart": {
@@ -258,13 +303,13 @@
     },
     "arrow-right-circle": {
       "component": "ArrowRightCircle",
-      "to": "arrow-circle-right",
-      "match": "reordered"
+      "to": "arrow-right-circle",
+      "match": "exact"
     },
     "arrow-right-square": {
       "component": "ArrowRightSquare",
-      "to": "arrow-square-right",
-      "match": "reordered"
+      "to": "arrow-right-square",
+      "match": "exact"
     },
     "arrow-right-to-line": {
       "component": "ArrowRightToLine",
@@ -303,8 +348,8 @@
     },
     "arrow-up-circle": {
       "component": "ArrowUpCircle",
-      "to": "arrow-circle-up",
-      "match": "reordered"
+      "to": "arrow-up-circle",
+      "match": "exact"
     },
     "arrow-up-left": {
       "component": "ArrowUpLeft",
@@ -328,8 +373,8 @@
     },
     "arrow-up-square": {
       "component": "ArrowUpSquare",
-      "to": "arrow-square-up",
-      "match": "reordered"
+      "to": "arrow-up-square",
+      "match": "exact"
     },
     "arrow-up-to-line": {
       "component": "ArrowUpToLine",
@@ -344,6 +389,11 @@
     "asterisk": {
       "component": "Asterisk",
       "to": "asterisk",
+      "match": "exact"
+    },
+    "asterisk-square": {
+      "component": "AsteriskSquare",
+      "to": "asterisk-square",
       "match": "exact"
     },
     "at-sign": {
@@ -368,13 +418,13 @@
     },
     "badge": {
       "component": "Badge",
-      "to": "badge-minus",
-      "match": "suggested"
+      "to": "badge",
+      "match": "exact"
     },
     "badge-check": {
       "component": "BadgeCheck",
       "to": "badge-verified",
-      "match": "suggested"
+      "match": "curated"
     },
     "badge-info": {
       "component": "BadgeInfo",
@@ -388,8 +438,18 @@
     },
     "badge-percent": {
       "component": "BadgePercent",
-      "to": "percent-circle",
+      "to": "percent-burst",
       "match": "suggested"
+    },
+    "badge-plus": {
+      "component": "BadgePlus",
+      "to": "badge-plus",
+      "match": "exact"
+    },
+    "balloon": {
+      "component": "Balloon",
+      "to": "balloon",
+      "match": "exact"
     },
     "banana": {
       "component": "Banana",
@@ -431,6 +491,16 @@
       "to": "barcode",
       "match": "exact"
     },
+    "baseball": {
+      "component": "Baseball",
+      "to": "ball-baseball",
+      "match": "suggested"
+    },
+    "basketball": {
+      "component": "Basketball",
+      "to": "ball-basketball",
+      "match": "suggested"
+    },
     "battery": {
       "component": "Battery",
       "to": "battery-charging",
@@ -461,9 +531,19 @@
       "to": "battery-low",
       "match": "suggested"
     },
+    "beach-ball": {
+      "component": "BeachBall",
+      "to": "ball-volleyball",
+      "match": "suggested"
+    },
     "beaker": {
       "component": "Beaker",
       "to": "beaker",
+      "match": "exact"
+    },
+    "bed": {
+      "component": "Bed",
+      "to": "bed",
       "match": "exact"
     },
     "beer": {
@@ -496,6 +576,11 @@
       "to": "bell",
       "match": "suggested"
     },
+    "binary": {
+      "component": "Binary",
+      "to": "binary-tree",
+      "match": "suggested"
+    },
     "binoculars": {
       "component": "Binoculars",
       "to": "binoculars",
@@ -518,7 +603,7 @@
     },
     "blocks": {
       "component": "Blocks",
-      "to": "menu-blocks",
+      "to": "game-blocks",
       "match": "suggested"
     },
     "bluetooth": {
@@ -563,7 +648,7 @@
     },
     "book": {
       "component": "Book",
-      "to": "book-bookmark",
+      "to": "address-book",
       "match": "suggested"
     },
     "book-bookmark": {
@@ -611,6 +696,11 @@
       "to": "bot",
       "match": "exact"
     },
+    "bowling": {
+      "component": "Bowling",
+      "to": "bowling",
+      "match": "exact"
+    },
     "box": {
       "component": "Box",
       "to": "box",
@@ -621,6 +711,21 @@
       "to": "cursor-box",
       "match": "suggested"
     },
+    "boxes": {
+      "component": "Boxes",
+      "to": "boxes",
+      "match": "exact"
+    },
+    "boxing-glove": {
+      "component": "BoxingGlove",
+      "to": "boxing-glove",
+      "match": "exact"
+    },
+    "braces": {
+      "component": "Braces",
+      "to": "braces",
+      "match": "exact"
+    },
     "brackets": {
       "component": "Brackets",
       "to": "brackets",
@@ -629,6 +734,11 @@
     "brain": {
       "component": "Brain",
       "to": "brain",
+      "match": "exact"
+    },
+    "brain-circuit": {
+      "component": "BrainCircuit",
+      "to": "brain-circuit",
       "match": "exact"
     },
     "brick-wall": {
@@ -651,6 +761,11 @@
       "to": "briefcase",
       "match": "suggested"
     },
+    "broom": {
+      "component": "Broom",
+      "to": "broom",
+      "match": "exact"
+    },
     "brush": {
       "component": "Brush",
       "to": "brush",
@@ -658,8 +773,8 @@
     },
     "bug": {
       "component": "Bug",
-      "to": "bug-shield",
-      "match": "suggested"
+      "to": "bug",
+      "match": "exact"
     },
     "building": {
       "component": "Building",
@@ -716,6 +831,11 @@
       "to": "calendar-dots",
       "match": "suggested"
     },
+    "calendar-fold": {
+      "component": "CalendarFold",
+      "to": "calendar-fold",
+      "match": "exact"
+    },
     "calendar-heart": {
       "component": "CalendarHeart",
       "to": "calendar-heart",
@@ -761,6 +881,16 @@
       "to": "police-cap",
       "match": "suggested"
     },
+    "captions": {
+      "component": "Captions",
+      "to": "closed-captions",
+      "match": "suggested"
+    },
+    "captions-off": {
+      "component": "CaptionsOff",
+      "to": "closed-captions-off",
+      "match": "suggested"
+    },
     "car": {
       "component": "Car",
       "to": "car",
@@ -769,6 +899,16 @@
     "carrot": {
       "component": "Carrot",
       "to": "carrot",
+      "match": "exact"
+    },
+    "case-sensitive": {
+      "component": "CaseSensitive",
+      "to": "case-sensitive",
+      "match": "exact"
+    },
+    "cast": {
+      "component": "Cast",
+      "to": "cast",
       "match": "exact"
     },
     "castle": {
@@ -876,6 +1016,36 @@
       "to": "chef-hat",
       "match": "exact"
     },
+    "chess-bishop": {
+      "component": "ChessBishop",
+      "to": "chess-bishop",
+      "match": "exact"
+    },
+    "chess-king": {
+      "component": "ChessKing",
+      "to": "chess-king",
+      "match": "exact"
+    },
+    "chess-knight": {
+      "component": "ChessKnight",
+      "to": "chess-knight",
+      "match": "exact"
+    },
+    "chess-pawn": {
+      "component": "ChessPawn",
+      "to": "chess-pawn",
+      "match": "exact"
+    },
+    "chess-queen": {
+      "component": "ChessQueen",
+      "to": "chess-queen",
+      "match": "exact"
+    },
+    "chess-rook": {
+      "component": "ChessRook",
+      "to": "chess-rook",
+      "match": "exact"
+    },
     "chevron-down": {
       "component": "ChevronDown",
       "to": "chevron-down",
@@ -956,9 +1126,24 @@
       "to": "chevrons-up",
       "match": "exact"
     },
+    "chevrons-up-down": {
+      "component": "ChevronsUpDown",
+      "to": "chevron-selector-vertical",
+      "match": "curated"
+    },
     "church": {
       "component": "Church",
       "to": "church",
+      "match": "exact"
+    },
+    "cigarette": {
+      "component": "Cigarette",
+      "to": "cigarette",
+      "match": "exact"
+    },
+    "cigarette-off": {
+      "component": "CigaretteOff",
+      "to": "cigarette-off",
       "match": "exact"
     },
     "circle": {
@@ -983,12 +1168,12 @@
     },
     "circle-arrow-right": {
       "component": "CircleArrowRight",
-      "to": "arrow-circle-right",
+      "to": "arrow-right-circle",
       "match": "reordered"
     },
     "circle-arrow-up": {
       "component": "CircleArrowUp",
-      "to": "arrow-circle-up",
+      "to": "arrow-up-circle",
       "match": "reordered"
     },
     "circle-check": {
@@ -1023,7 +1208,7 @@
     },
     "circle-dashed": {
       "component": "CircleDashed",
-      "to": "shape-circle-dashed",
+      "to": "circle-dot-dashed",
       "match": "suggested"
     },
     "circle-dashed-check": {
@@ -1033,13 +1218,23 @@
     },
     "circle-dot": {
       "component": "CircleDot",
-      "to": "circle",
+      "to": "circle-dot-dashed",
       "match": "suggested"
+    },
+    "circle-dot-dashed": {
+      "component": "CircleDotDashed",
+      "to": "circle-dot-dashed",
+      "match": "exact"
     },
     "circle-ellipsis": {
       "component": "CircleEllipsis",
       "to": "more-circle",
       "match": "suggested"
+    },
+    "circle-equal": {
+      "component": "CircleEqual",
+      "to": "equal-circle",
+      "match": "reordered"
     },
     "circle-euro": {
       "component": "CircleEuro",
@@ -1056,9 +1251,19 @@
       "to": "help-circle",
       "match": "curated"
     },
+    "circle-list": {
+      "component": "CircleList",
+      "to": "menu-circle",
+      "match": "suggested"
+    },
     "circle-minus": {
       "component": "CircleMinus",
       "to": "minus-circle",
+      "match": "reordered"
+    },
+    "circle-parking": {
+      "component": "CircleParking",
+      "to": "parking-circle",
       "match": "reordered"
     },
     "circle-pause": {
@@ -1104,6 +1309,11 @@
     "circle-slash-2": {
       "component": "CircleSlash2",
       "to": "slash-circle",
+      "match": "suggested"
+    },
+    "circle-star": {
+      "component": "CircleStar",
+      "to": "asterisk-circle",
       "match": "suggested"
     },
     "circle-stop": {
@@ -1193,8 +1403,8 @@
     },
     "clock-12": {
       "component": "Clock12",
-      "to": "clock",
-      "match": "suggested"
+      "to": "clock-12",
+      "match": "exact"
     },
     "clock-2": {
       "component": "Clock2",
@@ -1331,6 +1541,11 @@
       "to": "upload-cloud",
       "match": "reordered"
     },
+    "clover": {
+      "component": "Clover",
+      "to": "clover",
+      "match": "exact"
+    },
     "club": {
       "component": "Club",
       "to": "golf-club",
@@ -1373,8 +1588,8 @@
     },
     "columns-2": {
       "component": "Columns2",
-      "to": "layout-columns-header",
-      "match": "suggested"
+      "to": "layout-columns-two",
+      "match": "curated"
     },
     "columns-3": {
       "component": "Columns3",
@@ -1395,6 +1610,11 @@
       "component": "Compass",
       "to": "compass",
       "match": "exact"
+    },
+    "concierge-bell": {
+      "component": "ConciergeBell",
+      "to": "service-bell",
+      "match": "suggested"
     },
     "cone": {
       "component": "Cone",
@@ -1518,7 +1738,7 @@
     },
     "cross": {
       "component": "Cross",
-      "to": "christian-cross",
+      "to": "arrows-cross",
       "match": "suggested"
     },
     "crosshair": {
@@ -1536,6 +1756,11 @@
       "to": "cuboid",
       "match": "exact"
     },
+    "curly-braces": {
+      "component": "CurlyBraces",
+      "to": "braces",
+      "match": "suggested"
+    },
     "currency": {
       "component": "Currency",
       "to": "currency-bitcoin",
@@ -1550,6 +1775,11 @@
       "component": "Database",
       "to": "database",
       "match": "exact"
+    },
+    "database-backup": {
+      "component": "DatabaseBackup",
+      "to": "home-database",
+      "match": "suggested"
     },
     "delete": {
       "component": "Delete",
@@ -1591,6 +1821,11 @@
       "to": "dice-6",
       "match": "exact"
     },
+    "diff": {
+      "component": "Diff",
+      "to": "arrows-diff",
+      "match": "suggested"
+    },
     "disc": {
       "component": "Disc",
       "to": "disc",
@@ -1625,6 +1860,11 @@
       "component": "Dog",
       "to": "dog",
       "match": "exact"
+    },
+    "dollar-sign": {
+      "component": "DollarSign",
+      "to": "currency-dollar",
+      "match": "curated"
     },
     "donut": {
       "component": "Donut",
@@ -1716,6 +1956,16 @@
       "to": "music-note",
       "match": "suggested"
     },
+    "eject": {
+      "component": "Eject",
+      "to": "eject",
+      "match": "exact"
+    },
+    "elevator": {
+      "component": "Elevator",
+      "to": "elevator",
+      "match": "exact"
+    },
     "ellipse": {
       "component": "Ellipse",
       "to": "ellipse-horizontal",
@@ -1769,6 +2019,11 @@
     "eye-off": {
       "component": "EyeOff",
       "to": "eye-off",
+      "match": "exact"
+    },
+    "face-angry": {
+      "component": "FaceAngry",
+      "to": "face-angry",
       "match": "exact"
     },
     "face-expressionless": {
@@ -1946,6 +2201,11 @@
       "to": "file-csv",
       "match": "suggested"
     },
+    "file-stack": {
+      "component": "FileStack",
+      "to": "file-fold",
+      "match": "suggested"
+    },
     "file-text": {
       "component": "FileText",
       "to": "file-text",
@@ -2006,6 +2266,21 @@
       "to": "flag",
       "match": "exact"
     },
+    "flame": {
+      "component": "Flame",
+      "to": "flame",
+      "match": "exact"
+    },
+    "flashlight": {
+      "component": "Flashlight",
+      "to": "flashlight",
+      "match": "exact"
+    },
+    "flashlight-off": {
+      "component": "FlashlightOff",
+      "to": "flashlight",
+      "match": "suggested"
+    },
     "flip-horizontal": {
       "component": "FlipHorizontal",
       "to": "flip-horizontal",
@@ -2045,6 +2320,11 @@
       "component": "Folder",
       "to": "folder",
       "match": "exact"
+    },
+    "folder-archive": {
+      "component": "FolderArchive",
+      "to": "folder-file",
+      "match": "suggested"
     },
     "folder-check": {
       "component": "FolderCheck",
@@ -2086,9 +2366,29 @@
       "to": "folder-search",
       "match": "normalized"
     },
+    "folders": {
+      "component": "Folders",
+      "to": "folders",
+      "match": "exact"
+    },
+    "football": {
+      "component": "Football",
+      "to": "ball-american-football",
+      "match": "suggested"
+    },
+    "footprints": {
+      "component": "Footprints",
+      "to": "footprints",
+      "match": "exact"
+    },
+    "form": {
+      "component": "Form",
+      "to": "form",
+      "match": "exact"
+    },
     "form-input": {
       "component": "FormInput",
-      "to": "text-input",
+      "to": "form",
       "match": "suggested"
     },
     "forward": {
@@ -2141,6 +2441,11 @@
       "to": "gavel",
       "match": "exact"
     },
+    "gem": {
+      "component": "Gem",
+      "to": "gem",
+      "match": "exact"
+    },
     "gift": {
       "component": "Gift",
       "to": "gift",
@@ -2156,6 +2461,11 @@
       "to": "git-commit",
       "match": "exact"
     },
+    "git-compare": {
+      "component": "GitCompare",
+      "to": "git-compare",
+      "match": "exact"
+    },
     "git-fork": {
       "component": "GitFork",
       "to": "git-branch",
@@ -2169,6 +2479,16 @@
     "git-pull-request": {
       "component": "GitPullRequest",
       "to": "git-pull-request",
+      "match": "exact"
+    },
+    "git-pull-request-closed": {
+      "component": "GitPullRequestClosed",
+      "to": "git-pull-request-closed",
+      "match": "exact"
+    },
+    "git-pull-request-draft": {
+      "component": "GitPullRequestDraft",
+      "to": "git-pull-request-draft",
       "match": "exact"
     },
     "glass-water": {
@@ -2376,6 +2696,11 @@
       "to": "hospital",
       "match": "exact"
     },
+    "hot-air-balloon": {
+      "component": "HotAirBalloon",
+      "to": "air-balloon",
+      "match": "suggested"
+    },
     "hotel": {
       "component": "Hotel",
       "to": "hotel",
@@ -2411,6 +2736,16 @@
       "to": "ice-cream",
       "match": "suggested"
     },
+    "ice-hockey": {
+      "component": "IceHockey",
+      "to": "hockey-stick",
+      "match": "suggested"
+    },
+    "ice-skate": {
+      "component": "IceSkate",
+      "to": "ice-skate",
+      "match": "exact"
+    },
     "id-card": {
       "component": "IdCard",
       "to": "id-card",
@@ -2431,6 +2766,11 @@
       "to": "image-plus",
       "match": "exact"
     },
+    "image-sparkles": {
+      "component": "ImageSparkles",
+      "to": "image-sparkles",
+      "match": "exact"
+    },
     "image-up": {
       "component": "ImageUp",
       "to": "image-up",
@@ -2440,6 +2780,11 @@
       "component": "ImageUpscale",
       "to": "image-hd-sparkles",
       "match": "suggested"
+    },
+    "images": {
+      "component": "Images",
+      "to": "images",
+      "match": "exact"
     },
     "inbox": {
       "component": "Inbox",
@@ -2486,6 +2831,11 @@
       "to": "joystick",
       "match": "exact"
     },
+    "kanban": {
+      "component": "Kanban",
+      "to": "kanban",
+      "match": "exact"
+    },
     "key": {
       "component": "Key",
       "to": "key",
@@ -2495,6 +2845,11 @@
       "component": "Keyboard",
       "to": "keyboard",
       "match": "exact"
+    },
+    "lambda": {
+      "component": "Lambda",
+      "to": "greek-lambda",
+      "match": "suggested"
     },
     "laptop": {
       "component": "Laptop",
@@ -2543,8 +2898,8 @@
     },
     "layout-grid": {
       "component": "LayoutGrid",
-      "to": "layout-grid-four",
-      "match": "suggested"
+      "to": "grid-2x2",
+      "match": "curated"
     },
     "layout-panel-left": {
       "component": "LayoutPanelLeft",
@@ -2559,6 +2914,11 @@
     "leaf": {
       "component": "Leaf",
       "to": "leaf",
+      "match": "exact"
+    },
+    "lectern": {
+      "component": "Lectern",
+      "to": "lectern",
       "match": "exact"
     },
     "lens": {
@@ -2579,6 +2939,11 @@
     "letter-text": {
       "component": "LetterText",
       "to": "letter-spacing",
+      "match": "suggested"
+    },
+    "letters": {
+      "component": "Letters",
+      "to": "letters-ab",
       "match": "suggested"
     },
     "library": {
@@ -2616,6 +2981,11 @@
       "to": "line-height",
       "match": "exact"
     },
+    "line-style": {
+      "component": "LineStyle",
+      "to": "line-style",
+      "match": "exact"
+    },
     "link": {
       "component": "Link",
       "to": "link",
@@ -2631,10 +3001,20 @@
       "to": "link-off",
       "match": "suggested"
     },
+    "link-broken": {
+      "component": "LinkBroken",
+      "to": "link-broken",
+      "match": "exact"
+    },
+    "link-off": {
+      "component": "LinkOff",
+      "to": "link-off",
+      "match": "exact"
+    },
     "list": {
       "component": "List",
-      "to": "clipboard-list",
-      "match": "suggested"
+      "to": "list-unordered",
+      "match": "curated"
     },
     "list-ordered": {
       "component": "ListOrdered",
@@ -2714,6 +3094,16 @@
     "mail-open": {
       "component": "MailOpen",
       "to": "mail-open",
+      "match": "exact"
+    },
+    "mail-send": {
+      "component": "MailSend",
+      "to": "send",
+      "match": "suggested"
+    },
+    "mailbox": {
+      "component": "Mailbox",
+      "to": "mailbox",
       "match": "exact"
     },
     "map": {
@@ -2868,8 +3258,8 @@
     },
     "mic": {
       "component": "Mic",
-      "to": "headset-mic",
-      "match": "suggested"
+      "to": "microphone",
+      "match": "curated"
     },
     "mic-2": {
       "component": "Mic2",
@@ -2884,6 +3274,11 @@
     "microscope": {
       "component": "Microscope",
       "to": "microscope",
+      "match": "exact"
+    },
+    "microwave": {
+      "component": "Microwave",
+      "to": "microwave",
       "match": "exact"
     },
     "minimize": {
@@ -2946,6 +3341,11 @@
       "to": "mosque",
       "match": "exact"
     },
+    "mountain": {
+      "component": "Mountain",
+      "to": "mountain",
+      "match": "exact"
+    },
     "mouse": {
       "component": "Mouse",
       "to": "mouse",
@@ -2981,14 +3381,24 @@
       "to": "move",
       "match": "exact"
     },
+    "move-down": {
+      "component": "MoveDown",
+      "to": "arrow-move-down",
+      "match": "suggested"
+    },
     "move-left": {
       "component": "MoveLeft",
-      "to": "image-left",
+      "to": "arrow-move-left",
       "match": "suggested"
     },
     "move-right": {
       "component": "MoveRight",
-      "to": "image-right",
+      "to": "arrow-move-right",
+      "match": "suggested"
+    },
+    "move-up": {
+      "component": "MoveUp",
+      "to": "arrow-move-up",
       "match": "suggested"
     },
     "music": {
@@ -3014,7 +3424,7 @@
     "navigation": {
       "component": "Navigation",
       "to": "navigation-pointer",
-      "match": "suggested"
+      "match": "curated"
     },
     "navigation-2": {
       "component": "Navigation2",
@@ -3036,6 +3446,11 @@
       "to": "network-3g",
       "match": "suggested"
     },
+    "newspaper": {
+      "component": "Newspaper",
+      "to": "newspaper",
+      "match": "exact"
+    },
     "notebook": {
       "component": "Notebook",
       "to": "notebook",
@@ -3050,6 +3465,16 @@
       "component": "OctagonAlert",
       "to": "alert-octagon",
       "match": "reordered"
+    },
+    "omega": {
+      "component": "Omega",
+      "to": "greek-omega",
+      "match": "suggested"
+    },
+    "orbit": {
+      "component": "Orbit",
+      "to": "orbit",
+      "match": "exact"
     },
     "package": {
       "component": "Package",
@@ -3126,6 +3551,11 @@
       "to": "layout-panel-bottom-open",
       "match": "suggested"
     },
+    "panel-left": {
+      "component": "PanelLeft",
+      "to": "layout-sidebar-left",
+      "match": "curated"
+    },
     "panel-left-close": {
       "component": "PanelLeftClose",
       "to": "layout-sidebar-left-close-dashed",
@@ -3166,6 +3596,11 @@
       "to": "paperclip",
       "match": "exact"
     },
+    "parking-circle": {
+      "component": "ParkingCircle",
+      "to": "parking-circle",
+      "match": "exact"
+    },
     "pause": {
       "component": "Pause",
       "to": "pause",
@@ -3178,13 +3613,23 @@
     },
     "pen": {
       "component": "Pen",
-      "to": "pen-tool",
+      "to": "pen-nib",
+      "match": "suggested"
+    },
+    "pen-line": {
+      "component": "PenLine",
+      "to": "line-thickness",
       "match": "suggested"
     },
     "pen-tool": {
       "component": "PenTool",
       "to": "pen-tool",
       "match": "exact"
+    },
+    "pencil": {
+      "component": "Pencil",
+      "to": "edit",
+      "match": "curated"
     },
     "pencil-sparkles": {
       "component": "PencilSparkles",
@@ -3206,6 +3651,31 @@
       "to": "percent-circle",
       "match": "exact"
     },
+    "percent-square": {
+      "component": "PercentSquare",
+      "to": "percent-square",
+      "match": "exact"
+    },
+    "person": {
+      "component": "Person",
+      "to": "calendar-person",
+      "match": "suggested"
+    },
+    "person-cycling": {
+      "component": "PersonCycling",
+      "to": "person-cycling",
+      "match": "exact"
+    },
+    "person-walking": {
+      "component": "PersonWalking",
+      "to": "person-walking",
+      "match": "exact"
+    },
+    "phi": {
+      "component": "Phi",
+      "to": "greek-phi",
+      "match": "suggested"
+    },
     "phone": {
       "component": "Phone",
       "to": "phone",
@@ -3221,15 +3691,30 @@
       "to": "phone-incoming",
       "match": "exact"
     },
+    "phone-log": {
+      "component": "PhoneLog",
+      "to": "phone-missed",
+      "match": "suggested"
+    },
     "phone-missed": {
       "component": "PhoneMissed",
-      "to": "phone-dismiss",
-      "match": "suggested"
+      "to": "phone-missed",
+      "match": "exact"
     },
     "phone-outgoing": {
       "component": "PhoneOutgoing",
       "to": "phone-outgoing",
       "match": "exact"
+    },
+    "pi": {
+      "component": "Pi",
+      "to": "greek-pi",
+      "match": "suggested"
+    },
+    "pi-square": {
+      "component": "PiSquare",
+      "to": "greek-pi-square",
+      "match": "suggested"
     },
     "piano": {
       "component": "Piano",
@@ -3240,6 +3725,16 @@
       "component": "Pickaxe",
       "to": "pickaxe",
       "match": "exact"
+    },
+    "picture-in-picture": {
+      "component": "PictureInPicture",
+      "to": "picture-in",
+      "match": "suggested"
+    },
+    "picture-in-picture-2": {
+      "component": "PictureInPicture2",
+      "to": "picture-in",
+      "match": "suggested"
     },
     "pie-chart": {
       "component": "PieChart",
@@ -3306,6 +3801,11 @@
       "to": "play-square",
       "match": "exact"
     },
+    "playing-cards": {
+      "component": "PlayingCards",
+      "to": "playing-cards",
+      "match": "exact"
+    },
     "plus": {
       "component": "Plus",
       "to": "plus",
@@ -3341,6 +3841,11 @@
       "to": "navigation-pointer-off",
       "match": "suggested"
     },
+    "popcorn": {
+      "component": "Popcorn",
+      "to": "popcorn",
+      "match": "exact"
+    },
     "pound-sterling": {
       "component": "PoundSterling",
       "to": "currency-pound",
@@ -3374,6 +3879,11 @@
     "printer": {
       "component": "Printer",
       "to": "printer",
+      "match": "exact"
+    },
+    "projector": {
+      "component": "Projector",
+      "to": "projector",
       "match": "exact"
     },
     "puzzle": {
@@ -3416,6 +3926,16 @@
       "to": "radiation",
       "match": "exact"
     },
+    "radio": {
+      "component": "Radio",
+      "to": "radio-button",
+      "match": "suggested"
+    },
+    "radio-off": {
+      "component": "RadioOff",
+      "to": "radio-button-off",
+      "match": "suggested"
+    },
     "rainbow": {
       "component": "Rainbow",
       "to": "cloud-rainbow",
@@ -3456,6 +3976,11 @@
       "to": "refresh",
       "match": "curated"
     },
+    "refrigerator": {
+      "component": "Refrigerator",
+      "to": "refrigerator",
+      "match": "exact"
+    },
     "remove-formatting": {
       "component": "RemoveFormatting",
       "to": "clear-formatting",
@@ -3476,6 +4001,11 @@
       "to": "repeat",
       "match": "suggested"
     },
+    "repeat-off": {
+      "component": "RepeatOff",
+      "to": "repeat-off",
+      "match": "exact"
+    },
     "replace": {
       "component": "Replace",
       "to": "content-replace-sparkles",
@@ -3486,6 +4016,11 @@
       "to": "calendar-reply",
       "match": "suggested"
     },
+    "reply-all": {
+      "component": "ReplyAll",
+      "to": "reply-all",
+      "match": "exact"
+    },
     "rewind": {
       "component": "Rewind",
       "to": "rewind-clock",
@@ -3493,12 +4028,17 @@
     },
     "road": {
       "component": "Road",
-      "to": "road-barrier",
-      "match": "suggested"
+      "to": "road",
+      "match": "exact"
     },
     "rocket": {
       "component": "Rocket",
       "to": "rocket",
+      "match": "exact"
+    },
+    "rotate-3d": {
+      "component": "Rotate3d",
+      "to": "rotate-3d",
       "match": "exact"
     },
     "rotate-ccw": {
@@ -3515,6 +4055,16 @@
       "component": "Route",
       "to": "route",
       "match": "exact"
+    },
+    "route-arrow-right": {
+      "component": "RouteArrowRight",
+      "to": "arrow-right-dashed",
+      "match": "suggested"
+    },
+    "router": {
+      "component": "Router",
+      "to": "modem",
+      "match": "alias"
     },
     "rows": {
       "component": "Rows",
@@ -3581,6 +4131,11 @@
       "to": "save",
       "match": "exact"
     },
+    "save-off": {
+      "component": "SaveOff",
+      "to": "download-off",
+      "match": "suggested"
+    },
     "scale": {
       "component": "Scale",
       "to": "scale",
@@ -3641,6 +4196,11 @@
       "to": "scissors-dashed",
       "match": "suggested"
     },
+    "scissors-square": {
+      "component": "ScissorsSquare",
+      "to": "scissors-square",
+      "match": "exact"
+    },
     "scooter": {
       "component": "Scooter",
       "to": "scooter",
@@ -3654,6 +4214,11 @@
     "search": {
       "component": "Search",
       "to": "search",
+      "match": "exact"
+    },
+    "search-sparkles": {
+      "component": "SearchSparkles",
+      "to": "search-sparkles",
       "match": "exact"
     },
     "send": {
@@ -3741,6 +4306,11 @@
       "to": "dharma-wheel",
       "match": "suggested"
     },
+    "shirt": {
+      "component": "Shirt",
+      "to": "shirt",
+      "match": "exact"
+    },
     "shopping-bag": {
       "component": "ShoppingBag",
       "to": "shopping-bag",
@@ -3766,6 +4336,11 @@
       "to": "shuffle",
       "match": "exact"
     },
+    "shuttlecock": {
+      "component": "Shuttlecock",
+      "to": "shuttlecock",
+      "match": "exact"
+    },
     "sidebar": {
       "component": "Sidebar",
       "to": "layout-dashed-sidebar",
@@ -3786,6 +4361,11 @@
       "to": "sigma",
       "match": "exact"
     },
+    "sigma-square": {
+      "component": "SigmaSquare",
+      "to": "greek-sigma-square",
+      "match": "suggested"
+    },
     "signal": {
       "component": "Signal",
       "to": "signal",
@@ -3794,6 +4374,11 @@
     "signature": {
       "component": "Signature",
       "to": "signature",
+      "match": "exact"
+    },
+    "signpost": {
+      "component": "Signpost",
+      "to": "signpost",
       "match": "exact"
     },
     "siren": {
@@ -3826,10 +4411,20 @@
       "to": "settings-sliders",
       "match": "suggested"
     },
+    "sliders-horizontal": {
+      "component": "SlidersHorizontal",
+      "to": "settings-sliders",
+      "match": "curated"
+    },
     "sliders-vertical": {
       "component": "SlidersVertical",
       "to": "sliders-vertical",
       "match": "exact"
+    },
+    "smartphone": {
+      "component": "Smartphone",
+      "to": "mobile-phone",
+      "match": "curated"
     },
     "smile": {
       "component": "Smile",
@@ -3839,6 +4434,11 @@
     "snowflake": {
       "component": "Snowflake",
       "to": "snowflake",
+      "match": "exact"
+    },
+    "sofa": {
+      "component": "Sofa",
+      "to": "sofa",
       "match": "exact"
     },
     "space": {
@@ -3860,6 +4460,16 @@
       "component": "Speaker",
       "to": "speaker",
       "match": "exact"
+    },
+    "spell-check": {
+      "component": "SpellCheck",
+      "to": "spell-check",
+      "match": "exact"
+    },
+    "spell-check-2": {
+      "component": "SpellCheck2",
+      "to": "spell-check",
+      "match": "normalized"
     },
     "split": {
       "component": "Split",
@@ -3908,7 +4518,7 @@
     },
     "square-arrow-up": {
       "component": "SquareArrowUp",
-      "to": "arrow-square-up",
+      "to": "arrow-up-square",
       "match": "reordered"
     },
     "square-arrow-up-left": {
@@ -3919,6 +4529,11 @@
     "square-arrow-up-right": {
       "component": "SquareArrowUpRight",
       "to": "arrow-square-up-right",
+      "match": "reordered"
+    },
+    "square-asterisk": {
+      "component": "SquareAsterisk",
+      "to": "asterisk-square",
       "match": "reordered"
     },
     "square-bookmark": {
@@ -3968,7 +4583,12 @@
     },
     "square-dashed": {
       "component": "SquareDashed",
-      "to": "selection-square",
+      "to": "scissors-square-dashed",
+      "match": "suggested"
+    },
+    "square-list": {
+      "component": "SquareList",
+      "to": "menu-square",
       "match": "suggested"
     },
     "square-menu": {
@@ -3985,6 +4605,21 @@
       "component": "SquarePause",
       "to": "pause-square",
       "match": "reordered"
+    },
+    "square-pen": {
+      "component": "SquarePen",
+      "to": "edit-square",
+      "match": "curated"
+    },
+    "square-percent": {
+      "component": "SquarePercent",
+      "to": "percent-square",
+      "match": "reordered"
+    },
+    "square-pi": {
+      "component": "SquarePi",
+      "to": "greek-pi-square",
+      "match": "suggested"
     },
     "square-pilcrow": {
       "component": "SquarePilcrow",
@@ -4006,9 +4641,24 @@
       "to": "zap-square",
       "match": "suggested"
     },
+    "square-scissors": {
+      "component": "SquareScissors",
+      "to": "scissors-square",
+      "match": "reordered"
+    },
+    "square-sigma": {
+      "component": "SquareSigma",
+      "to": "greek-sigma-square",
+      "match": "suggested"
+    },
     "square-square": {
       "component": "SquareSquare",
       "to": "square",
+      "match": "suggested"
+    },
+    "square-star": {
+      "component": "SquareStar",
+      "to": "asterisk-square",
       "match": "suggested"
     },
     "square-stop": {
@@ -4023,8 +4673,8 @@
     },
     "square-text": {
       "component": "SquareText",
-      "to": "message-text-square",
-      "match": "suggested"
+      "to": "text-square",
+      "match": "reordered"
     },
     "square-user": {
       "component": "SquareUser",
@@ -4051,9 +4701,24 @@
       "to": "star",
       "match": "exact"
     },
+    "star-half": {
+      "component": "StarHalf",
+      "to": "star-half",
+      "match": "exact"
+    },
+    "star-off": {
+      "component": "StarOff",
+      "to": "star-off",
+      "match": "exact"
+    },
     "stars": {
       "component": "Stars",
       "to": "stars",
+      "match": "exact"
+    },
+    "step-back": {
+      "component": "StepBack",
+      "to": "step-back",
       "match": "exact"
     },
     "stethoscope": {
@@ -4083,12 +4748,12 @@
     },
     "stretch-horizontal": {
       "component": "StretchHorizontal",
-      "to": "arrows-horizontal",
+      "to": "align-stretch-horizontal",
       "match": "suggested"
     },
     "stretch-vertical": {
       "component": "StretchVertical",
-      "to": "arrows-vertical",
+      "to": "align-stretch-vertical",
       "match": "suggested"
     },
     "strikethrough": {
@@ -4131,6 +4796,11 @@
       "to": "currency-franc",
       "match": "suggested"
     },
+    "switch-camera": {
+      "component": "SwitchCamera",
+      "to": "camera-flip",
+      "match": "suggested"
+    },
     "syringe": {
       "component": "Syringe",
       "to": "syringe",
@@ -4145,6 +4815,21 @@
       "component": "Table2",
       "to": "table",
       "match": "normalized"
+    },
+    "table-cells-merge": {
+      "component": "TableCellsMerge",
+      "to": "table-cells-merge",
+      "match": "exact"
+    },
+    "table-cells-split": {
+      "component": "TableCellsSplit",
+      "to": "table-cells-split",
+      "match": "exact"
+    },
+    "table-tennis": {
+      "component": "TableTennis",
+      "to": "table-tennis",
+      "match": "exact"
     },
     "tablet": {
       "component": "Tablet",
@@ -4165,6 +4850,11 @@
       "component": "Telescope",
       "to": "telescope",
       "match": "exact"
+    },
+    "tennis-ball": {
+      "component": "TennisBall",
+      "to": "ball-tennis",
+      "match": "reordered"
     },
     "tent": {
       "component": "Tent",
@@ -4249,12 +4939,12 @@
     "thumbs-down": {
       "component": "ThumbsDown",
       "to": "thumb-down",
-      "match": "suggested"
+      "match": "curated"
     },
     "thumbs-up": {
       "component": "ThumbsUp",
       "to": "thumb-up",
-      "match": "suggested"
+      "match": "curated"
     },
     "ticket": {
       "component": "Ticket",
@@ -4266,9 +4956,24 @@
       "to": "timer",
       "match": "exact"
     },
+    "toilet": {
+      "component": "Toilet",
+      "to": "toilet",
+      "match": "exact"
+    },
+    "toolbox": {
+      "component": "Toolbox",
+      "to": "toolbox",
+      "match": "exact"
+    },
     "tornado": {
       "component": "Tornado",
       "to": "tornado",
+      "match": "exact"
+    },
+    "tractor": {
+      "component": "Tractor",
+      "to": "tractor",
       "match": "exact"
     },
     "traffic-cone": {
@@ -4319,6 +5024,11 @@
     "trophy": {
       "component": "Trophy",
       "to": "trophy",
+      "match": "exact"
+    },
+    "trowel": {
+      "component": "Trowel",
+      "to": "trowel",
       "match": "exact"
     },
     "truck": {
@@ -4398,8 +5108,8 @@
     },
     "usb": {
       "component": "Usb",
-      "to": "usb-lock",
-      "match": "suggested"
+      "to": "usb",
+      "match": "exact"
     },
     "user": {
       "component": "User",
@@ -4468,8 +5178,8 @@
     },
     "user-round": {
       "component": "UserRound",
-      "to": "user-circle",
-      "match": "suggested"
+      "to": "user",
+      "match": "curated"
     },
     "user-shield": {
       "component": "UserShield",
@@ -4576,6 +5286,11 @@
       "to": "wallet",
       "match": "normalized"
     },
+    "wallet-cards": {
+      "component": "WalletCards",
+      "to": "credit-cards",
+      "match": "suggested"
+    },
     "wand": {
       "component": "Wand",
       "to": "wand",
@@ -4596,6 +5311,11 @@
       "to": "warehouse",
       "match": "exact"
     },
+    "washing-machine": {
+      "component": "WashingMachine",
+      "to": "washing-machine",
+      "match": "exact"
+    },
     "watch": {
       "component": "Watch",
       "to": "watch-circle",
@@ -4609,6 +5329,11 @@
     "webcam": {
       "component": "Webcam",
       "to": "webcam",
+      "match": "exact"
+    },
+    "wheat": {
+      "component": "Wheat",
+      "to": "wheat",
       "match": "exact"
     },
     "whistle": {
@@ -4684,11 +5409,8 @@
   },
   "unmapped": [
     "a-large-small",
-    "accessibility",
-    "ad",
     "air-vent",
     "alarm-smoke",
-    "album",
     "align-end-horizontal",
     "align-end-vertical",
     "align-horizontal-distribute-center",
@@ -4697,8 +5419,6 @@
     "align-horizontal-justify-center",
     "align-horizontal-justify-end",
     "align-horizontal-justify-start",
-    "align-horizontal-space-around",
-    "align-horizontal-space-between",
     "align-start-horizontal",
     "align-start-vertical",
     "align-vertical-distribute-center",
@@ -4707,20 +5427,22 @@
     "align-vertical-justify-center",
     "align-vertical-justify-end",
     "align-vertical-justify-start",
-    "align-vertical-space-around",
-    "align-vertical-space-between",
     "ampersand",
     "ampersands",
     "amphora",
-    "angry",
     "annoyed",
     "antenna",
     "anvil",
     "aperture",
     "app-window-mac",
+    "app-window-mac-minus",
+    "app-window-mac-plus",
+    "app-window-mac-x",
+    "app-window-minus",
+    "app-window-plus",
+    "app-window-x",
     "archive-arrow-down",
     "archive-arrow-up",
-    "archive-restore",
     "archive-x",
     "armchair",
     "armenian-dram",
@@ -4767,7 +5489,6 @@
     "arrows-to-axis-horizontal",
     "arrows-to-axis-vertical",
     "arrows-up-from-line",
-    "asterisk-square",
     "asterism",
     "astroid",
     "audio-lines",
@@ -4789,7 +5510,6 @@
     "badge-help",
     "badge-indian-rupee",
     "badge-japanese-yen",
-    "badge-plus",
     "badge-pound-sterling",
     "badge-question-mark",
     "badge-russian-ruble",
@@ -4797,8 +5517,8 @@
     "badge-turkish-lira",
     "badge-x",
     "baggage-claim",
+    "balcony",
     "ball-wave",
-    "balloon",
     "ban",
     "bangladeshi-taka",
     "banknote",
@@ -4815,7 +5535,6 @@
     "battery-plus",
     "bean",
     "bean-off",
-    "bed",
     "bed-double",
     "bed-single",
     "beef",
@@ -4832,8 +5551,8 @@
     "between-vertical-end",
     "between-vertical-start",
     "biceps-flexed",
+    "big-wave",
     "bike",
-    "binary",
     "birdhouse",
     "blend",
     "blender",
@@ -4874,10 +5593,10 @@
     "bot-x",
     "bottle-wine",
     "bow-arrow",
-    "boxes",
+    "bowl-chopsticks",
+    "box-dashed",
     "boxes-linked",
-    "braces",
-    "brain-circuit",
+    "braces-sigma",
     "brain-cog",
     "brain-off",
     "brick-wall-fire",
@@ -4887,12 +5606,13 @@
     "briefcase-plus",
     "bring-to-front",
     "broccoli",
-    "broom",
     "broom-sparkles",
     "brush-cleaning",
     "bubbles",
     "bug-off",
     "bug-play",
+    "bug-stop",
+    "bug-x",
     "building-complex",
     "building-complex-plus",
     "bus-front",
@@ -4906,14 +5626,16 @@
     "calendar-chevrons-left",
     "calendar-chevrons-right",
     "calendar-cog",
-    "calendar-fold",
     "calendar-plus",
     "calendar-plus-2",
     "calendar-range",
+    "calendar-rss",
     "calendar-search",
     "calendar-x",
     "calendar-x-2",
     "calendars",
+    "camcorder",
+    "camcorder-off",
     "can",
     "can-soda",
     "candy",
@@ -4921,8 +5643,6 @@
     "candy-off",
     "cannabis",
     "cannabis-off",
-    "captions",
-    "captions-off",
     "car-battery",
     "car-front",
     "car-taxi-front",
@@ -4939,10 +5659,8 @@
     "carton",
     "carton-off",
     "case-lower",
-    "case-sensitive",
     "case-upper",
     "cassette-tape",
-    "cast",
     "cctv-off",
     "chart-bar-big",
     "chart-bar-decreasing",
@@ -4963,15 +5681,10 @@
     "check-line",
     "cheese",
     "cherry",
-    "chess-bishop",
-    "chess-king",
-    "chess-knight",
-    "chess-pawn",
-    "chess-queen",
-    "chess-rook",
     "chevron-first",
     "chevron-last",
     "chevrons-down-up",
+    "chevrons-down-up-offset",
     "chevrons-from-axis-dashed-horizontal",
     "chevrons-from-axis-dashed-vertical",
     "chevrons-from-axis-horizontal",
@@ -4979,13 +5692,12 @@
     "chevrons-left-right",
     "chevrons-left-right-ellipsis",
     "chevrons-right-left",
+    "chevrons-right-left-offset",
     "chevrons-to-axis-dashed-horizontal",
     "chevrons-to-axis-dashed-vertical",
     "chevrons-to-axis-horizontal",
     "chevrons-to-axis-vertical",
-    "chevrons-up-down",
-    "cigarette",
-    "cigarette-off",
+    "chocolate-bar",
     "cinema",
     "circle-arrow-down-left-exit",
     "circle-arrow-down-right-exit",
@@ -5002,8 +5714,7 @@
     "circle-chevrons-up",
     "circle-divide",
     "circle-dollar-sign",
-    "circle-dot-dashed",
-    "circle-equal",
+    "circle-dollar-sign-off",
     "circle-exclamation-point",
     "circle-fading-arrow-up",
     "circle-fading-check",
@@ -5037,13 +5748,14 @@
     "circle-letter-y",
     "circle-letter-z",
     "circle-off",
-    "circle-parking",
     "circle-parking-off",
     "circle-person-arms-spread",
     "circle-pile",
     "circle-slashed",
     "circle-small",
-    "circle-star",
+    "circle-small-off",
+    "circle-speed-lines",
+    "circles-small",
     "circuit-board",
     "citrus",
     "clef-alto",
@@ -5062,20 +5774,21 @@
     "clock-arrow-up",
     "clock-exclamation-point",
     "clock-fading",
+    "clock-x",
     "closed-caption",
     "cloud-check",
     "cloud-cog",
     "cloud-exclamation-point",
     "cloud-rain-wind",
     "cloudy",
-    "clover",
     "cog",
+    "columns-2-plus-left",
+    "columns-2-plus-right",
     "columns-3-cog",
     "columns-settings",
     "combine",
     "component",
     "computer",
-    "concierge-bell",
     "construction",
     "contact",
     "contact-2",
@@ -5090,11 +5803,9 @@
     "credit-card-reader",
     "cup-soda",
     "cupcake",
-    "curly-braces",
     "dam",
     "database-arrow-down",
     "database-arrow-up",
-    "database-backup",
     "database-check",
     "database-cog",
     "database-minus",
@@ -5107,18 +5818,18 @@
     "dessert",
     "diagram-flow-horizontal",
     "diagram-flow-vertical",
+    "diagram-sankey",
     "diameter",
     "diamond-minus",
     "diamond-percent",
     "diamond-plus",
     "dices",
-    "diff",
+    "display-port",
     "divide-circle",
     "divide-square",
     "dna-off",
     "dock",
     "doghouse",
-    "dollar-sign",
     "dome",
     "door-closed",
     "door-closed-cog",
@@ -5131,14 +5842,15 @@
     "droplet",
     "droplet-off",
     "drumstick",
+    "duck",
     "ear-off",
     "earbuds-off",
     "earth",
     "earth-lock",
+    "egg-crack",
     "egg-fried",
     "egg-off",
     "eighth-notes",
-    "eject",
     "emirati-dirham",
     "engine",
     "equal-approximately",
@@ -5149,7 +5861,6 @@
     "exclamation-mark",
     "eye-closed",
     "eye-dashed",
-    "face-angry",
     "face-grinning",
     "face-slightly-frowning",
     "face-slightly-smiling",
@@ -5193,9 +5904,9 @@
     "file-signal",
     "file-signature",
     "file-sliders",
-    "file-stack",
     "file-symlink",
     "file-terminal",
+    "file-text-sparkles",
     "file-type",
     "file-type-2",
     "file-type-corner",
@@ -5215,17 +5926,14 @@
     "flag-off",
     "flag-triangle-left",
     "flag-triangle-right",
-    "flame",
     "flame-kindling",
-    "flashlight",
-    "flashlight-off",
     "flask-conical",
     "flask-conical-off",
     "flask-round",
     "flip-vertical",
     "flip-vertical-2",
-    "folder-archive",
     "folder-bookmark",
+    "folder-box",
     "folder-clock",
     "folder-closed",
     "folder-cog",
@@ -5239,9 +5947,11 @@
     "folder-input",
     "folder-kanban",
     "folder-key",
+    "folder-network",
     "folder-open-dot",
     "folder-output",
     "folder-pen",
+    "folder-plus-corner",
     "folder-root",
     "folder-symlink",
     "folder-sync",
@@ -5250,12 +5960,10 @@
     "folder-user",
     "folder-users",
     "folder-x",
-    "folders",
-    "footprints",
+    "football-helmet",
     "fork-knife",
     "fork-knife-crossed",
     "forklift",
-    "form",
     "frame",
     "fullscreen",
     "function-square",
@@ -5271,7 +5979,6 @@
     "gantt-chart-square",
     "gap-horizontal",
     "gap-vertical",
-    "gem",
     "georgian-lari",
     "germ",
     "germ-off",
@@ -5280,26 +5987,26 @@
     "git-branch-plus",
     "git-commit-horizontal",
     "git-commit-vertical",
-    "git-compare",
     "git-compare-arrows",
     "git-graph",
     "git-merge-conflict",
     "git-pull-request-arrow",
-    "git-pull-request-closed",
     "git-pull-request-create",
     "git-pull-request-create-arrow",
-    "git-pull-request-draft",
     "globe-ban",
     "globe-check",
+    "globe-clock",
     "globe-code",
     "globe-lock",
     "globe-off",
     "globe-plus",
     "globe-x",
+    "golf-ball",
     "gpu",
     "grab",
     "grape",
     "graph-hub",
+    "graph-path",
     "graph-ring",
     "graph-star",
     "grid-2-x-2",
@@ -5315,12 +6022,16 @@
     "grid-3x2",
     "grid-3x3",
     "grid-3x3-off",
+    "grid-lines",
+    "grid-lines-horizontal",
+    "grid-lines-vertical",
     "grip-horizontal",
     "grip-vertical",
     "groceries",
     "group",
     "ham",
     "hamburger",
+    "hammer-ball-peen",
     "hand-fist",
     "hand-grab",
     "hand-helping",
@@ -5329,6 +6040,7 @@
     "hand-truck",
     "handbag",
     "handle-bottom-right",
+    "hands-folded",
     "hard-drive-download",
     "hard-drive-upload",
     "hat-glasses",
@@ -5343,23 +6055,25 @@
     "heart-x",
     "heater",
     "helping-hand",
+    "hole",
     "hop",
     "hop-off",
-    "hot-air-balloon",
     "hourglass-cog",
     "house-arrow-left",
     "house-arrow-right",
     "house-cog",
+    "house-crack-ground",
     "house-heart",
     "house-plug",
     "house-plus",
+    "house-plus-center",
     "houses",
     "ice-cream-bowl",
     "id-card-lanyard",
+    "image-exclamation-point",
     "image-minus",
     "image-off",
     "image-play",
-    "images",
     "import",
     "indent-decrease",
     "inspect",
@@ -5368,7 +6082,6 @@
     "iteration-cw",
     "iv-bag",
     "jacket",
-    "kanban",
     "kanban-square",
     "kanban-square-dashed",
     "kayak",
@@ -5377,7 +6090,6 @@
     "key-square",
     "keyboard-music",
     "keyboard-off",
-    "lambda",
     "lamp",
     "lamp-ceiling",
     "lamp-desk",
@@ -5405,7 +6117,7 @@
     "layout-list",
     "layout-template",
     "leafy-green",
-    "lectern",
+    "leather",
     "lens-concave",
     "lens-convex",
     "letter-a",
@@ -5433,7 +6145,6 @@
     "letter-x",
     "letter-y",
     "letter-z",
-    "letters",
     "library-big",
     "library-square",
     "ligature",
@@ -5442,7 +6153,10 @@
     "line-dot-right-horizontal",
     "line-dot-top-vertical",
     "line-squiggle",
-    "line-style",
+    "link-horizontal",
+    "link-horizontal-broken",
+    "link-horizontal-off",
+    "link-interlocked",
     "list-check",
     "list-checks",
     "list-chevrons-down-up",
@@ -5462,6 +6176,7 @@
     "list-tree",
     "list-video",
     "list-x",
+    "list-x-corner",
     "loader-pinwheel",
     "locate",
     "locate-fixed",
@@ -5485,7 +6200,6 @@
     "mail-search",
     "mail-warning",
     "mail-x",
-    "mailbox",
     "mails",
     "mango",
     "map-minus",
@@ -5538,7 +6252,6 @@
     "mic-signal",
     "mic-vocal",
     "microchip",
-    "microwave",
     "midi-port",
     "milestone",
     "milk",
@@ -5564,7 +6277,6 @@
     "moped",
     "motorbike",
     "mound-shovel",
-    "mountain",
     "mountain-snow",
     "mouse-off",
     "mouse-pointer-2-off",
@@ -5576,16 +6288,15 @@
     "move-3d",
     "move-diagonal",
     "move-diagonal-2",
-    "move-down",
     "move-down-left",
     "move-down-right",
     "move-horizontal",
-    "move-up",
     "move-up-left",
     "move-up-right",
     "move-vertical",
+    "navigation-vertical",
+    "navigation-vertical-off",
     "nepali-rupee",
-    "newspaper",
     "nfc",
     "nigerian-naira",
     "non-binary",
@@ -5602,12 +6313,11 @@
     "octagon-minus",
     "octagon-pause",
     "octagon-x",
-    "omega",
     "opacity",
     "option",
-    "orbit",
     "origami",
     "outdent",
+    "package-arrow-bend-up-left",
     "package-pen",
     "package-question-mark",
     "paint-gun",
@@ -5617,7 +6327,6 @@
     "panel-bottom-close",
     "panel-bottom-dashed",
     "panel-bottom-inactive",
-    "panel-left",
     "panel-left-inactive",
     "panel-left-right-dashed",
     "panel-right",
@@ -5636,7 +6345,6 @@
     "parasol",
     "parentheses",
     "park",
-    "parking-circle",
     "parking-circle-off",
     "parking-meter",
     "parking-square",
@@ -5646,52 +6354,50 @@
     "paw-print",
     "pc-case",
     "pen-box",
-    "pen-line",
     "pen-off",
     "pen-square",
-    "pencil",
     "pencil-line",
     "pencil-off",
     "pencil-ruler",
     "percent-diamond",
-    "percent-square",
     "perfume-bottle",
+    "person-arms-spread",
+    "person-ellipse",
+    "person-height",
+    "person-running",
+    "person-sitting",
     "person-standing",
-    "phi",
+    "person-swimming",
+    "person-walking-cane",
+    "person-walking-stick",
+    "person-wheelchair",
+    "person-wheelchair-mobility",
+    "persons-holding-hands",
     "philippine-peso",
     "phone-forwarded",
-    "phone-log",
     "phone-off",
-    "pi",
-    "pi-square",
-    "picture-in-picture",
-    "picture-in-picture-2",
     "pilcrow-left",
     "pilcrow-right",
     "pill-bottle",
     "pin-off",
     "pipette",
+    "plane-off",
     "plant-pot",
     "play-off",
     "playing-card",
-    "playing-cards",
     "playing-cards-fan",
     "plug",
     "plug-2",
     "plug-zap",
     "plug-zap-2",
     "pocket-knife",
-    "popcorn",
     "popsicle",
     "printer-3-d",
     "printer-3d",
     "printer-check",
     "printer-x",
-    "projector",
     "proportions",
     "radical",
-    "radio",
-    "radio-off",
     "radio-receiver",
     "radio-tower",
     "radius",
@@ -5709,15 +6415,16 @@
     "rectangle-circle",
     "rectangle-ellipsis",
     "rectangle-goggles",
+    "rectangle-horizontal-play",
+    "rectangle-horizontal-plus",
+    "rectangle-landscape-play",
+    "rectangle-vertical-arrow-down",
     "redo-dot",
     "refresh-ccw",
     "refresh-ccw-dot",
     "refresh-cw-off",
-    "refrigerator",
     "regex",
-    "repeat-off",
     "replace-all",
-    "reply-all",
     "ribbon",
     "robot-arm",
     "robot-vacuum",
@@ -5725,22 +6432,20 @@
     "roller-coaster",
     "rose",
     "rotate-3-d",
-    "rotate-3d",
     "rotate-ccw-clock",
     "rotate-ccw-key",
     "rotate-ccw-square",
     "rotate-cw-clock",
     "rotate-cw-fading-clock",
     "rotate-cw-square",
-    "route-arrow-right",
     "route-off",
-    "router",
+    "rows-2-plus-bottom",
+    "rows-2-plus-top",
     "ruler-dimension-line",
     "sailboat",
     "saudi-riyal",
     "save-all",
     "save-check",
-    "save-off",
     "save-pen",
     "save-plus",
     "scale-3-d",
@@ -5751,12 +6456,12 @@
     "scan-line",
     "scan-square",
     "scan-text",
-    "scissors-square",
     "scissors-square-dashed-bottom",
     "scratch-blocks",
     "screen-share",
     "screen-share-off",
     "screw",
+    "screwdriver",
     "scroll-text",
     "search-alert",
     "search-check",
@@ -5778,6 +6483,7 @@
     "sheet",
     "shell",
     "shelving-unit",
+    "shield-arrow-right-enter",
     "shield-ban",
     "shield-check",
     "shield-close",
@@ -5791,7 +6497,6 @@
     "shield-question",
     "shield-question-mark",
     "shield-x",
-    "shirt",
     "shopping-cart-minus",
     "shopping-cart-plus",
     "shower-head",
@@ -5800,34 +6505,27 @@
     "shrimp-off",
     "shrink",
     "shrub",
-    "sigma-square",
     "signal-high",
     "signal-low",
     "signal-medium",
     "signal-zero",
-    "signpost",
     "signpost-big",
     "siren-off",
     "sixteenth-notes",
     "slash-square",
     "slice",
-    "sliders-horizontal",
-    "smartphone",
     "smartphone-charging",
     "smartphone-nfc",
     "smartphone-user-round",
     "smile-plus",
     "snail",
     "soap-dispenser-droplet",
-    "sofa",
     "solar-panel",
     "sort-asc",
     "sort-desc",
     "soup",
     "spade",
     "speech",
-    "spell-check",
-    "spell-check-2",
     "spline",
     "spline-pointer",
     "split-square-horizontal",
@@ -5856,7 +6554,6 @@
     "square-arrow-up-left-exit",
     "square-arrow-up-right-enter",
     "square-arrow-up-right-exit",
-    "square-asterisk",
     "square-axis-dashed-horizontal",
     "square-axis-dashed-vertical",
     "square-axis-horizontal",
@@ -5927,19 +6624,23 @@
     "square-padding-vertical",
     "square-parking",
     "square-parking-off",
-    "square-pen",
-    "square-percent",
-    "square-pi",
+    "square-plus-corner",
     "square-radical",
     "square-round-corner",
-    "square-scissors",
-    "square-sigma",
     "square-slash",
     "square-sparkles",
     "square-split-horizontal",
     "square-split-vertical",
     "square-stack",
-    "square-star",
+    "square-text-align-bottom-center",
+    "square-text-align-bottom-left",
+    "square-text-align-bottom-right",
+    "square-text-align-middle-center",
+    "square-text-align-middle-left",
+    "square-text-align-middle-right",
+    "square-text-align-top-center",
+    "square-text-align-top-left",
+    "square-text-align-top-right",
     "square-user-round",
     "squares-exclude",
     "squares-intersect",
@@ -5947,13 +6648,13 @@
     "squares-unite",
     "squircle-dashed",
     "squirrel",
+    "stairs-arrow-down-left",
+    "stairs-arrow-up-right",
     "star-check",
-    "star-half",
     "star-minus",
-    "star-off",
     "star-plus",
     "star-x",
-    "step-back",
+    "steering-wheel",
     "step-forward",
     "sticky-note-check",
     "sticky-note-minus",
@@ -5975,13 +6676,11 @@
     "sun-medium",
     "sun-moon",
     "swatch-book",
-    "switch-camera",
     "sword",
     "swords",
-    "table-cells-merge",
-    "table-cells-split",
     "table-columns-split",
     "table-config",
+    "table-dictionary",
     "table-of-contents",
     "table-properties",
     "table-rows-split",
@@ -6023,10 +6722,8 @@
     "timer-reset",
     "toggle-left",
     "toggle-right",
-    "toilet",
     "tombstone",
     "tool-case",
-    "toolbox",
     "toothbrush",
     "toothbrush-sparkles",
     "torus",
@@ -6035,13 +6732,14 @@
     "towel-rack",
     "tower-control",
     "toy-brick",
-    "tractor",
     "trailer",
     "train-front",
     "train-front-tunnel",
+    "train-high-speed",
     "train-track",
     "tram-front",
     "transgender",
+    "trash-leaf",
     "trash-off",
     "tree-deciduous",
     "trees",
@@ -6071,8 +6769,10 @@
     "user-group",
     "user-key",
     "user-pen",
+    "user-question-mark",
     "user-round-arrow-left",
     "user-round-check",
+    "user-round-clock",
     "user-round-cog",
     "user-round-exclamation-point",
     "user-round-group",
@@ -6080,9 +6780,11 @@
     "user-round-minus",
     "user-round-pen",
     "user-round-plus",
+    "user-round-question-mark",
     "user-round-search",
     "user-round-shield",
     "user-round-star",
+    "user-round-stethoscope",
     "user-round-x",
     "user-search",
     "user-star",
@@ -6105,12 +6807,12 @@
     "videotape",
     "view",
     "virus-off",
+    "volcano",
     "vote",
-    "wallet-cards",
     "wallet-minimal",
     "wallpaper",
+    "wardrobe",
     "warehouse-waves",
-    "washing-machine",
     "waves-arrow-down",
     "waves-arrow-up",
     "waves-horizontal",
@@ -6122,7 +6824,6 @@
     "webhook-off",
     "weight",
     "weight-tilde",
-    "wheat",
     "wheat-off",
     "whole-word",
     "wifi-cog",

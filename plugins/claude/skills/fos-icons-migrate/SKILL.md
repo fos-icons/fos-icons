@@ -66,7 +66,7 @@ edit any file.
 | heroicons `20/solid` / `16/solid` | add `size={20}` / `size={16}` unless CSS sizes it |
 | `className` / `class` (incl. Tailwind `h-5 w-5`) | keep as is |
 | `color` | `color` |
-| `strokeWidth`, `absoluteStrokeWidth` (lucide) | drop. Fos icons are drawn at their own stroke. List the files in the report. |
+| `strokeWidth`, `absoluteStrokeWidth` (lucide) | keep on packages newer than 0.10.0; both work like lucide's. On 0.10.0 or older, drop them and list the files in the report. |
 | `aria-hidden`, `aria-label`, `title` | keep (Fos icons are already `aria-hidden` by default) |
 
 Component names: `<icon-name in PascalCase><Style>`, e.g. `TrashRegular`.
@@ -74,9 +74,8 @@ Component names: `<icon-name in PascalCase><Style>`, e.g. `TrashRegular`.
 
 ## 4. Edit, install, verify
 
-1. Install the package. `get_framework_setup` gives the command; only React
-   and Vue are on npm. For other frameworks, ask the user before installing
-   from a local build.
+1. Install the package. `get_framework_setup` gives the command. React, Vue,
+   Svelte, Solid, Angular and React Native are all on npm as `@fos-icons/<framework>`.
 2. Rewrite imports and usages file by file. Keep one import statement per file
    from `@fos-icons/<framework>`.
 3. Run the project's typecheck, lint and tests. A missing export means a wrong
@@ -93,5 +92,5 @@ End with a short report:
   chose by search: old name → new name, and where it's used. The user should
   look at these on screen.
 - Icons kept on the old library, and why.
-- Dropped props (`strokeWidth`) and the files they were in.
+- Dropped props (`strokeWidth` on 0.10.0 or older) and the files they were in.
 - Whether the old package was removed.
