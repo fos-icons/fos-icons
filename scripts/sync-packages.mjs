@@ -20,6 +20,7 @@ for (const name of frameworkPackages) {
 
 execFileSync('python3', ['packages/flutter/tool/generate.py'], { cwd: root, stdio: 'inherit' });
 execFileSync('python3', ['packages/swift/tool/generate.py'], { cwd: root, stdio: 'inherit' });
+execFileSync('python3', ['packages/kotlin/tool/generate.py'], { cwd: root, stdio: 'inherit' });
 execFileSync(process.execPath, ['packages/swift/tool/generate-fixtures.mjs'], { cwd: root, stdio: 'inherit' });
 
 const framer = path.join(root, 'plugins', 'framer');

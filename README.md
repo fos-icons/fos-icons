@@ -6,7 +6,7 @@ in <!-- fact:categories -->22<!-- /fact --> categories. Regular and Filled are
 free under the MIT license, each drawn at <!-- fact:sizes -->5<!-- /fact -->
 optical sizes (16, 24, 32, 48 and 64px): <!-- fact:svgs -->20,180<!-- /fact -->
 SVGs in this repository. Components cover React, React Native, Vue, Svelte,
-Solid, Angular, Flutter and SwiftUI, and an MCP server lets coding agents find and
+Solid, Angular, Flutter, SwiftUI and Kotlin Compose, and an MCP server lets coding agents find and
 import icons. Browse, customize and download them at
 [fosicons.com](https://www.fosicons.com).
 
@@ -45,6 +45,7 @@ See [CHANGELOG.md](CHANGELOG.md) for what changed in each release.
 | Angular | `@fos-icons/angular` | [packages/angular](packages/angular/) |
 | Flutter | `fos_icons` | [packages/flutter](packages/flutter/) |
 | SwiftUI | `FosIcons` (Swift Package Manager) | [packages/swift](packages/swift/) |
+| Compose | `com.fosicons:fos-icons-compose` (development) | [packages/kotlin](packages/kotlin/) |
 
 ### Preparing downloadable releases
 
@@ -62,7 +63,7 @@ npm run pack:release -- --tier pro --framework react --preview --pro-source /pat
 ```
 
 Free builds contain Regular and Filled; Pro builds contain Duocolor and
-Duotone; Advanced builds (`--tier advanced`) add Shaded. The packer does not include Animated, Flutter or SwiftUI. Omit `--framework`
+Duotone; Advanced builds (`--tier advanced`) add Shaded. The packer does not include Animated, Flutter, SwiftUI or Compose. Omit `--framework`
 to pack every npm framework. Every Pro and Advanced build needs `--pro-source`, a checkout
 of the private `fos-icons/fos-icons-pro` repository: its `pro-manifest.json`
 must list exactly the icons in this repository's `manifest.json`, with a
