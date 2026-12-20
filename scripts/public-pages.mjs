@@ -12,7 +12,8 @@
  *   node scripts/public-pages.mjs --check            fail if a fact or a style name is stale
  *   node scripts/public-pages.mjs --check --online   also check GitHub and fosicons.com:
  *       the organization profile, the organization and repository descriptions,
- *       a GitHub release for every npm version, and every fosicons.com link
+ *       a GitHub release for every npm version, the license copies on the site,
+ *       and every fosicons.com link
  *   --profile <path>   also write or check a local copy of fos-icons/.github's profile/README.md
  *   --report <path>    write the problems found as Markdown (for the workflow's issue)
  */
@@ -174,6 +175,15 @@ async function online(values, texts) {
   if (latest?.tag_name !== `v${npmLatest}`) add('GitHub releases', [`latest release is ${latest?.tag_name ?? 'none'}, npm latest is v${npmLatest}`]);
   const changelog = readFileSync(join(ROOT, 'CHANGELOG.md'), 'utf8');
   if (!new RegExp(`^## ${npmLatest.replaceAll('.', '\\.')}\\b`, 'm').test(changelog)) add('CHANGELOG.md', [`has no section for npm ${npmLatest}`]);
+
+  // The site serves copies of the licenses; they must match this repository's.
+  for (const [file, served] of [['LICENSE', 'fos-icons-LICENSE.txt'], ['PRO-LICENSE.md', 'fos-icons-PRO-LICENSE.txt']]) {
+    const url = `${SITE}/licenses/${served}`;
+    const response = await fetch(url, { headers: { 'user-agent': 'fos-icons-public-pages' } });
+    const text = response.ok ? await response.text() : '';
+    if (!response.ok) add(url, [`answers ${response.status}`]);
+    else if (text.trim() !== readFileSync(join(ROOT, file), 'utf8').trim()) add(url, [`differs from ${file}; copy ${file} to the site's public/licenses/${served}`]);
+  }
 
   for (const [label, problem] of await checkLinks([...texts, [where, profileText]])) add(label, [problem]);
   return problems;
