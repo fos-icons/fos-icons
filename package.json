@@ -12,7 +12,9 @@
     "pack:release": "node scripts/pack-release.mjs",
     "sync:packages": "node scripts/sync-packages.mjs",
     "sync:plugin": "node scripts/sync-plugin-skills.mjs",
-    "grid": "node scripts/grid-bounds.mjs"
+    "grid": "node scripts/grid-bounds.mjs",
+    "public:sync": "node scripts/public-pages.mjs --write",
+    "public:check": "node scripts/public-pages.mjs --check"
   },
   "engines": {
     "node": ">=20"

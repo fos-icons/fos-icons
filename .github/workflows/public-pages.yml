@@ -1,0 +1,61 @@
+name: Check public pages
+
+# Keeps the organization profile, the READMEs, the repository and
+# organization descriptions, the GitHub releases and every fosicons.com link
+# in step with the library. Runs when the library changes on main, when a
+# release is published, every morning (which also covers site changes), and
+# on demand. Problems go into one open issue, which closes once they're fixed.
+on:
+  push:
+    branches: [main]
+  release:
+    types: [published]
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+  # The site can trigger a run after it deploys:
+  #   gh api repos/fos-icons/fos-icons/dispatches -f event_type=site-deployed
+  repository_dispatch:
+    types: [site-deployed]
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: public-pages
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "26"
+      - name: Compare the public pages with the library
+        id: check
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node scripts/public-pages.mjs --check --online --report report.md
+      - name: Open, update or close the tracking issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OUTCOME: ${{ steps.check.outcome }}
+        run: |
+          title="Public pages are out of date"
+          number=$(gh issue list --state open --search "\"$title\" in:title" --json number --jq '.[0].number // empty')
+          if [ "$OUTCOME" = "success" ]; then
+            if [ -n "$number" ]; then
+              gh issue close "$number" --comment "Every public page matches the library again (run $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID)."
+            fi
+            exit 0
+          fi
+          if [ -n "$number" ]; then
+            gh issue edit "$number" --body-file report.md
+          else
+            gh issue create --title "$title" --body-file report.md
+          fi
+          exit 1

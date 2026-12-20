@@ -12,3 +12,13 @@ working in this repository follows these files.
   - Check and report what each archive contains before giving anyone a
     publish command.
 - Use Node 26 for tooling.
+- Keep the public pages current: after adding or removing icons, releasing
+  packages or moving site pages, run `npm run public:sync`, then
+  `npm run public:check` (CI runs it too). Counts in READMEs sit between
+  `<!-- fact:… -->` markers; never type them by hand. The **Check public
+  pages** workflow also compares the organization profile
+  (`fos-icons/.github`, `profile/README.md`), the organization and
+  repository descriptions (`DESCRIPTIONS` in `scripts/public-pages.mjs`), a
+  GitHub release for every npm version, and every fosicons.com link, and
+  keeps an issue open until they match. Fix the profile with
+  `node scripts/public-pages.mjs --write --profile <path to profile/README.md>`.
