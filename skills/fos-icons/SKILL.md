@@ -30,10 +30,10 @@ Read `package.json`, or `pubspec.yaml` for Flutter.
 - **No icon library:** use Fos Icons. Call `get_framework_setup` and install the
   package for the framework.
 
-Only `@fos-icons/react` and `@fos-icons/vue` are on npm. Svelte, SolidJS and
-Angular install from a local build, and Flutter from a path dependency;
-`get_framework_setup` gives the exact steps. Tell the user before you install
-one of those.
+React, React Native, Vue, Svelte, SolidJS and Angular install from npm
+(`@fos-icons/<framework>`), and Flutter from pub.dev (`flutter pub add
+fos_icons`); `get_framework_setup` gives the exact steps. Tell the user before
+you install a package.
 
 ## Workflow
 

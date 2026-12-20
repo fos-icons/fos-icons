@@ -1,3 +1,11 @@
+## 0.10.0
+
+First release on pub.dev. The version now matches the npm packages, so
+Fos Icons 0.10.0 is the same artwork in every framework.
+
+- <!-- fact:icons -->2,018<!-- /fact --> icons in Regular and Filled, as typed glyph constants.
+- Install with `flutter pub add fos_icons` instead of a path dependency.
+
 ## 0.2.0
 
 ### Breaking
