@@ -30,6 +30,12 @@ the fosicons.com repository.
   (`packages/flutter/tool/generate.py`) emits only Regular and Filled
   (`PACKAGE_STYLES`) and fails if a Pro style would be generated. Do not add
   Duocolor, Duotone or Shaded to it.
+- SwiftUI (`FosIcons`) is a Swift Package Manager library. Its
+  generator (`packages/swift/tool/generate.py`) verifies the public manifest and
+  emits only Regular and Filled. It is outside the npm release packer. Release
+  SwiftUI by creating a new semantic version Git tag and GitHub release from a
+  tested main commit. The SwiftUI-only 0.10.1 release uses the same 2,018-icon
+  catalog as 0.10.0 and does not require publishing new npm or pub.dev archives.
 - Duocolor, Duotone and Shaded artwork lives only in the private
   `fos-icons/fos-icons-pro` repository. Never add it to this public repository:
   anything merged here is MIT. `scripts/validate.py` fails if a duo folder

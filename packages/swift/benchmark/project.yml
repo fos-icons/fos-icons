@@ -1,0 +1,52 @@
+name: FosIconsDemo
+options:
+  deploymentTarget:
+    iOS: '15.0'
+packages:
+  FosIcons:
+    path: ../../..
+settings:
+  base:
+    SWIFT_VERSION: '5.0'
+    GENERATE_INFOPLIST_FILE: YES
+    CODE_SIGNING_ALLOWED: NO
+targets:
+  FosIconsDemo:
+    type: application
+    platform: iOS
+    sources: [App]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.fosicons.demo
+        SWIFT_ACTIVE_COMPILATION_CONDITIONS: FOS_WITH_ICONS
+    dependencies:
+      - package: FosIcons
+        product: FosIcons
+  BaselineDemo:
+    type: application
+    platform: iOS
+    sources: [App]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.fosicons.baseline
+  FosIconsDemoUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [UITests]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.fosicons.demo.tests
+    dependencies:
+      - target: FosIconsDemo
+schemes:
+  FosIconsDemo:
+    build:
+      targets:
+        FosIconsDemo: all
+    test:
+      config: Release
+      targets: [FosIconsDemoUITests]
+  BaselineDemo:
+    build:
+      targets:
+        BaselineDemo: all
