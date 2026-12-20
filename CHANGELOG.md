@@ -6,7 +6,9 @@ Changes are recorded under Unreleased until a package release is published and t
 
 - **Kotlin Compose.** Added a native vector library for Android, JVM desktop
   and iOS, with all 2,018 icons in Regular and Filled. Local Maven builds are
-  available from `packages/kotlin`; Maven Central publication is pending.
+  available from `packages/kotlin`; Maven Central publication is pending. The
+  first release will be `com.fosicons:fos-icons-compose:0.10.1`, matching the
+  library release whose artwork it carries.
 
 ## 0.10.1 (2026-12-20)
 
