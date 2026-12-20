@@ -8,7 +8,7 @@
     "source": "github"
   },
   "version": "0.1.0",
-  "websiteUrl": "https://www.fosicons.com/ai-agents",
+  "websiteUrl": "https://www.fosicons.com/docs/ai-agents",
   "remotes": [
     {
       "type": "streamable-http",

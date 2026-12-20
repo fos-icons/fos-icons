@@ -28,8 +28,8 @@
         ],
         "websiteURL": "https://www.fosicons.com",
         "supportURL": "https://github.com/fos-icons/fos-icons/issues",
-        "privacyPolicyURL": "https://www.fosicons.com/docs#privacy",
-        "termsOfServiceURL": "https://www.fosicons.com/docs#terms",
+        "privacyPolicyURL": "https://www.fosicons.com/docs/privacy",
+        "termsOfServiceURL": "https://www.fosicons.com/docs/terms",
         "defaultPrompt": [
           "Find icons for a settings page: profile, notifications, security, sign out",
           "Add a trash icon to the delete button in my React app",
