@@ -6,3 +6,8 @@ plugins/openai/dist/
 /interfaces-in-motion.html
 /interfaces-spring-study.html
 /fos-icons-in-motion.html
+
+# Swift Package Manager
+/.build/
+/.swiftpm/
+/packages/swift/benchmark/*.xcodeproj/
