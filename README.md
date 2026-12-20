@@ -1,18 +1,37 @@
 # Fos Icons
 
-1,990 icons in Regular and Filled, each drawn at five optical sizes (16, 24,
-32, 48, and 64px): **16,180 SVGs**, MIT licensed. Duocolor and Duotone (Pro)
-and Shaded (Advanced) are paid styles maintained in a private repository.
-Releases before December 3, 2026 included Duocolor and Duotone under MIT, and
-those copies stay MIT. The canonical 24 x 24
-grid uses 1.25px strokes; each other size has its own grid and stroke (see
-[Optical sizes](#optical-sizes)). Negative space and modifier clearances are
-transparent.
+Open-source icons for product UI, drawn on one 24px grid with the same
+rules throughout. The library has <!-- fact:icons -->2,018<!-- /fact --> icons
+in <!-- fact:categories -->22<!-- /fact --> categories. Regular and Filled are
+free under the MIT license, each drawn at <!-- fact:sizes -->5<!-- /fact -->
+optical sizes (16, 24, 32, 48 and 64px): <!-- fact:svgs -->20,180<!-- /fact -->
+SVGs in this repository. Components cover React, React Native, Vue, Svelte,
+Solid, Angular and Flutter, and an MCP server lets coding agents find and
+import icons. Browse, customize and download them at
+[fosicons.com](https://www.fosicons.com).
 
-See [CHANGELOG.md](CHANGELOG.md) for unreleased changes.
-
-The goal of Fos Icons is to help people find the right icon quickly and ship it
+The goal is to help people find the right icon quickly and ship it
 consistently, from design to code. Icon count is not the success metric.
+
+## Styles
+
+| Style | What it is | License |
+| --- | --- | --- |
+| Regular | A 1.25px line at 24px, with round caps and joins | MIT, in this repository |
+| Filled | Its own solid interpretation, with counters and details kept open | MIT, in this repository |
+| Duocolor | Regular with a second color on the meaningful detail | Pro |
+| Duotone | A tinted body under dark details | Pro |
+| Shaded | A sketched line with diagonal hatching | Advanced |
+| Animated | CSS-only motion for <!-- fact:animated -->1,782<!-- /fact --> Regular icons, in `icons/animated` | MIT, not in the packages |
+
+Duocolor, Duotone and Shaded are paid styles kept in a private repository.
+Releases before December 3, 2026 included Duocolor and Duotone under MIT,
+and those copies stay MIT. Negative space and modifier clearances are
+transparent in every style; see [Optical sizes](#optical-sizes) for each
+size's grid and stroke, and the [docs](https://www.fosicons.com/docs) for
+colors, sizes, modifiers and code.
+
+See [CHANGELOG.md](CHANGELOG.md) for what changed in each release.
 
 ## Packages
 
@@ -56,7 +75,7 @@ install them from a downloaded file.
 Archives take each package's own version; pass `--version x.y.z` to override.
 Already released MIT versions keep their original license.
 
-**Publishing to npm:** build and audit the 0.10.0 free archives using the
+**Publishing to npm:** build and audit the <!-- fact:version -->0.10.0<!-- /fact --> free archives using the
 [release workflow](PACKAGING.md). The framework folders are marked private to
 prevent direct publication.
 

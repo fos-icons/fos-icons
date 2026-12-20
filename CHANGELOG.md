@@ -1,8 +1,39 @@
 # Changelog
 
-Changes are recorded under Unreleased until a release is tagged.
+Changes are recorded under Unreleased until a release is published to npm and tagged.
 
 ## Unreleased
+
+- Nothing yet. Package-level changes, such as the Lucide-compatible
+  `strokeWidth` and `absoluteStrokeWidth` props, are in each package's
+  CHANGELOG.
+
+## 0.10.0 (2026-12-19)
+
+### Breaking
+
+- **Angular 22 only (2026-12-19).** `@fos-icons/angular` 0.10.0 is built
+  with Angular 22 and needs `@angular/core` 22. Stay on 0.9.0 for Angular
+  20 or 21.
+
+### Added
+
+- **Chess pieces (2026-12-19).** chess-king, chess-queen, chess-rook,
+  chess-bishop, chess-knight and chess-pawn in Media & devices, on one shared
+  base, with all styles and sizes. When animated, the piece lifts off its
+  base.
+- **Block arrows with lines, triple chevrons and stage chain
+  (2026-12-19).** Added arrow-block-up-lines, arrow-block-down-lines,
+  arrow-block-left-lines, arrow-block-right-lines, chevrons-triple-left,
+  chevrons-triple-right and stage-chain in Regular and Filled at all five
+  optical sizes, with animated versions.
+- **Side chat and symbol icons (2026-12-19).** Added message-side,
+  messages-side, message-text-side, message-check-side, message-heart-side,
+  message-info-side, gender-male, gender-female, gender-female-male,
+  network-cloud, network-drive, plus-shape, asterisk-shape,
+  percent-up-right and sparkles-scattered in Regular and Filled at all five
+  optical sizes, with animated versions. The catalog now contains 2,018
+  icons.
 
 ### Changed
 
@@ -21,6 +52,34 @@ Changes are recorded under Unreleased until a release is tagged.
   rotate, shuffle, trend, resize, the sort icons and the download and
   upload squares. Nearly straight shafts are now straight lines, and the
   Filled style is rebuilt from the new lines, at all five optical sizes.
+- **Shaded style (2026-12-19).** A fifth style, Shaded, draws each icon
+  as a sketched line with diagonal hatching. Like Duocolor and Duotone it is
+  a paid style kept in the private repository; free packages still contain
+  Regular and Filled only.
+
+## 0.9.0 (2026-12-10)
+
+### Added
+
+- **Fluent gap batch (2026-12-10).** Added 181 icons in Regular and Filled
+  at all five optical sizes, closing gaps found in an audit against Fluent
+  UI's set and adding requested icons. They include table editing
+  (table-insert-row, table-freeze-column, table-cells-merge and others),
+  shape booleans (shape-union, shape-subtract, shape-intersect,
+  shape-exclude), skip-back and skip-forward by 10, 15 and 30 seconds,
+  debugger steps, carets, parking, ballots, clothing, kitchen appliances,
+  tap gestures, signature-pen, game-blocks, globe-americas, and the folded
+  suite-fold, user-fold, file-fold and calendar-fold. Icons in animated
+  categories have an animated version. The catalog now contains 1,990
+  icons.
+- **Money and commerce icons (2026-12-08).** Added Briefcase Dollar, Tag
+  Dollar, Tag Percent, Invoice, Coins Stacks and Credit Cards in Regular
+  and Filled at all five optical sizes, each with an animated version.
+  briefcase-dollar and both tags reuse the briefcase and tag outlines
+  exactly. The catalog now contains 1,809 icons.
+
+### Changed
+
 - **Edit redraw (2026-12-10).** edit-square and edit-circle now place a
   smaller frame in the bottom-left with a plain pencil breaking out to the
   top-right and a wider gap between them, at all five optical sizes. The
@@ -29,6 +88,11 @@ Changes are recorded under Unreleased until a release is tagged.
   pediment with a round medallion, five columns, a step and a rounded
   plinth, at all five optical sizes. The animated version traces the
   columns from left to right.
+
+## 0.8.0 (2026-12-07) and earlier
+
+### Changed
+
 - **Straight arrows and a Characters category (2026-12-07).** All 78
   arrow-* and arrows-* icons now have straight shafts and straight
   arrowheads, and their turns and U-turns use the library's 4.24 corner
@@ -72,31 +136,6 @@ Changes are recorded under Unreleased until a release is tagged.
 
 ### Added
 
-- **Chess pieces (2026-12-19).** chess-king, chess-queen, chess-rook,
-  chess-bishop, chess-knight and chess-pawn in Media & devices, on one shared
-  base, with all styles and sizes. When animated, the piece lifts off its
-  base.
-- **Block arrows with lines, triple chevrons and stage chain
-  (2026-12-19).** Added arrow-block-up-lines, arrow-block-down-lines,
-  arrow-block-left-lines, arrow-block-right-lines, chevrons-triple-left,
-  chevrons-triple-right and stage-chain in Regular and Filled at all five
-  optical sizes, with animated versions.
-- **Fluent gap batch (2026-12-10).** Added 181 icons in Regular and Filled
-  at all five optical sizes, closing gaps found in an audit against Fluent
-  UI's set and adding requested icons. They include table editing
-  (table-insert-row, table-freeze-column, table-cells-merge and others),
-  shape booleans (shape-union, shape-subtract, shape-intersect,
-  shape-exclude), skip-back and skip-forward by 10, 15 and 30 seconds,
-  debugger steps, carets, parking, ballots, clothing, kitchen appliances,
-  tap gestures, signature-pen, game-blocks, globe-americas, and the folded
-  suite-fold, user-fold, file-fold and calendar-fold. Icons in animated
-  categories have an animated version. The catalog now contains 1,990
-  icons.
-- **Money and commerce icons (2026-12-08).** Added Briefcase Dollar, Tag
-  Dollar, Tag Percent, Invoice, Coins Stacks and Credit Cards in Regular
-  and Filled at all five optical sizes, each with an animated version.
-  briefcase-dollar and both tags reuse the briefcase and tag outlines
-  exactly. The catalog now contains 1,809 icons.
 - **Greek letters, arrows and more (2026-12-07).** Added 177 icons in
   Regular and Filled at all five optical sizes:
   - Characters: the lowercase Greek alphabet (greek-alpha to
