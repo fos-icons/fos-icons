@@ -1,13 +1,47 @@
 import { createUniqueId, omit } from 'solid-js';
 import { dynamic } from '@solidjs/web';
 
-function scopeAttributes(attributes, prefix, strokeWidth) {
+// Lucide-compatible stroke props. strokeWidth sets the width of the standard
+// 1.25 line; lines drawn at other widths keep their proportion to it.
+// absoluteStrokeWidth keeps the rendered width constant for a numeric size.
+const BASE_STROKE = 1.25;
+
+/**
+ * @param {number | string | undefined} strokeWidth
+ * @param {boolean | undefined} absoluteStrokeWidth
+ * @param {number | string | undefined} size
+ * @returns {number | null}
+ */
+function strokeScale(strokeWidth, absoluteStrokeWidth, size) {
+  let scale = 1;
+  if (strokeWidth != null && strokeWidth !== '') {
+    const width = Number(strokeWidth);
+    if (!(width >= 0)) return null;
+    scale = width / BASE_STROKE;
+  }
+  const pixels = Number(size);
+  if (absoluteStrokeWidth && pixels > 0) scale *= 24 / pixels;
+  return scale === 1 ? null : scale;
+}
+
+/**
+ * @param {string} value
+ * @param {number | null} scale
+ * @returns {string}
+ */
+function scaleStroke(value, scale) {
+  if (scale == null) return value;
+  const width = Number(value) * scale;
+  return Number.isFinite(width) ? String(Math.round(width * 1e4) / 1e4) : value;
+}
+
+function scopeAttributes(attributes, prefix, scale) {
   return Object.fromEntries(Object.entries(attributes).map(([name, value]) => {
     if (name === 'id') return [name, `${prefix}-${value}`];
     if ((name === 'href' || name === 'xlink:href') && value.startsWith('#')) {
       return [name, `#${prefix}-${value.slice(1)}`];
     }
-    if (name === 'stroke-width') return [name, strokeWidth ?? value];
+    if (name === 'stroke-width') return [name, scaleStroke(value, scale)];
     return [name, value.replace(/url\(#([^)]+)\)/g, (_, id) => `url(#${prefix}-${id})`)];
   }));
 }
@@ -15,7 +49,7 @@ function scopeAttributes(attributes, prefix, strokeWidth) {
 function renderNode(node, prefix, props) {
   const Tag = dynamic(() => node.tag, { static: true });
   return (
-    <Tag {...scopeAttributes(node.attributes, prefix, props.strokeWidth)}>
+    <Tag {...scopeAttributes(node.attributes, prefix, strokeScale(props.strokeWidth, props.absoluteStrokeWidth, props.size ?? 24))}>
       {node.children.map(child => renderNode(child, prefix, props))}
     </Tag>
   );
@@ -34,7 +68,7 @@ function iconStyle(props) {
 export function createIcon(nodes, sourceColor) {
   return function FosIcon(local) {
     const attributes = omit(local,
-      'size', 'color', 'primaryColor', 'secondaryColor', 'modifierColor', 'strokeWidth',
+      'size', 'color', 'primaryColor', 'secondaryColor', 'modifierColor', 'strokeWidth', 'absoluteStrokeWidth',
       'title', 'titleId', 'style', 'aria-label', 'aria-labelledby', 'children',
     );
     const id = `fos-${createUniqueId()}`;

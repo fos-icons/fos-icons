@@ -43,7 +43,9 @@ Named imports are also available from `@fos-icons/react-native` and from style
 entry points such as `@fos-icons/react-native/filled`. The `size` prop defaults
 to 24 and scales the 24-unit artwork. Regular and Filled default to black; set
 `color` explicitly to match your app's theme. Use `modifierColor` for an
-independently colored badge.
+independently colored badge. `strokeWidth` sets the width of the standard
+1.25 line, and `absoluteStrokeWidth` keeps the rendered width the same at any
+numeric `size`.
 
 Icons are decorative by default. Give standalone meaningful icons an
 `accessibilityLabel`, and put the label on the `Pressable` instead when the icon

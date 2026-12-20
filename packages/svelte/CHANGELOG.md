@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- Added `strokeWidth` and `absoluteStrokeWidth` props that work like Lucide's.
+  `strokeWidth` sets the width of the standard 1.25 line, and lines drawn at
+  other widths keep their proportion to it. All six packages support both.
+
 ## 0.10.0
 
 - Added 28 icons in Regular and Filled, bringing both styles to 2,018

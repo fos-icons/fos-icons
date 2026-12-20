@@ -7,6 +7,10 @@ export interface IconProps extends Omit<SvgProps, 'children' | 'viewBox' | 'fill
   primaryColor?: string;
   secondaryColor?: string;
   modifierColor?: string;
+  /** Width of the standard line in the 24 grid (default 1.25); other strokes keep their proportion. */
+  strokeWidth?: number | string;
+  /** Keep the rendered stroke width constant when a numeric `size` changes. */
+  absoluteStrokeWidth?: boolean;
 }
 
 export type FosIcon = ForwardRefExoticComponent<IconProps & RefAttributes<Svg>>;

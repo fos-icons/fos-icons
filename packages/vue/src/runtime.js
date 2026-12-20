@@ -6,15 +6,40 @@ const { defineComponent, h } = Vue;
 const vueUseId = Vue.useId;
 let fallbackId = 0;
 
+// Lucide-compatible stroke props. strokeWidth sets the width of the standard
+// 1.25 line; lines drawn at other widths keep their proportion to it.
+// absoluteStrokeWidth keeps the rendered width constant for a numeric size.
+const BASE_STROKE = 1.25;
+
+function strokeScale(strokeWidth, absoluteStrokeWidth, size) {
+  let scale = 1;
+  if (strokeWidth != null && strokeWidth !== '') {
+    const width = Number(strokeWidth);
+    if (!(width >= 0)) return null;
+    scale = width / BASE_STROKE;
+  }
+  const pixels = Number(size);
+  if (absoluteStrokeWidth && pixels > 0) scale *= 24 / pixels;
+  return scale === 1 ? null : scale;
+}
+
+function scaleStroke(value, scale) {
+  if (scale == null) return value;
+  const width = Number(value) * scale;
+  return Number.isFinite(width) ? String(Math.round(width * 1e4) / 1e4) : value;
+}
+
 function instanceId() {
   const id = vueUseId ? vueUseId() : undefined;
   return id ? `fos-${id}` : `fos-f${(fallbackId += 1).toString(36)}`;
 }
 
-function scopeProps(props, prefix) {
+function scopeProps(props, prefix, scale) {
   const scoped = {};
   for (const [name, value] of Object.entries(props)) {
-    if (name === 'id') {
+    if (name === 'stroke-width') {
+      scoped[name] = scaleStroke(value, scale);
+    } else if (name === 'id') {
       scoped.id = `${prefix}-${value}`;
     } else if ((name === 'href' || name === 'xlink:href') && value.startsWith('#')) {
       scoped[name] = `#${prefix}-${value.slice(1)}`;
@@ -25,8 +50,8 @@ function scopeProps(props, prefix) {
   return scoped;
 }
 
-function renderNode([tag, props, children], prefix) {
-  return h(tag, scopeProps(props, prefix), children.map(child => renderNode(child, prefix)));
+function renderNode([tag, props, children], prefix, scale) {
+  return h(tag, scopeProps(props, prefix, scale), children.map(child => renderNode(child, prefix, scale)));
 }
 
 const iconProps = {
@@ -35,6 +60,8 @@ const iconProps = {
   primaryColor: String,
   secondaryColor: String,
   modifierColor: String,
+  strokeWidth: [Number, String],
+  absoluteStrokeWidth: Boolean,
   title: String,
   titleId: String,
 };
@@ -56,11 +83,12 @@ export function createIcon(name, rootProps, nodes) {
         if (props.secondaryColor != null) variables['--fos-secondary'] = props.secondaryColor;
         if (props.modifierColor != null) variables['--fos-modifier'] = props.modifierColor;
         const color = props.color ?? props.primaryColor;
+        const scale = strokeScale(props.strokeWidth, props.absoluteStrokeWidth, props.size);
 
         return h(
           'svg',
           {
-            ...scopeProps(rootProps, prefix),
+            ...scopeProps(rootProps, prefix, scale),
             width: props.size,
             height: props.size,
             focusable: 'false',
@@ -73,7 +101,7 @@ export function createIcon(name, rootProps, nodes) {
           },
           [
             ...(props.title ? [h('title', { id: titleId }, props.title)] : []),
-            ...nodes.map(node => renderNode(node, prefix)),
+            ...nodes.map(node => renderNode(node, prefix, scale)),
             ...(slots.default?.() ?? []),
           ],
         );

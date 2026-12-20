@@ -246,3 +246,15 @@ test('SVG conversion preserves attribute names and rejects malformed input', () 
   ));
   assert.equal(componentName('4k-sparkles', 'duocolor'), 'Icon4kSparklesDuocolor');
 });
+
+test('strokeWidth and absoluteStrokeWidth scale the strokes like Lucide', async () => {
+  const widths = async props => Array.from(parse(await render(icons.CameraRegular, props))
+    .getElementsByTagName('*')).map(node => node.getAttribute('stroke-width')).filter(Boolean);
+  const base = await widths({});
+  assert.ok(base.length > 0 && base.every(value => value === '1.25'));
+  assert.ok((await widths({ strokeWidth: 2 })).every(value => value === '2'));
+  assert.ok((await widths({ size: 48, absoluteStrokeWidth: true })).every(value => value === '0.625'));
+  assert.ok((await widths({ size: '2em', absoluteStrokeWidth: true })).every(value => value === '1.25'));
+  const root = parse(await render(icons.CameraRegular, { strokeWidth: 2 }));
+  assert.equal(root.hasAttribute('stroke-width'), false);
+});
