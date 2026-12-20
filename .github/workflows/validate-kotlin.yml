@@ -54,6 +54,8 @@ jobs:
       - name: Build local Maven artifacts
         working-directory: packages/kotlin
         run: ./gradlew -PdesktopOnly=true publishAllPublicationsToLocalBuildRepository --console=plain
+      - name: Audit the staged publications
+        run: python3 packages/kotlin/tool/check-publication.py --version "$(sed -n 's/^version = "\(.*\)"/\1/p' packages/kotlin/build.gradle.kts)"
   android-ios:
     runs-on: macos-15
     timeout-minutes: 30
@@ -74,3 +76,5 @@ jobs:
       - name: Build and audit local Maven publications
         working-directory: packages/kotlin
         run: ./gradlew publishAllPublicationsToLocalBuildRepository --console=plain
+      - name: Audit the staged publications
+        run: python3 packages/kotlin/tool/check-publication.py --version "$(sed -n 's/^version = "\(.*\)"/\1/p' packages/kotlin/build.gradle.kts)"

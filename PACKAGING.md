@@ -36,9 +36,11 @@ the fosicons.com repository.
   SwiftUI by creating a new semantic version Git tag and GitHub release from a
   tested main commit. The SwiftUI-only 0.10.1 release uses the same 2,018-icon
   catalog as 0.10.0 and does not require publishing new npm or pub.dev archives.
-- Kotlin Compose (`com.fosicons:fos-icons-compose`) is in development. The generator
+- Kotlin Compose (`com.fosicons:fos-icons-compose`) is published to Maven Central
+  (see [Releasing Kotlin Compose](#releasing-kotlin-compose)). The generator
   verifies the public catalog and emits only Regular and Filled with the MIT license.
-  Local Maven artifacts are staged by Gradle independently of the npm release packer.
+  Gradle stages its Maven artifacts independently of the npm release packer, and
+  `packages/kotlin/tool/check-publication.py` audits them in CI and before every upload.
 - Duocolor, Duotone and Shaded artwork lives only in the private
   `fos-icons/fos-icons-pro` repository. Never add it to this public repository:
   anything merged here is MIT. `scripts/validate.py` fails if a duo folder
@@ -126,6 +128,66 @@ export paths that `pack:release` needs. To stop that build from being published:
    (`REACT_PACKAGE_VERSION`), changelog and docs. Merge that PR only after
    steps 6 and 7 show the new version as latest. Package code snippets on the site
    and in its MCP server must only import Regular and Filled.
+
+## Releasing Kotlin Compose
+
+Maven Central releases are permanent: a version can't be changed or deleted
+after it is published, so audit the signed artifacts first.
+
+**One-time setup, on the maintainer's machine:**
+
+1. Sign in to the [Central Portal](https://central.sonatype.com) and add the
+   `com.fosicons` namespace. Verify it with the DNS TXT record the Portal shows,
+   on `fosicons.com`.
+2. Generate a Portal user token and put it in `~/.gradle/gradle.properties`
+   (never in this repository):
+
+   ```properties
+   mavenCentralUsername=<token username>
+   mavenCentralPassword=<token password>
+   ```
+
+3. Create a signing key, publish its public half, and note its ID:
+
+   ```sh
+   gpg --quick-gen-key "Fos Icons" rsa4096 sign 0
+   gpg --keyserver keyserver.ubuntu.com --send-keys <KEY_ID>
+   ```
+
+4. Install JDK 21 and the Android SDK (`platforms;android-36`,
+   `build-tools;36.0.0`) and set `sdk.dir` in `packages/kotlin/local.properties`.
+   The iOS artifacts build only on macOS.
+
+**Each release:**
+
+1. Bump `version` in `packages/kotlin/build.gradle.kts`, update the README
+   install line and the changelog, and merge after CI passes.
+2. From a clean `main`, in the maintainer's own terminal, stage and audit the
+   signed artifacts:
+
+   ```sh
+   cd packages/kotlin
+   export ORG_GRADLE_PROJECT_signingInMemoryKey="$(gpg --export-secret-keys --armor <KEY_ID>)"
+   export ORG_GRADLE_PROJECT_signingInMemoryKeyPassword='<passphrase>'
+   rm -rf build/repository
+   ./gradlew publishAllPublicationsToLocalBuildRepository
+   python3 tool/check-publication.py --version <version> --signed
+   ```
+
+   It must list `fos-icons-compose` plus its `-android`, `-desktop`,
+   `-iosarm64`, `-iossimulatorarm64` and `-iosx64` publications. If it reports
+   any problem, stop. Do not publish.
+3. Upload. Releases are not automatic: the upload waits in the Portal.
+
+   ```sh
+   ./gradlew publishToMavenCentral
+   ```
+
+4. In the Portal's **Deployments** page, check that the deployment validated
+   and lists the same publications, then select **Publish**.
+5. Verify on Maven Central, which can take 30 minutes or more:
+   `curl -s https://repo1.maven.org/maven2/com/fosicons/fos-icons-compose/maven-metadata.xml`.
+6. Then update the website's Kotlin install snippet and changelog.
 
 ## Releasing Pro and Advanced archives
 

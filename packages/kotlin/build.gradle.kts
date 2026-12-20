@@ -1,3 +1,5 @@
+import com.vanniktech.maven.publish.JavadocJar
+import com.vanniktech.maven.publish.KotlinMultiplatform
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 
 plugins {
@@ -6,7 +8,7 @@ plugins {
     kotlin("plugin.serialization") version "2.2.21"
     id("org.jetbrains.compose") version "1.9.3"
     id("com.android.library") version "8.11.1" apply false
-    `maven-publish`
+    id("com.vanniktech.maven.publish") version "0.37.0"
 }
 
 group = "com.fosicons"
@@ -23,7 +25,6 @@ kotlin {
     if (!desktopOnly) {
         androidTarget {
             compilerOptions.jvmTarget.set(JvmTarget.JVM_17)
-            publishLibraryVariants("release")
         }
         iosArm64()
         iosSimulatorArm64()
@@ -65,21 +66,53 @@ compose.resources {
     generateResClass = always
 }
 
-publishing {
-    publications.withType<MavenPublication>().configureEach {
-        pom {
-            name.set("Fos Icons for Compose")
-            description.set("Native vector icons in Regular and Filled for Jetpack Compose and Compose Multiplatform.")
-            url.set("https://fosicons.com")
-            licenses {
-                license {
-                    name.set("MIT")
-                    url.set("https://opensource.org/license/mit/")
-                }
+// Maven Central (com.fosicons:fos-icons-compose). Publishing runs from the
+// maintainer's terminal, never CI: see "Releasing Kotlin Compose" in
+// PACKAGING.md. Without signing keys every build still stages unsigned local
+// artifacts in build/repository for the audit.
+mavenPublishing {
+    configure(
+        KotlinMultiplatform(
+            javadocJar = JavadocJar.Empty(),
+            sourcesJar = true,
+            androidVariantsToPublish = listOf("release"),
+        ),
+    )
+    publishToMavenCentral(automaticRelease = false)
+    if (providers.gradleProperty("signingInMemoryKey").isPresent) signAllPublications()
+    coordinates("com.fosicons", "fos-icons-compose", version.toString())
+    pom {
+        name.set("Fos Icons for Compose")
+        description.set("Native vector icons in Regular and Filled for Jetpack Compose and Compose Multiplatform.")
+        inceptionYear.set("2026")
+        url.set("https://fosicons.com")
+        licenses {
+            license {
+                name.set("MIT")
+                url.set("https://opensource.org/license/mit/")
+                distribution.set("repo")
             }
-            scm { url.set("https://github.com/fos-icons/fos-icons") }
+        }
+        developers {
+            developer {
+                id.set("fos-icons")
+                name.set("Fos Icons")
+                url.set("https://fosicons.com")
+            }
+        }
+        scm {
+            url.set("https://github.com/fos-icons/fos-icons")
+            connection.set("scm:git:https://github.com/fos-icons/fos-icons.git")
+            developerConnection.set("scm:git:ssh://git@github.com/fos-icons/fos-icons.git")
+        }
+        issueManagement {
+            system.set("GitHub")
+            url.set("https://github.com/fos-icons/fos-icons/issues")
         }
     }
+}
+
+publishing {
     repositories {
         maven {
             name = "localBuild"

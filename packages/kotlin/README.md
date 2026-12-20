@@ -20,7 +20,7 @@ Add the dependency to your shared Compose source set or Android app module:
 implementation("com.fosicons:fos-icons-compose:0.1.0")
 ```
 
-The library builds for Android, JVM desktop and iOS. Maven Central publication is pending.
+The library builds for Android, JVM desktop and iOS. Maven Central publication is pending: until the first release, build it locally (below).
 
 ## Usage
 
@@ -70,8 +70,11 @@ FOS_KOTLIN_AUDIT_DIR=/tmp/fos-compose-audit packages/kotlin/gradlew -p packages/
 ```
 
 `./gradlew publishAllPublicationsToLocalBuildRepository` builds the multiplatform
-Maven artifacts into `build/repository`. No credentials or remote publishing are
-configured.
+Maven artifacts, with sources and javadoc jars, into `build/repository`.
+`python3 tool/check-publication.py --version 0.1.0` then audits them: complete
+POMs, only Regular and Filled artwork, and the MIT license. Builds without a
+signing key stay unsigned and need no credentials. Releases to Maven Central
+follow "Releasing Kotlin Compose" in the repository's `PACKAGING.md`.
 
 ### Validation
 
