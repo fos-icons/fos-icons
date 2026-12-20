@@ -36,6 +36,9 @@ the fosicons.com repository.
   SwiftUI by creating a new semantic version Git tag and GitHub release from a
   tested main commit. The SwiftUI-only 0.10.1 release uses the same 2,018-icon
   catalog as 0.10.0 and does not require publishing new npm or pub.dev archives.
+- Kotlin Compose (`com.fosicons:fos-icons-compose`) is in development. The generator
+  verifies the public catalog and emits only Regular and Filled with the MIT license.
+  Local Maven artifacts are staged by Gradle independently of the npm release packer.
 - Duocolor, Duotone and Shaded artwork lives only in the private
   `fos-icons/fos-icons-pro` repository. Never add it to this public repository:
   anything merged here is MIT. `scripts/validate.py` fails if a duo folder

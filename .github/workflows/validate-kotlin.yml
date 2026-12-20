@@ -1,0 +1,76 @@
+name: Validate Kotlin Compose package
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'packages/kotlin/**'
+      - 'packages/swift/tool/generate.py'
+      - 'icons/**'
+      - 'manifest.json'
+      - 'LICENSE'
+      - '.github/workflows/validate-kotlin.yml'
+  pull_request:
+    paths:
+      - 'packages/kotlin/**'
+      - 'packages/swift/tool/generate.py'
+      - 'icons/**'
+      - 'manifest.json'
+      - 'LICENSE'
+      - '.github/workflows/validate-kotlin.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  desktop:
+    runs-on: macos-15
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '26'
+          cache: npm
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: gradle/actions/setup-gradle@v4
+      - run: npm ci
+      - name: Verify generated free catalog and reference images
+        run: |
+          python3 packages/kotlin/tool/generate.py --check
+          cmp LICENSE packages/kotlin/LICENSE
+          node packages/swift/tool/generate-fixtures.mjs "$RUNNER_TEMP/fos-compose-audit"
+      - name: Test Compose desktop and all canonical vectors
+        working-directory: packages/kotlin
+        env:
+          FOS_KOTLIN_AUDIT_DIR: ${{ runner.temp }}/fos-compose-audit
+        run: ./gradlew -PdesktopOnly=true desktopTest --console=plain
+      - name: Build local Maven artifacts
+        working-directory: packages/kotlin
+        run: ./gradlew -PdesktopOnly=true publishAllPublicationsToLocalBuildRepository --console=plain
+  android-ios:
+    runs-on: macos-15
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Use the runner's Android SDK
+        run: |
+          export PATH="$ANDROID_HOME/cmdline-tools/latest/bin:$PATH"
+          sdkmanager 'platforms;android-36' 'build-tools;36.0.0'
+      - name: Build Android and iOS libraries
+        working-directory: packages/kotlin
+        run: ./gradlew assembleRelease compileKotlinIosSimulatorArm64 compileKotlinIosArm64 --console=plain
+      - name: Build and audit local Maven publications
+        working-directory: packages/kotlin
+        run: ./gradlew publishAllPublicationsToLocalBuildRepository --console=plain

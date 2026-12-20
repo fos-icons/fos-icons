@@ -1,0 +1,74 @@
+# Fos Icons for Compose
+
+Native vector icons for Jetpack Compose and Compose Multiplatform, with the 2,018
+canonical icons in Regular and Filled under the MIT license. The library targets
+Android (API 21+), JVM desktop, and iOS. It loads the 24-unit vector artwork on
+demand from Compose Multiplatform resources and inherits Material 3's content color.
+
+## Try it locally
+
+Clone the Fos Icons repository alongside your app. Include this package in your
+app's `settings.gradle.kts`:
+
+```kotlin
+includeBuild("../fos-icons/packages/kotlin")
+```
+
+Add the dependency to your shared Compose source set or Android app module:
+
+```kotlin
+implementation("com.fosicons:fos-icons-compose:0.1.0")
+```
+
+The library is in development and has not been published to Maven Central.
+
+## Usage
+
+```kotlin
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.unit.dp
+import com.fosicons.compose.FosIcon
+import com.fosicons.compose.FosIcons
+
+FosIcon(
+    FosIcons.Home.Regular,
+    contentDescription = "Home",
+    tint = Color.Blue,
+    size = 24.dp,
+)
+
+FosIcon(FosIcons.Heart.Filled, contentDescription = null)
+```
+
+Icon names use PascalCase with a style property: `fuel-pump` becomes
+`FosIcons.FuelPump.Regular` or `FosIcons.FuelPump.Filled`. Use `contentDescription = null`
+for a decorative icon and label the enclosing button when it is an icon-only control.
+
+The entire vector resource catalog is bundled. Drawing data is loaded as needed and
+cached in a bounded cache. The 24-unit master scales to any display size.
+
+## Development
+
+The build uses Kotlin 2.2.21, Compose Multiplatform 1.9.3, Gradle 8.14.3, JDK 17+
+and Android SDK 36 when building Android. Xcode is needed for the iOS targets.
+
+From the repository root:
+
+```sh
+python3 packages/kotlin/tool/generate.py
+python3 packages/kotlin/tool/generate.py --check
+cd packages/kotlin
+./gradlew -PdesktopOnly=true desktopTest
+```
+
+To compare all generated vector renderings against the canonical SVGs, run from
+the repository root with Node 26 and npm dependencies installed:
+
+```sh
+node packages/swift/tool/generate-fixtures.mjs /tmp/fos-compose-audit
+FOS_KOTLIN_AUDIT_DIR=/tmp/fos-compose-audit packages/kotlin/gradlew -p packages/kotlin -PdesktopOnly=true desktopTest
+```
+
+`./gradlew publishAllPublicationsToLocalBuildRepository` builds the multiplatform
+Maven artifacts into `build/repository`. No credentials or remote publishing are
+configured.
