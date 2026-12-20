@@ -192,7 +192,6 @@ const recipes = {
   'shopping-bag': [trace([1], { span: .87 })],
   'shopping-basket': [trace([4, 5], { span: .73 }), ...focus([[1, 2, 3]])],
   table: [trace([2, 3, 4, 8, 9, 10], { span: .9 })],
-  'table-off': [trace([6]), ...focus([[0, 1, 2, 3, 4, 5]])],
   tag: [rock([0, 1], [8.2, 7.3], 8)],
   'tag-dollar': [rock([0, 1, 2, 3], [8.2, 7.3], 8)],
   'tag-percent': [rock([0, 1, 2, 3, 4], [8.2, 7.3], 8)],
@@ -279,7 +278,9 @@ export function commerceMotion(name, svg) {
       writeStroke([1], 22, 60), writeStroke([2, 4], 61, 83, { reverse: true }), writeStroke([3, 5], 61, 83),
     ] };
   }
-  const motions = recipes[name];
+  const motions = name === 'table-off'
+    ? [trace([parts.length - 1]), ...focus([span(0, parts.length - 2)])]
+    : recipes[name];
   if (!motions?.length || motions.some(({ parts: indices, type }) => !indices.length
     || indices.some((index) => !parts[index] || (type === 'draw' && !/\bstroke=/.test(parts[index].attrs))))) {
     throw new Error(`Missing or invalid Data & commerce motion for ${name}`);
