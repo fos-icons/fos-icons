@@ -98,6 +98,8 @@ global registration defeats tree-shaking.
 | Prop | Type | Effect |
 | --- | --- | --- |
 | `size` | `number \| string` | Width and height; defaults to `24`. |
+| `strokeWidth` | `number \| string` | Width of the standard line in the 24 grid; defaults to the drawn 1.25. Other lines keep their proportion. |
+| `absoluteStrokeWidth` | `boolean` | Keeps the rendered stroke width the same at any numeric `size`. |
 | `color` | `string` | SVG `color`; takes precedence over `primaryColor`. |
 | `primaryColor` | `string` | `--fos-primary`, and `color` when `color` is absent. |
 | `modifierColor` | `string` | `--fos-modifier` for presets with an independent glyph color. |

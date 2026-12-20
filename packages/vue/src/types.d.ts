@@ -18,6 +18,10 @@ export interface IconOwnProps {
   secondaryColor?: string;
   /** Sets `--fos-modifier` for presets with an independent glyph color. */
   modifierColor?: string;
+  /** Width of the standard line in the 24 grid (default 1.25); other strokes keep their proportion. */
+  strokeWidth?: number | string;
+  /** Keep the rendered stroke width constant when a numeric `size` changes. */
+  absoluteStrokeWidth?: boolean;
   /** Accessible name. Adds `<title>`, `role="img"`, and `aria-labelledby`. */
   title?: string;
   /** Explicit ID for the generated `<title>`; must be unique on the page. */

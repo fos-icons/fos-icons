@@ -215,3 +215,18 @@ test('SVG conversion preserves presentation and namespace attributes and rejects
   assert.throws(() => parseSvg('<svg xmlns="http://www.w3.org/2000/svg"/>', 'broken'));
   assert.equal(componentName('4k-sparkles', 'duocolor'), 'Icon4kSparklesDuocolor');
 });
+
+test('strokeWidth and absoluteStrokeWidth scale the strokes like Lucide', () => {
+  const widths = props => Array.from(parse(renderToStaticMarkup(createElement(icons.CameraRegular, props)))
+    .getElementsByTagName('*')).map(node => node.getAttribute('stroke-width')).filter(Boolean);
+  const base = widths({});
+  assert.ok(base.length > 0 && base.every(value => value === '1.25'));
+  assert.ok(widths({ strokeWidth: 2 }).every(value => value === '2'));
+  assert.ok(widths({ size: 48, absoluteStrokeWidth: true }).every(value => value === '0.625'));
+  assert.ok(widths({ size: 16, strokeWidth: 2, absoluteStrokeWidth: true }).every(value => value === '3'));
+  // A CSS size cannot be measured, so absoluteStrokeWidth leaves the width alone.
+  assert.ok(widths({ size: '2em', absoluteStrokeWidth: true }).every(value => value === '1.25'));
+  const root = parse(renderToStaticMarkup(createElement(icons.CameraRegular, { strokeWidth: 2, absoluteStrokeWidth: true })));
+  assert.equal(root.hasAttribute('stroke-width'), false);
+  assert.equal(root.hasAttribute('absoluteStrokeWidth'), false);
+});

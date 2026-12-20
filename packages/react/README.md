@@ -107,6 +107,19 @@ Strokes, fills, masks, and nested SVG viewports are preserved rather than
 overwritten globally. Definition IDs are scoped per rendered instance to
 avoid collisions when the same masked icon appears more than once.
 
+## Stroke width
+
+```tsx
+<CameraRegular strokeWidth={2} />;
+<CameraRegular size={16} absoluteStrokeWidth />;
+```
+
+`strokeWidth` sets the width of the standard line in the 24 grid. It defaults
+to the drawn 1.25, and the few lines drawn thinner or thicker keep their
+proportion to it. `absoluteStrokeWidth` keeps the rendered width the same at
+any numeric `size`, as in Lucide; CSS sizes such as `2em` leave it unchanged.
+Filled shapes are not affected.
+
 ## Accessibility
 
 Icons are decorative by default (`aria-hidden="true"`, `focusable="false"`).

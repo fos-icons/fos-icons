@@ -28,7 +28,7 @@ function renderAttribute(name, value) {
   if (name === 'id') {
     expression = `fragmentId(${JSON.stringify(value)})`;
   } else if (name === 'stroke-width') {
-    expression = `strokeWidth() ?? ${JSON.stringify(value)}`;
+    expression = `stroke(${JSON.stringify(value)})`;
   } else if (['href', 'xlink:href'].includes(name)) {
     if (!/^#[\w-]+$/.test(value)) throw new Error(`Unsupported SVG link: ${value}`);
     expression = `'#' + fragmentId(${JSON.stringify(value.slice(1))})`;

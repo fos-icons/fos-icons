@@ -70,7 +70,8 @@ still recommends a consistent import style. No import-rewriting plugin or
 | `color` | SVG color; takes precedence over `primaryColor`. Regular/Filled inherit `currentColor` when omitted. |
 | `primaryColor` | Sets `--fos-primary` and the SVG color unless `color` is provided. |
 | `modifierColor` | Sets `--fos-modifier` for named presets with an independently colored glyph. |
-| `strokeWidth` | Overrides existing stroked elements only; does not add strokes to Filled shapes or redesign optical sizes. |
+| `strokeWidth` | Width of the standard line in the 24 grid; defaults to the drawn 1.25. Thinner or thicker lines in an icon keep their proportion. Filled shapes are unchanged. |
+| `absoluteStrokeWidth` | Keeps the rendered stroke width the same at any numeric `size`, as in Lucide. Ignored for CSS sizes such as `2em`. |
 | `title` | Adds an escaped SVG title, accessible name, and `role="img"`. |
 | `titleId` | Overrides the generated title ID; provide a page-unique value. |
 

@@ -2,7 +2,7 @@
 
 <script lang="ts">
   import type { IconNode, IconProps } from './types.js';
-  import { scopeAttributes } from './attributes.js';
+  import { scopeAttributes, strokeScale } from './attributes.js';
 
   interface Props {
     iconProps: IconProps;
@@ -18,6 +18,7 @@
     secondaryColor,
     modifierColor,
     strokeWidth,
+    absoluteStrokeWidth = false,
     title,
     titleId,
     style,
@@ -26,6 +27,7 @@
 
   const instanceId = $props.id();
   const prefix = `fos-${instanceId}`;
+  const scale = $derived(strokeScale(strokeWidth, absoluteStrokeWidth, size));
   const resolvedTitleId = $derived(titleId ?? `${prefix}-title`);
   const hasName = $derived(Boolean(title || attributes['aria-label'] || attributes['aria-labelledby']));
   const resolvedStyle = $derived([
@@ -53,7 +55,7 @@
   {#if title}<title id={resolvedTitleId}>{title}</title>{/if}
   {#snippet geometry(children: IconNode[])}
     {#each children as node}
-      <svelte:element this={node.tag} {...scopeAttributes(node.attributes, prefix, strokeWidth)}>
+      <svelte:element this={node.tag} {...scopeAttributes(node.attributes, prefix, scale)}>
         {@render geometry(node.children)}
       </svelte:element>
     {/each}

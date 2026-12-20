@@ -8,6 +8,7 @@ export interface IconProps extends Omit<JSX.IntrinsicElements['svg'], 'children'
   secondaryColor?: string;
   modifierColor?: string;
   strokeWidth?: number | string;
+  absoluteStrokeWidth?: boolean;
   title?: string;
   titleId?: string;
 }

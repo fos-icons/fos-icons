@@ -11,7 +11,7 @@ import { render } from 'svelte/server';
 import { JSDOM } from 'jsdom';
 import { componentName, componentSource, packageRoot, parseSvg } from '../scripts/build.mjs';
 import { assertVisualParity } from './svg-parity.mjs';
-import { scopeAttributes } from '../src/attributes.js';
+import { scopeAttributes, strokeScale } from '../src/attributes.js';
 
 const manifest = JSON.parse(await readFile(path.join(packageRoot, 'source/icons.json'), 'utf8'));
 const styles = manifest.styles;
@@ -128,9 +128,16 @@ test('server rendering preserves artwork, customization, accessibility, and scop
       assert.equal(customized.querySelector('title').textContent, 'A & B <camera>');
       assert.equal(customized.getAttribute('aria-labelledby'), customized.querySelector('title').id);
       assert.equal(customized.style.getPropertyValue('--fos-secondary'), 'purple');
-      for (const node of customized.querySelectorAll('[stroke-width]')) {
-        assert.equal(node.getAttribute('stroke-width'), '2');
-      }
+      // strokeWidth sets the standard 1.25 line; other lines keep their proportion.
+      const original = [...svg.querySelectorAll('[stroke-width]')].map(node => Number(node.getAttribute('stroke-width')));
+      [...customized.querySelectorAll('[stroke-width]')].forEach((node, index) => {
+        assert.equal(Number(node.getAttribute('stroke-width')), Math.round(original[index] * 2 / 1.25 * 1e4) / 1e4);
+      });
+      const absolute = new JSDOM(render(component, { props: { size: 48, absoluteStrokeWidth: true } }).body)
+        .window.document.querySelector('svg');
+      [...absolute.querySelectorAll('[stroke-width]')].forEach((node, index) => {
+        assert.equal(Number(node.getAttribute('stroke-width')), Math.round(original[index] / 2 * 1e4) / 1e4);
+      });
       const labelled = new JSDOM(render(component, {
         props: { title: 'Camera', titleId: 'explicit-title', 'aria-label': 'Photo', 'aria-hidden': true },
       }).body).window.document.querySelector('svg');
@@ -151,12 +158,17 @@ test('JavaScript modules store SVG data and scope IDs, URL references, and hrefs
     id: 'shape', href: '#shape', 'xlink:href': '#shape',
     'clip-path': 'url(#shape)', fill: 'url(#shape) url(#other)',
     'stroke-width': '1.25', d: 'M1 1',
-  }, 'fos-instance', 2), {
+  }, 'fos-instance', 1.6), {
     id: 'fos-instance-shape', href: '#fos-instance-shape', 'xlink:href': '#fos-instance-shape',
     'clip-path': 'url(#fos-instance-shape)', fill: 'url(#fos-instance-shape) url(#fos-instance-other)',
-    'stroke-width': 2, d: 'M1 1',
+    'stroke-width': '2', d: 'M1 1',
   });
-  assert.equal(scopeAttributes({ 'stroke-width': '1.25' }, 'fos-instance', undefined)['stroke-width'], '1.25');
+  assert.equal(scopeAttributes({ 'stroke-width': '1.25' }, 'fos-instance', null)['stroke-width'], '1.25');
+  assert.equal(strokeScale(2, false, 24), 1.6);
+  assert.equal(strokeScale(undefined, true, 48), 0.5);
+  assert.equal(strokeScale(2, true, '2em'), 1.6);
+  assert.equal(strokeScale(undefined, false, 24), null);
+  assert.equal(strokeScale('wide', false, 24), null);
 });
 
 test('client hydration keeps IDs stable, isolates cutouts, and updates props and events', async t => {

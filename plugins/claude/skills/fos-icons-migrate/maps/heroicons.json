@@ -2,18 +2,18 @@
   "library": "heroicons",
   "source": "heroicons@2.2.0",
   "fosIcons": {
-    "iconCount": 1589,
-    "manifestSha256": "ddac308c89c2f3c97d9f1c6a7ceecb4a152ece3251c7c235144e04cc0177c168"
+    "iconCount": 2018,
+    "manifestSha256": "ef4ed08a603cfac5e257b8e17c36928352d4827743a872d9654d5b316abc6954"
   },
   "usage": "Keys are heroicons names (kebab-case). `component` is the @heroicons/react and @heroicons/vue name (24/outline, 24/solid, 20/solid, 16/solid). react-icons/hi2 uses HiOutline<Name>, Hi<Name> and HiMini<Name> without the Icon suffix.",
   "counts": {
-    "exact": 115,
+    "exact": 120,
     "alias": 0,
     "curated": 32,
     "normalized": 1,
-    "reordered": 5,
+    "reordered": 3,
     "suggested": 24,
-    "unmapped": 147
+    "unmapped": 144
   },
   "map": {
     "archive-box": {
@@ -73,8 +73,8 @@
     },
     "arrow-right-circle": {
       "component": "ArrowRightCircleIcon",
-      "to": "arrow-circle-right",
-      "match": "reordered"
+      "to": "arrow-right-circle",
+      "match": "exact"
     },
     "arrow-right-end-on-rectangle": {
       "component": "ArrowRightEndOnRectangleIcon",
@@ -143,8 +143,8 @@
     },
     "arrow-up-circle": {
       "component": "ArrowUpCircleIcon",
-      "to": "arrow-circle-up",
-      "match": "reordered"
+      "to": "arrow-up-circle",
+      "match": "exact"
     },
     "arrow-up-left": {
       "component": "ArrowUpLeftIcon",
@@ -223,8 +223,8 @@
     },
     "bell-snooze": {
       "component": "BellSnoozeIcon",
-      "to": "bell-off",
-      "match": "suggested"
+      "to": "bell-snooze",
+      "match": "exact"
     },
     "bold": {
       "component": "BoldIcon",
@@ -541,6 +541,11 @@
       "to": "gift",
       "match": "exact"
     },
+    "globe-americas": {
+      "component": "GlobeAmericasIcon",
+      "to": "globe-americas",
+      "match": "exact"
+    },
     "heart": {
       "component": "HeartIcon",
       "to": "heart",
@@ -621,6 +626,11 @@
       "to": "moon",
       "match": "exact"
     },
+    "newspaper": {
+      "component": "NewspaperIcon",
+      "to": "newspaper",
+      "match": "exact"
+    },
     "numbered-list": {
       "component": "NumberedListIcon",
       "to": "list-ordered",
@@ -658,7 +668,7 @@
     },
     "percent-badge": {
       "component": "PercentBadgeIcon",
-      "to": "percent-circle",
+      "to": "percent-burst",
       "match": "suggested"
     },
     "phone": {
@@ -715,6 +725,11 @@
       "component": "QuestionMarkCircleIcon",
       "to": "help-circle",
       "match": "curated"
+    },
+    "radio": {
+      "component": "RadioIcon",
+      "to": "radio-button",
+      "match": "suggested"
     },
     "rocket-launch": {
       "component": "RocketLaunchIcon",
@@ -803,7 +818,7 @@
     },
     "table-cells": {
       "component": "TableCellsIcon",
-      "to": "table",
+      "to": "table-cells-merge",
       "match": "suggested"
     },
     "tag": {
@@ -993,7 +1008,6 @@
     "folder-arrow-down",
     "gift-top",
     "globe-alt",
-    "globe-americas",
     "globe-asia-australia",
     "globe-europe-africa",
     "h1",
@@ -1018,7 +1032,6 @@
     "magnifying-glass-plus",
     "minus-small",
     "musical-note",
-    "newspaper",
     "no-symbol",
     "pencil",
     "phone-arrow-down-left",
@@ -1029,7 +1042,6 @@
     "plus-small",
     "presentation-chart-bar",
     "queue-list",
-    "radio",
     "receipt-percent",
     "receipt-refund",
     "rectangle-group",

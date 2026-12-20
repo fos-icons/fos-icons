@@ -8,6 +8,7 @@ export interface IconProps extends Omit<SVGAttributes<SVGSVGElement>, 'color' | 
   secondaryColor?: string;
   modifierColor?: string;
   strokeWidth?: number | string;
+  absoluteStrokeWidth?: boolean;
   title?: string;
   titleId?: string;
 }
