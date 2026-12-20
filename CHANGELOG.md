@@ -1,12 +1,21 @@
 # Changelog
 
-Changes are recorded under Unreleased until a release is published to npm and tagged.
+Changes are recorded under Unreleased until a package release is published and tagged.
 
 ## Unreleased
 
-- Nothing yet. Package-level changes, such as the Lucide-compatible
-  `strokeWidth` and `absoluteStrokeWidth` props, are in each package's
-  CHANGELOG.
+- **Kotlin Compose.** Added a native vector library for Android, JVM desktop
+  and iOS, with all 2,018 icons in Regular and Filled. Local Maven builds are
+  available from `packages/kotlin`; Maven Central publication is pending.
+
+## 0.10.1 (2026-12-20)
+
+### Added
+
+- **SwiftUI.** Published `FosIcons` through Swift Package Manager with 2,018
+  icons in both free styles, native drawing, foreground styles and accessibility
+  support on iOS, macOS, tvOS and watchOS. The SwiftUI-only release retains
+  the 0.10.0 catalog; npm and Flutter packages remain at 0.10.0.
 
 ## 0.10.0 (2026-12-19)
 
