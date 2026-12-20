@@ -19,6 +19,7 @@ working in this repository follows these files.
   pages** workflow also compares the organization profile
   (`fos-icons/.github`, `profile/README.md`), the organization and
   repository descriptions (`DESCRIPTIONS` in `scripts/public-pages.mjs`), a
-  GitHub release for every npm version, and every fosicons.com link, and
+  GitHub release for every npm version, the site's copies of LICENSE and
+  PRO-LICENSE.md, and every fosicons.com link, and
   keeps an issue open until they match. Fix the profile with
   `node scripts/public-pages.mjs --write --profile <path to profile/README.md>`.
