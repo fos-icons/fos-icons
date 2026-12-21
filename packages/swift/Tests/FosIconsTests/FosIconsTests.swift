@@ -97,3 +97,16 @@ private func rgba(_ image: CGImage) -> [UInt8] {
     }
     #expect(failures.isEmpty, "\(failures.count) icons exceed visual tolerance: \(failures.joined(separator: ", "))")
 }
+
+@Test func flipAndRotationActAroundTheGridCentre() {
+    #expect(FosIcon(.camera).gridTransform == nil)
+    #expect(FosIcon(.camera, rotation: .degrees(360)).gridTransform == nil)
+    let mirrored = FosIcon(.camera, flip: .horizontal).gridTransform!
+    #expect(CGPoint(x: 2, y: 12).applying(mirrored) == CGPoint(x: 22, y: 12))
+    // Flip first, then turn 90° clockwise: the left edge flips to the right, then turns to the bottom.
+    let turned = FosIcon(.camera, flip: .horizontal, rotation: .degrees(90)).gridTransform!
+    let left = CGPoint(x: 2, y: 12).applying(turned)
+    #expect(abs(left.x - 12) < 1e-9 && abs(left.y - 22) < 1e-9)
+    let top = CGPoint(x: 12, y: 2).applying(turned)
+    #expect(abs(top.x - 22) < 1e-9 && abs(top.y - 12) < 1e-9)
+}

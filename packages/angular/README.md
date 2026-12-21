@@ -62,6 +62,8 @@ beginning with a digit in the source gain an `Icon` prefix.
 | `modifierColor` | Sets the modifier CSS custom property for icons that use it. |
 | `strokeWidth` | Width of the standard line in the 24 grid; defaults to the drawn 1.25. Thinner or thicker lines in an icon keep their proportion. Filled shapes are unchanged. |
 | `absoluteStrokeWidth` | Keeps the rendered stroke width the same at any numeric `size`, as in Lucide. Ignored for CSS sizes such as `2em`. |
+| `flip` | Mirrors the icon around its centre: `'horizontal'`, `'vertical'` or `'both'`. |
+| `rotate` | Turns the icon clockwise by this many degrees, around its centre. |
 | `title` | Adds an SVG title and provides an accessible name when `label` is omitted. |
 | `label` | Provides an accessible name and takes precedence over `title`. |
 | `iconId` | Supplies a stable, document-unique prefix for internal mask and clip path IDs. Use letters, digits, underscores, or hyphens. |

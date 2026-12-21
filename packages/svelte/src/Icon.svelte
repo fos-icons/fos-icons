@@ -2,7 +2,7 @@
 
 <script lang="ts">
   import type { IconNode, IconProps } from './types.js';
-  import { scopeAttributes, strokeScale } from './attributes.js';
+  import { iconTransform, scopeAttributes, strokeScale } from './attributes.js';
 
   interface Props {
     iconProps: IconProps;
@@ -19,6 +19,8 @@
     modifierColor,
     strokeWidth,
     absoluteStrokeWidth = false,
+    flip,
+    rotate,
     title,
     titleId,
     style,
@@ -28,6 +30,7 @@
   const instanceId = $props.id();
   const prefix = `fos-${instanceId}`;
   const scale = $derived(strokeScale(strokeWidth, absoluteStrokeWidth, size));
+  const transform = $derived(iconTransform(flip, rotate));
   const resolvedTitleId = $derived(titleId ?? `${prefix}-title`);
   const hasName = $derived(Boolean(title || attributes['aria-label'] || attributes['aria-labelledby']));
   const resolvedStyle = $derived([
@@ -60,5 +63,5 @@
       </svelte:element>
     {/each}
   {/snippet}
-  {@render geometry(nodes)}
+  {#if transform}<g {transform}>{@render geometry(nodes)}</g>{:else}{@render geometry(nodes)}{/if}
 </svg>

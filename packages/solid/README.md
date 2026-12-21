@@ -27,7 +27,8 @@ export function ExploreIcons() {
 
 Import by style from `@fos-icons/solid/regular` or `/filled`. Individual icons are also default exports, such as
 `@fos-icons/solid/regular/binoculars`. Components accept native SVG attributes,
-`size`, `strokeWidth`, `absoluteStrokeWidth`, and color overrides. Icons are decorative by default.
+`size`, `strokeWidth`, `absoluteStrokeWidth`, `flip` (`'horizontal'`, `'vertical'` or `'both'`), `rotate`
+(degrees clockwise, around the centre), and color overrides. Icons are decorative by default.
 Supply `title`, `aria-label`, or `aria-labelledby` to give one an accessible name.
 
 ## Build from source

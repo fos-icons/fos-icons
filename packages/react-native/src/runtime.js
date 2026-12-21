@@ -49,22 +49,38 @@ function renderNode([tag, attrs, children], prefix, colors, scale, key) {
   return createElement(components[tag], props, ...children.map((node, i) => renderNode(node, prefix, colors, scale, i)));
 }
 
+// flip mirrors the icon ('horizontal', 'vertical' or 'both'); rotate turns it
+// clockwise by that many degrees. Both act around the centre of the 24 grid.
+function iconTransform(flip, rotate) {
+  const h = flip === 'horizontal' || flip === 'both';
+  const v = flip === 'vertical' || flip === 'both';
+  const degrees = Number(rotate);
+  const turn = rotate != null && rotate !== '' && Number.isFinite(degrees) && degrees % 360 !== 0;
+  const parts = [];
+  if (turn) parts.push(`rotate(${Math.round(degrees * 1e4) / 1e4} 12 12)`);
+  if (h || v) parts.push(`matrix(${h ? -1 : 1} 0 0 ${v ? -1 : 1} ${h ? 24 : 0} ${v ? 24 : 0})`);
+  return parts.length ? parts.join(' ') : null;
+}
+
 export function createIcon(name, nodes) {
   const Icon = forwardRef(function FosIcon({
-    size = 24, color, primaryColor, secondaryColor, modifierColor, strokeWidth, absoluteStrokeWidth = false,
+    size = 24, color, primaryColor, secondaryColor, modifierColor, strokeWidth, absoluteStrokeWidth = false, flip, rotate,
     accessibilityLabel, accessible = Boolean(accessibilityLabel), ...props
   }, ref) {
     const id = useId();
     const prefix = `fos-${id.replace(/[^a-zA-Z0-9_-]/g, '-')}`;
     const colors = [color, primaryColor ?? color, secondaryColor, modifierColor];
     const scale = strokeScale(strokeWidth, absoluteStrokeWidth, size);
+    const transform = iconTransform(flip, rotate);
     const accessibility = Platform.OS === 'web'
       ? accessible ? { role: 'img', 'aria-label': accessibilityLabel } : { 'aria-hidden': true }
       : { accessible, accessibilityLabel, accessibilityRole: 'image', importantForAccessibility: accessible ? 'auto' : 'no-hide-descendants' };
     return createElement(Svg, {
       width: size, height: size, ...accessibility,
       ...props, viewBox: '0 0 24 24', fill: 'none', ref,
-    }, ...nodes.map((node, i) => renderNode(node, prefix, colors, scale, i)));
+    }, ...(transform
+      ? [createElement(G, { transform, key: 'fos-transform' }, ...nodes.map((node, i) => renderNode(node, prefix, colors, scale, i)))]
+      : nodes.map((node, i) => renderNode(node, prefix, colors, scale, i))));
   });
   Icon.displayName = name;
   return Icon;

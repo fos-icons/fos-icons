@@ -26,6 +26,19 @@ export function strokeScale(strokeWidth, absoluteStrokeWidth, size) {
  * @param {number | null} scale
  * @returns {string}
  */
+// flip mirrors the icon ('horizontal', 'vertical' or 'both'); rotate turns it
+// clockwise by that many degrees. Both act around the centre of the 24 grid.
+export function iconTransform(flip, rotate) {
+  const h = flip === 'horizontal' || flip === 'both';
+  const v = flip === 'vertical' || flip === 'both';
+  const degrees = Number(rotate);
+  const turn = rotate != null && rotate !== '' && Number.isFinite(degrees) && degrees % 360 !== 0;
+  const parts = [];
+  if (turn) parts.push(`rotate(${Math.round(degrees * 1e4) / 1e4} 12 12)`);
+  if (h || v) parts.push(`matrix(${h ? -1 : 1} 0 0 ${v ? -1 : 1} ${h ? 24 : 0} ${v ? 24 : 0})`);
+  return parts.length ? parts.join(' ') : null;
+}
+
 export function scaleStroke(value, scale) {
   if (scale == null) return value;
   const width = Number(value) * scale;

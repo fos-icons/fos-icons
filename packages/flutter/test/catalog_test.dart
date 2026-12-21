@@ -70,4 +70,42 @@ void main() {
       expect(decoded, entries.length);
     }, timeout: const Timeout(Duration(minutes: 3)));
   }
+
+  testWidgets('flip and rotate wrap the picture in one centred transform', (
+    tester,
+  ) async {
+    Future<Transform?> render(Widget icon) async {
+      await tester.pumpWidget(
+        Directionality(
+          textDirection: TextDirection.ltr,
+          child: Center(child: icon),
+        ),
+      );
+      final found = find.byType(Transform);
+      return found.evaluate().isEmpty
+          ? null
+          : tester.widget<Transform>(found.first);
+    }
+
+    expect(await render(const FosIcon(FosIcons.cameraRegular)), isNull);
+    expect(
+      await render(const FosIcon(FosIcons.cameraRegular, rotate: 360)),
+      isNull,
+    );
+    final flipped = await render(
+      const FosIcon(
+        FosIcons.cameraRegular,
+        flip: FosIconFlip.horizontal,
+        rotate: 90,
+      ),
+    );
+    expect(flipped, isNotNull);
+    expect(flipped!.alignment, Alignment.center);
+    // rotate(90°) · scale(-1, 1) has the 2×2 part [[0, -1], [-1, 0]].
+    final m = flipped.transform;
+    expect(m.entry(0, 0), closeTo(0, 1e-9));
+    expect(m.entry(0, 1), closeTo(-1, 1e-9));
+    expect(m.entry(1, 0), closeTo(-1, 1e-9));
+    expect(m.entry(1, 1), closeTo(0, 1e-9));
+  });
 }

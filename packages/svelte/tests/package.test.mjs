@@ -110,6 +110,13 @@ test('server rendering preserves artwork, customization, accessibility, and scop
       const document = new JSDOM(output).window.document;
       const svg = document.querySelector('svg');
       assert.equal(svg.getAttribute('width'), '24');
+      if (name === 'camera') {
+        const turned = new JSDOM(render(component, { props: { flip: 'horizontal', rotate: 90 } }).body).window.document.querySelector('svg');
+        const group = Array.from(turned.children).find(node => node.tagName === 'g' && /^(rotate|matrix)\(/.test(node.getAttribute('transform') ?? ''));
+        assert.equal(group?.getAttribute('transform'), 'rotate(90 12 12) matrix(-1 0 0 1 24 0)');
+        assert.ok(!turned.hasAttribute('flip') && !turned.hasAttribute('rotate'));
+        assert.ok(!Array.from(svg.children).some(node => node.tagName === 'g' && /^(rotate|matrix)\(/.test(node.getAttribute('transform') ?? '')));
+      }
       assert.equal(svg.getAttribute('aria-hidden'), 'true');
       const source = manifest.icons.find(icon => icon.name === name).svg[style];
       assertVisualParity(source, svg.outerHTML, `${style}/${name}`);

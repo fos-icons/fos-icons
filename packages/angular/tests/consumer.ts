@@ -19,6 +19,7 @@ import SlashDividerRegular from '@fos-icons/angular/regular/slash-divider';
     <svg fos-camera-filled></svg>
     <svg fos-slash-regular></svg>
     <svg fos-slash-divider-regular></svg>
+    <svg fos-camera-regular flip="horizontal" [rotate]="90"></svg>
   `,
 })
 class Consumer {}

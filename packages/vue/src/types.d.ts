@@ -22,6 +22,10 @@ export interface IconOwnProps {
   strokeWidth?: number | string;
   /** Keep the rendered stroke width constant when a numeric `size` changes. */
   absoluteStrokeWidth?: boolean;
+  /** Mirror the icon: 'horizontal' (left–right), 'vertical' (top–bottom) or 'both'. */
+  flip?: 'horizontal' | 'vertical' | 'both';
+  /** Turn the icon clockwise by this many degrees, around its centre. */
+  rotate?: number;
   /** Accessible name. Adds `<title>`, `role="img"`, and `aria-labelledby`. */
   title?: string;
   /** Explicit ID for the generated `<title>`; must be unique on the page. */

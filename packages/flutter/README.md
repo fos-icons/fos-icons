@@ -31,6 +31,8 @@ By default, glyphs use `IconTheme.color`. Set `primaryColor` to override it,
 and `modifierColor` to tint a badge separately. Omit `semanticLabel` when nearby text or a
 button already provides an accessible name. Stroke overrides apply to explicit
 SVG strokes; they do not expand filled shapes or change badge cutouts.
+`flip: FosIconFlip.horizontal` (or `vertical`, `both`) mirrors a glyph, and
+`rotate` turns it clockwise by that many degrees, both around its centre.
 
 Each glyph is a separate Dart constant, not a Flutter asset. Release compilers
 can discard unused constants; the renderer is shared. See the [usage example](example/fos_icons_example.dart).

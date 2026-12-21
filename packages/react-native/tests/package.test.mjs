@@ -43,13 +43,16 @@ test('renders with react-native-svg web, including resolved paints and unique ba
           h(Calendar, { color: '#112233', modifierColor: '#778899', accessibilityLabel: 'Confirmed' }),
           h(Calendar),
           h(Telescope),
+          h(Telescope, { flip: 'horizontal', rotate: 90 }),
         ));
       `,
     },
   });
   const { sameIcon, html } = createRequire(import.meta.url)(outfile);
   assert.equal(sameIcon, true);
-  assert.equal([...html.matchAll(/<svg\b/g)].length, 4);
+  assert.equal([...html.matchAll(/<svg\b/g)].length, 5);
+  const ours = [...html.matchAll(/<g\b[^>]*transform="([^"]*)"/g)].map(([, value]) => value).filter(value => /rotate\(|matrix\(/.test(value));
+  assert.deepEqual(ours, ['rotate(90 12 12) matrix(-1 0 0 1 24 0)'], 'only the flipped icon gets the flip/rotate transform');
   assert.match(html, /width="32"/);
   assert.match(html, /stroke="#123456"/i);
   assert.match(html, /aria-hidden="true"/);

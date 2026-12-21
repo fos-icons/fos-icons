@@ -46,7 +46,12 @@ Use `FosIcon` for an explicit style, size, or accessibility label:
 
 ```swift
 FosIcon(.home, style: .regular, size: 24, accessibilityLabel: "Home")
+FosIcon(.scissors, flip: .horizontal)
+FosIcon(.arrowUp, rotation: .degrees(45))
 ```
+
+`flip` mirrors the icon and `rotation` turns it clockwise, both around its
+centre and inside the icon's frame.
 
 The typed catalog uses lower camel case (`filter-lines-x` becomes
 `FosIcons.filterLinesX`). Both styles use the same canonical icon names.

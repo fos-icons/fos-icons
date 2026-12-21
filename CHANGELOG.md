@@ -4,6 +4,14 @@ Changes are recorded under Unreleased until a package release is published and t
 
 ## Unreleased
 
+### Added
+
+- `flip` and `rotate` on every package's icon: React, Vue, Solid, Svelte,
+  Angular and React Native take `flip` (`'horizontal'`, `'vertical'` or
+  `'both'`) and `rotate` (degrees clockwise). SwiftUI takes `flip:` and
+  `rotation:`, Compose `flip` and `rotate`, and Flutter `flip:` and `rotate:`.
+  Both turn the artwork around its centre without changing the icon's size.
+
 ### Removed
 
 - **codepen** and **scissors-left**. Use **cube** for a generic cube, and
