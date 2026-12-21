@@ -19,6 +19,15 @@ Changes are recorded under Unreleased until a package release is published and t
 
 ### Changed
 
+- Letters share one sans alphabet. Every A follows `font-size`: rounded
+  apex, the same width-to-height ratio and crossbar height (`case-sensitive`,
+  `text-color`, `translate`, `translate-sparkles`, `sort-a-z-*`, `sort-z-a-*`).
+  T and H drop their serifs (`type`, `type-square`, `type-strikethrough`,
+  `clear-formatting`, `heading`, `heading-square`), and `bold` uses the same
+  cap height as the other letters. `bold-square` Filled is now a solid square
+  like the other square icons. `italic` keeps its bars, which make the slanted
+  I read as italic rather than a slash.
+
 - **Professions.** person-professional, person-doctor, person-engineer,
   person-judge and person-lawyer now use the same head and shoulders as
   **user**.
