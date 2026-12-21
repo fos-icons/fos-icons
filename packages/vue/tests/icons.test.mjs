@@ -258,3 +258,18 @@ test('strokeWidth and absoluteStrokeWidth scale the strokes like Lucide', async 
   const root = parse(await render(icons.CameraRegular, { strokeWidth: 2 }));
   assert.equal(root.hasAttribute('stroke-width'), false);
 });
+
+test('flip and rotate wrap the artwork in one transform around the 24-grid centre', async () => {
+  const { CameraRegular } = await import('@fos-icons/vue');
+  const transform = async props => {
+    const root = parse(await render(CameraRegular, props));
+    const group = Array.from(root.childNodes).find(node => node.nodeName === 'g' && /^(rotate|matrix)\(/.test(node.getAttribute('transform') ?? ''));
+    return group ? group.getAttribute('transform') : null;
+  };
+  assert.equal(await transform({}), null);
+  assert.equal(await transform({ rotate: 360 }), null);
+  assert.equal(await transform({ flip: 'horizontal' }), 'matrix(-1 0 0 1 24 0)');
+  assert.equal(await transform({ flip: 'both', rotate: 90 }), 'rotate(90 12 12) matrix(-1 0 0 -1 24 24)');
+  const root = parse(await render(CameraRegular, { flip: 'vertical' }));
+  assert.equal(root.getAttribute('flip'), null);
+});

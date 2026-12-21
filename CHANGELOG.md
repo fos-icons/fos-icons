@@ -4,6 +4,32 @@ Changes are recorded under Unreleased until a package release is published and t
 
 ## Unreleased
 
+### Added
+
+- `flip` and `rotate` on every package's icon: React, Vue, Solid, Svelte,
+  Angular and React Native take `flip` (`'horizontal'`, `'vertical'` or
+  `'both'`) and `rotate` (degrees clockwise). SwiftUI takes `flip:` and
+  `rotation:`, Compose `flip` and `rotate`, and Flutter `flip:` and `rotate:`.
+  Both turn the artwork around its centre without changing the icon's size.
+
+### Removed
+
+- **codepen** and **scissors-left**. Use **cube** for a generic cube, and
+  flip **scissors** horizontally for a left-facing pair.
+
+### Changed
+
+- **Professions.** person-professional, person-doctor, person-engineer,
+  person-judge and person-lawyer now use the same head and shoulders as
+  **user**.
+- **Workspace.** tool and tool-crossed have a hexagonal spanner jaw;
+  drafting-compass, bezier-curve, ruler (balanced ticks), paintbrush,
+  letter-spacing (rounded apex), circle-cut and perspective were redrawn so no
+  line overruns its neighbor or the live area. tool-crossed at 32, 48 and 64
+  now masks at full size.
+- **Brands.** Every brand mark now sits inside the 2–22 live area, like the
+  other icons; square tiles keep the 3.05 corner inset.
+
 - **Kotlin Compose.** Added a native vector library for Android, JVM desktop
   and iOS, with all 2,018 icons in Regular and Filled. Local Maven builds are
   available from `packages/kotlin`; Maven Central publication is pending. The

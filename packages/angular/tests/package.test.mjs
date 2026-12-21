@@ -86,7 +86,7 @@ test('Angular AOT consumers link and render native, accessible SVGs on the serve
       `<icons xmlns="http://www.w3.org/2000/svg">${html.match(/<icon-test[^>]*>([\s\S]*)<\/icon-test>/)[1]}</icons>`,
       'image/svg+xml',
     );
-    const [decorative, titled, filled, custom, first, second, plain, slash, alias] = Array.from(dom.documentElement.children);
+    const [decorative, titled, filled, custom, first, second, plain, slash, alias, turned] = Array.from(dom.documentElement.children);
     assert.equal(decorative.getAttribute('aria-hidden'), 'true');
     assert.equal(decorative.getAttribute('focusable'), 'false');
     assert.equal(decorative.getAttribute('class'), 'camera');
@@ -110,6 +110,8 @@ test('Angular AOT consumers link and render native, accessible SVGs on the serve
     const slashPath = slash.getElementsByTagName('path')[0].getAttribute('d');
     assert.ok(slashPath);
     assert.equal(alias.getElementsByTagName('path')[0].getAttribute('d'), slashPath);
+    assert.ok(!decorative.getElementsByTagName('g')[0]?.hasAttribute('transform'));
+    assert.equal(turned.getElementsByTagName('g')[0].getAttribute('transform'), 'rotate(90 12 12) matrix(-1 0 0 1 24 0)');
 
     const fragmentIds = new Set();
     for (const icon of [custom, first, second]) {

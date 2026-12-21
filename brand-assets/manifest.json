@@ -16,7 +16,7 @@
         "setNodeId": "71:151402",
         "componentNodeId": "71:151666"
       },
-      "sha256": "b34b50d164f53ee05b89c61b2d99e22ca53f6edf48066dca475a472c70318c93",
+      "sha256": "4b986ca7911b270db9783e0b9f06bb69e6ad587241c17ff4591e7710841e883a",
       "solid": {
         "path": "social-solid/angellist.svg",
         "source": {
@@ -25,7 +25,7 @@
           "componentNodeId": "71:151668",
           "variant": "Style=Gray, State=Default"
         },
-        "sha256": "55090119b7c3090a4a10e2de65e41d7cf16a0fa91830bfd97bb0c228f9d498ff",
+        "sha256": "553e6941056bfbbdeab3d474cd1e08ac54f368a1f520fc465d19b4e4f25defb2",
         "note": "One-color Gray variant of the same Social icon kit, recolored to currentColor; white details are transparent cutouts.",
         "brandsPageInstanceId": "174:124391"
       }
@@ -38,7 +38,7 @@
         "setNodeId": "71:151402",
         "componentNodeId": "71:151424"
       },
-      "sha256": "5b1fac0ec7dea09cbeb4083daaecdb020066205146247c4624dffab1a79dbda4",
+      "sha256": "21f7b84f2c72d27b1b05af8fc15882665010001bb9ca8ce923ed9c377e3467fb",
       "solid": {
         "path": "social-solid/apple.svg",
         "source": {
@@ -47,7 +47,7 @@
           "componentNodeId": "71:151536",
           "variant": "Style=Gray, State=Default"
         },
-        "sha256": "fc52cab0b036aa861544ef8887a7a1f447d9ac1f324b89e9305dfaa1727058bf",
+        "sha256": "3d5c263a8fbff9189966620dafa73a51b3c57fcb2d200384fc68e7813f635bea",
         "note": "One-color Gray variant of the same Social icon kit, recolored to currentColor; white details are transparent cutouts.",
         "brandsPageInstanceId": "174:124389"
       }
@@ -60,7 +60,7 @@
         "setNodeId": "71:151402",
         "componentNodeId": "71:151464"
       },
-      "sha256": "69fedbd09fe58fade0eb23983d319369491b1e5320bce083ae6b0f7b0a44b5ff",
+      "sha256": "8d4c902cbc7b6f904577295ba278b9579275841e3b97aa736b051970873c46b4",
       "solid": {
         "path": "social-solid/clubhouse.svg",
         "source": {
@@ -69,7 +69,7 @@
           "componentNodeId": "71:151640",
           "variant": "Style=Gray, State=Default"
         },
-        "sha256": "329a422b62ea58b0fdb28443668be41274d33f6bc4cf234ece88083c6349805f",
+        "sha256": "887ec8d4bede0ba41d4943ef9e4483f08fee1ef7ffbc7a4bae4a8baf3acf1d42",
         "note": "One-color Gray variant of the same Social icon kit, recolored to currentColor; white details are transparent cutouts.",
         "brandsPageInstanceId": "174:124393"
       }
@@ -82,7 +82,7 @@
         "setNodeId": "71:151402",
         "componentNodeId": "71:151452"
       },
-      "sha256": "2647295c3e0a0ab1486f24aacb8420557960391bdd4fa0620fb98407bee7d864",
+      "sha256": "b155e9e386af4d248f82b605ac03698b680e545bb1679f5388d550c5290c2968",
       "solid": {
         "path": "social-solid/discord.svg",
         "source": {
@@ -91,7 +91,7 @@
           "componentNodeId": "71:151604",
           "variant": "Style=Gray, State=Default"
         },
-        "sha256": "e89234b9a2ec221c9ffbe72ac00126910035e8e1c8c31dad27596ffd60716a33",
+        "sha256": "c9d8c38640fde5290cfd69622bd6c63622efeeb2f86e048f1243f9526f75b1ac",
         "note": "One-color Gray variant of the same Social icon kit, recolored to currentColor; white details are transparent cutouts.",
         "brandsPageInstanceId": "174:124395"
       }
@@ -104,7 +104,7 @@
         "setNodeId": "71:151402",
         "componentNodeId": "71:151443"
       },
-      "sha256": "260c5bbacf5817155b933a489c80149973c8f84dbd4bd625eec2a65bb5cc61d8",
+      "sha256": "1b7a890224a4ae47db41dfa450ebba26cff5b46b1d23117e8c32292cb28fcaa2",
       "solid": {
         "path": "social-solid/dribbble.svg",
         "source": {
@@ -113,7 +113,7 @@
           "componentNodeId": "71:151584",
           "variant": "Style=Gray, State=Default"
         },
-        "sha256": "2f15fd10861aa9af953d9e3c4a4fa50a87a9cb6c44b3e4300e6d427405786de7",
+        "sha256": "bd42998072ca15548cbb5fd34561160cfa133f4f393fc190e560b4209a0a1cea",
         "note": "One-color Gray variant of the same Social icon kit, recolored to currentColor; white details are transparent cutouts.",
         "brandsPageInstanceId": "174:124397"
       }
@@ -126,7 +126,7 @@
         "setNodeId": "71:151402",
         "componentNodeId": "71:151403"
       },
-      "sha256": "fae74a7dd880356b717485692dcd81db7f79f814a661bdd5ff1d3588b80465e5",
+      "sha256": "c97faebb58d086ecbbe426d7c36b6ce69e2d56f6f9c10620240b5ada16ae303d",
       "solid": {
         "path": "social-solid/facebook.svg",
         "source": {
@@ -135,7 +135,7 @@
           "componentNodeId": "71:151468",
           "variant": "Style=Gray, State=Default"
         },
-        "sha256": "1786e8d8d82d70c3e7391c516b82497732a05a6e76c0800f15c879bf2c933940",
+        "sha256": "8397745144776ba8b5c1a51d0109efedbad22846b1b38205664948abea972bec",
         "note": "One-color Gray variant of the same Social icon kit, recolored to currentColor; white details are transparent cutouts.",
         "brandsPageInstanceId": "174:124399"
       }
@@ -148,7 +148,7 @@
         "setNodeId": "71:151402",
         "componentNodeId": "71:151660"
       },
-      "sha256": "712b110103d5ae3869203fbf112178e62ec85168e32cbb8eb66b3fc241f96e80",
+      "sha256": "ae64522523b95b7c40f3a0928d71690aa94322256ac3e36f6a2f87ce1ac20899",
       "solid": {
         "path": "social-solid/github.svg",
         "source": {
@@ -157,7 +157,7 @@
           "componentNodeId": "71:151656",
           "variant": "Style=Gray, State=Default"
         },
-        "sha256": "1c0533ec20f8a93e62da7162cadd0f9c69a93454fbbd278734aeea8718ba3553",
+        "sha256": "f9aff508968099d9b8d8d245a686768521babd76f830498ca6b15306d240a9b2",
         "note": "One-color Gray variant of the same Social icon kit, recolored to currentColor; white details are transparent cutouts.",
         "brandsPageInstanceId": "174:124401"
       }
@@ -170,7 +170,7 @@
         "setNodeId": "71:151402",
         "componentNodeId": "71:151414"
       },
-      "sha256": "1e0cd6692642e15199c5b5b4635e4219c01295bcfdc7c7c0a7c56580527f2d2d",
+      "sha256": "4313cd558a1b60198d76163de0ac0ede30e76aa131ccc2b2293e20a2cee8a519",
       "solid": {
         "path": "social-solid/google.svg",
         "source": {
@@ -179,7 +179,7 @@
           "componentNodeId": "71:151512",
           "variant": "Style=Gray, State=Default"
         },
-        "sha256": "87ff6f136631ac43beede52ea21cde388d2d18a5f2dc7219d8453d5562f5d45a",
+        "sha256": "6a60b9785d1d0eff220bad9aa29903826ce2605462bcaa78cbca2002911a59f9",
         "note": "One-color Gray variant of the same Social icon kit, recolored to currentColor; white details are transparent cutouts.",
         "brandsPageInstanceId": "174:124403"
       }
@@ -193,7 +193,7 @@
         "componentNodeId": "181:162422",
         "derivedFromComponentNodeId": "71:151410"
       },
-      "sha256": "e7c2cbac5ca5bdd3234b9a0c83d62c7176d5a133b147a87313dea725cc835747",
+      "sha256": "096c8d537b608791f39e97bf690abb8624bbd071998c576cdafe2ff3638ee193",
       "solid": {
         "path": "social-solid/instagram.svg",
         "source": {
@@ -202,7 +202,7 @@
           "componentNodeId": "71:151492",
           "variant": "Style=Gray, State=Default"
         },
-        "sha256": "7871587e017919179052a3cc88c9fef4b23471d7a1f6454cfb8b9c9e006f0e1e",
+        "sha256": "866faf93bf690399d3c75bb63c0ce655388ae3bd5c85d92520aed89d209f6168",
         "note": "One-color Gray variant of the same Social icon kit, recolored to currentColor; white details are transparent cutouts.",
         "brandsPageInstanceId": "174:124405"
       },
@@ -216,7 +216,7 @@
         "setNodeId": "71:151402",
         "componentNodeId": "71:151676"
       },
-      "sha256": "25cb7717e7a4bb4f81e39a732fa7a8a30ef7358398fb47b03242df5d80220e75",
+      "sha256": "e3f5f2283b914e66184340e82469fd9d511a5b28a6e8c142d0debcf21786745f",
       "solid": {
         "path": "social-solid/layers.svg",
         "source": {
@@ -225,7 +225,7 @@
           "componentNodeId": "71:151706",
           "variant": "Style=Gray, State=Default"
         },
-        "sha256": "ac0f2c347c7760805f63bec0af1b86ae5354aec158cac01d358a386f6c1f52d9",
+        "sha256": "f2a53a919b3cf525de2149ae76295301ac14987e79d6163d0012aa7d9a725fb4",
         "note": "One-color Gray variant of the same Social icon kit, recolored to currentColor; white details are transparent cutouts.",
         "brandsPageInstanceId": "174:124410"
       }
@@ -238,7 +238,7 @@
         "setNodeId": "71:151402",
         "componentNodeId": "71:151412"
       },
-      "sha256": "d666efc50a00b46baadec4800683707a48e06206a7bf5cef644ad23c845d2de8",
+      "sha256": "1ae4018d2263c142f53afdb9b8f467a896fbb3d2c7b89029cea382d05e7cec56",
       "solid": {
         "path": "social-solid/linkedin.svg",
         "source": {
@@ -247,7 +247,7 @@
           "componentNodeId": "71:151500",
           "variant": "Style=Gray, State=Default"
         },
-        "sha256": "fcd9ae09bdcf050885e1093f58e3287eab68f00105bd6964e331d94152f9fb14",
+        "sha256": "5c06f4a4d6370ca0e57b52d8817cf679fb8c3d1db55e581e72f9dd97b4046012",
         "note": "One-color Gray variant of the same Social icon kit, recolored to currentColor; white details are transparent cutouts.",
         "brandsPageInstanceId": "174:124407"
       }
@@ -260,7 +260,7 @@
         "setNodeId": "71:151402",
         "componentNodeId": "71:151701"
       },
-      "sha256": "2bbac1af3a96080adfb0020438d307cf16706e721ca264b23f95895b568afea6",
+      "sha256": "cefcf1990cb8d81d77c2b1bbdce241f885589c3f03d2354e97551fcc45abf058",
       "solid": {
         "path": "social-solid/notion.svg",
         "source": {
@@ -269,7 +269,7 @@
           "componentNodeId": "71:151742",
           "variant": "Style=Gray, State=Default"
         },
-        "sha256": "0caa1f5602c2f0380bc9c8da4d5c3865f4741f7612162a698fac6a344702425e",
+        "sha256": "9bc33b0bc3ca4d86a3378dd1e59f5d0b7e2e8c140745318ef05e8a1bc334b6a6",
         "note": "One-color Gray variant of the same Social icon kit, recolored to currentColor; white details are transparent cutouts.",
         "brandsPageInstanceId": "174:124414"
       }
@@ -282,7 +282,7 @@
         "setNodeId": "71:151402",
         "componentNodeId": "71:151694"
       },
-      "sha256": "39400cbf15dd9c21f07c77835c5470c91c6f0943c5239c8e2236c350d3c98c45",
+      "sha256": "ef0de3d02a6d8420d0a4c6ff70150af99686455bd0f03095cf59322277e3c966",
       "solid": {
         "path": "social-solid/paypal.svg",
         "source": {
@@ -291,7 +291,7 @@
           "componentNodeId": "71:151730",
           "variant": "Style=Gray, State=Default"
         },
-        "sha256": "2133bcf2614bec0f7b91af84d7bb5e29df4eefb857f05f372730a4c3aa4cba53",
+        "sha256": "bba4d36d19116dc5109ec0d82d5aaa278de06cd7b5a7840db3ffcaeaf06e65e1",
         "note": "One-color Gray variant of the same Social icon kit, recolored to currentColor; white details are transparent cutouts.",
         "brandsPageInstanceId": "174:124416"
       }
@@ -304,7 +304,7 @@
         "setNodeId": "71:151402",
         "componentNodeId": "71:151429"
       },
-      "sha256": "0856c202283d5626b79f206de32cc78cd77b86ee0f3e6aa5113e6a94557d603b",
+      "sha256": "6308d282bec7d21432c17dedd10c58cb9c5f04fed57ed3a44441dcddf54ab6c3",
       "solid": {
         "path": "social-solid/pinterest.svg",
         "source": {
@@ -313,7 +313,7 @@
           "componentNodeId": "71:151552",
           "variant": "Style=Gray, State=Default"
         },
-        "sha256": "02c1c1feedc7b5661fe01c5da645b16ca096e6ca231b442c37101e34848c0df9",
+        "sha256": "db66f5fb1c81cf95502feb4fb035c6297676dbe4d45274798b268b8119109c20",
         "note": "One-color Gray variant of the same Social icon kit, recolored to currentColor; white details are transparent cutouts.",
         "brandsPageInstanceId": "174:124420"
       }
@@ -326,7 +326,7 @@
         "setNodeId": "71:151402",
         "componentNodeId": "71:151446"
       },
-      "sha256": "b4258822afac0e30c924a737f9278c011141b0a3e09167c177e280cb77eb760c",
+      "sha256": "ef216a808e1f3ed128e1715700392e1a8610ee71773924a1b664687c0a44ac56",
       "solid": {
         "path": "social-solid/reddit.svg",
         "source": {
@@ -335,7 +335,7 @@
           "componentNodeId": "71:151592",
           "variant": "Style=Gray, State=Default"
         },
-        "sha256": "a9c17b0384c6e978d9ee610c9b32ef60de12f15691b72a0523aacb71dd581fe8",
+        "sha256": "1ae7ea7597176e6fbb0a3c926b42775b83671039d745e4da98ea7169ced74428",
         "note": "One-color Gray variant of the same Social icon kit, recolored to currentColor; white details are transparent cutouts.",
         "brandsPageInstanceId": "174:124422"
       }
@@ -348,7 +348,7 @@
         "setNodeId": "71:151402",
         "componentNodeId": "71:151466"
       },
-      "sha256": "ac67b1cbe20652b59ea26c51e7915ae9e49a6e00251f8775772b0bab90c39b3d",
+      "sha256": "6ecf738a935464a9732b2ea1aeb0d922007273bcd46a0b085efad7711d4b21ed",
       "solid": {
         "path": "social-solid/signal.svg",
         "source": {
@@ -357,7 +357,7 @@
           "componentNodeId": "71:151648",
           "variant": "Style=Gray, State=Default"
         },
-        "sha256": "72910c342b2976f466984f97253616e4791e79fa7e95dba537c6909945485eb6",
+        "sha256": "51e83645e061e0943ecc593bb8169a4886bdd56ba2dbab73ee92c4c15153c629",
         "note": "One-color Gray variant of the same Social icon kit, recolored to currentColor; white details are transparent cutouts.",
         "brandsPageInstanceId": "174:124424"
       }
@@ -370,7 +370,7 @@
         "setNodeId": "71:151402",
         "componentNodeId": "71:151683"
       },
-      "sha256": "55c16c9777aa77c8d25be58466b1d003dd7a081771694c251a7c37d3398e3978",
+      "sha256": "69a5731495fb05d563b6a6ab6096df5991a3ea177e4dcfe0c8fcf71eb617f3f9",
       "solid": {
         "path": "social-solid/slack.svg",
         "source": {
@@ -379,7 +379,7 @@
           "componentNodeId": "71:151718",
           "variant": "Style=Gray, State=Default"
         },
-        "sha256": "410bb149a2e3b375f2a403c0e9d109b8120307b6c1bdcef46cdcbba96750177f",
+        "sha256": "470d385d2aab8d24257eb8993cd59b7527f688386121afc87963385ac8638bf9",
         "note": "One-color Gray variant of the same Social icon kit, recolored to currentColor; white details are transparent cutouts.",
         "brandsPageInstanceId": "174:124426"
       }
@@ -392,7 +392,7 @@
         "setNodeId": "71:151402",
         "componentNodeId": "71:151426"
       },
-      "sha256": "700c610a9e37bb787eaf0f0176674f6630248f3072418636e5339fcac3bccc4f",
+      "sha256": "b542bbc816b29f538643ca5ca2ceaf4dd44c4d30c5e420fdf913e0c63707b49c",
       "solid": {
         "path": "social-solid/snapchat.svg",
         "source": {
@@ -401,7 +401,7 @@
           "componentNodeId": "71:151544",
           "variant": "Style=Gray, State=Default"
         },
-        "sha256": "1925dacf78d06beecf55727d57b155d6c3dfb6689611a1c72f7856b1f356a691",
+        "sha256": "6f8e55918c708ea1be4d8710dbe7991fbf728ae605d2ad6ce8b5e3ecd93cfae4",
         "note": "One-color Gray variant of the same Social icon kit, recolored to currentColor; white details are transparent cutouts.",
         "brandsPageInstanceId": "174:124428"
       }
@@ -414,7 +414,7 @@
         "setNodeId": "71:151402",
         "componentNodeId": "71:151688"
       },
-      "sha256": "f1146bf711ccb93ee8b899caae37866f3b3ef6b76279980c7b49014b82182a9b",
+      "sha256": "be8acc2cb43b9a74296542438996b0e9e8c2c31e5f8ad36b4a1f9bd44612320c",
       "solid": {
         "path": "social-solid/spotify.svg",
         "source": {
@@ -423,7 +423,7 @@
           "componentNodeId": "71:151722",
           "variant": "Style=Gray, State=Default"
         },
-        "sha256": "c77cb5a3357cfdcf383f99ba85d49b8c0eed0a055c1eef157a2a005960d42bf2",
+        "sha256": "5a757ace2f85c8175b6057983a5d4191411a0745e9ba0a497c54dc678cfaa96d",
         "note": "One-color Gray variant of the same Social icon kit, recolored to currentColor; white details are transparent cutouts.",
         "brandsPageInstanceId": "174:124430"
       }
@@ -436,7 +436,7 @@
         "setNodeId": "71:151402",
         "componentNodeId": "71:151691"
       },
-      "sha256": "34d6ab306fff71c7f9b3ca49ccce3a1e9374ae819f7b48c81699b2c2d87fe9d7",
+      "sha256": "79055719ee78a2f486fde96be7b4c20257cba32d784177aa0e7be4d420aa550e",
       "solid": {
         "path": "social-solid/stripe.svg",
         "source": {
@@ -445,7 +445,7 @@
           "componentNodeId": "71:151726",
           "variant": "Style=Gray, State=Default"
         },
-        "sha256": "f91099436a1fe04d66bb761e0da99ef1285409904944d896af87b8b259e6bf79",
+        "sha256": "cda02af721d8387678db70eb1baccfabe85da2b4b65c9e2bb16cdc05853cce03",
         "note": "One-color Gray variant of the same Social icon kit, recolored to currentColor; white details are transparent cutouts.",
         "brandsPageInstanceId": "174:124432"
       }
@@ -458,7 +458,7 @@
         "setNodeId": "71:151402",
         "componentNodeId": "71:151461"
       },
-      "sha256": "1dc7a5ed572349222dfac51deb12b56d103672e11b0da9714c5ccc52cda3f621",
+      "sha256": "26baa74ade9c733d9720709a06502648cd5f32d6041745c465d0610f3e9e5cf7",
       "solid": {
         "path": "social-solid/telegram.svg",
         "source": {
@@ -467,7 +467,7 @@
           "componentNodeId": "71:151632",
           "variant": "Style=Gray, State=Default"
         },
-        "sha256": "2f7993ae32ece1ea606d0c6531232a320861127c06ea6a96735c19e8073cfbf0",
+        "sha256": "07201647d3cc6cbd3a1c6968adcaa578beafd44d5dc3d26b2f041d0711eedf58",
         "note": "One-color Gray variant of the same Social icon kit, recolored to currentColor; white details are transparent cutouts.",
         "brandsPageInstanceId": "174:124434"
       }
@@ -480,7 +480,7 @@
         "setNodeId": "71:151402",
         "componentNodeId": "71:151455"
       },
-      "sha256": "114cea9d6bdc1171b451453db03fad1b3c64e024a43bf795b504fc805f863250",
+      "sha256": "d47b4eff36e6ecc49828eb4fbdbfb165c3de2fcb9b7b428df1715e9c698bcf9e",
       "solid": {
         "path": "social-solid/tiktok.svg",
         "source": {
@@ -489,7 +489,7 @@
           "componentNodeId": "71:151616",
           "variant": "Style=Gray, State=Default"
         },
-        "sha256": "78f81e65793ca0e5ff7e59f8793220dcaffdce8fc0253594c71660f38c462617",
+        "sha256": "87d9a22cf7ba8921c376358dff9f84c35e1fe9bdf260a290e628bafd2093d348",
         "note": "One-color Gray variant of the same Social icon kit, recolored to currentColor; white details are transparent cutouts.",
         "brandsPageInstanceId": "174:124436"
       }
@@ -502,7 +502,7 @@
         "setNodeId": "71:151402",
         "componentNodeId": "71:151459"
       },
-      "sha256": "f407da5c9cbb2e8b7c4b6c03c0586600e217434a5c91a59984884a33c777956a",
+      "sha256": "6c42f9f19c0ad756500dabd2933b626bfbe155e4ed655bbfcff394d3f0bd3668",
       "solid": {
         "path": "social-solid/tumblr.svg",
         "source": {
@@ -511,7 +511,7 @@
           "componentNodeId": "71:151624",
           "variant": "Style=Gray, State=Default"
         },
-        "sha256": "19c8112898c72b0153c94552b3e7b8593366b87544728cd10e0b74c07dc507e2",
+        "sha256": "ef362bbf35ad272df9658422a383675a31ff05d76fb39a33f19af756cd3b9c2b",
         "note": "One-color Gray variant of the same Social icon kit, recolored to currentColor; white details are transparent cutouts.",
         "brandsPageInstanceId": "174:124438"
       }
@@ -524,7 +524,7 @@
         "setNodeId": "71:151402",
         "componentNodeId": "71:151680"
       },
-      "sha256": "1c2ffc45fd94c7acf4271c33d370c1fd8f07d6e02231a5919fc01da1e2152e73",
+      "sha256": "03c4ca12f3cc6893c68adc27144cd8e9454a89b1ff6ffc40d1d547655223dee1",
       "solid": {
         "path": "social-solid/twitch.svg",
         "source": {
@@ -533,7 +533,7 @@
           "componentNodeId": "71:151714",
           "variant": "Style=Gray, State=Default"
         },
-        "sha256": "0b818ebc22d7a43c5436316d3982e89bb9836f6fae4b2e07a2ea105ad06534f4",
+        "sha256": "3d2c1a0b0c551fb6dc42f885c6b7214ff419b6cb368979ea2be65e4c6b0d0989",
         "note": "One-color Gray variant of the same Social icon kit, recolored to currentColor; white details are transparent cutouts.",
         "brandsPageInstanceId": "174:124440"
       }
@@ -546,7 +546,7 @@
         "setNodeId": "71:151402",
         "componentNodeId": "71:151704"
       },
-      "sha256": "1d7ef5854f996cf93dfba204553ae01a60a89b3dbbc8743d3613ad30b24182a0",
+      "sha256": "240ab1f9c711ef56d217e5603b92afa027c0f7f1ba669c2641461743d0967cfd",
       "solid": {
         "path": "social-solid/webflow.svg",
         "source": {
@@ -555,7 +555,7 @@
           "componentNodeId": "71:151746",
           "variant": "Style=Gray, State=Default"
         },
-        "sha256": "98e2e21edff6d35e8809ced6832c51c7a8bf701e2d3afa387b4647c67042c2e9",
+        "sha256": "7521088e648bb428c893984e6629fd81a8e6bfd0e6b6eb852c5b6ecc280701a4",
         "note": "One-color Gray variant of the same Social icon kit, recolored to currentColor; white details are transparent cutouts.",
         "brandsPageInstanceId": "174:124444"
       }
@@ -568,7 +568,7 @@
         "setNodeId": "71:151402",
         "componentNodeId": "71:151421"
       },
-      "sha256": "8c1b1cc17c5657336571de5715335d91d3d411890c443d40b7ffcda4c4a77fdb",
+      "sha256": "d44827d14698e33ecb14cd13db38ebd601eeb8b49fbab0fc309aafb8444191b6",
       "solid": {
         "path": "social-solid/whatsapp.svg",
         "source": {
@@ -577,7 +577,7 @@
           "componentNodeId": "71:151524",
           "variant": "Style=Gray, State=Default"
         },
-        "sha256": "dc67925dd6e7e5f73a0b66c0eb8bcf96d173b5782ffd5ce27743e06bdcf6d3f0",
+        "sha256": "e40df6e34b3f627fc6025cf1e791d49259e7c5208c6c454f9f9cd197ba84191c",
         "note": "One-color Gray variant of the same Social icon kit, recolored to currentColor; white details are transparent cutouts.",
         "brandsPageInstanceId": "174:124442"
       }
@@ -590,7 +590,7 @@
         "setNodeId": "71:151402",
         "componentNodeId": "71:151698"
       },
-      "sha256": "9d7ac533a4720cb5f72c0eb75b139175316fce82038fc1b7760b97a90279af60",
+      "sha256": "8c8527a82998efeca82b6c2f48503e11997371dd1df56966d39c4a29a577fd2c",
       "solid": {
         "path": "social-solid/wise.svg",
         "source": {
@@ -599,7 +599,7 @@
           "componentNodeId": "71:151738",
           "variant": "Style=Gray, State=Default"
         },
-        "sha256": "db585a33cf4c843838eb0b8ce1e79fc3555f8ee50537a614d39e4291fb1eae95",
+        "sha256": "236ffb2a657d9eed648575fae21d85ebc344649245f218751ae3995f4c4a965b",
         "note": "One-color Gray variant of the same Social icon kit, recolored to currentColor; white details are transparent cutouts.",
         "brandsPageInstanceId": "174:124446"
       }
@@ -612,7 +612,7 @@
         "setNodeId": "71:151402",
         "componentNodeId": "71:151408"
       },
-      "sha256": "66a71341d3b966a524e9ab988204fce2953d24abf9cf611de5beb9164395550b",
+      "sha256": "8d430dbb185cc308ed17cc937bdd54f3fbe5842ad3e8a2645bd74fb77c8a6369",
       "solid": {
         "path": "social-solid/x.svg",
         "source": {
@@ -621,7 +621,7 @@
           "componentNodeId": "71:151480",
           "variant": "Style=Gray, State=Default"
         },
-        "sha256": "3b49c658bcba5cbdc59c3d3a4193e77f4bb1da8e91e634843ee2bfadf91d65e7",
+        "sha256": "94770467ed141c330bbf627f78a40a817ae0e5a29024d1afb9986cc3098aa0e1",
         "note": "One-color Gray variant of the same Social icon kit, recolored to currentColor; white details are transparent cutouts.",
         "brandsPageInstanceId": "174:124448"
       }
@@ -636,7 +636,7 @@
         "figmaComponentNodeId": "179:162386"
       },
       "retrieved": "2026-11-20",
-      "sha256": "1e1cd2aa44fc10e0d6228105204da0bbc76ef7c892b3ac6ffc62951a5e5a3f9e",
+      "sha256": "05edb199485b76dc5bfc9615184c08bcfcf864aa1dc321a3f13f50e220fbe92c",
       "note": "Scaled uniformly to fill the 24px canvas and optimized with SVGO; shapes and colors are unchanged.",
       "brandsPageInstanceId": "179:162395",
       "solid": {
@@ -647,7 +647,7 @@
           "fileSha256": "87ac947dc4f0a9146fcd42aad52b657909bef9860eb284c651a6690e935e0595",
           "figmaComponentNodeId": "179:162392"
         },
-        "sha256": "1ff603fbeb47921a95faf948494e3a075b061f7307f7ff658b03f61cf47cbf39",
+        "sha256": "63ab145b7f7b011d975ab6d2ae52970679a31f1dcdaedb99910eb630340b3bfd",
         "note": "The official monochrome logo, recolored from black to currentColor; details are transparent cutouts. Scaled uniformly to fill the 24px canvas and optimized with SVGO; shapes and colors are unchanged.",
         "brandsPageInstanceId": "179:162402"
       }

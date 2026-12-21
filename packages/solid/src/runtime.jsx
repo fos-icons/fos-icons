@@ -65,10 +65,23 @@ function iconStyle(props) {
   return [...Object.entries(colors).map(([key, value]) => `${key}:${value}`), props.style].join(';');
 }
 
+// flip mirrors the icon ('horizontal', 'vertical' or 'both'); rotate turns it
+// clockwise by that many degrees. Both act around the centre of the 24 grid.
+function iconTransform(flip, rotate) {
+  const h = flip === 'horizontal' || flip === 'both';
+  const v = flip === 'vertical' || flip === 'both';
+  const degrees = Number(rotate);
+  const turn = rotate != null && rotate !== '' && Number.isFinite(degrees) && degrees % 360 !== 0;
+  const parts = [];
+  if (turn) parts.push(`rotate(${Math.round(degrees * 1e4) / 1e4} 12 12)`);
+  if (h || v) parts.push(`matrix(${h ? -1 : 1} 0 0 ${v ? -1 : 1} ${h ? 24 : 0} ${v ? 24 : 0})`);
+  return parts.length ? parts.join(' ') : null;
+}
+
 export function createIcon(nodes, sourceColor) {
   return function FosIcon(local) {
     const attributes = omit(local,
-      'size', 'color', 'primaryColor', 'secondaryColor', 'modifierColor', 'strokeWidth', 'absoluteStrokeWidth',
+      'size', 'color', 'primaryColor', 'secondaryColor', 'modifierColor', 'strokeWidth', 'absoluteStrokeWidth', 'flip', 'rotate',
       'title', 'titleId', 'style', 'aria-label', 'aria-labelledby', 'children',
     );
     const id = `fos-${createUniqueId()}`;
@@ -92,7 +105,11 @@ export function createIcon(nodes, sourceColor) {
         {...attributes}
       >
         {local.title ? <title id={titleId()}>{local.title}</title> : undefined}
-        {nodes.map(node => renderNode(node, id, local))}
+        {(() => {
+          const transform = iconTransform(local.flip, local.rotate);
+          const artwork = nodes.map(node => renderNode(node, id, local));
+          return transform ? <g transform={transform}>{artwork}</g> : artwork;
+        })()}
       </svg>
     );
   };

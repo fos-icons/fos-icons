@@ -120,6 +120,18 @@ proportion to it. `absoluteStrokeWidth` keeps the rendered width the same at
 any numeric `size`, as in Lucide; CSS sizes such as `2em` leave it unchanged.
 Filled shapes are not affected.
 
+## Flip and rotate
+
+```tsx
+<ScissorsRegular flip="horizontal" />;
+<ArrowUpRegular rotate={45} />;
+```
+
+`flip` mirrors the icon (`'horizontal'`, `'vertical'` or `'both'`), and
+`rotate` turns it clockwise by that many degrees. Both act around the icon's
+centre, inside the SVG, so its size and layout don't change. For example,
+flip `scissors` horizontally for a left-facing pair.
+
 ## Accessibility
 
 Icons are decorative by default (`aria-hidden="true"`, `focusable="false"`).

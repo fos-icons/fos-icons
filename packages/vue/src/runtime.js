@@ -23,6 +23,19 @@ function strokeScale(strokeWidth, absoluteStrokeWidth, size) {
   return scale === 1 ? null : scale;
 }
 
+// flip mirrors the icon ('horizontal', 'vertical' or 'both'); rotate turns it
+// clockwise by that many degrees. Both act around the centre of the 24 grid.
+function iconTransform(flip, rotate) {
+  const h = flip === 'horizontal' || flip === 'both';
+  const v = flip === 'vertical' || flip === 'both';
+  const degrees = Number(rotate);
+  const turn = rotate != null && rotate !== '' && Number.isFinite(degrees) && degrees % 360 !== 0;
+  const parts = [];
+  if (turn) parts.push(`rotate(${Math.round(degrees * 1e4) / 1e4} 12 12)`);
+  if (h || v) parts.push(`matrix(${h ? -1 : 1} 0 0 ${v ? -1 : 1} ${h ? 24 : 0} ${v ? 24 : 0})`);
+  return parts.length ? parts.join(' ') : null;
+}
+
 function scaleStroke(value, scale) {
   if (scale == null) return value;
   const width = Number(value) * scale;
@@ -62,6 +75,8 @@ const iconProps = {
   modifierColor: String,
   strokeWidth: [Number, String],
   absoluteStrokeWidth: Boolean,
+  flip: String,
+  rotate: [Number, String],
   title: String,
   titleId: String,
 };
@@ -84,6 +99,7 @@ export function createIcon(name, rootProps, nodes) {
         if (props.modifierColor != null) variables['--fos-modifier'] = props.modifierColor;
         const color = props.color ?? props.primaryColor;
         const scale = strokeScale(props.strokeWidth, props.absoluteStrokeWidth, props.size);
+        const transform = iconTransform(props.flip, props.rotate);
 
         return h(
           'svg',
@@ -101,7 +117,9 @@ export function createIcon(name, rootProps, nodes) {
           },
           [
             ...(props.title ? [h('title', { id: titleId }, props.title)] : []),
-            ...nodes.map(node => renderNode(node, prefix, scale)),
+            ...(transform
+              ? [h('g', { transform }, nodes.map(node => renderNode(node, prefix, scale)))]
+              : nodes.map(node => renderNode(node, prefix, scale))),
             ...(slots.default?.() ?? []),
           ],
         );

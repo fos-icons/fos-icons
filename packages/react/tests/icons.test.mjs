@@ -230,3 +230,26 @@ test('strokeWidth and absoluteStrokeWidth scale the strokes like Lucide', () => 
   assert.equal(root.hasAttribute('stroke-width'), false);
   assert.equal(root.hasAttribute('absoluteStrokeWidth'), false);
 });
+
+test('flip and rotate wrap the artwork in one transform around the 24-grid centre', () => {
+  const svg = props => parse(renderToStaticMarkup(createElement(Camera, props)));
+  const group = props => {
+    const root = svg(props);
+    const groups = Array.from(root.childNodes).filter(node => node.nodeName === 'g' && /^(rotate|matrix)\(/.test(node.getAttribute('transform') ?? ''));
+    return groups.length ? groups[0].getAttribute('transform') : null;
+  };
+  assert.equal(group({}), null);
+  assert.equal(group({ rotate: 0 }), null);
+  assert.equal(group({ rotate: 360 }), null);
+  assert.equal(group({ flip: 'sideways' }), null);
+  assert.equal(group({ flip: 'horizontal' }), 'matrix(-1 0 0 1 24 0)');
+  assert.equal(group({ flip: 'vertical' }), 'matrix(1 0 0 -1 0 24)');
+  assert.equal(group({ flip: 'both' }), 'matrix(-1 0 0 -1 24 24)');
+  assert.equal(group({ rotate: 90 }), 'rotate(90 12 12)');
+  assert.equal(group({ rotate: -45, flip: 'horizontal' }), 'rotate(-45 12 12) matrix(-1 0 0 1 24 0)');
+  const flipped = svg({ flip: 'horizontal', title: 'Camera' });
+  assert.equal(flipped.getAttribute('width'), '24');
+  assert.equal(flipped.firstChild.nodeName, 'title', 'the title stays outside the transform');
+  assert.equal(flipped.getAttribute('flip'), null);
+  assert.equal(flipped.getAttribute('rotate'), null);
+});

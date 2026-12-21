@@ -100,3 +100,14 @@ test('a Solid 2 Vite consumer compiles TSX and bundles the client renderer', asy
   assert.ok(modules.some(id => id.endsWith('/dist/client.js')));
   assert.ok(!modules.some(id => id.endsWith('/dist/server.js')));
 });
+
+test('flip and rotate wrap the artwork in one transform around the 24-grid centre', () => {
+  const transform = props => {
+    const svg = new JSDOM(renderToString(() => createComponent(TelescopeRegular, props))).window.document.querySelector('svg');
+    const group = Array.from(svg.children).find(node => node.tagName === 'g' && /^(rotate|matrix)\(/.test(node.getAttribute('transform') ?? ''));
+    return [group ? group.getAttribute('transform') : null, svg.hasAttribute('flip') || svg.hasAttribute('rotate')];
+  };
+  assert.deepEqual(transform({}), [null, false]);
+  assert.deepEqual(transform({ flip: 'vertical' }), ['matrix(1 0 0 -1 0 24)', false]);
+  assert.deepEqual(transform({ rotate: -90 }), ['rotate(-90 12 12)', false]);
+});

@@ -1,5 +1,7 @@
 library;
 
+import 'dart:math' as math;
+
 import 'package:flutter/widgets.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 
@@ -13,6 +15,18 @@ final class FosGlyph {
   final Color? _primary;
   final Color? _secondary;
   final Color? _modifier;
+}
+
+/// How [FosIcon.flip] mirrors an icon.
+enum FosIconFlip {
+  /// Left–right.
+  horizontal,
+
+  /// Top–bottom.
+  vertical,
+
+  /// Both axes.
+  both,
 }
 
 /// A 24-unit Fos vector icon with optional palette and stroke overrides.
@@ -30,12 +44,15 @@ class FosIcon extends StatelessWidget {
     this.secondaryColor,
     this.modifierColor,
     this.strokeWidth,
+    this.flip,
+    this.rotate = 0,
     this.semanticLabel,
   }) : assert(size == null || (size >= 0 && size < double.infinity)),
        assert(
          strokeWidth == null ||
              (strokeWidth >= 0 && strokeWidth < double.infinity),
-       );
+       ),
+       assert(rotate < double.infinity && rotate > double.negativeInfinity);
 
   /// The icon and style to draw.
   final FosGlyph glyph;
@@ -55,6 +72,12 @@ class FosIcon extends StatelessWidget {
   /// Replaces explicit stroke widths in the 24-unit artwork.
   final double? strokeWidth;
 
+  /// Mirrors the icon around its centre, before [rotate].
+  final FosIconFlip? flip;
+
+  /// Turns the icon clockwise by this many degrees, around its centre.
+  final double rotate;
+
   /// The localized label announced by assistive technology, or null if decorative.
   final String? semanticLabel;
 
@@ -72,7 +95,7 @@ class FosIcon extends StatelessWidget {
     final data = strokeWidth == null
         ? glyph._svg
         : glyph._svg.replaceAll(_stroke, 'stroke-width="$strokeWidth"');
-    return SvgPicture.string(
+    final picture = SvgPicture.string(
       data,
       width: dimension,
       height: dimension,
@@ -83,6 +106,19 @@ class FosIcon extends StatelessWidget {
         secondaryColor ?? glyph._secondary ?? primary,
         modifierColor ?? glyph._modifier ?? primary,
       ),
+    );
+    final mirrorX = flip == FosIconFlip.horizontal || flip == FosIconFlip.both;
+    final mirrorY = flip == FosIconFlip.vertical || flip == FosIconFlip.both;
+    final turns = rotate % 360;
+    if (!mirrorX && !mirrorY && turns == 0) return picture;
+    // Flip first, then rotate (clockwise on screen), both around the centre.
+    final transform = Matrix4.rotationZ(
+      turns * math.pi / 180,
+    )..multiply(Matrix4.diagonal3Values(mirrorX ? -1 : 1, mirrorY ? -1 : 1, 1));
+    return Transform(
+      alignment: Alignment.center,
+      transform: transform,
+      child: picture,
     );
   }
 }

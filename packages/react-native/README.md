@@ -45,7 +45,8 @@ to 24 and scales the 24-unit artwork. Regular and Filled default to black; set
 `color` explicitly to match your app's theme. Use `modifierColor` for an
 independently colored badge. `strokeWidth` sets the width of the standard
 1.25 line, and `absoluteStrokeWidth` keeps the rendered width the same at any
-numeric `size`.
+numeric `size`. `flip` (`'horizontal'`, `'vertical'` or `'both'`) mirrors the
+icon and `rotate` turns it clockwise by that many degrees, both around its centre.
 
 Icons are decorative by default. Give standalone meaningful icons an
 `accessibilityLabel`, and put the label on the `Pressable` instead when the icon

@@ -1,6 +1,6 @@
 # Fos Icons for Compose
 
-Native vector icons for Jetpack Compose and Compose Multiplatform, with the <!-- fact:icons -->2,018<!-- /fact -->
+Native vector icons for Jetpack Compose and Compose Multiplatform, with the <!-- fact:icons -->2,016<!-- /fact -->
 canonical icons in Regular and Filled under the MIT license. The library targets
 Android (API 21+), JVM desktop, and iOS. It loads the 24-unit vector artwork on
 demand from Compose Multiplatform resources and inherits Material 3's content color.
@@ -31,6 +31,7 @@ it locally (below).
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
 import com.fosicons.compose.FosIcon
+import com.fosicons.compose.FosIconFlip
 import com.fosicons.compose.FosIcons
 
 FosIcon(
@@ -41,7 +42,12 @@ FosIcon(
 )
 
 FosIcon(FosIcons.Heart.Filled, contentDescription = null)
+FosIcon(FosIcons.Scissors.Regular, contentDescription = null, flip = FosIconFlip.Horizontal)
+FosIcon(FosIcons.ArrowUp.Regular, contentDescription = null, rotate = 45f)
 ```
+
+`flip` mirrors the icon and `rotate` turns it clockwise by that many degrees,
+both around its centre and inside its bounds.
 
 Icon names use PascalCase with a style property: `fuel-pump` becomes
 `FosIcons.FuelPump.Regular` or `FosIcons.FuelPump.Filled`. Use `contentDescription = null`

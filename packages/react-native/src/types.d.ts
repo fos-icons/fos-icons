@@ -11,6 +11,10 @@ export interface IconProps extends Omit<SvgProps, 'children' | 'viewBox' | 'fill
   strokeWidth?: number | string;
   /** Keep the rendered stroke width constant when a numeric `size` changes. */
   absoluteStrokeWidth?: boolean;
+  /** Mirror the icon: 'horizontal' (left–right), 'vertical' (top–bottom) or 'both'. */
+  flip?: 'horizontal' | 'vertical' | 'both';
+  /** Turn the icon clockwise by this many degrees, around its centre. */
+  rotate?: number;
 }
 
 export type FosIcon = ForwardRefExoticComponent<IconProps & RefAttributes<Svg>>;

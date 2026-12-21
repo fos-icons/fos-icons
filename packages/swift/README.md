@@ -1,7 +1,7 @@
 # Fos Icons for SwiftUI
 
 Native, scalable Fos Icons for SwiftUI on iOS, macOS, tvOS and watchOS. The
-package includes <!-- fact:icons -->2,018<!-- /fact --> icons in the free Regular and Filled styles from the canonical 24-unit
+package includes <!-- fact:icons -->2,016<!-- /fact --> icons in the free Regular and Filled styles from the canonical 24-unit
 artwork, licensed under MIT. It requires no external runtime dependency.
 
 ## Installation
@@ -46,7 +46,12 @@ Use `FosIcon` for an explicit style, size, or accessibility label:
 
 ```swift
 FosIcon(.home, style: .regular, size: 24, accessibilityLabel: "Home")
+FosIcon(.scissors, flip: .horizontal)
+FosIcon(.arrowUp, rotation: .degrees(45))
 ```
+
+`flip` mirrors the icon and `rotation` turns it clockwise, both around its
+centre and inside the icon's frame.
 
 The typed catalog uses lower camel case (`filter-lines-x` becomes
 `FosIcons.filterLinesX`). Both styles use the same canonical icon names.

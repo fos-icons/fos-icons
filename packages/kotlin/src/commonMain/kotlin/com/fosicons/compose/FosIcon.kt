@@ -13,7 +13,9 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.drawscope.DrawScope
 import androidx.compose.ui.graphics.drawscope.scale
+import androidx.compose.ui.graphics.drawscope.withTransform
 import androidx.compose.ui.graphics.drawscope.translate
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
@@ -51,7 +53,23 @@ internal suspend fun loadArtwork(glyph: FosGlyph): Artwork {
     return Json.decodeFromString<ArtworkSpec>(bytes.decodeToString()).toArtwork()
 }
 
-/** Draws a scalable Fos vector. Pass null for a decorative icon. */
+/** How [FosIcon] mirrors an icon. */
+enum class FosIconFlip {
+    /** Left–right. */
+    Horizontal,
+
+    /** Top–bottom. */
+    Vertical,
+
+    /** Both axes. */
+    Both,
+}
+
+/**
+ * Draws a scalable Fos vector. Pass null for a decorative icon.
+ *
+ * [flip] mirrors the icon around its centre, then [rotate] turns it clockwise by that many degrees.
+ */
 @Composable
 fun FosIcon(
     glyph: FosGlyph,
@@ -59,6 +77,8 @@ fun FosIcon(
     modifier: Modifier = Modifier,
     tint: Color = LocalContentColor.current,
     size: Dp = 24.dp,
+    flip: FosIconFlip? = null,
+    rotate: Float = 0f,
 ) {
     var artwork by remember(glyph) { mutableStateOf(artworkCache[glyph]) }
     LaunchedEffect(glyph) {
@@ -76,8 +96,21 @@ fun FosIcon(
         val side = this.size.minDimension
         translate((this.size.width - side) / 2, (this.size.height - side) / 2) {
             scale(side / 24, side / 24, pivot = Offset.Zero) {
-                artwork?.draw(this, tint)
+                withIconTransform(flip, rotate) { artwork?.draw(this, tint) }
             }
         }
     }
+}
+
+/** Runs [block] in the 24-unit grid, mirrored by [flip] and then turned [rotate] degrees clockwise around its centre. */
+internal inline fun DrawScope.withIconTransform(flip: FosIconFlip?, rotate: Float, block: DrawScope.() -> Unit) {
+    val mirrorX = flip == FosIconFlip.Horizontal || flip == FosIconFlip.Both
+    val mirrorY = flip == FosIconFlip.Vertical || flip == FosIconFlip.Both
+    val turn = rotate % 360f
+    if (!mirrorX && !mirrorY && turn == 0f) return block()
+    val centre = Offset(12f, 12f)
+    withTransform({
+        if (turn != 0f) rotate(turn, pivot = centre)
+        if (mirrorX || mirrorY) scale(if (mirrorX) -1f else 1f, if (mirrorY) -1f else 1f, pivot = centre)
+    }) { block() }
 }

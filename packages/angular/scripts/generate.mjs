@@ -51,7 +51,7 @@ function renderNode({ tag, attributes, children }) {
 function componentSource(name, selector, svg) {
   const defaultColor = JSON.stringify(svg.attributes.color ?? null);
   const template = '@if (title(); as text) { <svg:title>{{ text }}</svg:title> }'
-    + svg.children.map(renderNode).join('');
+    + `<svg:g [attr.transform]="transform()">${svg.children.map(renderNode).join('')}</svg:g>`;
   return `import { ChangeDetectionStrategy, Component } from '@angular/core';
 import { IconBase } from '../icon-base.js';
 

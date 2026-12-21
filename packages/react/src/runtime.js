@@ -19,6 +19,19 @@ function strokeScale(strokeWidth, absoluteStrokeWidth, size) {
   return scale === 1 ? null : scale;
 }
 
+// flip mirrors the icon ('horizontal', 'vertical' or 'both'); rotate turns it
+// clockwise by that many degrees. Both act around the centre of the 24 grid.
+function iconTransform(flip, rotate) {
+  const h = flip === 'horizontal' || flip === 'both';
+  const v = flip === 'vertical' || flip === 'both';
+  const degrees = Number(rotate);
+  const turn = rotate != null && rotate !== '' && Number.isFinite(degrees) && degrees % 360 !== 0;
+  const parts = [];
+  if (turn) parts.push(`rotate(${Math.round(degrees * 1e4) / 1e4} 12 12)`);
+  if (h || v) parts.push(`matrix(${h ? -1 : 1} 0 0 ${v ? -1 : 1} ${h ? 24 : 0} ${v ? 24 : 0})`);
+  return parts.length ? parts.join(' ') : null;
+}
+
 function scaleStroke(value, scale) {
   if (scale == null) return value;
   const width = Number(value) * scale;
@@ -62,6 +75,8 @@ export function createIcon(name, rootProps, nodes) {
       modifierColor,
       strokeWidth,
       absoluteStrokeWidth = false,
+      flip,
+      rotate,
       title,
       titleId,
       style,
@@ -72,6 +87,7 @@ export function createIcon(name, rootProps, nodes) {
   ) {
     const prefix = `fos-${useId()}`;
     const scale = strokeScale(strokeWidth, absoluteStrokeWidth, size);
+    const transform = iconTransform(flip, rotate);
     const hasName = Boolean(title || props['aria-label'] || props['aria-labelledby']);
     const labelledBy = title && !props['aria-label'] && !props['aria-labelledby']
       ? titleId ?? `${prefix}-title`
@@ -100,7 +116,9 @@ export function createIcon(name, rootProps, nodes) {
         ref,
       },
       title ? createElement('title', { id: titleId ?? `${prefix}-title` }, title) : null,
-      ...nodes.map((node, index) => renderNode(node, prefix, scale, index)),
+      ...(transform
+        ? [createElement('g', { transform, key: 'fos-transform' }, ...nodes.map((node, index) => renderNode(node, prefix, scale, index)))]
+        : nodes.map((node, index) => renderNode(node, prefix, scale, index))),
       children,
     );
   });
