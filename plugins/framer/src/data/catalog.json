@@ -6262,7 +6262,7 @@
     },
     {
       "name": "chess-bishop",
-      "category": "Media & devices",
+      "category": "Sports & fitness",
       "tags": [
         "board game",
         "strategy",
@@ -6272,7 +6272,7 @@
     },
     {
       "name": "chess-king",
-      "category": "Media & devices",
+      "category": "Sports & fitness",
       "tags": [
         "checkmate",
         "board game",
@@ -6283,7 +6283,7 @@
     },
     {
       "name": "chess-knight",
-      "category": "Media & devices",
+      "category": "Sports & fitness",
       "tags": [
         "horse",
         "board game",
@@ -6294,7 +6294,7 @@
     },
     {
       "name": "chess-pawn",
-      "category": "Media & devices",
+      "category": "Sports & fitness",
       "tags": [
         "board game",
         "strategy",
@@ -6304,7 +6304,7 @@
     },
     {
       "name": "chess-queen",
-      "category": "Media & devices",
+      "category": "Sports & fitness",
       "tags": [
         "board game",
         "strategy",
@@ -6314,7 +6314,7 @@
     },
     {
       "name": "chess-rook",
-      "category": "Media & devices",
+      "category": "Sports & fitness",
       "tags": [
         "castle",
         "tower",
@@ -7564,19 +7564,6 @@
         "html",
         "angle brackets",
         "dev"
-      ],
-      "aliases": []
-    },
-    {
-      "name": "codepen",
-      "category": "Workspace",
-      "tags": [
-        "playground",
-        "frontend",
-        "web editor",
-        "sandbox",
-        "html css js",
-        "snippets"
       ],
       "aliases": []
     },
@@ -21397,20 +21384,6 @@
       ]
     },
     {
-      "name": "scissors-left",
-      "category": "Workspace",
-      "tags": [
-        "cut",
-        "trim",
-        "clip",
-        "snip",
-        "shears",
-        "reverse",
-        "flip"
-      ],
-      "aliases": []
-    },
-    {
       "name": "scissors-selection",
       "category": "Workspace",
       "tags": [
@@ -26892,7 +26865,7 @@
     },
     {
       "name": "Media & devices",
-      "count": 170
+      "count": 164
     },
     {
       "name": "Music & instruments",
@@ -26920,7 +26893,7 @@
     },
     {
       "name": "Sports & fitness",
-      "count": 78
+      "count": 84
     },
     {
       "name": "Time & calendar",
@@ -26936,7 +26909,7 @@
     },
     {
       "name": "Workspace",
-      "count": 187
+      "count": 185
     }
   ],
   "styles": [
