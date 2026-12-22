@@ -9,11 +9,11 @@
   "counts": {
     "exact": 569,
     "alias": 2,
-    "curated": 334,
+    "curated": 350,
     "normalized": 47,
     "reordered": 100,
-    "suggested": 169,
-    "unmapped": 1308
+    "suggested": 162,
+    "unmapped": 1299
   },
   "map": {
     "a-arrow-down": {
@@ -58,8 +58,8 @@
     },
     "alarm-clock": {
       "component": "AlarmClock",
-      "to": "alarm-clock-check",
-      "match": "suggested"
+      "to": "alarm",
+      "match": "curated"
     },
     "alarm-clock-check": {
       "component": "AlarmClockCheck",
@@ -638,8 +638,8 @@
     },
     "battery": {
       "component": "Battery",
-      "to": "battery-charging",
-      "match": "suggested"
+      "to": "battery-empty",
+      "match": "curated"
     },
     "battery-charging": {
       "component": "BatteryCharging",
@@ -3236,6 +3236,11 @@
       "to": "greek-lambda-square",
       "match": "curated"
     },
+    "landmark": {
+      "component": "Landmark",
+      "to": "building-bank",
+      "match": "curated"
+    },
     "languages": {
       "component": "Languages",
       "to": "translate",
@@ -3473,8 +3478,13 @@
     },
     "lock-keyhole": {
       "component": "LockKeyhole",
-      "to": "keyhole-circle",
-      "match": "suggested"
+      "to": "lock",
+      "match": "curated"
+    },
+    "lock-keyhole-open": {
+      "component": "LockKeyholeOpen",
+      "to": "unlock",
+      "match": "curated"
     },
     "lock-open": {
       "component": "LockOpen",
@@ -3529,6 +3539,11 @@
     "map-pin": {
       "component": "MapPin",
       "to": "marker-pin",
+      "match": "curated"
+    },
+    "map-pin-plus": {
+      "component": "MapPinPlus",
+      "to": "marker-pin-add",
       "match": "curated"
     },
     "mars": {
@@ -3686,6 +3701,16 @@
       "to": "message-alert-square",
       "match": "suggested"
     },
+    "messages-circle": {
+      "component": "MessagesCircle",
+      "to": "messages",
+      "match": "curated"
+    },
+    "messages-square": {
+      "component": "MessagesSquare",
+      "to": "messages",
+      "match": "curated"
+    },
     "mic": {
       "component": "Mic",
       "to": "microphone",
@@ -3818,8 +3843,8 @@
     },
     "mouse-pointer-click": {
       "component": "MousePointerClick",
-      "to": "mouse-left-click",
-      "match": "suggested"
+      "to": "cursor-click",
+      "match": "curated"
     },
     "mouse-right": {
       "component": "MouseRight",
@@ -4528,8 +4553,8 @@
     },
     "rewind": {
       "component": "Rewind",
-      "to": "rewind-clock",
-      "match": "suggested"
+      "to": "fast-backward",
+      "match": "curated"
     },
     "road": {
       "component": "Road",
@@ -4991,6 +5016,16 @@
       "to": "sofa",
       "match": "exact"
     },
+    "sort-asc": {
+      "component": "SortAsc",
+      "to": "arrow-sort-up",
+      "match": "curated"
+    },
+    "sort-desc": {
+      "component": "SortDesc",
+      "to": "arrow-sort-down",
+      "match": "curated"
+    },
     "soup": {
       "component": "Soup",
       "to": "bowl",
@@ -5345,6 +5380,11 @@
       "component": "Strikethrough",
       "to": "strikethrough",
       "match": "exact"
+    },
+    "stroke-width": {
+      "component": "StrokeWidth",
+      "to": "line-thickness",
+      "match": "curated"
     },
     "subscript": {
       "component": "Subscript",
@@ -5958,13 +5998,13 @@
     },
     "volume-1": {
       "component": "Volume1",
-      "to": "volume-max",
-      "match": "suggested"
+      "to": "volume-min",
+      "match": "curated"
     },
     "volume-2": {
       "component": "Volume2",
       "to": "volume-max",
-      "match": "suggested"
+      "match": "curated"
     },
     "volume-off": {
       "component": "VolumeOff",
@@ -6040,6 +6080,11 @@
       "component": "Webcam",
       "to": "webcam",
       "match": "exact"
+    },
+    "weight": {
+      "component": "Weight",
+      "to": "kettlebell",
+      "match": "curated"
     },
     "wheat": {
       "component": "Wheat",
@@ -6735,7 +6780,6 @@
     "lamp-wall-down",
     "lamp-wall-up",
     "land-plot",
-    "landmark",
     "laptop-minimal",
     "laptop-minimal-check",
     "laptop-minimal-off",
@@ -6817,7 +6861,6 @@
     "loader-pinwheel",
     "locate-off",
     "location-edit",
-    "lock-keyhole-open",
     "logs",
     "lollipop",
     "m-square",
@@ -6845,7 +6888,6 @@
     "map-pin-minus-inside",
     "map-pin-off",
     "map-pin-pen",
-    "map-pin-plus",
     "map-pin-plus-inside",
     "map-pin-search",
     "map-pin-x",
@@ -6877,8 +6919,6 @@
     "message-square-quote",
     "message-square-share",
     "message-square-x",
-    "messages-circle",
-    "messages-square",
     "metronome",
     "mic-audio-lines",
     "mic-signal",
@@ -7131,8 +7171,6 @@
     "snail",
     "soap-dispenser-droplet",
     "solar-panel",
-    "sort-asc",
-    "sort-desc",
     "spade",
     "speech",
     "spline-pointer",
@@ -7272,7 +7310,6 @@
     "stroke-line-join-bevel",
     "stroke-line-join-miter",
     "stroke-line-join-round",
-    "stroke-width",
     "subtitles",
     "summary",
     "sun-moon",
@@ -7400,7 +7437,6 @@
     "webcam-off",
     "webhook",
     "webhook-off",
-    "weight",
     "weight-tilde",
     "wheat-off",
     "whole-word",

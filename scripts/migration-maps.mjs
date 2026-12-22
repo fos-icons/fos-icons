@@ -78,6 +78,12 @@ const CURATED = {
     'list': 'list-unordered', 'layout-grid': 'grid-2x2', 'columns-2': 'layout-columns-two',
     'sliders-horizontal': 'settings-sliders', 'navigation': 'navigation-pointer', 'user-round': 'user',
     // Lucide 1.95.0 gap review 2026-12-22: names Fos covers under another name.
+    // Found while picking wave 3 (2026-12-22).
+    'alarm-clock': 'alarm', 'battery': 'battery-empty', 'landmark': 'building-bank', 'lock-keyhole': 'lock',
+    'lock-keyhole-open': 'unlock', 'map-pin-plus': 'marker-pin-add', 'messages-circle': 'messages',
+    'messages-square': 'messages', 'mouse-pointer-click': 'cursor-click', 'rewind': 'fast-backward',
+    'sort-asc': 'arrow-sort-up', 'sort-desc': 'arrow-sort-down', 'stroke-width': 'line-thickness',
+    'volume-1': 'volume-min', 'volume-2': 'volume-max', 'weight': 'kettlebell',
     // Badge icons Fos already ships as their own icons.
     'bookmark-plus': 'bookmark-add', 'calendar-arrow-down': 'calendar-download',
     'calendar-arrow-up': 'calendar-upload', 'calendar-cog': 'calendar-settings', 'calendar-plus': 'calendar-add',
