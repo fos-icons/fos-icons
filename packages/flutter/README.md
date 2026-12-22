@@ -1,6 +1,6 @@
 # Fos Icons for Flutter
 
-Fos Icons for Flutter provides <!-- fact:icons -->2,804<!-- /fact --> icons, each in the free Regular and
+Fos Icons for Flutter provides <!-- fact:icons -->2,878<!-- /fact --> icons, each in the free Regular and
 Filled styles, under the MIT license. Duocolor, Duotone and Shaded are paid
 styles and are not part of this package. It requires Flutter 3.44 or later.
 

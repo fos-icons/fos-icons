@@ -4766,6 +4766,18 @@
       "aliases": []
     },
     {
+      "name": "bell-check",
+      "category": "Communication",
+      "tags": [
+        "notification read",
+        "alert",
+        "reminder",
+        "done",
+        "seen"
+      ],
+      "aliases": []
+    },
+    {
       "name": "bell-minus",
       "category": "Communication",
       "tags": [
@@ -5286,6 +5298,18 @@
       "aliases": []
     },
     {
+      "name": "book-add",
+      "category": "Workspace",
+      "tags": [
+        "new book",
+        "reading",
+        "library",
+        "append",
+        "plus"
+      ],
+      "aliases": []
+    },
+    {
       "name": "book-audio",
       "category": "Workspace",
       "tags": [
@@ -5310,6 +5334,18 @@
       "aliases": []
     },
     {
+      "name": "book-check",
+      "category": "Workspace",
+      "tags": [
+        "read",
+        "finished",
+        "library",
+        "complete",
+        "reading"
+      ],
+      "aliases": []
+    },
+    {
       "name": "book-closed",
       "category": "Workspace",
       "tags": [
@@ -5324,6 +5360,18 @@
       "aliases": []
     },
     {
+      "name": "book-copy",
+      "category": "Workspace",
+      "tags": [
+        "duplicate",
+        "library",
+        "reading",
+        "volumes",
+        "copies"
+      ],
+      "aliases": []
+    },
+    {
       "name": "book-dashed",
       "category": "Workspace",
       "tags": [
@@ -5332,6 +5380,18 @@
         "placeholder",
         "reading",
         "unpublished"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "book-download",
+      "category": "Workspace",
+      "tags": [
+        "ebook",
+        "save",
+        "library",
+        "offline",
+        "reading"
       ],
       "aliases": []
     },
@@ -5368,6 +5428,42 @@
         "reading",
         "gallery",
         "illustrated"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "book-key",
+      "category": "Workspace",
+      "tags": [
+        "password",
+        "secret",
+        "library",
+        "access",
+        "reading"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "book-lock",
+      "category": "Workspace",
+      "tags": [
+        "private",
+        "secure",
+        "library",
+        "locked",
+        "reading"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "book-minus",
+      "category": "Workspace",
+      "tags": [
+        "remove",
+        "library",
+        "reading",
+        "subtract",
+        "delete"
       ],
       "aliases": []
     },
@@ -5411,6 +5507,30 @@
       "aliases": []
     },
     {
+      "name": "book-remove",
+      "category": "Workspace",
+      "tags": [
+        "delete",
+        "library",
+        "reading",
+        "cancel",
+        "close"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "book-search",
+      "category": "Workspace",
+      "tags": [
+        "find",
+        "library",
+        "lookup",
+        "reading",
+        "research"
+      ],
+      "aliases": []
+    },
+    {
       "name": "book-text",
       "category": "Workspace",
       "tags": [
@@ -5431,6 +5551,42 @@
         "reading",
         "writing",
         "specimen"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "book-upload",
+      "category": "Workspace",
+      "tags": [
+        "publish",
+        "share",
+        "library",
+        "ebook",
+        "reading"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "book-user",
+      "category": "Workspace",
+      "tags": [
+        "author",
+        "contacts",
+        "address book",
+        "profile",
+        "reading"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "book-warning",
+      "category": "Workspace",
+      "tags": [
+        "alert",
+        "library",
+        "problem",
+        "reading",
+        "caution"
       ],
       "aliases": []
     },
@@ -6860,6 +7016,18 @@
       "aliases": []
     },
     {
+      "name": "calendar-refresh",
+      "category": "Time & calendar",
+      "tags": [
+        "recurring",
+        "repeat",
+        "sync",
+        "schedule",
+        "date"
+      ],
+      "aliases": []
+    },
+    {
       "name": "calendar-remove",
       "category": "Time & calendar",
       "tags": [
@@ -6895,6 +7063,18 @@
         "ical",
         "events",
         "sync"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "calendar-search",
+      "category": "Time & calendar",
+      "tags": [
+        "find date",
+        "schedule",
+        "lookup",
+        "event",
+        "agenda"
       ],
       "aliases": []
     },
@@ -9529,6 +9709,18 @@
       "aliases": []
     },
     {
+      "name": "cloud-check",
+      "category": "Weather",
+      "tags": [
+        "synced",
+        "uploaded",
+        "backup",
+        "online",
+        "saved"
+      ],
+      "aliases": []
+    },
+    {
       "name": "cloud-drizzle",
       "category": "Weather",
       "tags": [
@@ -10290,6 +10482,18 @@
         "paste",
         "copy paste",
         "replicate"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "copy-check",
+      "category": "Essentials",
+      "tags": [
+        "copied",
+        "duplicate",
+        "clipboard",
+        "done",
+        "success"
       ],
       "aliases": []
     },
@@ -11616,6 +11820,18 @@
       "aliases": []
     },
     {
+      "name": "database-search",
+      "category": "Data & commerce",
+      "tags": [
+        "query",
+        "lookup",
+        "storage",
+        "sql",
+        "records"
+      ],
+      "aliases": []
+    },
+    {
       "name": "database-zap",
       "category": "Data & commerce",
       "tags": [
@@ -12158,6 +12374,18 @@
       "aliases": []
     },
     {
+      "name": "door-lock",
+      "category": "Security",
+      "tags": [
+        "locked",
+        "deadbolt",
+        "entrance",
+        "private",
+        "access"
+      ],
+      "aliases": []
+    },
+    {
       "name": "door-open",
       "category": "Transport & Buildings",
       "tags": [
@@ -12166,6 +12394,18 @@
         "enter",
         "access",
         "welcome"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "door-settings",
+      "category": "Transport & Buildings",
+      "tags": [
+        "smart lock",
+        "access control",
+        "entrance",
+        "configure",
+        "preferences"
       ],
       "aliases": []
     },
@@ -13123,6 +13363,18 @@
       "aliases": []
     },
     {
+      "name": "face-smile-add",
+      "category": "Communication",
+      "tags": [
+        "add reaction",
+        "emoji",
+        "react",
+        "happy",
+        "new"
+      ],
+      "aliases": []
+    },
+    {
       "name": "face-surprised",
       "category": "Communication",
       "tags": [
@@ -13383,6 +13635,18 @@
         "cad",
         "mesh",
         "document"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "file-badge",
+      "category": "Files",
+      "tags": [
+        "certificate",
+        "award",
+        "document",
+        "verified",
+        "credential"
       ],
       "aliases": []
     },
@@ -13706,6 +13970,18 @@
       "aliases": []
     },
     {
+      "name": "file-import",
+      "category": "Files",
+      "tags": [
+        "ingest",
+        "document",
+        "load",
+        "open",
+        "bring in"
+      ],
+      "aliases": []
+    },
+    {
       "name": "file-jpg",
       "category": "Files",
       "tags": [
@@ -13741,6 +14017,30 @@
         "format",
         "javascript object notation",
         "config"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "file-key",
+      "category": "Files",
+      "tags": [
+        "encrypted",
+        "password",
+        "document",
+        "secure",
+        "access"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "file-link",
+      "category": "Files",
+      "tags": [
+        "attachment",
+        "url",
+        "document",
+        "shared link",
+        "reference"
       ],
       "aliases": []
     },
@@ -14072,6 +14372,18 @@
       "aliases": []
     },
     {
+      "name": "file-star",
+      "category": "Files",
+      "tags": [
+        "favorite",
+        "starred",
+        "document",
+        "bookmark",
+        "important"
+      ],
+      "aliases": []
+    },
+    {
       "name": "file-svg",
       "category": "Files",
       "tags": [
@@ -14159,6 +14471,30 @@
         "document",
         "text",
         "glyph"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "file-upload",
+      "category": "Files",
+      "tags": [
+        "attach",
+        "document",
+        "send",
+        "share",
+        "cloud"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "file-user",
+      "category": "Files",
+      "tags": [
+        "profile",
+        "resume",
+        "document",
+        "personal",
+        "owner"
       ],
       "aliases": []
     },
@@ -15102,6 +15438,18 @@
       "aliases": []
     },
     {
+      "name": "folder-link",
+      "category": "Files",
+      "tags": [
+        "shared folder",
+        "url",
+        "directory",
+        "shortcut",
+        "reference"
+      ],
+      "aliases": []
+    },
+    {
       "name": "folder-lock",
       "category": "Files",
       "tags": [
@@ -15180,6 +15528,18 @@
       "aliases": []
     },
     {
+      "name": "folder-refresh",
+      "category": "Files",
+      "tags": [
+        "sync",
+        "reload",
+        "directory",
+        "update",
+        "resync"
+      ],
+      "aliases": []
+    },
+    {
       "name": "folder-remove",
       "category": "Files",
       "tags": [
@@ -15220,6 +15580,18 @@
       "aliases": []
     },
     {
+      "name": "folder-settings",
+      "category": "Files",
+      "tags": [
+        "configure",
+        "preferences",
+        "directory",
+        "options",
+        "manage"
+      ],
+      "aliases": []
+    },
+    {
       "name": "folder-shield",
       "category": "Files",
       "tags": [
@@ -15247,6 +15619,18 @@
       "aliases": []
     },
     {
+      "name": "folder-star",
+      "category": "Files",
+      "tags": [
+        "favorite",
+        "starred",
+        "directory",
+        "bookmark",
+        "important"
+      ],
+      "aliases": []
+    },
+    {
       "name": "folder-tree",
       "category": "Files",
       "tags": [
@@ -15268,6 +15652,30 @@
         "open",
         "unpack",
         "zipper"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "folder-upload",
+      "category": "Files",
+      "tags": [
+        "attach",
+        "directory",
+        "send",
+        "share",
+        "cloud"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "folder-user",
+      "category": "Files",
+      "tags": [
+        "personal folder",
+        "home",
+        "directory",
+        "profile",
+        "owner"
       ],
       "aliases": []
     },
@@ -15960,6 +16368,18 @@
       "aliases": []
     },
     {
+      "name": "globe-block",
+      "category": "Transport & Buildings",
+      "tags": [
+        "blocked site",
+        "restricted",
+        "internet",
+        "banned",
+        "forbidden"
+      ],
+      "aliases": []
+    },
+    {
       "name": "globe-clock",
       "category": "Transport & Buildings",
       "tags": [
@@ -15968,6 +16388,18 @@
         "international",
         "schedule",
         "global"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "globe-lock",
+      "category": "Transport & Buildings",
+      "tags": [
+        "secure web",
+        "https",
+        "privacy",
+        "internet",
+        "vpn"
       ],
       "aliases": []
     },
@@ -17414,6 +17846,30 @@
       "aliases": []
     },
     {
+      "name": "hard-drive-download",
+      "category": "Media & devices",
+      "tags": [
+        "save",
+        "storage",
+        "disk",
+        "backup",
+        "local"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "hard-drive-upload",
+      "category": "Media & devices",
+      "tags": [
+        "copy out",
+        "storage",
+        "disk",
+        "backup",
+        "transfer"
+      ],
+      "aliases": []
+    },
+    {
       "name": "hard-hat",
       "category": "Professions",
       "tags": [
@@ -17646,6 +18102,18 @@
         "care",
         "romance",
         "valentine"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "heart-add",
+      "category": "Essentials",
+      "tags": [
+        "add favorite",
+        "like",
+        "save",
+        "love",
+        "plus"
       ],
       "aliases": []
     },
@@ -18033,6 +18501,18 @@
       "aliases": []
     },
     {
+      "name": "home-add",
+      "category": "Transport & Buildings",
+      "tags": [
+        "new house",
+        "new property",
+        "house",
+        "listing",
+        "plus"
+      ],
+      "aliases": []
+    },
+    {
       "name": "home-cabin",
       "category": "Transport & Buildings",
       "tags": [
@@ -18113,6 +18593,18 @@
       "aliases": [
         "interface/home-profile"
       ]
+    },
+    {
+      "name": "home-settings",
+      "category": "Transport & Buildings",
+      "tags": [
+        "smart home",
+        "preferences",
+        "house",
+        "configure",
+        "automation"
+      ],
+      "aliases": []
     },
     {
       "name": "home-signal",
@@ -18732,6 +19224,18 @@
       ]
     },
     {
+      "name": "image-star",
+      "category": "Media & devices",
+      "tags": [
+        "favorite photo",
+        "starred",
+        "picture",
+        "gallery",
+        "highlight"
+      ],
+      "aliases": []
+    },
+    {
       "name": "image-up",
       "category": "Media & devices",
       "tags": [
@@ -18865,6 +19369,18 @@
         "remove",
         "delete",
         "reject"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "image-warning",
+      "category": "Media & devices",
+      "tags": [
+        "broken image",
+        "error",
+        "picture",
+        "alert",
+        "missing"
       ],
       "aliases": []
     },
@@ -19235,6 +19751,18 @@
       "aliases": []
     },
     {
+      "name": "kanban-add",
+      "category": "Workspace",
+      "tags": [
+        "new card",
+        "board",
+        "tasks",
+        "append",
+        "planning"
+      ],
+      "aliases": []
+    },
+    {
       "name": "kanban-square-dashed",
       "category": "Workspace",
       "tags": [
@@ -19523,6 +20051,30 @@
         "device",
         "work",
         "portable"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "laptop-check",
+      "category": "Media & devices",
+      "tags": [
+        "device ready",
+        "computer",
+        "approved",
+        "verified",
+        "online"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "laptop-remove",
+      "category": "Media & devices",
+      "tags": [
+        "remove device",
+        "computer",
+        "disconnect",
+        "delete",
+        "offline"
       ],
       "aliases": []
     },
@@ -22610,6 +23162,30 @@
       "aliases": []
     },
     {
+      "name": "mail-add",
+      "category": "Communication",
+      "tags": [
+        "new email",
+        "compose",
+        "envelope",
+        "message",
+        "plus"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "mail-check",
+      "category": "Communication",
+      "tags": [
+        "read",
+        "sent",
+        "envelope",
+        "message",
+        "verified"
+      ],
+      "aliases": []
+    },
+    {
       "name": "mail-clock",
       "category": "Communication",
       "tags": [
@@ -22618,6 +23194,18 @@
         "email",
         "pending",
         "delayed"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "mail-dot",
+      "category": "Communication",
+      "tags": [
+        "unread",
+        "new email",
+        "envelope",
+        "notification",
+        "inbox"
       ],
       "aliases": []
     },
@@ -22659,6 +23247,18 @@
         "email assistant",
         "generate email",
         "envelope"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "mail-star",
+      "category": "Communication",
+      "tags": [
+        "starred email",
+        "favorite",
+        "envelope",
+        "important",
+        "inbox"
       ],
       "aliases": []
     },
@@ -22880,6 +23480,30 @@
       "aliases": []
     },
     {
+      "name": "marker-pin-edit",
+      "category": "Transport & Buildings",
+      "tags": [
+        "edit location",
+        "place",
+        "map",
+        "geotag",
+        "modify"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "marker-pin-home",
+      "category": "Transport & Buildings",
+      "tags": [
+        "home address",
+        "place",
+        "map",
+        "geotag",
+        "house"
+      ],
+      "aliases": []
+    },
+    {
       "name": "marker-pin-minus",
       "category": "Transport & Buildings",
       "tags": [
@@ -22888,6 +23512,18 @@
         "map",
         "delete",
         "unpin"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "marker-pin-search",
+      "category": "Transport & Buildings",
+      "tags": [
+        "find place",
+        "location",
+        "map",
+        "geotag",
+        "lookup"
       ],
       "aliases": []
     },
@@ -23572,6 +24208,18 @@
       "aliases": []
     },
     {
+      "name": "message-square-forward",
+      "category": "Communication",
+      "tags": [
+        "pass along",
+        "share",
+        "chat",
+        "bubble",
+        "send on"
+      ],
+      "aliases": []
+    },
+    {
       "name": "message-square-quote",
       "category": "Communication",
       "tags": [
@@ -23592,6 +24240,18 @@
         "chat",
         "thread",
         "bubble"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "message-square-star",
+      "category": "Communication",
+      "tags": [
+        "starred message",
+        "favorite",
+        "chat",
+        "bubble",
+        "important"
       ],
       "aliases": []
     },
@@ -23983,6 +24643,18 @@
       "aliases": []
     },
     {
+      "name": "mobile-phone-user",
+      "category": "Media & devices",
+      "tags": [
+        "contact",
+        "profile",
+        "smartphone",
+        "account",
+        "caller"
+      ],
+      "aliases": []
+    },
+    {
       "name": "mobile-phone-vibrate",
       "category": "Media & devices",
       "tags": [
@@ -24070,6 +24742,18 @@
         "computer",
         "tv",
         "television"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "monitor-check",
+      "category": "Media & devices",
+      "tags": [
+        "screen ready",
+        "display",
+        "approved",
+        "desktop",
+        "verified"
       ],
       "aliases": []
     },
@@ -24891,6 +25575,54 @@
       ]
     },
     {
+      "name": "note-add",
+      "category": "Files",
+      "tags": [
+        "new note",
+        "memo",
+        "append",
+        "write",
+        "plus"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "note-check",
+      "category": "Files",
+      "tags": [
+        "completed note",
+        "memo",
+        "done",
+        "verified",
+        "checked"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "note-minus",
+      "category": "Files",
+      "tags": [
+        "remove note",
+        "memo",
+        "subtract",
+        "delete",
+        "less"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "note-remove",
+      "category": "Files",
+      "tags": [
+        "delete note",
+        "memo",
+        "close",
+        "discard",
+        "cancel"
+      ],
+      "aliases": []
+    },
+    {
       "name": "notebook",
       "category": "Workspace",
       "tags": [
@@ -25461,6 +26193,30 @@
         "add item",
         "box",
         "parcel"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "package-question",
+      "category": "Files",
+      "tags": [
+        "unknown package",
+        "parcel",
+        "help",
+        "shipping",
+        "missing"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "package-reply",
+      "category": "Files",
+      "tags": [
+        "return package",
+        "parcel",
+        "send back",
+        "shipping",
+        "refund"
       ],
       "aliases": []
     },
@@ -26512,6 +27268,18 @@
         "close",
         "telephone",
         "missed call"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "phone-forward",
+      "category": "Communication",
+      "tags": [
+        "call forwarding",
+        "redirect",
+        "telephone",
+        "transfer",
+        "divert"
       ],
       "aliases": []
     },
@@ -28424,6 +29192,18 @@
       "aliases": []
     },
     {
+      "name": "rotate-counterclockwise-key",
+      "category": "Security",
+      "tags": [
+        "key rotation",
+        "reset password",
+        "credentials",
+        "renew",
+        "secrets"
+      ],
+      "aliases": []
+    },
+    {
       "name": "rotate-cw-fading-clock",
       "category": "Arrows",
       "tags": [
@@ -29862,6 +30642,18 @@
       "aliases": []
     },
     {
+      "name": "shield-home",
+      "category": "Security",
+      "tags": [
+        "burglar alarm",
+        "protection",
+        "house",
+        "alarm",
+        "safe"
+      ],
+      "aliases": []
+    },
+    {
       "name": "shield-keyhole",
       "category": "Security",
       "tags": [
@@ -29914,6 +30706,18 @@
         "safety",
         "secure",
         "guard"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "shield-settings",
+      "category": "Security",
+      "tags": [
+        "policies",
+        "protection",
+        "configure",
+        "privacy",
+        "preferences"
       ],
       "aliases": []
     },
@@ -30082,6 +30886,18 @@
         "checkout",
         "ecommerce",
         "store"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "shopping-cart-add",
+      "category": "Data & commerce",
+      "tags": [
+        "add to cart",
+        "buy",
+        "basket",
+        "shop",
+        "plus"
       ],
       "aliases": []
     },
@@ -32493,6 +33309,18 @@
       "aliases": []
     },
     {
+      "name": "table-settings",
+      "category": "Data & commerce",
+      "tags": [
+        "table options",
+        "spreadsheet",
+        "configure",
+        "columns",
+        "grid"
+      ],
+      "aliases": []
+    },
+    {
       "name": "table-simple",
       "category": "Data & commerce",
       "tags": [
@@ -34768,6 +35596,18 @@
       ]
     },
     {
+      "name": "user-question",
+      "category": "Communication",
+      "tags": [
+        "unknown user",
+        "help",
+        "profile",
+        "guest",
+        "anonymous"
+      ],
+      "aliases": []
+    },
+    {
       "name": "user-remove",
       "category": "Communication",
       "tags": [
@@ -34799,6 +35639,18 @@
       "aliases": []
     },
     {
+      "name": "user-search",
+      "category": "Communication",
+      "tags": [
+        "find person",
+        "lookup",
+        "profile",
+        "directory",
+        "people"
+      ],
+      "aliases": []
+    },
+    {
       "name": "user-square",
       "category": "Communication",
       "tags": [
@@ -34812,6 +35664,18 @@
       "aliases": [
         "interface/user-square"
       ]
+    },
+    {
+      "name": "user-star",
+      "category": "Communication",
+      "tags": [
+        "favorite contact",
+        "vip",
+        "profile",
+        "featured",
+        "starred"
+      ],
+      "aliases": []
     },
     {
       "name": "user-tag",
@@ -34850,6 +35714,18 @@
         "voice chat",
         "speaker",
         "audio"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "user-warning",
+      "category": "Communication",
+      "tags": [
+        "flagged user",
+        "alert",
+        "profile",
+        "report",
+        "caution"
       ],
       "aliases": []
     },
@@ -35777,6 +36653,18 @@
       "aliases": []
     },
     {
+      "name": "wifi-refresh",
+      "category": "Media & devices",
+      "tags": [
+        "reconnect",
+        "network",
+        "wireless",
+        "retry",
+        "signal"
+      ],
+      "aliases": []
+    },
+    {
       "name": "wifi-zero",
       "category": "Media & devices",
       "tags": [
@@ -36293,19 +37181,19 @@
     },
     {
       "name": "Communication",
-      "count": 155
+      "count": 168
     },
     {
       "name": "Data & commerce",
-      "count": 220
+      "count": 223
     },
     {
       "name": "Essentials",
-      "count": 105
+      "count": 107
     },
     {
       "name": "Files",
-      "count": 160
+      "count": 179
     },
     {
       "name": "Food & drink",
@@ -36321,7 +37209,7 @@
     },
     {
       "name": "Media & devices",
-      "count": 224
+      "count": 233
     },
     {
       "name": "Music & instruments",
@@ -36341,7 +37229,7 @@
     },
     {
       "name": "Security",
-      "count": 64
+      "count": 68
     },
     {
       "name": "Shapes",
@@ -36353,19 +37241,19 @@
     },
     {
       "name": "Time & calendar",
-      "count": 83
+      "count": 85
     },
     {
       "name": "Transport & Buildings",
-      "count": 180
+      "count": 188
     },
     {
       "name": "Weather",
-      "count": 58
+      "count": 59
     },
     {
       "name": "Workspace",
-      "count": 270
+      "count": 283
     }
   ],
   "styles": [

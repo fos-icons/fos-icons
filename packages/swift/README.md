@@ -1,7 +1,7 @@
 # Fos Icons for SwiftUI
 
 Native, scalable Fos Icons for SwiftUI on iOS, macOS, tvOS and watchOS. The
-package includes <!-- fact:icons -->2,804<!-- /fact --> icons in the free Regular and Filled styles from the canonical 24-unit
+package includes <!-- fact:icons -->2,878<!-- /fact --> icons in the free Regular and Filled styles from the canonical 24-unit
 artwork, licensed under MIT. It requires no external runtime dependency.
 
 ## Installation
