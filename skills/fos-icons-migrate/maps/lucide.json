@@ -9,11 +9,11 @@
   "counts": {
     "exact": 569,
     "alias": 2,
-    "curated": 372,
+    "curated": 378,
     "normalized": 47,
     "reordered": 100,
     "suggested": 161,
-    "unmapped": 1278
+    "unmapped": 1272
   },
   "map": {
     "a-arrow-down": {
@@ -866,6 +866,11 @@
       "to": "bot",
       "match": "exact"
     },
+    "bow-arrow": {
+      "component": "BowArrow",
+      "to": "archery",
+      "match": "curated"
+    },
     "bowl-chopsticks": {
       "component": "BowlChopsticks",
       "to": "noodles",
@@ -921,6 +926,11 @@
       "to": "brick-wall",
       "match": "exact"
     },
+    "brick-wall-fire": {
+      "component": "BrickWallFire",
+      "to": "firewall",
+      "match": "curated"
+    },
     "bridge": {
       "component": "Bridge",
       "to": "bridge",
@@ -945,6 +955,11 @@
       "component": "Brush",
       "to": "brush",
       "match": "exact"
+    },
+    "brush-cleaning": {
+      "component": "BrushCleaning",
+      "to": "broom",
+      "match": "curated"
     },
     "bug": {
       "component": "Bug",
@@ -2966,6 +2981,11 @@
       "to": "hammer",
       "match": "exact"
     },
+    "hammer-ball-peen": {
+      "component": "HammerBallPeen",
+      "to": "hammer",
+      "match": "curated"
+    },
     "hand": {
       "component": "Hand",
       "to": "hand",
@@ -3864,6 +3884,11 @@
     "motorbike": {
       "component": "Motorbike",
       "to": "motorcycle",
+      "match": "curated"
+    },
+    "mound-shovel": {
+      "component": "MoundShovel",
+      "to": "shovel",
       "match": "curated"
     },
     "mountain": {
@@ -5726,6 +5751,11 @@
       "to": "toilet",
       "match": "exact"
     },
+    "tool-case": {
+      "component": "ToolCase",
+      "to": "toolbox",
+      "match": "curated"
+    },
     "toolbox": {
       "component": "Toolbox",
       "to": "toolbox",
@@ -6423,13 +6453,11 @@
     "bot-plus",
     "bot-x",
     "bottle-wine",
-    "bow-arrow",
     "box-dashed",
     "boxes-linked",
     "braces-sigma",
     "brain-cog",
     "brain-off",
-    "brick-wall-fire",
     "brick-wall-shield",
     "briefcase-conveyor-belt",
     "briefcase-medical",
@@ -6437,7 +6465,6 @@
     "bring-to-front",
     "broccoli",
     "broom-sparkles",
-    "brush-cleaning",
     "bubbles",
     "bug-off",
     "bug-play",
@@ -6814,7 +6841,6 @@
     "groceries",
     "group",
     "ham",
-    "hammer-ball-peen",
     "hand-fist",
     "hand-grab",
     "hand-helping",
@@ -7039,7 +7065,6 @@
     "monitor-x",
     "mop",
     "mop-sparkles",
-    "mound-shovel",
     "mountain-snow",
     "mouse-off",
     "mouse-pointer-2-off",
@@ -7440,7 +7465,6 @@
     "timer-off",
     "timer-reset",
     "tombstone",
-    "tool-case",
     "toothbrush",
     "toothbrush-sparkles",
     "torus",
