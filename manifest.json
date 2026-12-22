@@ -8,7 +8,7 @@
     "regular",
     "filled"
   ],
-  "iconCount": 2324,
+  "iconCount": 2416,
   "source": {
     "type": "figma",
     "fileKey": "5zcUV9E4Bu8FSssDfhyOWw",
@@ -3979,6 +3979,56 @@
         "64": {
           "regular": "79c3e08854a2a0e7bdf65624f97764344458f6e0cafb079f199b4310b1ab152c",
           "filled": "b61f8818ec59c3ba7bb097feeb269446dea3321c06d94ae16ae4d0508c11e5d6"
+        }
+      }
+    },
+    {
+      "name": "anvil",
+      "category": "Professions",
+      "tags": [
+        "blacksmith",
+        "forge",
+        "metal",
+        "smith",
+        "iron"
+      ],
+      "aliases": [],
+      "componentSet": "721:214527",
+      "source": {
+        "regular": "721:214534",
+        "filled": "721:214560"
+      },
+      "keyline": {
+        "key": "Horizontal",
+        "width": 20,
+        "height": 16,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/anvil.svg",
+        "filled": "icons/filled/anvil.svg"
+      },
+      "sha256": {
+        "regular": "3b932e5812dde40073e2ef28644221e0c0ffa30daf604f7b2b4aad0c128c8a80",
+        "filled": "eb71f715a6752e90aefee6ad71a60aa7cdb6dd76fd6f34c40553bd64e57e1ab0"
+      },
+      "sizes": {
+        "16": {
+          "regular": "733355ec385d30588e8529677fd71995261ce43ac11f6abb0e1e8a0c92434275",
+          "filled": "aee58348ec184c3930d8a9a36c95c953c0b2089e71fa46762a28f3a0c0adb83c"
+        },
+        "32": {
+          "regular": "2d2737110edeae21569013c93f23469823c254dcaab9db27e302f5f43cac1966",
+          "filled": "a8bad80e704ece57a542c9463415c114eb8304bcc8fd0144c3ad4996e849a65b"
+        },
+        "48": {
+          "regular": "a087e48f9ff3157d691048f80be877c58d9b5cf85c35180bd5d298dc3efa4345",
+          "filled": "2ed63b84288974ca20351948774b31ff95518d5216e3f7133f7e969b8d00e9ed"
+        },
+        "64": {
+          "regular": "1dbc646f4dff649c1f4c57a5e459fdfa9e26b08b0d24ac67c99a622832c9a788",
+          "filled": "bc3c21f9524bcf0770b663da4f018d2dfc47e4c9b13e145067ee53fc6b37e535"
         }
       }
     },
@@ -14198,6 +14248,56 @@
       }
     },
     {
+      "name": "astroid",
+      "category": "Shapes",
+      "tags": [
+        "hypocycloid",
+        "star curve",
+        "math",
+        "geometry curve",
+        "cusp"
+      ],
+      "aliases": [],
+      "componentSet": "721:214713",
+      "source": {
+        "regular": "721:214720",
+        "filled": "721:214746"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/astroid.svg",
+        "filled": "icons/filled/astroid.svg"
+      },
+      "sha256": {
+        "regular": "2ff873ca461737471a8a3e1afb5a022b84879346961cc01cac89654b4ea887b8",
+        "filled": "153f28039564c36784a5a92de16f77a6712fe96d89af2037976aaa255e8cb604"
+      },
+      "sizes": {
+        "16": {
+          "regular": "13635d2c14b8b631b80e44036f36a580f44565afb1ab231aaa26a8d8ed55b44e",
+          "filled": "9983c60e5f96011e5c1d2fff8308a7a604d4346960456c29bd268390dae4ccc2"
+        },
+        "32": {
+          "regular": "903ead6e26d65eff59c6b3a312404675256408af04e5063c302810f168bede78",
+          "filled": "3b340e2cd520fb3079a6a28c1ae2d20d3320cd484e4cc98a6a20a3f0cc4e5dcb"
+        },
+        "48": {
+          "regular": "a4c146b7cbb6156d3649afd41ddb2ea7083d7b5537196a32ed7a83d2c289960a",
+          "filled": "197c5bf3c2e39af8616955b540bce4243c3a85daf1478786f4dc81fb08fa9684"
+        },
+        "64": {
+          "regular": "6d114066ca28dec860a6079997991810a209f63ed113dfe0c632b9f0b577d3d9",
+          "filled": "a6117f787c5554b71c4ab79134be935068c6223e967d270ed2e28cc9f3fd1354"
+        }
+      }
+    },
+    {
       "name": "at-sign",
       "category": "Communication",
       "tags": [
@@ -14605,6 +14705,106 @@
         "64": {
           "regular": "db0ca6dece34c9832f88bdf3d8e7c2eb386b069158c7d4b482e08a1f7e20f14c",
           "filled": "7324edc034caec71d45f9f42c1221a28e870a5630f1dced374232d2bdcaffe37"
+        }
+      }
+    },
+    {
+      "name": "axe",
+      "category": "Professions",
+      "tags": [
+        "chop",
+        "wood",
+        "lumber",
+        "hatchet",
+        "cut"
+      ],
+      "aliases": [],
+      "componentSet": "721:214899",
+      "source": {
+        "regular": "721:214906",
+        "filled": "721:214932"
+      },
+      "keyline": {
+        "key": "Horizontal",
+        "width": 20,
+        "height": 16,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/axe.svg",
+        "filled": "icons/filled/axe.svg"
+      },
+      "sha256": {
+        "regular": "2816d2c2299214db4ff950996a0f6b97c342e78c2a00840bfdd50b52376ac387",
+        "filled": "c8563612f89b7900daca578bc1d4091488b3b11581bd6e4d310a6d572602ac77"
+      },
+      "sizes": {
+        "16": {
+          "regular": "0cd59033b4157c5f01798ac54eeca723b75ac8fa55704bfc31667abc68589c34",
+          "filled": "71233b1da6d23220fe7a0fb57138894475294dfc4dd350f4e63a936049e1b66a"
+        },
+        "32": {
+          "regular": "7794f9e71e5eaf1acda028008820fd4eda69190ca99f31ba58a9323c26e487cb",
+          "filled": "64b1408a2ff618df84b8ade31180bd0ff77e4643f63f2d72507600cb0eed3cab"
+        },
+        "48": {
+          "regular": "154969fc3505614da688158fa80173e84e9049ee05959dde5e45fed59b08655e",
+          "filled": "c5ab37c1efe1a2119922ee8a9ee7f78f80ee2cd0849ce446d88012589379edd7"
+        },
+        "64": {
+          "regular": "9956f49bedc96960354adb60cdc5cc8fc518cdff53bc834b48c2290c9df5bde9",
+          "filled": "7c842f81bb571f28d3c99da4f9ad5569b4ba9de730ddd9f78b32c8f0a483c4c0"
+        }
+      }
+    },
+    {
+      "name": "axis-3d",
+      "category": "Shapes",
+      "tags": [
+        "xyz",
+        "coordinates",
+        "three dimensional",
+        "gizmo",
+        "dimensions"
+      ],
+      "aliases": [],
+      "componentSet": "721:215105",
+      "source": {
+        "regular": "721:215112",
+        "filled": "721:215138"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/axis-3d.svg",
+        "filled": "icons/filled/axis-3d.svg"
+      },
+      "sha256": {
+        "regular": "c5206dab061c5f7ef218db2d7a93e2642da3716cf943f56d7f478b88ce1a9ee1",
+        "filled": "26eb9e63b3a4e7a88a19db9d342c943c93d05961708263f5d5fb2c547b54c91b"
+      },
+      "sizes": {
+        "16": {
+          "regular": "c1a321dac5550ad054f76ec0b3b5ea2215a88eb02e49c0827f3094a6d0832c58",
+          "filled": "ef4592f1459b74292e21204502dcea7768df9adff1b2edabbbc86379d0feb05c"
+        },
+        "32": {
+          "regular": "db6c06055c1903fed4138ce7924177155d3978494f485a36981b58fac2c0e296",
+          "filled": "8042ecded1dda338fa2fa137cdc27d52077b93e712f5db0ddf7a71bf421680d3"
+        },
+        "48": {
+          "regular": "e74593460591bebeb653a3a99deb12cca7da38c66187e1ed3d6642847cc7828f",
+          "filled": "3158ee0738406d791b5c9501f7aeed701d1ad0bb73e967402d81883255b0c9fa"
+        },
+        "64": {
+          "regular": "0e8ef795066aad7918b910276db53a782850f567142d2c3187fed26d3566936c",
+          "filled": "4597d615ce47aa0e221510a99be2f606ee0b31ac1768b78ce4cff9d86bac3e55"
         }
       }
     },
@@ -16133,6 +16333,56 @@
         "64": {
           "regular": "1f3ad92e972d1f57b28e11916de17fce1054c64af31517f66065870230fad4ba",
           "filled": "be01c25edbfa4974971aea21f58aa59bc248f8442ab4fa4b481840d6f00ee1c6"
+        }
+      }
+    },
+    {
+      "name": "barrel",
+      "category": "Food & drink",
+      "tags": [
+        "cask",
+        "wine",
+        "keg",
+        "storage",
+        "oak"
+      ],
+      "aliases": [],
+      "componentSet": "721:215306",
+      "source": {
+        "regular": "721:215313",
+        "filled": "721:215339"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/barrel.svg",
+        "filled": "icons/filled/barrel.svg"
+      },
+      "sha256": {
+        "regular": "4ee47f784d4a4fa823a641fdd2f8ea25042e71e59a27bbe0c89887a80c17d94c",
+        "filled": "9a6c6a543a78267249e2f242fe084269c32d375f81e3f7473f34d3dc231539ed"
+      },
+      "sizes": {
+        "16": {
+          "regular": "143259bcfe36614117bf87930c3ed1c5a1a30326bea8a376ba04b3f91811aaaf",
+          "filled": "914b660b53c15ba0cf8695a88c5dc76c4e00c5ce5b1a42d5ae64c42126b3f49a"
+        },
+        "32": {
+          "regular": "b3e0189c38f2e936c7647e9c2ec8449ede7411c5211724dd94b80d0110a34ef3",
+          "filled": "646fc0a0d64a0f11e9eaed58601f0f21cf175537d4afdb4bcbd1dfaa600527e6"
+        },
+        "48": {
+          "regular": "33cdf4d79321ab9873b1d620fc4b633500a2e70a39f76629e9093965eae29c62",
+          "filled": "8d63cab7d67f791171f92ea67a5cfdca75f4ef1e9c89b6ca856a61e800353b10"
+        },
+        "64": {
+          "regular": "d9fe65ce6784db68614b1a5b85d77f8bb76daa557cc9a111b12f57bd5a6e55ed",
+          "filled": "81d17d5f663aeb19cb423104127ec40173556a6054e73d264d56c1fd402b724a"
         }
       }
     },
@@ -18495,6 +18745,106 @@
       }
     },
     {
+      "name": "book-a",
+      "category": "Workspace",
+      "tags": [
+        "dictionary",
+        "language",
+        "glossary",
+        "reading",
+        "alphabet"
+      ],
+      "aliases": [],
+      "componentSet": "721:215512",
+      "source": {
+        "regular": "721:215519",
+        "filled": "721:215545"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/book-a.svg",
+        "filled": "icons/filled/book-a.svg"
+      },
+      "sha256": {
+        "regular": "535faef27794e8e3d43eca530756c1b54333b4d18c80f3e7fb77013654a59314",
+        "filled": "e854d9a626eddda7eaae859b6d2741cff7ac037d577bb816fd3b2e2172f04ce8"
+      },
+      "sizes": {
+        "16": {
+          "regular": "be597942e0671c77d2423eea1cd0fb6ebef4405a0bbde496d5462c5bd76487f3",
+          "filled": "dcc2edf6a2e318b97d63b5343a9725dba5d09c3f77bc41f2c81504eff8b68fc0"
+        },
+        "32": {
+          "regular": "7f52a880dea7119fa218371b0a3cb0000d7925ed4a3dc2ae27213a5a27c8ea30",
+          "filled": "032cef16bc2dedf78a080e0bd8cefe68f3e1d86647ac61b87e888a53d6809fd3"
+        },
+        "48": {
+          "regular": "6547db36142ccdb6b658babdd2c70c8757480f5ac15ae02125b4f8633a78e354",
+          "filled": "42d1b354c5d5c77824ef91b0b2f4395e4cc9d943ecd0e06772286df601498e0e"
+        },
+        "64": {
+          "regular": "12d5b5eb11f5f31378dcc64de0fadb484fe501e455cd27c999837ef7ec54fe5c",
+          "filled": "221ff24bb73846aa947c68014ccf2f9aeaeb272b8c968e6689a21d564b37626e"
+        }
+      }
+    },
+    {
+      "name": "book-audio",
+      "category": "Workspace",
+      "tags": [
+        "audiobook",
+        "listen",
+        "reading",
+        "sound",
+        "narration"
+      ],
+      "aliases": [],
+      "componentSet": "721:215733",
+      "source": {
+        "regular": "721:215740",
+        "filled": "721:215766"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/book-audio.svg",
+        "filled": "icons/filled/book-audio.svg"
+      },
+      "sha256": {
+        "regular": "f3120c965ed5ea638fc11a5c88fe8d888d8d3c2a9775039001d6a520d635b370",
+        "filled": "94356a4cc52f7ac020cebbe2b9cfbc73cc5662c15637f059a68c7ff06bac3c2b"
+      },
+      "sizes": {
+        "16": {
+          "regular": "976cc312aaa5c46b8e4b26b562d0b373d296e081d593f1a9d69417a1270a0d27",
+          "filled": "f8aa80259ea7ad47d9f4157e8a628b8d87a970ce4dfdba9df0bda750058413a1"
+        },
+        "32": {
+          "regular": "db0db77d12099ee7cb0caa9f280b5f9f081693e2b7e2ff0a2e3e32e081cc4506",
+          "filled": "1fd89e13f130be859c3aa003f83a25ae8d60fe77e6f06528c88c24958cab06e1"
+        },
+        "48": {
+          "regular": "4608f894509c4d43a2ebee32f4e2b8fb1745bc74552d57a30807aff0034ecd65",
+          "filled": "eff9cb75fcdb874e43e209ac6a5b4d25089630364478a16d0f5bd64a918803bc"
+        },
+        "64": {
+          "regular": "3e6f210c5ce400cc0680edaeece1bc19fe2b7f17cc50171eb3ddc7c22e6f3768",
+          "filled": "bcf04f8c2028dda329f6376416f35d9bbd7146755cff3bccef51878caaba7692"
+        }
+      }
+    },
+    {
       "name": "book-bookmark",
       "category": "Files",
       "tags": [
@@ -18597,6 +18947,206 @@
       }
     },
     {
+      "name": "book-dashed",
+      "category": "Workspace",
+      "tags": [
+        "draft",
+        "template",
+        "placeholder",
+        "reading",
+        "unpublished"
+      ],
+      "aliases": [],
+      "componentSet": "721:215984",
+      "source": {
+        "regular": "721:215991",
+        "filled": "721:216017"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/book-dashed.svg",
+        "filled": "icons/filled/book-dashed.svg"
+      },
+      "sha256": {
+        "regular": "aeb0850d19dc4d7e24e523afde83851d18193fb4cb5ec471e39e30f07ff2ff91",
+        "filled": "ab98150ad003b411b9c66a6678522235ff63cbebf90ded9d4acc19af4b347e9b"
+      },
+      "sizes": {
+        "16": {
+          "regular": "dc2605f7309966916fbfb798fc3d8365da2a58bd2d70316e128942b16ef09f57",
+          "filled": "c0403d952b5ec7271b106268c8cfa9b20ce40d61fd79baa782e3198debd4fa42"
+        },
+        "32": {
+          "regular": "dd66f4f39fa2a59dea6fb26bad73b7e40cdea5eed1fc8ccf0f2a445694957fa4",
+          "filled": "add86811b0661974ef065838be9001ed40ebde235d4acc81bcc1e6d32a1c31a1"
+        },
+        "48": {
+          "regular": "99ac6760c8418ff6ccd57f8d3162c8805221ed84f879024c1b90b16e31ae5f9c",
+          "filled": "5ccccd6c6af6e3540886b0381a41b019b51011e6f1427a3d30911223a709b963"
+        },
+        "64": {
+          "regular": "18249313fcbbd4c61df24f2d37d72a0cc1bc449550630cb982e8d78ae33c0536",
+          "filled": "b2f3f19d2bef8b1afecec53c3ae6c356fd366b1bdf8fe1b76ade8e0ca9802202"
+        }
+      }
+    },
+    {
+      "name": "book-headphones",
+      "category": "Workspace",
+      "tags": [
+        "audiobook",
+        "listen",
+        "reading",
+        "narration",
+        "podcast"
+      ],
+      "aliases": [],
+      "componentSet": "721:216190",
+      "source": {
+        "regular": "721:216197",
+        "filled": "721:216223"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/book-headphones.svg",
+        "filled": "icons/filled/book-headphones.svg"
+      },
+      "sha256": {
+        "regular": "e34a3ee086f31f0b975772cb2ad8597d456eb5cccd4f9ab300c6c73326f08d6f",
+        "filled": "70e9afcb590a37a7d2512b8ac42349e90e29a66a580c537da640f8a631ea1a1c"
+      },
+      "sizes": {
+        "16": {
+          "regular": "07d0ba8d4337d91d0f63313a51805aab2e2420e6a6a6468b4891e3fea7e605c4",
+          "filled": "b566b07758e39841b2fc7359f56ebaa50a1ef7c233287f02e07bc623ab3e36c7"
+        },
+        "32": {
+          "regular": "085fde5b6d8553159f33a3c85895338ccc5cb8f7e42d9c0533bcfdc6831640eb",
+          "filled": "f6d358991d3eff4a0c5180196a742d267d2a63751150d1746ddd55a3405adbd0"
+        },
+        "48": {
+          "regular": "3fa550ad37ae6b7bd7df8f9faf635403fbfdbff24a7e9133558d81d08f588d6a",
+          "filled": "fa7b96d78eccc5b3ed7e78e5f34f01276fecb3597061cbb3814ed35d7df6f651"
+        },
+        "64": {
+          "regular": "6f6b61facbdec8dc9d88df75d69c4a047de27c3431b1a7e5b9112804d7765c99",
+          "filled": "b746a5a912209c4013332a84f7dc2c2d70b18f3283d1eac000fa9adfc18a19f0"
+        }
+      }
+    },
+    {
+      "name": "book-heart",
+      "category": "Workspace",
+      "tags": [
+        "favorite",
+        "romance",
+        "reading",
+        "love",
+        "wishlist"
+      ],
+      "aliases": [],
+      "componentSet": "721:216441",
+      "source": {
+        "regular": "721:216448",
+        "filled": "721:216474"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/book-heart.svg",
+        "filled": "icons/filled/book-heart.svg"
+      },
+      "sha256": {
+        "regular": "4bd920ddc94688c27d786723be759867a730fa364a25b9d6f412255289b08c41",
+        "filled": "d3e910c26f7e7c4dd23f397fe6ddf566e47cfa43f4f5e760d2f6379041f3d91a"
+      },
+      "sizes": {
+        "16": {
+          "regular": "f045d4c42f9c8d20733b4ba6fed1eef03be66fd3e6897ecdc495c8630dd8ab29",
+          "filled": "775c1de79fdf854ac932aa343ca430d659d445fc64f20572f5f61ca4381c32b6"
+        },
+        "32": {
+          "regular": "fe724e81f9063fa75ce8f5580ca43b9dd27eccce6b5a55fe63d226677df5b218",
+          "filled": "0a0eb1ceafb4322344d990d8987475f6a2d849e6bb34737251c12afa0624be86"
+        },
+        "48": {
+          "regular": "0966700018ea163d2cc02bff9d3173df729663de2e7ce16ebe07fa9a4890ab84",
+          "filled": "0bb6a2add01c456ea77ba21b51d199bb38db9406610eb205421a1142eb582fc9"
+        },
+        "64": {
+          "regular": "9ffef462c90270b865664a4603786771fe0b7a74d77c8d91f90e8ca30f54d08f",
+          "filled": "05cfcccddad945172f746b4ee2609714bf4246bbc4c5f4b4be93c3c7eefe155e"
+        }
+      }
+    },
+    {
+      "name": "book-image",
+      "category": "Workspace",
+      "tags": [
+        "photo album",
+        "picture book",
+        "reading",
+        "gallery",
+        "illustrated"
+      ],
+      "aliases": [],
+      "componentSet": "721:216662",
+      "source": {
+        "regular": "721:216669",
+        "filled": "721:216695"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/book-image.svg",
+        "filled": "icons/filled/book-image.svg"
+      },
+      "sha256": {
+        "regular": "f169f9ad76fa41d34489d54711694c96ab75f089786caf5990efbc768264b2ea",
+        "filled": "b2c239cd0bb9351d567177a51538fda7dbf2ad6d179b3f4253250d637d66d59c"
+      },
+      "sizes": {
+        "16": {
+          "regular": "c460c4149b8dcb30c65c8d3b86c8fb658c1b3b7b694143884a14776076c2f9e3",
+          "filled": "af72e42281710dbccd84b9e52776bddbd8465e32d0cc15a3289453dc21c0ae3e"
+        },
+        "32": {
+          "regular": "4f03c293d4a5033265852df60c97645d7bf27559910551f501819cb33e8ce63b",
+          "filled": "66620550d968b0f8d677cdaac1e15402c605457c2f9ca5b1772c99c1fe11987e"
+        },
+        "48": {
+          "regular": "3dd40b7a155a5e5c6b7558b8aba3b8582ebe07d65cc37f705d666ec699048377",
+          "filled": "8c88d0048effedaa7ed3de587b6688449ca5b23337d913ed1f4d7637dbc074bf"
+        },
+        "64": {
+          "regular": "5be3088d4fad028753be6eaec67978a138734ebb27e0894641aa6a9431c0f0d5",
+          "filled": "86f83fb3decfbe51c623c3ce1e646a17620688b9a344c140f5776b7686685823"
+        }
+      }
+    },
+    {
       "name": "book-open",
       "category": "Workspace",
       "tags": [
@@ -18649,6 +19199,56 @@
       }
     },
     {
+      "name": "book-open-text",
+      "category": "Workspace",
+      "tags": [
+        "reading",
+        "pages",
+        "document",
+        "manual",
+        "study"
+      ],
+      "aliases": [],
+      "componentSet": "721:216913",
+      "source": {
+        "regular": "721:216920",
+        "filled": "721:216946"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/book-open-text.svg",
+        "filled": "icons/filled/book-open-text.svg"
+      },
+      "sha256": {
+        "regular": "25454a280d57f8c300e23af6c590fa9ee94db75050ddf99f30a319592f0675e3",
+        "filled": "ececbdf5fe072f33c06a7f07d6e75f4a63529e37d45db293a4028888fcd73f3b"
+      },
+      "sizes": {
+        "16": {
+          "regular": "ede84d5e649e9823f05ede32e99ad447ce9f34c22334d1914fe6b24727c047f6",
+          "filled": "c5568488f5b347ae5df7edcc242a61e7ddd2312885e7a2be1a3d2465fbce8c25"
+        },
+        "32": {
+          "regular": "23bcc69e314462f3227def99075c603b542c4598cb354b70002ef78acd213ec2",
+          "filled": "481051f9af85ff9c56a9b5f084161b7f231c397babde3432eb262eb4d98bd046"
+        },
+        "48": {
+          "regular": "dc5dec46f68ff09d01ffa19a0d814cbcc3b40fdbf7ff9565e3aa53af4d6d60dd",
+          "filled": "0b2d374ffde771090fb2a929f205f8826dca7004a0b6ed9b494d2eabf237de8e"
+        },
+        "64": {
+          "regular": "26b3fcbebf864e5888ffaa9f009c4e86e315a3412ff07a0b29d6b39d634bf29a",
+          "filled": "53e9dc1cc6ffdd75584ddec2339783d301ea0de2a8fbafe8e18f76aae4907157"
+        }
+      }
+    },
+    {
       "name": "book-open-thin",
       "category": "Workspace",
       "tags": [
@@ -18696,6 +19296,106 @@
         "64": {
           "regular": "9aee933734abe19c103b3f59125026a0b068e01304e03ef421001c5b38ca517b",
           "filled": "7a15dca36681aa708021fa3ccbd762c0585c97f9ebbd6ff772e668edbdd7f4de"
+        }
+      }
+    },
+    {
+      "name": "book-text",
+      "category": "Workspace",
+      "tags": [
+        "reading",
+        "notes",
+        "document",
+        "manual",
+        "journal"
+      ],
+      "aliases": [],
+      "componentSet": "721:217134",
+      "source": {
+        "regular": "721:217141",
+        "filled": "721:217167"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/book-text.svg",
+        "filled": "icons/filled/book-text.svg"
+      },
+      "sha256": {
+        "regular": "eec8cd81ca94d2db868158b35cb42d353174f637d25fe300d72fab6e0e1e8512",
+        "filled": "a973f27618dfd179bb9f0ec5d82852abc34c422bf672df1454da5635fe5a2181"
+      },
+      "sizes": {
+        "16": {
+          "regular": "0715e8011f4236cc3a71953832d4c5c7fdb73fbb97ae9f85aab80789d8d21df4",
+          "filled": "5eabf76be61dd903dfd4b99fcfdc530250ff3468f994f5d09da164cf41dfb356"
+        },
+        "32": {
+          "regular": "2cdc75185f0aed4e44dc34765a7056319587e68401b6948056c4b4e482a46ec6",
+          "filled": "930ee897b0598311c2ce6e61cd20c2ddafcf9d96feb5e5e847ca2e081ce52296"
+        },
+        "48": {
+          "regular": "c11fda8c0ed16f959e30f019e0c6e78def99558aab8d1d66c9aa73b19cb63f87",
+          "filled": "c6823c4509d8849c883b98c2b1031179d48ba54043e65bd9fd56490c7d67d85b"
+        },
+        "64": {
+          "regular": "ef46c86476f0981cb320d94a1c0af8e0046549d04b3275b9521c908207ee56e0",
+          "filled": "ef1acd61141b5c99a7d3f2743c9f07eaea0492cbb448d345d32165a452894c79"
+        }
+      }
+    },
+    {
+      "name": "book-type",
+      "category": "Workspace",
+      "tags": [
+        "typography",
+        "font",
+        "reading",
+        "writing",
+        "specimen"
+      ],
+      "aliases": [],
+      "componentSet": "721:217370",
+      "source": {
+        "regular": "721:217377",
+        "filled": "721:217403"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/book-type.svg",
+        "filled": "icons/filled/book-type.svg"
+      },
+      "sha256": {
+        "regular": "1d27b9e98c62852c87f1b656980a69d1eb62f14e0a79dc6b4aa0bb151975bac6",
+        "filled": "f615bf15d0b77779be1e1f3f30776228b6389a204dc003b1f9d357f8abeb76c1"
+      },
+      "sizes": {
+        "16": {
+          "regular": "8c7a4d261a00300de46598f3cc2b2f19fdeb98d623f943ef1281e746ca7b324f",
+          "filled": "46b0e886e5eef52ef0f9fb6af6b2988bdb90a54cbb065ad6d7c57ac6e76cf753"
+        },
+        "32": {
+          "regular": "76894efd7385d44fb0b05cd6c49d32f1c84bf84e65cfd3dcd87e6edbb8cf021d",
+          "filled": "49cd668587e86da564997660b6e135ec5645d93638e9a3872c880132f6c33e10"
+        },
+        "48": {
+          "regular": "01b799817dd7ac1d10ae3cebca70728e0c6af2b090b568b3f2e6025987d05735",
+          "filled": "9bc8fb8e2717ee9b990b3051353945c89bc9baec226be542b92a465d84fd94a0"
+        },
+        "64": {
+          "regular": "bc99ca1c525f62bc865323fb6fd52f5bc73f6b3e84bccb5362c1fe70181dd6c1",
+          "filled": "79038407004888ec764d80df6dd836f11386aff1f9d4f032c320593dc450ebde"
         }
       }
     },
@@ -19263,6 +19963,56 @@
         "64": {
           "regular": "685d58a303a29d546856ea3d7f79c984e2e992b65afc60008aa1bc1bbddae97b",
           "filled": "ff1bce5b7499c264100d8bf1533bb8bb6bc2ce33cf158d6cf4162848d4afaaf1"
+        }
+      }
+    },
+    {
+      "name": "bot-message-square",
+      "category": "AI & agents",
+      "tags": [
+        "chatbot",
+        "assistant",
+        "reply",
+        "conversation",
+        "ai chat"
+      ],
+      "aliases": [],
+      "componentSet": "721:217606",
+      "source": {
+        "regular": "721:217613",
+        "filled": "721:217639"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/bot-message-square.svg",
+        "filled": "icons/filled/bot-message-square.svg"
+      },
+      "sha256": {
+        "regular": "a1eda558ccb4f8e8ee98f780aef116cc4149ae8946bc9f310591122d9c3816f5",
+        "filled": "7cccb0445224db38f6040833b9fd57073b8c4d1f97315164470a9fe68dd9e7f6"
+      },
+      "sizes": {
+        "16": {
+          "regular": "1a8a73284643e0052c726b02e793ce7a6824fc36cae5499a8f38124c4017120f",
+          "filled": "827fc6798c981403523f0f7a3c563764b0e4d60736362fd630bc14b115f7fb6f"
+        },
+        "32": {
+          "regular": "980fe39c24bec806b013de033b23da6083d2b1e65d56306c9be58a4c02aa8436",
+          "filled": "98c3a5ab5abf84990685b06050b692ec832c45637694ca832dc98f96587f3264"
+        },
+        "48": {
+          "regular": "6de1d0983ee30bfaba3d5023b83ee6c2d392bdb32ca3028586664388615b3b42",
+          "filled": "0e6b14a44995773654016d148f2b5831d20c8ea2dfa1b2152f8eee02ef0cacd9"
+        },
+        "64": {
+          "regular": "d57ff40421ab3cae6543669680088aa58f03469c7af012c934e7b08ab7a9f941",
+          "filled": "6bb446cb27c336387c5406b4f301b5bb8a63f0065b7c83ac30fdef24dd809d06"
         }
       }
     },
@@ -39884,6 +40634,56 @@
       }
     },
     {
+      "name": "diameter",
+      "category": "Shapes",
+      "tags": [
+        "circle",
+        "measure",
+        "width",
+        "across",
+        "dimension"
+      ],
+      "aliases": [],
+      "componentSet": "721:217872",
+      "source": {
+        "regular": "721:217879",
+        "filled": "721:217905"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/diameter.svg",
+        "filled": "icons/filled/diameter.svg"
+      },
+      "sha256": {
+        "regular": "efcfd742c464e2d8a6a888ba18c63e1838005937b4a0a37e292797bec36aefb1",
+        "filled": "9fddd790bea6f5408ed7f8f552a489fb59e826ab61ec2ea5ad526925e75f5327"
+      },
+      "sizes": {
+        "16": {
+          "regular": "c70160e92065ff8391a7fbdca5a5c11bc783fba8a9be706e117c27914d6c2372",
+          "filled": "6e06587c3f5de8e6ee928dbb4d50fab832194e5911e21542d8d3e5cffc8e90b8"
+        },
+        "32": {
+          "regular": "f04b74906fa5c4046a5dc8d7b7097752ce5dc6a0d110baffa4f10ae73dc1f0b4",
+          "filled": "e1a70e988c0118143d4b2930d8419f42208d231e7575b45036024cd5ff374975"
+        },
+        "48": {
+          "regular": "f06c6404b9a25f1a3dac74c8f5470f5b1f793bfc900cd6cd79c2ff9e023309e6",
+          "filled": "76ccf81d80f77544814c6a8e7d85acca1daee3d8ac90273ec1ad5e433fb11b71"
+        },
+        "64": {
+          "regular": "df8fc0c9ee12a5de3c094ea85a62687a0fb37b772ffba8a899c65be143c4170c",
+          "filled": "a2c4a75f1732d77db8daccc437443dca798300112214c99219946ca03df3ba22"
+        }
+      }
+    },
+    {
       "name": "diamond",
       "category": "Shapes",
       "tags": [
@@ -52711,6 +53511,56 @@
       }
     },
     {
+      "name": "git-commit-vertical",
+      "category": "Workspace",
+      "tags": [
+        "version control",
+        "history",
+        "node",
+        "change",
+        "code"
+      ],
+      "aliases": [],
+      "componentSet": "721:218078",
+      "source": {
+        "regular": "721:218085",
+        "filled": "721:218111"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/git-commit-vertical.svg",
+        "filled": "icons/filled/git-commit-vertical.svg"
+      },
+      "sha256": {
+        "regular": "00c438b2a9bc32655403e73fb765fbcabd883e46730619e6e17ffd64b841ef8e",
+        "filled": "6c9fefd1e0ff7f4ec8d3d3311e7af67ca90722341024f75cd6a672d6f67c11e9"
+      },
+      "sizes": {
+        "16": {
+          "regular": "78089a622645743afea8181c9f8cf964491cef4d42de206e2c17d5d836319e0a",
+          "filled": "6a28b629fec4c7521e4eb6cffe128eef8ff30ffc249589950d22302b642d1045"
+        },
+        "32": {
+          "regular": "c9848bba78fbb59c941fe9c567af75c00ac47a0f7b599951727a71ee12c78a72",
+          "filled": "af2d62aab9e623afe4319f33428d01b832668d58aee541ad00fef93e6ba231a1"
+        },
+        "48": {
+          "regular": "74f54fe4ccecb5fecdd7217f33c6c6b8762d2cf9870ac5f58c478edc244beaf8",
+          "filled": "8814cdf0b3dbed96f0d8a0797493b819463f64c748ec22edbb0e039dab334b87"
+        },
+        "64": {
+          "regular": "6e19a725433e329e156fda33c1af3f8787358fb1876f30ea7920242468e2322b",
+          "filled": "9cf17ce8f05c6bd3af378fd037080d1f9a56cd6f1050d3aa1310c0e33089722c"
+        }
+      }
+    },
+    {
       "name": "git-compare",
       "category": "Workspace",
       "tags": [
@@ -52762,6 +53612,106 @@
       }
     },
     {
+      "name": "git-fork",
+      "category": "Workspace",
+      "tags": [
+        "version control",
+        "copy",
+        "repository",
+        "branch",
+        "code"
+      ],
+      "aliases": [],
+      "componentSet": "721:218284",
+      "source": {
+        "regular": "721:218291",
+        "filled": "721:218317"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/git-fork.svg",
+        "filled": "icons/filled/git-fork.svg"
+      },
+      "sha256": {
+        "regular": "1f8ba3186f3bded13120612613b553c0e73a5914a4bea7e9b08a50aa8b4a8e17",
+        "filled": "32a78c73a5e459f9fcd58d76a8c0f62cf62cff8536e37c2ceac43e172e5d46b7"
+      },
+      "sizes": {
+        "16": {
+          "regular": "0c6f70914e81d89d8ab88f748fb9db37ee1ea89cff7612188fb41690239c0cf2",
+          "filled": "f4b63b66488520400c7889b393eb305598cb5331ba92a6f03dd9fcb1d3d8bf74"
+        },
+        "32": {
+          "regular": "f92c8958010d5c909e0cda794fbdb81fe46d7183f0d19a12b6feea9ceae78b12",
+          "filled": "6c3436d09496dd6eed85312e2221bead365d909cf79e1bbfcaa2aba1c52a98fa"
+        },
+        "48": {
+          "regular": "e88efc1dec02b3402b740c3096462b31dbe90fa88f399f03984c0068baffdb18",
+          "filled": "e2ca8d1e9da43ce9c4236fe671d62c4d206805e9d24f017e1425dddb05aaf87d"
+        },
+        "64": {
+          "regular": "9ea24b8e635aa4acefa29be255b662218243edb5d83f180b5c6e0fbef8d33f21",
+          "filled": "d040546898faaea153fa9265b84a72a099cefc777907387e37a83548a8b6d920"
+        }
+      }
+    },
+    {
+      "name": "git-graph",
+      "category": "Workspace",
+      "tags": [
+        "version control",
+        "history",
+        "branches",
+        "network",
+        "code"
+      ],
+      "aliases": [],
+      "componentSet": "721:218520",
+      "source": {
+        "regular": "721:218527",
+        "filled": "721:218553"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/git-graph.svg",
+        "filled": "icons/filled/git-graph.svg"
+      },
+      "sha256": {
+        "regular": "4509b24d385bb5a48c9457e84582681bc7f9fc913e6b952fc1714ea04e8ab97c",
+        "filled": "52129844a4212c3562627d358569e7094b493bd6cf93b484536deab2f0f00073"
+      },
+      "sizes": {
+        "16": {
+          "regular": "650ecdb4765d9008a757f129e792c7b97d9c2c86826257951472a004174d1a68",
+          "filled": "af95a8b3f5c266d1d6a80deeb747efdc2dc9ad978e2c156e468e44fe62e4dd3e"
+        },
+        "32": {
+          "regular": "4c1fe947c9c97aecf258800d55a88b70ee48884b09a706dcbce0255541c85f78",
+          "filled": "86adc25b650b2d9be13406d046de254fcc29be7f6bf805707e5237ab37b99a7c"
+        },
+        "48": {
+          "regular": "be110f95226260bbfb1137fed9741b17e6db8c2bb71c8efe7202a047f6e97d07",
+          "filled": "d432b7f89a8588ddb066384281e87c128be882ebc37a744b564c57a28a373a8c"
+        },
+        "64": {
+          "regular": "653b8819a8f14dee8cb9aeb4d614df1b334cbb14aa9794412c788a10261c7b36",
+          "filled": "935677693746f87d48429fafa23dd647c2ad983f09b8c8f209b4ce4c29440e53"
+        }
+      }
+    },
+    {
       "name": "git-merge",
       "category": "Workspace",
       "tags": [
@@ -52809,6 +53759,56 @@
         "64": {
           "regular": "1090567e6d3b18bd5c2b0d67e1016f1a58490b1d8ffd0075da0a46f58b2d4c69",
           "filled": "5b3fb2325bd05fb27510225a447a9ab0bea61ec99cccb45b8bf8c46e39d378fe"
+        }
+      }
+    },
+    {
+      "name": "git-merge-conflict",
+      "category": "Workspace",
+      "tags": [
+        "version control",
+        "clash",
+        "resolve",
+        "branches",
+        "code"
+      ],
+      "aliases": [],
+      "componentSet": "721:218771",
+      "source": {
+        "regular": "721:218778",
+        "filled": "721:218804"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/git-merge-conflict.svg",
+        "filled": "icons/filled/git-merge-conflict.svg"
+      },
+      "sha256": {
+        "regular": "adb56c8d72719478ff8497eab8ad52d065e7b962062fb2e8bf131f9951314365",
+        "filled": "a59a7f6eb6fa9ae296bffeb4db9ae22ec6ed2450b659d2001dd44d42469b6927"
+      },
+      "sizes": {
+        "16": {
+          "regular": "12c6a2753696a9e38a17a654e8fa56df0013d134cca9a7a3b81241f26c590050",
+          "filled": "1933c3f040cdf93ee8bb1dea6769304c4d3fe71d02e2b0be20a44b1c7baa4fa1"
+        },
+        "32": {
+          "regular": "82a5b4d746ae2ca9996730a9576d17c33f4bf00b2dbace43825de5cef43ca2c9",
+          "filled": "37cff693a6dd4dc82b45f1c1fe87484e1d889a36aa298df1c17d691bbacee611"
+        },
+        "48": {
+          "regular": "b85b54e139c21c4107f33f6e499071ac5e6316223d1e76011ab96ff187d8a10b",
+          "filled": "4e6caeb99137915c8a0ee5d6a407b5490bfc1bd78677d91e65e24982595b932f"
+        },
+        "64": {
+          "regular": "aad3bfe24d642f45bcc7ce30157c85e890217c709c4e8fc24dffe140ef586a08",
+          "filled": "d2ee1218f7abd6bfa3652ead72192e68b1d5de8b04484a0c14d056aad131591e"
         }
       }
     },
@@ -52911,6 +53911,106 @@
         "64": {
           "regular": "65f22482320d2c208409811e2d17782df20f6e7303b2f66f1f3c0634786e5cdc",
           "filled": "5231849eed574e94df63b4def9b2461be5ae9fea5a1e7cfbd9f4d97fb8249066"
+        }
+      }
+    },
+    {
+      "name": "git-pull-request-create",
+      "category": "Workspace",
+      "tags": [
+        "version control",
+        "review",
+        "new",
+        "propose",
+        "code"
+      ],
+      "aliases": [],
+      "componentSet": "721:219007",
+      "source": {
+        "regular": "721:219014",
+        "filled": "721:219040"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/git-pull-request-create.svg",
+        "filled": "icons/filled/git-pull-request-create.svg"
+      },
+      "sha256": {
+        "regular": "ce2f9ee00244d3e82953e8738927319c8fe5ea1a94e0db039a9abc1aef77375a",
+        "filled": "a747edd8c07e4a841dd5bd96cf68eb7822849003879372cdc9cda5339f7d19aa"
+      },
+      "sizes": {
+        "16": {
+          "regular": "74ac7a6209155535b5b7722e041e734e18da17d8ec90363ce8bc28c61d7eb106",
+          "filled": "3c1e6bafb33279348ed49f2f65e7ad9ff806a2a6b4c6a33ba3365f2d4432b88f"
+        },
+        "32": {
+          "regular": "e3bbdd6d9c74f044ab33f43e444375de0e85c7c2ea159e26563513f01c999ac8",
+          "filled": "0b8f3ce45f2a98aacacad5c18544065ab925d4a8e56d4fdda3545d7636bcac21"
+        },
+        "48": {
+          "regular": "9497de0821f35c33db3e99425bfd1ce1a900e2934a2968afb94d1371e9df771d",
+          "filled": "01f22ae8699a8bf8f4bd2fed6897e26485bf247a030a5a9cc258d681a28844a4"
+        },
+        "64": {
+          "regular": "e70441c0d1f700c129feb3b788324aab4b2b3ee21f9d551c34f157817e3b2cb2",
+          "filled": "8ba76bda31221bb5277245b2f5b1e7ec8cbaf8d1064afb87bc91344503b7056e"
+        }
+      }
+    },
+    {
+      "name": "git-pull-request-create-arrow",
+      "category": "Workspace",
+      "tags": [
+        "version control",
+        "review",
+        "new",
+        "propose",
+        "code"
+      ],
+      "aliases": [],
+      "componentSet": "721:219288",
+      "source": {
+        "regular": "721:219295",
+        "filled": "721:219321"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/git-pull-request-create-arrow.svg",
+        "filled": "icons/filled/git-pull-request-create-arrow.svg"
+      },
+      "sha256": {
+        "regular": "4cc6ce4f5169c114845344c1692dbe258adfbe801d1c9f857cfee2a59c2be43e",
+        "filled": "eae16f34d88c3ebe682ce94c134b71cbbf351f4772ff0844f365512660bde6eb"
+      },
+      "sizes": {
+        "16": {
+          "regular": "390a2118cc8554757a539c8fdaf88208a03f1d10567dd9f90991aba4e83b5105",
+          "filled": "88d2a09a873e1c8fd826395984030056fda2dfa0759e80ccb44d24668bfe1b9c"
+        },
+        "32": {
+          "regular": "c1070498be5e5e648a10c313791583ad293fc7cfba8c9334730478304150b8b2",
+          "filled": "3e254480732824e65ca473936df92f263fc78a48329cdc50d930cb09423c6d2c"
+        },
+        "48": {
+          "regular": "6b290399a7ebd2071931de21e5e2c6c910e4809554c42197295976cf380146b4",
+          "filled": "76859d558a9fcf1ecb360004ca334f8afe2218ce6b5cc8e4174d4bcc85bcf908"
+        },
+        "64": {
+          "regular": "aea826092e28465a9757aef735dcc5e5ec61f0843ddf5b9554ea6e5a7724bcd7",
+          "filled": "26c81c7cc35abc26a3fc9fe4c067f9392393ecbc2f397c1fecd8296d530b6272"
         }
       }
     },
@@ -53325,6 +54425,56 @@
         "64": {
           "regular": "349488024e784417f7ad25c3f1122d78dd702939c5331626691160817e53f2b0",
           "filled": "f1947ec7c2c8af487aba123c7d74ad22a20094bd77ae9d58864e361ea68f498a"
+        }
+      }
+    },
+    {
+      "name": "grab",
+      "category": "Workspace",
+      "tags": [
+        "hand",
+        "drag",
+        "move",
+        "pan",
+        "hold"
+      ],
+      "aliases": [],
+      "componentSet": "721:219539",
+      "source": {
+        "regular": "721:219546",
+        "filled": "721:219572"
+      },
+      "keyline": {
+        "key": "Horizontal",
+        "width": 20,
+        "height": 16,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/grab.svg",
+        "filled": "icons/filled/grab.svg"
+      },
+      "sha256": {
+        "regular": "190a7ae4a6e2e19bd501365599c9b4dd8c753295c842cfaeb500beba8412c8d0",
+        "filled": "33fd5e5f9041128a45fb5bfa2b88ad44bcc9d2c7d0f27268408e6cbeee4ca869"
+      },
+      "sizes": {
+        "16": {
+          "regular": "e550006fbc956847758cf6f6956380c60a4254dd2009329fb78a6ec1766a16fe",
+          "filled": "dbe48462ecfeaa47f627320173fc5f155e23bae51bb60b7f3309985743baea1e"
+        },
+        "32": {
+          "regular": "8de76be93e4ddfdbada31044dfe180a18520f024dcf9bd8472e01b23c59246fa",
+          "filled": "c81618129e67f692139ef4b0f7b681cab8d379572b4a3ea0d29c5a936aca117d"
+        },
+        "48": {
+          "regular": "5e88101ec30cb0b1d39c155f01f8aac34a9bd3e262138d94e038bad542c8fc1c",
+          "filled": "80a67cac9c1f5bdb607c2487b341d44e3f560c57f3cac97eca2237f68836bf6a"
+        },
+        "64": {
+          "regular": "91e89cd502e76bf7c140ed3c8c642d09f61c29331ff7138f1bd349853bb3013e",
+          "filled": "318a174271bdedfc9ff8afc61bbae960a653700961ff70439e1d5e32dcbad694"
         }
       }
     },
@@ -58388,6 +59538,56 @@
         "64": {
           "regular": "3f1cb0ba9cb1f1fc13d5152b54c7230b29de696f1bd753989a55708465b0589e",
           "filled": "2dcba0e3e09c9aa5c59631751598110a58fb5491872ad41b850f412ba29897f2"
+        }
+      }
+    },
+    {
+      "name": "hands-folded",
+      "category": "Religion & spirituality",
+      "tags": [
+        "prayer",
+        "pray",
+        "worship",
+        "namaste",
+        "faith"
+      ],
+      "aliases": [],
+      "componentSet": "721:219770",
+      "source": {
+        "regular": "721:219777",
+        "filled": "721:219803"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/hands-folded.svg",
+        "filled": "icons/filled/hands-folded.svg"
+      },
+      "sha256": {
+        "regular": "14ea9a48550a6437a2627b7dd5d990a9ca40a0e9f092c1624ff656ecddcd47e2",
+        "filled": "6ea308daa829499adbb4649f6c5f153491934643fe267c83bf206d8b7d82c440"
+      },
+      "sizes": {
+        "16": {
+          "regular": "7df5bbc8f37423a802129896a91848840a230f98acb3143bad3be409f5046014",
+          "filled": "a264c362e3b4bf1f01bbd005c18edf04c78341db1dc3367e1fb75dec659e412b"
+        },
+        "32": {
+          "regular": "97043eb1b058a6c76ada16666b47fdabf5c5438ddc6f1bffe3185fb00e6198e6",
+          "filled": "9764b2b43d3bf624499f76754a4a37fb9f3b1325f29b86c24acb8c4ea44aac44"
+        },
+        "48": {
+          "regular": "3876c6b282bd9fc94f9f18f2ba4053c3836fb1871778ac7c40c9f113e68dbee7",
+          "filled": "cb93e30f0bf3a5409dc68035918bb9ae192ff4cbf604130ecc38af2272322e0f"
+        },
+        "64": {
+          "regular": "a3769647ba350e7d226a87f40db51e2cdeea507b77b23ef7b99ef3f8433bc65a",
+          "filled": "2d7cf1258b4362f979e63abfd659cddeae63cf98b2d5fdf0b3227d64743ee086"
         }
       }
     },
@@ -65771,6 +66971,56 @@
         "64": {
           "regular": "714913702c58ff38accc03630ff87244ffd08e217df788ba6feab003f392f39f",
           "filled": "545df94d134546731262c4f9a3bb5e6ad1f0b3bfc5ab0d070eecfb41b1bac81d"
+        }
+      }
+    },
+    {
+      "name": "laser",
+      "category": "Professions",
+      "tags": [
+        "level",
+        "beam",
+        "measure",
+        "construction",
+        "align"
+      ],
+      "aliases": [],
+      "componentSet": "721:219991",
+      "source": {
+        "regular": "721:219998",
+        "filled": "721:220024"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/laser.svg",
+        "filled": "icons/filled/laser.svg"
+      },
+      "sha256": {
+        "regular": "a72aa5724b0b42dfdc1249e8b5ab8daefbd5fa677f78dc34eae13bd1d4bbd120",
+        "filled": "16bf6769d787351375ee7d81796f6e351c2ef82fe0aba1c0e8c912fd0015f32f"
+      },
+      "sizes": {
+        "16": {
+          "regular": "9358e5eebebd147b3b6c3a8f4203b2887f78fd1d5cae6a1de8151aa79986050c",
+          "filled": "833297f50b5a959218ba192a3d16753b1f7305d39865bb90051a27646968cf52"
+        },
+        "32": {
+          "regular": "4a60d466abf736d77c7bc0ad7f5da2b6038cb6ce4aba4251c4bb375b28153cfd",
+          "filled": "383a4a763f2fc46a1e182c5063e7a66178891f32c80749facc3e0e2659856733"
+        },
+        "48": {
+          "regular": "ec4ba64de27e0cd7f2372845af268dbe09aa5a1e5ebc95df05c79b6d28751986",
+          "filled": "db33e95b374a3de91c2e266a67a9f21f2e24b934ba2fb4f6fdde581c380fd27b"
+        },
+        "64": {
+          "regular": "0731666b99107b52c9358bf04f00cd5cf7d8b08b12e7e95cb34e5d06d0a702f8",
+          "filled": "7cfae92f162106ad4daaa20851a89da0f7ac4d91a529db189bf1ce7187dd5f6b"
         }
       }
     },
@@ -75478,6 +76728,506 @@
       }
     },
     {
+      "name": "list-check",
+      "category": "Workspace",
+      "tags": [
+        "tasks",
+        "done",
+        "complete",
+        "todo",
+        "checklist"
+      ],
+      "aliases": [],
+      "componentSet": "721:220302",
+      "source": {
+        "regular": "721:220309",
+        "filled": "721:220335"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/list-check.svg",
+        "filled": "icons/filled/list-check.svg"
+      },
+      "sha256": {
+        "regular": "e09f5f67d389f3cb71181187e561f750e9f74489a1eebc95127dd818d9174996",
+        "filled": "9bffa94ce4f2b713b424f4b2f326bf52d2ad9ef9ef85a2ff0a8940ed5a697af2"
+      },
+      "sizes": {
+        "16": {
+          "regular": "bc418029be096f6d2c6c38cc75c838dd12fc958e0f4c03d952df660a824bdf7a",
+          "filled": "0f11347d106b79aa98679e186183a0e9a77254f3f1196e44d7ec3f8ecc5cb7df"
+        },
+        "32": {
+          "regular": "0c208d030aef46e6d4a929b4c730f4ebc6230b8c0fc521026621f373ead42d77",
+          "filled": "6c5e15648e2e1c7194c1294e5296210318b25b86ab67746bb4414f7192fead19"
+        },
+        "48": {
+          "regular": "a168bea0912a7b6a42020562a58749ad94c51a048760957e35811f219abca295",
+          "filled": "4dd2c458db6c6ac0f7551cfffa89d30e264476f680f2afe32da158cf84b9a126"
+        },
+        "64": {
+          "regular": "b964e9f50eb03fabb1bdaf3ed65b5178e8514803746a35054344d2676a60bb63",
+          "filled": "fbdf350ba81bf62cb0ae8ba8d29f7f42ea689033947172f034dcfa557b76ae1d"
+        }
+      }
+    },
+    {
+      "name": "list-checks",
+      "category": "Workspace",
+      "tags": [
+        "tasks",
+        "done",
+        "complete",
+        "todo",
+        "checklist"
+      ],
+      "aliases": [],
+      "componentSet": "721:220538",
+      "source": {
+        "regular": "721:220545",
+        "filled": "721:220571"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/list-checks.svg",
+        "filled": "icons/filled/list-checks.svg"
+      },
+      "sha256": {
+        "regular": "0dec485df67cebcefa18b25856f575ba46193510efcae17d56aba3f41c4c3f30",
+        "filled": "6a01ef661b82940b70a0c7dc61e2ccc114da4759fd8a0d927aba395b8b74dd62"
+      },
+      "sizes": {
+        "16": {
+          "regular": "a7bc952c6355b72dd6962b2492d3627f27087486090468481073dccf657f050f",
+          "filled": "b56760c24ce362d711490db0be62e674617b363ae8e950aec53eed73acd9f84e"
+        },
+        "32": {
+          "regular": "1a70b9ee765a1f3e94ae7fdfcc1b7c0d17a20dcf739b9603093eca3c0831e1ba",
+          "filled": "1765d559e164e370f109b2b04ce5264390b2af3ed14e8be28718e7266f2861a1"
+        },
+        "48": {
+          "regular": "bbd4bfb90b1e3b85bfefcd564dd04a4101a0b7338aeaa514e56a4d3307f2993c",
+          "filled": "d8db03584ca5dc3145644b62fd458d76c3a5618d250ebeda818a495ad33695a7"
+        },
+        "64": {
+          "regular": "a19b8050cc21260bc7efaa9dd76b9fa460d9f324762cd9fb433e92b78680bff5",
+          "filled": "066b7e8e92a96ad9328b8db7175f41f386f610b2b8f6b8bc49cedc780ae3bebc"
+        }
+      }
+    },
+    {
+      "name": "list-chevrons-down-up",
+      "category": "Workspace",
+      "tags": [
+        "collapse",
+        "fold",
+        "rows",
+        "items",
+        "hide"
+      ],
+      "aliases": [],
+      "componentSet": "721:220774",
+      "source": {
+        "regular": "721:220781",
+        "filled": "721:220807"
+      },
+      "keyline": {
+        "key": "Horizontal",
+        "width": 20,
+        "height": 16,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/list-chevrons-down-up.svg",
+        "filled": "icons/filled/list-chevrons-down-up.svg"
+      },
+      "sha256": {
+        "regular": "ac80b831574a48a979454f57180bd966781ec013e75e68f4aa17ddce01014f53",
+        "filled": "0ab187c16c7b0691caa9884518e2746f2dabc8378683b1cf259c6d8a75221e8f"
+      },
+      "sizes": {
+        "16": {
+          "regular": "a03124ea97e9e983f89568f344a4d07245d867fb4f2afa2d26f321fe5279b817",
+          "filled": "61d6f1338b502d8efdc8fd330c57a9d9248ab1095636db4291e0f634c8c186be"
+        },
+        "32": {
+          "regular": "e1eecc8ec8ede6cf27921d1d3e6dab3a8ac2f05a06d17e55a9e9c31b07584fd7",
+          "filled": "1c2e5fa05db5343973d8c0801f61c21879ae1af880d6e930da888734fa4608ec"
+        },
+        "48": {
+          "regular": "6a0556dc8619ecc43cfafae7bd2255f122fc68b84cb5d8c21f92a022da942504",
+          "filled": "9d9df40751c8af4ac4b434ed65aa16b252d0667dd99e5ff6c5c96594f56e5f0a"
+        },
+        "64": {
+          "regular": "2bbc4e3f926dd2af6a8e3f03ac5c913b757a619587a9edbb5f6bd98ea16b0dea",
+          "filled": "a9cb0778920a60dddfc6fc61e4bcf765a00872dbcdcb41d060c31b71a32e6407"
+        }
+      }
+    },
+    {
+      "name": "list-chevrons-up-down",
+      "category": "Workspace",
+      "tags": [
+        "expand",
+        "unfold",
+        "rows",
+        "items",
+        "show"
+      ],
+      "aliases": [],
+      "componentSet": "721:221025",
+      "source": {
+        "regular": "721:221032",
+        "filled": "721:221058"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/list-chevrons-up-down.svg",
+        "filled": "icons/filled/list-chevrons-up-down.svg"
+      },
+      "sha256": {
+        "regular": "f0acbffe6666e8e5f90d43a626924e9219b9cae700a0c2d139ef9dd1358255b8",
+        "filled": "3f276af8a89fea2166fc95cb6d84da949b96291e60982e5647c0a7724524fab0"
+      },
+      "sizes": {
+        "16": {
+          "regular": "2af7385a694770ab3565bd614e4622291d2cb8c02ae66bde85ebf74778c7fc46",
+          "filled": "d2ff82bb58cf2d534cc642e5d15741dc0d50acb9d3243fa6c8dfd59ea325d0fb"
+        },
+        "32": {
+          "regular": "a3824212c13d36be6ff34f749b659c1172e01f26ba5946262a368f73b1972bb3",
+          "filled": "85a81db49c25e3f5b234c994ef9d99e402a716962c0ea0bfdff9242ad2d3b42b"
+        },
+        "48": {
+          "regular": "ea455b9050e746983d004218ef1df95d53c5f0f0162937358cb103b111d113c8",
+          "filled": "9fc13528dd41501dc3bbbc789e25e85fd8fe12144d54104ea00dddae2cc6e252"
+        },
+        "64": {
+          "regular": "bb4ec4023a22ba7f035958746a2cdb3c3f4a998dbf2b551a39ac03f8c5f9ac62",
+          "filled": "dc46f9b7aaa044e8f5e87e45888de837f785a4d8dd3fcead7eddfcab95883f4b"
+        }
+      }
+    },
+    {
+      "name": "list-clock",
+      "category": "Workspace",
+      "tags": [
+        "schedule",
+        "history",
+        "recent",
+        "agenda",
+        "time"
+      ],
+      "aliases": [],
+      "componentSet": "721:221276",
+      "source": {
+        "regular": "721:221283",
+        "filled": "721:221309"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/list-clock.svg",
+        "filled": "icons/filled/list-clock.svg"
+      },
+      "sha256": {
+        "regular": "95b1fdd62ca0d9445e10d163f370300e1efcee4c6499d03aac03376736aca840",
+        "filled": "706e9015cea19993ca3f5606b0598bac58b2721848d7ed4ea3a25485318b62eb"
+      },
+      "sizes": {
+        "16": {
+          "regular": "88ef23a35a0bc56c56c59c89cea7dcb77dd7169aa6944bc8f8e934389637a30e",
+          "filled": "c5b2e98e80d0812afc20c54cca7014ec8f04ec1197f8271171777de3841e151d"
+        },
+        "32": {
+          "regular": "4b7c5d1963f2e733758c11675e39022a2ff1c16ea8d78c77f9797af1457786f2",
+          "filled": "f885ce1db110558a1d884692bdde15669b83a20bcda8a3bf973119a3652fcc1d"
+        },
+        "48": {
+          "regular": "1177a11e59c15d74bec72b284e9a735d5ae07d0f9c5ce49e3405abdb6436099c",
+          "filled": "ea4420f7dc472ec800fef75d98bca7a2cdecc32927be205db2ef492d3e00e705"
+        },
+        "64": {
+          "regular": "02085d75086b01f419fd9f8a0b057896dc944a307652f32ff9a1a353d9de5d81",
+          "filled": "e43f0197de8fe3d029c044729f86bfee934e2c81481945fdcec2aaca07c20ce8"
+        }
+      }
+    },
+    {
+      "name": "list-collapse",
+      "category": "Workspace",
+      "tags": [
+        "fold",
+        "rows",
+        "hide",
+        "outline",
+        "items"
+      ],
+      "aliases": [],
+      "componentSet": "721:221527",
+      "source": {
+        "regular": "721:221534",
+        "filled": "721:221560"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/list-collapse.svg",
+        "filled": "icons/filled/list-collapse.svg"
+      },
+      "sha256": {
+        "regular": "5b46d60a29d702000f5f1bcbd54f556761653c4ca966ce68b96a293e828a42b0",
+        "filled": "70023abc67b99c0fca0479ad3c759d2e71f83eb4b8b7e5b261378e66d45cf844"
+      },
+      "sizes": {
+        "16": {
+          "regular": "bf9e54f136c389afc77163fabe7b332ef462117526217340d4e1e2a1496a519d",
+          "filled": "8add07dcd17fe78345ebdeab3fa70e6e2fb9897f87c8361a9f3de9b37d232834"
+        },
+        "32": {
+          "regular": "fe8526caae697653ad23fdaab75790fd633826abc6e61541301634e1a3277548",
+          "filled": "b459089748b9834d775a76293a43419a5f2000dab9faa65a5fa01e06c9b67162"
+        },
+        "48": {
+          "regular": "073f590dec3be6f10d98ba5e9762d946d289bfd6f9fa7470f7ab490f369f4da5",
+          "filled": "7b3119e913f62b568d4b1cb235be6cfa4fc51946478cab17f07dd28a90f98239"
+        },
+        "64": {
+          "regular": "4eac7cdb6252323dbea06d2080aa2273918c4bd6b9fe452e4aebd0a659bd66ea",
+          "filled": "c2a9df7c737d8518560b0d52f97c9d87385b20c1bae8eb36be15daaceb2feb50"
+        }
+      }
+    },
+    {
+      "name": "list-end",
+      "category": "Workspace",
+      "tags": [
+        "last",
+        "bottom",
+        "queue",
+        "append",
+        "items"
+      ],
+      "aliases": [],
+      "componentSet": "721:221778",
+      "source": {
+        "regular": "721:221785",
+        "filled": "721:221811"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/list-end.svg",
+        "filled": "icons/filled/list-end.svg"
+      },
+      "sha256": {
+        "regular": "0681c40bc444dcec1f9053cb953843d68a4fed7615b49755704a1ef8e352a792",
+        "filled": "039edd660bc976f78d342c0d845e17d6d7d21f224b13b8f7468b39041f461066"
+      },
+      "sizes": {
+        "16": {
+          "regular": "db58d95417b11dbd2e8aa06bb0a164359a084428cb32ec0d59b72d6bdedd586b",
+          "filled": "c1b6b564cd19e47038fcac11515457893f042373b2adde8e8ec11657321be8ef"
+        },
+        "32": {
+          "regular": "532af81e67bbd9df134026ec8295bf69766852591d64f545cbf3d97dede646b2",
+          "filled": "ddd2722d8de4223e1ce99a27c7dc16b18a9df99d036b08d212fa9a0834dc032c"
+        },
+        "48": {
+          "regular": "84a0d10980ff6e236703f7d0eb99a983412dc463bc81d5004ead51e01b17253b",
+          "filled": "dbf8f770f41158afb741471cdcc0ed649620df9f1be815da561c5735940ab289"
+        },
+        "64": {
+          "regular": "4dc6c3da1623d9871743cb40d83d0b3131dfd28059bdf426fed3fbe4c5ec6f9f",
+          "filled": "7394406fe5dcd087227e300ff7b797137e5bbda15afdc615fe475ad2517939df"
+        }
+      }
+    },
+    {
+      "name": "list-filter-plus",
+      "category": "Workspace",
+      "tags": [
+        "add filter",
+        "refine",
+        "sort",
+        "rows",
+        "items"
+      ],
+      "aliases": [],
+      "componentSet": "721:222029",
+      "source": {
+        "regular": "721:222036",
+        "filled": "721:222062"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/list-filter-plus.svg",
+        "filled": "icons/filled/list-filter-plus.svg"
+      },
+      "sha256": {
+        "regular": "3d2ab9c7acc60962ecefe778a3ad4f96d9accc7a15f9a0a0d2551625b408df04",
+        "filled": "90ae31f3a3697c5031bb109c292b0656df14e4414bcbe35245da371b2de7e3ca"
+      },
+      "sizes": {
+        "16": {
+          "regular": "9c70e21b2d04dbce5d74e541f714f164dd6a111e26744432a129e7b35d5dc56c",
+          "filled": "1dca8b2a85316b4eee957e51c47dacd7d856bfac7cd0c1a8cf01fdbb1f2f1232"
+        },
+        "32": {
+          "regular": "3ed571f4d1dbb2ad139a4f08cac74de76e9d5ce03485570a6cfefea290d0d487",
+          "filled": "daa55761e88f5a193d7215a13a0a325716b921c762885dfb078b7e99dd66adca"
+        },
+        "48": {
+          "regular": "fe9a4d9b4bea2840f2bc05b340ed3e516fe7d57638bf783f072287090e5e03ad",
+          "filled": "8158310ca0d14748d7c0e0784a752e15e19b46ab45461a39e4c5b96676258fd9"
+        },
+        "64": {
+          "regular": "dee705dee934e3f92fdd07303be61fc4cfcc380d39869bf274729685bc682dda",
+          "filled": "aede4bd9c3df9ca878934ecc048826528a96024cf5b271b6100c0783e02ce957"
+        }
+      }
+    },
+    {
+      "name": "list-minus",
+      "category": "Workspace",
+      "tags": [
+        "remove",
+        "delete",
+        "rows",
+        "items",
+        "subtract"
+      ],
+      "aliases": [],
+      "componentSet": "721:222280",
+      "source": {
+        "regular": "721:222287",
+        "filled": "721:222313"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/list-minus.svg",
+        "filled": "icons/filled/list-minus.svg"
+      },
+      "sha256": {
+        "regular": "a3a1744647854aae02e3de3a9ac85044bd070c3cbbd8673357ea6150b93e466a",
+        "filled": "1a813e48737daa27015422fe8b32a270d1984e46cb047531f8445bf9f9f25f7e"
+      },
+      "sizes": {
+        "16": {
+          "regular": "e79f5a5e68f945732c76653260ba374b57fffcad1fecdc68f2bd642040b24377",
+          "filled": "780e32482ab6a470a9d89e6d305dc9a29b15c7e5cf03dc2fd73e767011bd29f8"
+        },
+        "32": {
+          "regular": "c0a460c531058f1faba22fffba1072f9c7a1f4cfb4292d94f5f28e33ec18876d",
+          "filled": "4ff9e407cb26a040a6cf325637fb257a084bf22fc40236016b5e9f1241b22872"
+        },
+        "48": {
+          "regular": "3f4279f509b1e77fbbe3e9d6961db0ef78ca7442bfe2a804fd88e8cd70c9a60c",
+          "filled": "757b147307aee1cf1ad42b9fcf1b150ece67dd2be2f01021a3f400c44d5bbaf8"
+        },
+        "64": {
+          "regular": "283cc41f14bc09f1105330da17220682344a03268de36f241112cfdf7315f990",
+          "filled": "79de06cc14aef77c68c7f07384ce3b937a4fb416e5aedd24e63c154ba9f54c3c"
+        }
+      }
+    },
+    {
+      "name": "list-music",
+      "category": "Workspace",
+      "tags": [
+        "playlist",
+        "songs",
+        "queue",
+        "tracks",
+        "audio"
+      ],
+      "aliases": [],
+      "componentSet": "721:222486",
+      "source": {
+        "regular": "721:222493",
+        "filled": "721:222519"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/list-music.svg",
+        "filled": "icons/filled/list-music.svg"
+      },
+      "sha256": {
+        "regular": "2aaba946c9844036bc2e55f9b717fa7d5f13d5b9269baed3772e499364c1235d",
+        "filled": "e596e3ac31d741f6d27e27277f49c3e32c642df6bb44c394e16afc0f32c9c2c5"
+      },
+      "sizes": {
+        "16": {
+          "regular": "bd9752335138a849c93f7646f7f8e2744be4a360c04a7ef722c9f403552ad218",
+          "filled": "94f9484035ffffb3bc16ba8420a79bb91854130d2f6606ea335888a2b37531ec"
+        },
+        "32": {
+          "regular": "e2eb8d11fe93ba6af70456b6667eee159788ea50012f35d3f89b5d2bb9bc23e3",
+          "filled": "03d61e3968cd1d1341eadd3491c463699e4f4b06de425abf20e8bea7318854f5"
+        },
+        "48": {
+          "regular": "3b094f525bebac6ca5302c6b53effd3f99e886118ad8989bc8efc3456c0f947a",
+          "filled": "12e1ec8b38ca0703bda4eda6ec29819d8337f5e6829f648b880144f10208f6a7"
+        },
+        "64": {
+          "regular": "badc276b98f869d474ff9b399ea7915086632efb91133a05269ffc5da26d666e",
+          "filled": "35125e213951d803037a0ac1ae83ff0b21ce426a58bca349a2674638fec0ffbc"
+        }
+      }
+    },
+    {
       "name": "list-ordered",
       "category": "Workspace",
       "tags": [
@@ -75524,6 +77274,256 @@
         "64": {
           "regular": "48314d77f01b3c9e7cacc87b5c0731079d5612469499d782412e094d6b9fa768",
           "filled": "f90d3089d663f03a0253c4c57856c0b64d5aa33ee52a1bedaad0150176f84ee2"
+        }
+      }
+    },
+    {
+      "name": "list-plus",
+      "category": "Workspace",
+      "tags": [
+        "add",
+        "new",
+        "rows",
+        "items",
+        "append"
+      ],
+      "aliases": [],
+      "componentSet": "721:222707",
+      "source": {
+        "regular": "721:222714",
+        "filled": "721:222740"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/list-plus.svg",
+        "filled": "icons/filled/list-plus.svg"
+      },
+      "sha256": {
+        "regular": "9763d4dacc63893452ff96e36c3298878d32e6690b303f0fe63c56a3225a1054",
+        "filled": "e8878b4a3fb2134b3ec87c8d23cc9f413c643fb50115f721fb330230d966f8ea"
+      },
+      "sizes": {
+        "16": {
+          "regular": "b6da9c3b63a42ecf42d6e0e809a156813b5ab780caf380394342ae844aa0c06f",
+          "filled": "e86e2ee26bfb0db86746fe98c7aa0db04ab05e86e62e4e30bd7a96ebb737446b"
+        },
+        "32": {
+          "regular": "4d3bb21020fec0a99faacb6585d20fe0779dbe6e63c1e8f3396d9185469eb0ba",
+          "filled": "e5f1eeea5fe543fc4d2730a3b71617edf828de431c3b66681d4eb48cce382022"
+        },
+        "48": {
+          "regular": "dae56f6aaa05524003514c113b84ab2bce22c288f9aac8e0ea6123898e4a064f",
+          "filled": "9e573e6b641c3d0814bbe746665dfb02b5dc178c31764a0e05fd0fe91035bd03"
+        },
+        "64": {
+          "regular": "40fad90219930c824fbb56a96aa1261d80bcf87babc174789a6710890ada8a8d",
+          "filled": "b8fc93275a413a78d07b08a7260e8b1a508a809e33aae0eee2b0059373765852"
+        }
+      }
+    },
+    {
+      "name": "list-restart",
+      "category": "Workspace",
+      "tags": [
+        "repeat",
+        "reset",
+        "rows",
+        "replay",
+        "items"
+      ],
+      "aliases": [],
+      "componentSet": "721:222913",
+      "source": {
+        "regular": "721:222920",
+        "filled": "721:222946"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/list-restart.svg",
+        "filled": "icons/filled/list-restart.svg"
+      },
+      "sha256": {
+        "regular": "912b18ead9bb9478658296763970b3460cf1913aedf317aa6b0d6411528ad1b2",
+        "filled": "59cc9a9a5f90f6c267cf641deb72755d8b7c6325fb29e4942140914ea029d984"
+      },
+      "sizes": {
+        "16": {
+          "regular": "8a3e8e4e9074e76bb144edfd4a77208574ff43837303e97b5a0f88a07df7ae0e",
+          "filled": "9d872eae60b02b5231721e31d2b8976130b3db74229fc6580548aa75b1e24cb0"
+        },
+        "32": {
+          "regular": "91180a2dd1fc60e004a2c905f2089cfce4fffa750442d0bf9526409c8ecf6ff6",
+          "filled": "490d931587d441b666b455d0a2c12f58b9001ff0c505c51fe65577bacb8edb3c"
+        },
+        "48": {
+          "regular": "e68736d2be4b2d78f237f154b472dcba0ab84b80b91bf2f76ee83d7cfb702b99",
+          "filled": "68b9ecaf1c3c732a18085cf275d40cb4b8660dcbdf32278e093f38ffc21046bf"
+        },
+        "64": {
+          "regular": "a5ea12dbdf5777f49ca554fc5b68eb03f1935b5d1a9d4365ba58d6de2c091784",
+          "filled": "2491dd19a3ee7946d920a50cf384f1e84e05fb0982b4ebfa0ce273d14ce058d4"
+        }
+      }
+    },
+    {
+      "name": "list-start",
+      "category": "Workspace",
+      "tags": [
+        "first",
+        "top",
+        "queue",
+        "prepend",
+        "items"
+      ],
+      "aliases": [],
+      "componentSet": "721:223164",
+      "source": {
+        "regular": "721:223171",
+        "filled": "721:223197"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/list-start.svg",
+        "filled": "icons/filled/list-start.svg"
+      },
+      "sha256": {
+        "regular": "5c9f5b6fb28a80b1bad8b57113b55ca0b9195309455789360b54a94f5c161d56",
+        "filled": "bbf6a2b7aa4246fd29fcfa90fb6ed3a509cf8e54e2f2f0558a72119736e41ba2"
+      },
+      "sizes": {
+        "16": {
+          "regular": "4f9fb0e6f570e3d26f61118b7dae391601c644f41ead4d3739125f6d1e20061f",
+          "filled": "c2d18bbcf8d9e5a8c8b52f8d33e68faa643532988824c594e3eea4a71f189b80"
+        },
+        "32": {
+          "regular": "3f06df449030e0b6663b5c38f5a6dab5dc188d9e407c8ab1097fccd3c08d2823",
+          "filled": "b2175e2c79f5878fb48e4fd93955d4cfc866775980cec93d7725136c6105ca3b"
+        },
+        "48": {
+          "regular": "0eea0d07fd50ff84ea535a28f915912480fffe456697cb138cee04ec7a283d3b",
+          "filled": "a225145b6c7d20c6fe9eaee843dc208fa6c46872d7077526050afbbd6b156f94"
+        },
+        "64": {
+          "regular": "d020c4725ed6f648827bf24e09cec57c6e57e1850b06c91ddd048b6a90d2d016",
+          "filled": "f330c2df4c1b763963d17f46188bab0ec4f4cf0a9a1de49849b4c655a2a14347"
+        }
+      }
+    },
+    {
+      "name": "list-todo",
+      "category": "Workspace",
+      "tags": [
+        "tasks",
+        "checklist",
+        "checkbox",
+        "plan",
+        "items"
+      ],
+      "aliases": [],
+      "componentSet": "721:223415",
+      "source": {
+        "regular": "721:223422",
+        "filled": "721:223448"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/list-todo.svg",
+        "filled": "icons/filled/list-todo.svg"
+      },
+      "sha256": {
+        "regular": "8c26605aae1f4bb5a52e2086ccea30b38cc4f80dfd920470083f05190f5af275",
+        "filled": "9b3152b9ac4fd56ed819bc1c37231a80c7cbcc5c9327029055ce9ebe6caa8d65"
+      },
+      "sizes": {
+        "16": {
+          "regular": "3f2383a57d4d3a1cdfc20c2024446ca6e37d026bd4a9dddea5386b2cd570de6c",
+          "filled": "d06f477f9ebe23273e4b42f98f0fd52dbccf62ee55c3fdeb6dddd4e600b35095"
+        },
+        "32": {
+          "regular": "8acef27a33db93e86f0a0d5e7b90a367ed4b069641c829299b7511c913f9c1d8",
+          "filled": "2f84676645cea620805abc659a6194bf2f0b5a46aa364635b1c0fb7ba3797243"
+        },
+        "48": {
+          "regular": "4fc02ab83c9c439b54149b3d1be2f6e186c0432debfb7ca86c93fb49eae8c032",
+          "filled": "423feaee36e2913f036d0485690ad3c1f269b5b164834d98394dffd6a45804cf"
+        },
+        "64": {
+          "regular": "f64850790afdf04063c0989a5c352032566409f671fc84c603fab3b00f1b4aef",
+          "filled": "5a1bd7a6b62c72abe0ca44145e297a21ba374b032d5a5e4e51ef3319569d81d0"
+        }
+      }
+    },
+    {
+      "name": "list-tree",
+      "category": "Workspace",
+      "tags": [
+        "hierarchy",
+        "outline",
+        "nested",
+        "tree view",
+        "items"
+      ],
+      "aliases": [],
+      "componentSet": "721:223651",
+      "source": {
+        "regular": "721:223658",
+        "filled": "721:223684"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/list-tree.svg",
+        "filled": "icons/filled/list-tree.svg"
+      },
+      "sha256": {
+        "regular": "edbd22846a43375828cecca5db08a1ceef0e677ce49dd6d37e03cc73cbabb708",
+        "filled": "5c95ae4690fe4bdf363cfe1cc43927c9d43cb04b54dc5bb973b2d23ce3006f64"
+      },
+      "sizes": {
+        "16": {
+          "regular": "b850804f4b7460d507392cff94c7a70c0d9a91dc52eb3851a169cea3b478e10c",
+          "filled": "ac0c0f39c08291a223b60f8baf86ecd19a84778995a19fb310bff71954493d95"
+        },
+        "32": {
+          "regular": "35b3f9b5afc2f28c1306fdb4801f062d2a1c2d2ebecaf8e0478ca9e12a0ecf2c",
+          "filled": "99867dcef6eeab9461e0bca6f48503e6dff45ebd6d26b950c64c143fb5eec8b1"
+        },
+        "48": {
+          "regular": "b6a4b26886c907524b5d0368d1867488da760a5e42fd60dd32fc68034d1c9552",
+          "filled": "061c8ea11c6b8397aa173dca6ec7488f90be88b088de56a55433f5399045ca20"
+        },
+        "64": {
+          "regular": "a01efc00902e78695fa25cda7c3678ce8efe22df8d95d3c4ecb0ce865f657d64",
+          "filled": "b0e65af2f3746dfb72e1e6b30d449e62c61e4c48c9345b073023758000e2617a"
         }
       }
     },
@@ -75575,6 +77575,106 @@
         "64": {
           "regular": "84b25e73249d6f36e845e4be2e30b04cd480331c59e55d547764864e29cdb737",
           "filled": "f224b72246380691dd22ba13e2e7c796814c7fe0e1568471156c3b6a21e3f840"
+        }
+      }
+    },
+    {
+      "name": "list-video",
+      "category": "Workspace",
+      "tags": [
+        "playlist",
+        "videos",
+        "queue",
+        "clips",
+        "media"
+      ],
+      "aliases": [],
+      "componentSet": "721:223857",
+      "source": {
+        "regular": "721:223864",
+        "filled": "721:223890"
+      },
+      "keyline": {
+        "key": "Horizontal",
+        "width": 20,
+        "height": 16,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/list-video.svg",
+        "filled": "icons/filled/list-video.svg"
+      },
+      "sha256": {
+        "regular": "2298767b39cfa648548161b8f107825f053eecb25dcb5850690984704bfa7b38",
+        "filled": "ae40efb3e762e302a09508c344b9c3dd647a3e3f9433de830b06615e74e4b05d"
+      },
+      "sizes": {
+        "16": {
+          "regular": "f8b67dbc6daf5e60633aa305d5bafa94b865817cb47676b4a3f93981c005fc59",
+          "filled": "e3e3822b0151250519fccc0bd0386108ae0232e2fa3429a1798cf85156b2c143"
+        },
+        "32": {
+          "regular": "1bebb362396be0006f2e466afb5902c1a9521ba95fec25a340f3bf61a3b88667",
+          "filled": "a03d0f77ccf06daf25f91dd7b247808467629e03b4d62b90da875d94782071dd"
+        },
+        "48": {
+          "regular": "b6caa3467e8fee829d0431fdb5075e1eee631ee198fea3d3ed42707cdd94f7ba",
+          "filled": "34c4dcec7e4d13f4189b8ac17b53747f92119678502f9ae4e3667d7053684c93"
+        },
+        "64": {
+          "regular": "8f534482ca4c5bbf356c814758b69772ab9c3d0466ced51c34e3b05376b4c957",
+          "filled": "37bd32624ae5f66c3253c3aba47874f15ce3c4d0e3a447355234453f7f1fc01b"
+        }
+      }
+    },
+    {
+      "name": "list-x",
+      "category": "Workspace",
+      "tags": [
+        "clear",
+        "remove",
+        "delete",
+        "rows",
+        "items"
+      ],
+      "aliases": [],
+      "componentSet": "721:224063",
+      "source": {
+        "regular": "721:224070",
+        "filled": "721:224096"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/list-x.svg",
+        "filled": "icons/filled/list-x.svg"
+      },
+      "sha256": {
+        "regular": "e7786c93e25ad8a0795be2ed2da95250c739364310e0240c313a108e14c61979",
+        "filled": "6014179d8768828a57cc33495b82e68036df85db8fbb9e37904af5cee23fb58d"
+      },
+      "sizes": {
+        "16": {
+          "regular": "406874715f6ca225d1f162366954f1250f7b89d2c9f456ed4e8a0221c542b58d",
+          "filled": "5e9bc7234da274e0fbe6afc97c4a40e344cfaf9a9f9f23fe1dee8413830fec17"
+        },
+        "32": {
+          "regular": "b9528ac58577bf8e982ffe74b1a8db3b750e085667fa4647925af2cf66b91e2e",
+          "filled": "3b8990cfcc6ee5143597385d6c649dab93d9b99130817b24f0fdba9d38020619"
+        },
+        "48": {
+          "regular": "bd5fa891c99aadd34e1de372e5940bc6f47316460ad4dee568c9471b154a9799",
+          "filled": "cc6431f939831d6e15f5d83808d0f7f699dabbd3f8a035e28853805e5610f31c"
+        },
+        "64": {
+          "regular": "2e4a3b39fc565bf4f263876b09b21076adc452672bde791b8b98fe7ba46b9135",
+          "filled": "413b162ca5b8130644a47724f4d5d44abb80ed380de98248f544cc8c6667fa38"
         }
       }
     },
@@ -82407,6 +84507,56 @@
       }
     },
     {
+      "name": "mouse-pointer-square-dashed",
+      "category": "Workspace",
+      "tags": [
+        "select",
+        "cursor",
+        "marquee",
+        "selection",
+        "area"
+      ],
+      "aliases": [],
+      "componentSet": "721:224269",
+      "source": {
+        "regular": "721:224276",
+        "filled": "721:224302"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/mouse-pointer-square-dashed.svg",
+        "filled": "icons/filled/mouse-pointer-square-dashed.svg"
+      },
+      "sha256": {
+        "regular": "24184073f6f4efd92cd9ada3fb6017d1c76d498a4a889d75ebac34cd5fff1407",
+        "filled": "cf89b92d774c47343a585fc90eddf6f68c195f0a70bdb1368c448db8d2a01dac"
+      },
+      "sizes": {
+        "16": {
+          "regular": "b365c0a0e112aed4e5ebc1ecb8d8b1984099b9597e95286f9cae627d7c451be1",
+          "filled": "d483ebfca004ffa4d46bc6ff9f2466aad2c00fbf411cbcfad35dc6b1c59c0330"
+        },
+        "32": {
+          "regular": "2e8765eb54fac1e49caaf7ff4176b7bbb43bb861047b1d416509abf20e0a54ec",
+          "filled": "b52db12b464763d0c204ba7afe2f0d29aad52897abeab0f3627a3f5e3cca4b3a"
+        },
+        "48": {
+          "regular": "7a80e26059bfc65f112186f259f2bea72b2fe21fef98f4d14a913b4ed42f1a68",
+          "filled": "d457fc9bd8db01ff8c7c251b4626804f24fd99e827da80a6e548c418849dea47"
+        },
+        "64": {
+          "regular": "e903759edb2bea37028e8c4adf8a8237c0c7d2db48bcd08933281610dbf57858",
+          "filled": "c13ec2c50084a895daaeb1d9e894524eac1fe4d985c90f09f7d37f6740d93b06"
+        }
+      }
+    },
+    {
       "name": "mouse-right-click",
       "category": "Media & devices",
       "tags": [
@@ -85147,6 +87297,56 @@
       }
     },
     {
+      "name": "nut",
+      "category": "Professions",
+      "tags": [
+        "hardware",
+        "bolt",
+        "hexagon",
+        "fastener",
+        "mechanic"
+      ],
+      "aliases": [],
+      "componentSet": "721:224475",
+      "source": {
+        "regular": "721:224482",
+        "filled": "721:224508"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/nut.svg",
+        "filled": "icons/filled/nut.svg"
+      },
+      "sha256": {
+        "regular": "084696140a71277af801ddfc4703f44ce7bc1fd6132db2a11e78194e5d77981d",
+        "filled": "1a4c122ad6295f1235b19d4d86a309e8ed21b5eae884ff1aac069bf5abbcd42b"
+      },
+      "sizes": {
+        "16": {
+          "regular": "f797c64fb49d7687080ae3b2e3a1740fcd17a41085631a7bbd77b29eb297d07e",
+          "filled": "ffd639a0e18bc23c60c14d413ca292e1eff382234e7f9c41b61d463553603680"
+        },
+        "32": {
+          "regular": "a8097de411b50f94c469875ae53bf1be1153fd466534772d99d7c15ae03c1265",
+          "filled": "7dd3e0ff865367c5d9d97164bf1ae32e6a4663e4abe64da0f9aa6d49ba234b37"
+        },
+        "48": {
+          "regular": "3d626460dfdb3f94192ba34f704bed24aeef3f3c502d5bb797a0e5ac3aaf985c",
+          "filled": "eb0bad4dedb3bbcb6f3ba62cd20b45e7a4f363e939530966e5d9cc1793ae47b6"
+        },
+        "64": {
+          "regular": "4a35166152e44c37c8725d8330813caf6f7bf9afbab66f7ace22e7674fdccd6a",
+          "filled": "7cbf989f27f08ab549dc6530ab6081000f630f423e0416a30e4b4c309e0f9604"
+        }
+      }
+    },
+    {
       "name": "octagon",
       "category": "Shapes",
       "tags": [
@@ -85500,6 +87700,56 @@
         "64": {
           "regular": "3acd7824f5532950188de528c7b5adc0dc47075c5eb19e7232bcd517456cbced",
           "filled": "3f2430cdb3ff84613c452d7f6d81cf68325451ae374a72a672bed2fe0757473b"
+        }
+      }
+    },
+    {
+      "name": "origami",
+      "category": "Workspace",
+      "tags": [
+        "paper crane",
+        "fold",
+        "craft",
+        "bird",
+        "paper"
+      ],
+      "aliases": [],
+      "componentSet": "721:224681",
+      "source": {
+        "regular": "721:224688",
+        "filled": "721:224714"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/origami.svg",
+        "filled": "icons/filled/origami.svg"
+      },
+      "sha256": {
+        "regular": "ec75ed05b1a636b6e98988cca4070c0797f7719a0d8947f6e24e8b07af8e3d7d",
+        "filled": "893f69ead43ae5ec1ba0d5cae1915e139e4c6c3fe861e609f2fb112229decd89"
+      },
+      "sizes": {
+        "16": {
+          "regular": "6be81b98abf1f3c1100ff7ecd4258667ed106e6cb6bfcf46cc016c48b029fa97",
+          "filled": "63b067ac73664db8627f8b40d98afc10fb8ed23309f300f202e98876fc3c66d5"
+        },
+        "32": {
+          "regular": "47e54e1898f0e154a69e365c2bd4041b705c30f8736dad86b87aeb6da631c27d",
+          "filled": "9508422b38591d99cd01f0cd30430c91a53c37cde772d4574c24823690930553"
+        },
+        "48": {
+          "regular": "561cadb04e443f793ab42eb079270ce8f7c17806e8d5fd31be991fedc2816793",
+          "filled": "6f65e35377d2ed1b9c77d44b8b013080828c8f480ba1d1e58259464779d9f2e4"
+        },
+        "64": {
+          "regular": "eabd0cf7485c2c1396caa30f14ecbbbc8a153d3635ba278dbcbc052dd3496033",
+          "filled": "55571ec0148820277d864d0042140fb15adf955784e0473d7564909e8a66d3df"
         }
       }
     },
@@ -86021,6 +88271,56 @@
         "64": {
           "regular": "68cc44c5eb3e4d1b07b75674437c75fda63db763a692438c9e4e54fa06cc36be",
           "filled": "b4d1811e4537e6958cdad8e42dd3a288b5810590c382d970e3ee2e987f516e66"
+        }
+      }
+    },
+    {
+      "name": "paint-gun",
+      "category": "Professions",
+      "tags": [
+        "spray",
+        "sprayer",
+        "airbrush",
+        "coat",
+        "finish"
+      ],
+      "aliases": [],
+      "componentSet": "721:224902",
+      "source": {
+        "regular": "721:224909",
+        "filled": "721:224935"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/paint-gun.svg",
+        "filled": "icons/filled/paint-gun.svg"
+      },
+      "sha256": {
+        "regular": "0ba5deec870d706c92a02195cd99a34fed0db0cb1c07b8ee64cebc28185304ee",
+        "filled": "d563781fff3a1c4653a9ba98f068a2689b93637b9ba655085fd83391e8b1774f"
+      },
+      "sizes": {
+        "16": {
+          "regular": "43fee0e36d3de363d77c29ecf2d9a7ad9f17d49da31275ecc4f943ba254feea7",
+          "filled": "cf3556fba22bda33ce35ebd3015124d3f8d130ca61bc25db3a3e58eac7f1c076"
+        },
+        "32": {
+          "regular": "71ebed0e1beac8285302fc29f11f765862892533959b975f686c20487b518033",
+          "filled": "9f778ffa49038e49a68a8454af38851fc5581e2a981ee8fad9a9d5d5a71fc4a6"
+        },
+        "48": {
+          "regular": "c943140c5f53c04ce11ebfcbc5d868c8389de96537ffd14b9b5fc1609faca7d6",
+          "filled": "e3290954a6688bdace34d0aadc31df04daaf005cd1d19d30033e1f7f68b6f947"
+        },
+        "64": {
+          "regular": "52e3d102aaa5403fcea9b334f6347b9700d11a32433301121467e56710afa6cd",
+          "filled": "766b90d26c08826a3061fc1e1ceedd24981360d0c149ee7072e6ad62923847c4"
         }
       }
     },
@@ -87567,6 +89867,106 @@
         "64": {
           "regular": "c9eb1fc586b1fcef1c7242bf2daf4518b6df057e50822766afb9b1f9d469c5bb",
           "filled": "78368d7d2ae56e26c669ce23cfb7eaaf22d428d3d3f9e1b9abc4ce9b348c5b41"
+        }
+      }
+    },
+    {
+      "name": "pencil-line",
+      "category": "Workspace",
+      "tags": [
+        "edit",
+        "write",
+        "draw",
+        "sketch",
+        "underline"
+      ],
+      "aliases": [],
+      "componentSet": "721:225123",
+      "source": {
+        "regular": "721:225130",
+        "filled": "721:225156"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/pencil-line.svg",
+        "filled": "icons/filled/pencil-line.svg"
+      },
+      "sha256": {
+        "regular": "65aa7c48a1ca272973a12aa7c7311d86aefe2a3b48f97c7b14949763330c545b",
+        "filled": "5e78678899eff8ad5fe3890a2ba559551a4cf40623a06c1d7f730cd56854f46c"
+      },
+      "sizes": {
+        "16": {
+          "regular": "f55f145c2521ff8b3ab0548bb35e38681772cf24406978d2eaa1a0ddd4d817a9",
+          "filled": "8c1f390c1a1d04453918444ebf76084ff2e3974d0eb8eeab6a8ed35130b41856"
+        },
+        "32": {
+          "regular": "0fe473c56997f4bd2e56e2438713a0dff2149195dedf8486180644aceef30af6",
+          "filled": "d45a65ed17a92d77d636e98a3ca007a7ed6d4e92a2adb21b673d1112799cb84f"
+        },
+        "48": {
+          "regular": "7b4e882a728b508f17b0b9cd82cf73b77c1880ba685345d49f5db1788b3355bc",
+          "filled": "20fbe66ffc065726c4beb437968ea48a7ade5e74d566adc8caa2730813847b0e"
+        },
+        "64": {
+          "regular": "15aa3bf7643af0a322eaa5aba86bbd21fd0044e072a5ba16ba88e1ebe5423ab0",
+          "filled": "e33b8bd887cce946cbab503b293a3e05b8a0530055013ba82168ffe871dd217a"
+        }
+      }
+    },
+    {
+      "name": "pencil-ruler",
+      "category": "Workspace",
+      "tags": [
+        "design",
+        "draft",
+        "tools",
+        "measure",
+        "sketch"
+      ],
+      "aliases": [],
+      "componentSet": "721:225329",
+      "source": {
+        "regular": "721:225336",
+        "filled": "721:225362"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/pencil-ruler.svg",
+        "filled": "icons/filled/pencil-ruler.svg"
+      },
+      "sha256": {
+        "regular": "a43f1605387f9a78368faaff053cec22e51af080d967d628cf10237573c911bd",
+        "filled": "60e1c550360d7c1b4ebf230ba6d434be95de28dc7fdaf8d842c1b8d2867e00a8"
+      },
+      "sizes": {
+        "16": {
+          "regular": "af88e907f8212b7b98f6c480f30904cb16b7bc43970f110ba31f28efbe02efcc",
+          "filled": "37c8d58b85c9fa8ddd038dc8bb1a79eeec80a1c57f48b3f05a1aa49c482da386"
+        },
+        "32": {
+          "regular": "3eb82576febc8fe518dbd94e10a7d591ecd465489a51ba26b485ed14ed0a3239",
+          "filled": "9762aa09cddbf3b2fe3f6a38852d0c7916fde1def05f81a7fdd38f42bdd3ea8e"
+        },
+        "48": {
+          "regular": "4dec98c692024a47c5e6db9b9f1419685d2cccb0e1588eab33b18d0bd6ef4e1c",
+          "filled": "56236a4adee3c51d1497d7b435c2c5dd1a815d3207d83c03f25d638476bbac9e"
+        },
+        "64": {
+          "regular": "d53f8667295725a731b95dc2812275b1abb777e198c790d82d66ce5fc49347bf",
+          "filled": "d4d137cf4d4ca89a63a37c27c769d753b7acb30dcb169d05c03da11bc0738083"
         }
       }
     },
@@ -90036,6 +92436,106 @@
       }
     },
     {
+      "name": "pilcrow-left",
+      "category": "Workspace",
+      "tags": [
+        "paragraph",
+        "text direction",
+        "rtl",
+        "typography",
+        "indent"
+      ],
+      "aliases": [],
+      "componentSet": "721:225565",
+      "source": {
+        "regular": "721:225572",
+        "filled": "721:225598"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/pilcrow-left.svg",
+        "filled": "icons/filled/pilcrow-left.svg"
+      },
+      "sha256": {
+        "regular": "347fab7af4289186c715d0e7434c6b142d327c07f00e8f0e1803f1988dc4f56e",
+        "filled": "b7801c3b80bca9ffd22e01b23bd5431bd863468ee0b3ac5527b079f268703367"
+      },
+      "sizes": {
+        "16": {
+          "regular": "bfac751f3124035120847d2b9b156278fb89bfa6e3bdccd8bcdc8df2189dfa34",
+          "filled": "01869d9668bca709b57a84862e1e16d175a811deeab5de7d3867366c8444e029"
+        },
+        "32": {
+          "regular": "bf7aa11c3cd3c1000698cd5250008b2b02f89245a3922dce5eeb73887a2a9575",
+          "filled": "83a0d19028046b8dddeea46e977e2ced10723183f1e64ce3c409b41d379bbbdb"
+        },
+        "48": {
+          "regular": "77bd88dddf43bb5a446a3d5eb701af67e57dfd2c905e6bf881719543407afa37",
+          "filled": "0d40258bce4c160dadead5124f6c7350de8e8fa09330eafa4a418cfc559a7bd3"
+        },
+        "64": {
+          "regular": "15703af4f86e1ec993866d356bd877a941ac4ad6f0b67e15000fb26184425508",
+          "filled": "986638914cb66f058fe749e7b6729cb2bdb510ca6736a4ae18974e78fb923a2f"
+        }
+      }
+    },
+    {
+      "name": "pilcrow-right",
+      "category": "Workspace",
+      "tags": [
+        "paragraph",
+        "text direction",
+        "ltr",
+        "typography",
+        "indent"
+      ],
+      "aliases": [],
+      "componentSet": "721:225786",
+      "source": {
+        "regular": "721:225793",
+        "filled": "721:225819"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/pilcrow-right.svg",
+        "filled": "icons/filled/pilcrow-right.svg"
+      },
+      "sha256": {
+        "regular": "597f319b4ea8a2a1d6562af6813636ac33dcde7670b1ceb4c67c20af7ffc7852",
+        "filled": "0d74f80fe72f92df387000c8ae644fccbbd98655031fa2c9241c3328762333f0"
+      },
+      "sizes": {
+        "16": {
+          "regular": "252ed4da26b880107233fd6c74861a3cc887e6015218aca579219a717f5a7e99",
+          "filled": "c15a7ed61e5f79209b7088ba684c5534af328ad862b1ed07a6b4cbbf61b17600"
+        },
+        "32": {
+          "regular": "a543dc26a871570c619390dd66b7eb534e2b99228482bd03a69d19ebeb3a7a0f",
+          "filled": "34af45dffc07e4cf9f582d49a927ef410df8e922ac3b04e16e462870032a54ae"
+        },
+        "48": {
+          "regular": "01561460724fa3c1ea4b3ad0fe5231836a0082c16969359ed3b8214da16c39ed",
+          "filled": "3fbba9ba7fe7bef76db81a86cdf8f5aacddef5f408f9ef4c52d90825f36632d5"
+        },
+        "64": {
+          "regular": "1d21aa305f79b1df2625a66f3d652b438056b9390771325670ec843a47e20af2",
+          "filled": "445dbf02915f44835ad521267c802b2606cd53c4ec0d0e6286b3f351473de3dd"
+        }
+      }
+    },
+    {
       "name": "pilcrow-square",
       "category": "Workspace",
       "tags": [
@@ -91309,6 +93809,56 @@
       }
     },
     {
+      "name": "pocket-knife",
+      "category": "Professions",
+      "tags": [
+        "multitool",
+        "swiss army",
+        "blade",
+        "camping",
+        "tool"
+      ],
+      "aliases": [],
+      "componentSet": "721:226007",
+      "source": {
+        "regular": "721:226014",
+        "filled": "721:226040"
+      },
+      "keyline": {
+        "key": "Horizontal",
+        "width": 20,
+        "height": 16,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/pocket-knife.svg",
+        "filled": "icons/filled/pocket-knife.svg"
+      },
+      "sha256": {
+        "regular": "26de73214926f634bebb379f593521107c53eafe7449e35795258912db403ce1",
+        "filled": "b33a7d23d7bc38714721a6a0555d8e223d798944c95adb759c8260cd45ab1926"
+      },
+      "sizes": {
+        "16": {
+          "regular": "0686a0858625ccf47e53a640db00272e3e94b29b1edb77a0af5dadc2778aa522",
+          "filled": "00613bd216fa59b3906b398a793b7cc0e2bb5ee922b82904850d4526f573769e"
+        },
+        "32": {
+          "regular": "ca0b173595e84755d4459d603a9b048d9d0c0656f5c04e2fe14d8ba6fbf9f56d",
+          "filled": "4b82ceb95622556eb230389339307975f39763c40c0a2d96b4934f91d591cea5"
+        },
+        "48": {
+          "regular": "ac6c6a5c3b9df39454ff3d45708fabeb44425776f880a26be7115a2bf8055098",
+          "filled": "acaca0424a0dbd3381ed97dc3fc9f30a7db7e1abb8dc70a12aa76dc3b74dacc8"
+        },
+        "64": {
+          "regular": "ba716033702fdee8c179b9cfb56225544e0fb8206c4585aec76667e18fc8cbfb",
+          "filled": "5c4eafcb96b01d389491e26294f037c9dc4e0e4d61e70e067ff9ed257ff74e19"
+        }
+      }
+    },
+    {
       "name": "podcast",
       "category": "Media & devices",
       "tags": [
@@ -91820,6 +94370,56 @@
         "64": {
           "regular": "e2d21c0022d0f548c7c768ef81ce6afceca2d2b3da4464cde9afd596c011ae55",
           "filled": "d2d0197b08ed8cbe34cd21db7117d9c62aa05d2368f6a79d8c894f13081249e6"
+        }
+      }
+    },
+    {
+      "name": "printer-3d",
+      "category": "Workspace",
+      "tags": [
+        "additive",
+        "fabrication",
+        "maker",
+        "prototype",
+        "model"
+      ],
+      "aliases": [],
+      "componentSet": "721:226243",
+      "source": {
+        "regular": "721:226250",
+        "filled": "721:226276"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/printer-3d.svg",
+        "filled": "icons/filled/printer-3d.svg"
+      },
+      "sha256": {
+        "regular": "feb35c4dfb25439fe735c8247be4365481a3521909b2e172be9c511b33d885fc",
+        "filled": "114fe2653c9764baf4ecaed2629eb25dff0703d3139c53cce6d94250a7fd5594"
+      },
+      "sizes": {
+        "16": {
+          "regular": "f57dd5343c266aa22e6b8cf7f4dc060297b9899312551aa27ea25435792e4cb8",
+          "filled": "3847cc6a482341e0febf9c31d57a667538ad3928a714bed811dc3798a3fa775b"
+        },
+        "32": {
+          "regular": "a92840f0acc78cdfda33c4538207d25ef8423ae1a71976c228ce09818fbaa48d",
+          "filled": "8b68b846ad5af5c6c604865c8b1b510824cc410d0ef11db98e9aebd56a2a7f27"
+        },
+        "48": {
+          "regular": "bf4af09d5e90c1dc4390f8a9f5b46f326305c2d8dbe4335b1a8025b3a794e71c",
+          "filled": "f1f5e4d17ae75cd7f45052f23ee8818e7eca159d30de94b790551670b8cde32e"
+        },
+        "64": {
+          "regular": "30b318e16757fc5783f5e4ad6850ae49ad876f03fe6bfda759b7cdd88c7fc5a5",
+          "filled": "8ce3e39d4765569432292dbe4f64cc954746208940f3d4690ca63f907edbc2c9"
         }
       }
     },
@@ -92887,6 +95487,56 @@
         "64": {
           "regular": "04df07e245e4b45678379eb596aba81b2bf83b56ca9a9933e8acb9238769c4a2",
           "filled": "c5b9d23c89b2f11aaa9673191e21efe53a060a5c08711d5923e01ef909e1d46b"
+        }
+      }
+    },
+    {
+      "name": "radius",
+      "category": "Shapes",
+      "tags": [
+        "circle",
+        "measure",
+        "center",
+        "dimension",
+        "half"
+      ],
+      "aliases": [],
+      "componentSet": "721:226494",
+      "source": {
+        "regular": "721:226501",
+        "filled": "721:226527"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/radius.svg",
+        "filled": "icons/filled/radius.svg"
+      },
+      "sha256": {
+        "regular": "bc85ab7f4d702a1d9910ce84416af29eef0bf72c4ec06b80253382d39ddfb0ec",
+        "filled": "cf742d3647711a5a4f79ee11a74431e78e251c90dccab4e6f322f53fc72249b7"
+      },
+      "sizes": {
+        "16": {
+          "regular": "7c2cbbb20034a132ee01c53838f6f4310516771a58f7ce480ee06d0e410e47ad",
+          "filled": "ded0aecc030e2a71b810d1759980c771df4f0f84e9ebd055ffdad3b64e9c9c19"
+        },
+        "32": {
+          "regular": "918d767e43de57eb985bb525ac192690bf4491e916a8a5da2de807f65343c826",
+          "filled": "2032968c795b9d484a361086934999bf196b291a301bde3839a8c1e27ac49be3"
+        },
+        "48": {
+          "regular": "bed89a6700451fcd86de41524119588a636755e769b08244a9de630269f10991",
+          "filled": "c4266deb47a09789af4aab0f89e768eb1709037cef78033a093bb370284bc81a"
+        },
+        "64": {
+          "regular": "6e5b451cfb9b995af0950460e2e524336a565bd1e820ec7cb79b4031195abd0f",
+          "filled": "66e11233b8b73367a0cce217168ce8294e6e332429bce04796c25bbb08ca9d19"
         }
       }
     },
@@ -94579,6 +97229,56 @@
       }
     },
     {
+      "name": "ribbon",
+      "category": "Sports & fitness",
+      "tags": [
+        "awareness",
+        "cause",
+        "support",
+        "charity",
+        "band"
+      ],
+      "aliases": [],
+      "componentSet": "721:226700",
+      "source": {
+        "regular": "721:226707",
+        "filled": "721:226733"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/ribbon.svg",
+        "filled": "icons/filled/ribbon.svg"
+      },
+      "sha256": {
+        "regular": "a3fcd681567ef6f842926ebb80515ca2e27e4ed795334e5c5474a41b943bf10b",
+        "filled": "2c1caefa3d13dc3ade767ca2080e069bab0e64819b4e6e8a0d6b570cdea3833e"
+      },
+      "sizes": {
+        "16": {
+          "regular": "3d35ec3c5147bfce12c18f5d8e6dff1cf368641399f575d19551dac7e39a69b8",
+          "filled": "b11aab0d0213fa6f4e99869d125f597c402d33116447c3a30523ffb6be69df01"
+        },
+        "32": {
+          "regular": "40068f3e86ae29f9ef57f2d2f9a67592a10e9dc3146de94db40eef614db6f101",
+          "filled": "927d874b6f68deced0b01075ecc3401e7b6e1f6f2328a34a3bcdecd5e2c2a591"
+        },
+        "48": {
+          "regular": "4913b4fcdebf42f51a1d26e6dbd19fdedabb38710fbc0fc8e10d7f6f2c69421a",
+          "filled": "271268bd4f994c4a41a0e9a77146d2d69f18243abe4577e66354298ccc570142"
+        },
+        "64": {
+          "regular": "7e4efb6eb9823bdd73f12aba4c92567998e3669988516013479a04103fd6a468",
+          "filled": "8f462bcd56c1cb592832b167f3823bd2ef6a885c3414bfa5cbe547273f69f88d"
+        }
+      }
+    },
+    {
       "name": "right-indent",
       "category": "Workspace",
       "tags": [
@@ -94779,6 +97479,56 @@
         "64": {
           "regular": "5d65a0454b1ee49284ba4b70c146bae9c0cf88efa309656a83467da0c22c55ed",
           "filled": "33e307a4717460dbbba5d124522f34cf2ec020a6301475ee336fbcdf786db494"
+        }
+      }
+    },
+    {
+      "name": "robot-arm",
+      "category": "AI & agents",
+      "tags": [
+        "automation",
+        "industrial",
+        "manufacturing",
+        "machine",
+        "robotics"
+      ],
+      "aliases": [],
+      "componentSet": "721:226906",
+      "source": {
+        "regular": "721:226913",
+        "filled": "721:226939"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/robot-arm.svg",
+        "filled": "icons/filled/robot-arm.svg"
+      },
+      "sha256": {
+        "regular": "970f94bc70b0aeed8c9c6c1c2b6f0f64549e5f4bb110d33d71183e83f34c3688",
+        "filled": "e2739ef527b1c984e4f48ae86c4c04c5bad8fe8970ca1a9fed78456165804b3e"
+      },
+      "sizes": {
+        "16": {
+          "regular": "f2266a52874410812b6c197736b753de6e8abd4453503f8539a5b83c47f965d2",
+          "filled": "6924e6704db609ef891b9bb497377d71548bd5f11084ec9b4dd7a5fe0a39c43d"
+        },
+        "32": {
+          "regular": "26366b7ca25c50cb9698c932abc46deecfd691d2c191e467904965072b228237",
+          "filled": "727f81ac48867de2d7f52f61e3e8bdcb3668eceadd47578e64858cf4f742475d"
+        },
+        "48": {
+          "regular": "7a81b1165a3ca0cd55d3555e80f964770bd1229c81e8fa1d15c20da8c9de6b4f",
+          "filled": "b1cd41308d2c968d642e28bf30f1e44f98d3bd92561033c75d1d851e57fd0590"
+        },
+        "64": {
+          "regular": "a4d88d1b2556beb35b2c8d03d0d97ec1b89c94342faf3953dd00ac0c70752ea3",
+          "filled": "c1a187375c4940272cf49a2db8c5fe1f8b5bedd6872ce7b8afd82a31d8301386"
         }
       }
     },
@@ -95598,6 +98348,56 @@
       }
     },
     {
+      "name": "ruler-dimension-line",
+      "category": "Workspace",
+      "tags": [
+        "measure",
+        "width",
+        "distance",
+        "size",
+        "length"
+      ],
+      "aliases": [],
+      "componentSet": "721:227142",
+      "source": {
+        "regular": "721:227149",
+        "filled": "721:227175"
+      },
+      "keyline": {
+        "key": "Horizontal",
+        "width": 20,
+        "height": 16,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/ruler-dimension-line.svg",
+        "filled": "icons/filled/ruler-dimension-line.svg"
+      },
+      "sha256": {
+        "regular": "a2bd5676d9b54fcb9068be17f4550df64d49c47cc43a659ba64afc29f4b90bef",
+        "filled": "a1cb5979836cc3384474ad6a29a2d109a6a98fd15a9b82e804ef764a8983c349"
+      },
+      "sizes": {
+        "16": {
+          "regular": "f720abcef5c81e572f3a0c791a23b0403ed2df05665449ccb8f95c972e7b86ce",
+          "filled": "965825494added3205c4580fafbeedb9877dbe14d789c7b158549711b7ea3e12"
+        },
+        "32": {
+          "regular": "07145b6787edc6e6e61ace18ea2e8dec7b41087498047de1a66657d9311096e2",
+          "filled": "335b31237e0ce13fecaea63fac9056a149cfa01591c0edb26c7652ed6f2ed814"
+        },
+        "48": {
+          "regular": "760161597ec3db3a4f0b33d3cc2ae3980c4e32b05f0ddbab1ecad00c285cb765",
+          "filled": "71d557285e68435cdf18e30d4dc434f557ce14f20d0f005a9b397919110bb387"
+        },
+        "64": {
+          "regular": "ee397dd12709752c84470d3ea30e0dbe60dbe5a19841704edc129d55430b845f",
+          "filled": "a8bf1555da0d50f5215ddf7689a91d098d3cac3b03838c958a264584260ede18"
+        }
+      }
+    },
+    {
       "name": "runner",
       "category": "Sports & fitness",
       "tags": [
@@ -96214,6 +99014,56 @@
       }
     },
     {
+      "name": "scale-3d",
+      "category": "Workspace",
+      "tags": [
+        "resize",
+        "transform",
+        "three dimensional",
+        "dimensions",
+        "gizmo"
+      ],
+      "aliases": [],
+      "componentSet": "721:227363",
+      "source": {
+        "regular": "721:227370",
+        "filled": "721:227396"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/scale-3d.svg",
+        "filled": "icons/filled/scale-3d.svg"
+      },
+      "sha256": {
+        "regular": "6b4b78f251b5315554c4642ad4209e4efaada7039c7d97c239d21e3f3cd3fc8f",
+        "filled": "556bd308e2e70d1479a2303bdf14e2f2e7486600fc2b43f8f6895e798ed68e06"
+      },
+      "sizes": {
+        "16": {
+          "regular": "0ccdd7a484063d43cb681684e7b04c012d472e3a6d895395f60029034bd0763c",
+          "filled": "da63974c6bcdedfa77236e09958473585576c56fd13307458fc818ba88d44733"
+        },
+        "32": {
+          "regular": "5be6ab4694d34522152746ea2c10f094efde89bad0e484c9d6b962910d78a6e3",
+          "filled": "d5651017614b494df0d863aa7e151f51f1e0207997d1c5472270122e953965c1"
+        },
+        "48": {
+          "regular": "a236dbbba457ca4b2d7504a40d420e1b7ec59df5fd24c2e205a9a0f2fe1e5b65",
+          "filled": "937553804c5b867680e96c3fa835d15f2fbb7c670860e967e49d41e0e68ff64f"
+        },
+        "64": {
+          "regular": "f283d8eddc4b16f43ba5810574a7bcbcef7350ea3eb9367aa85451aea25edd70",
+          "filled": "9d641de193918195c96392a990bad0b943da18e40c13e89c8d89ac54a7f21b84"
+        }
+      }
+    },
+    {
       "name": "scales",
       "category": "Professions",
       "tags": [
@@ -96366,6 +99216,256 @@
         "64": {
           "regular": "6d017aa8da9c56eed16c8479b1b5e290f0773ca7c4e0f8c109a9b4838996cc44",
           "filled": "1298b73cdf9c7844d33e85fd04e244d910cf91a7249601da60b9b3f8b2561056"
+        }
+      }
+    },
+    {
+      "name": "scan-box",
+      "category": "Workspace",
+      "tags": [
+        "3d scan",
+        "ar",
+        "capture",
+        "item",
+        "viewfinder"
+      ],
+      "aliases": [],
+      "componentSet": "721:227579",
+      "source": {
+        "regular": "721:227586",
+        "filled": "721:227612"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/scan-box.svg",
+        "filled": "icons/filled/scan-box.svg"
+      },
+      "sha256": {
+        "regular": "5426702e285e9e36801b352c19ac0937c9182da8152023d5c8ea0e862ec13a9d",
+        "filled": "d32c691dc09275d1dcb0fc555fc753f7ca90baf6ee199910bacadaef0c596707"
+      },
+      "sizes": {
+        "16": {
+          "regular": "88982ceee5ef2ad2bd9549192c5eb5df7507660763de14401d775170c7e19a6d",
+          "filled": "a86a6193ab4b5a28d1e9324e983e8c11d3f90df5e5b520502bd81d3be8ecb63e"
+        },
+        "32": {
+          "regular": "b2995c52b2f76c496ee642f94d5f15408495a1bbb7b3211973ae6ac59e0e1298",
+          "filled": "d3a7b03b420e2e89aa79c1a08e23c5445244f71b26510bfeebfb3ea02b5ac317"
+        },
+        "48": {
+          "regular": "187f7eef683342d9fb76beb0e7020143cb3d9ff5611116c98b0cf85edb6a7cf2",
+          "filled": "2699d69c991ced0713934ee824018f6c3c80c96d211ad7e253395a6fc50a9f13"
+        },
+        "64": {
+          "regular": "6b3d7ac67dd23a7a48a18ca37fcfe4ecd592ea08aa040f8eadb4981114041eb7",
+          "filled": "ae8b4e1fed277c2046cef0a696b10672ed4e1ab24adaf075f538ca49df823ed8"
+        }
+      }
+    },
+    {
+      "name": "scan-heart",
+      "category": "Health & medical",
+      "tags": [
+        "health check",
+        "vitals",
+        "monitor",
+        "pulse",
+        "viewfinder"
+      ],
+      "aliases": [],
+      "componentSet": "721:227800",
+      "source": {
+        "regular": "721:227807",
+        "filled": "721:227833"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/scan-heart.svg",
+        "filled": "icons/filled/scan-heart.svg"
+      },
+      "sha256": {
+        "regular": "631ec66dca0f15aaa7adf6cb7f44a4351315ce542cd6529fd1da79fea37882dd",
+        "filled": "f6fec8e71dcae206248e82016f2cbf144001ccee4ba8c830a07fc150a3b2f6cf"
+      },
+      "sizes": {
+        "16": {
+          "regular": "a7faae18a0796db9ee60408db074cc179bb3c090191ed0f992da805ce672e114",
+          "filled": "a7bcd916f289266fe9385f7d4773d9ca6ccff0e79e7bf05f1ac28c833a6abe80"
+        },
+        "32": {
+          "regular": "81d6c94c047d1e63525ec002d645b6757bfe507b9697196672a4d2be9011b84e",
+          "filled": "c7ac282108f29fc7227dd3665c788279d5431d272bb914ccd2d4a5514ea97030"
+        },
+        "48": {
+          "regular": "e504fe1b4bd2e052d2607d07d9219d1212cacdd84981c3687dc8a6524dae85d0",
+          "filled": "b607a463bd7357b9b3c6e58afeac2f0aa891e5b2bd46b0e72e471ddfa50230f5"
+        },
+        "64": {
+          "regular": "d6759f91632093451e4804be1f1ac63ac5868bf1745cc7b66ea1ae5d25d96045",
+          "filled": "c66444fad67427b23c5fbe1fdd3e34a071494d178e4a4bd93ed0f49bbe17d585"
+        }
+      }
+    },
+    {
+      "name": "scan-line",
+      "category": "Workspace",
+      "tags": [
+        "scanner",
+        "barcode",
+        "capture",
+        "viewfinder",
+        "read"
+      ],
+      "aliases": [],
+      "componentSet": "721:228006",
+      "source": {
+        "regular": "721:228013",
+        "filled": "721:228039"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/scan-line.svg",
+        "filled": "icons/filled/scan-line.svg"
+      },
+      "sha256": {
+        "regular": "b0b23c3685fb2106492c2463eae8edcfe10f2a063408073b2dde920fc1c10d85",
+        "filled": "1fbcdb5b40b7fcbf9e695b3e925d7460693ed9b6e70c5fbb5f8f646051a0b8f6"
+      },
+      "sizes": {
+        "16": {
+          "regular": "23ea111ca5e3b2ea163861e388bfcd5086dceb88bbbcb063f632c3f56f0abe91",
+          "filled": "0e2fec4e539fec1212a52f13f4c201aba8bc8e85f72cdc9700aa72743f5215df"
+        },
+        "32": {
+          "regular": "db7c353dfc547c44428149599e053bd59f6fde0a6722ab4c07bf6fab47ac5c72",
+          "filled": "97594db58a8d2780368078c788bd15457f0857159d7d4e95d88d41c2f3a647a1"
+        },
+        "48": {
+          "regular": "d4bc2837ee233b38fbed99758af95830e68a5c9f13ec1a2ff2d5771d09c155f6",
+          "filled": "c1ecd960504a8c6cfcedc3b4e7218121e72c6e5ed50a983446be3bb78d564054"
+        },
+        "64": {
+          "regular": "e7471cce8fff4221e87842808fe2ae79226a09f15e146ea77623d952d424101f",
+          "filled": "14f9c02022f4190622e324190a18aab8b3b09b4de69e73f5a7dc6701221213d8"
+        }
+      }
+    },
+    {
+      "name": "scan-square",
+      "category": "Workspace",
+      "tags": [
+        "focus",
+        "capture",
+        "viewfinder",
+        "target",
+        "frame"
+      ],
+      "aliases": [],
+      "componentSet": "721:228212",
+      "source": {
+        "regular": "721:228219",
+        "filled": "721:228245"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/scan-square.svg",
+        "filled": "icons/filled/scan-square.svg"
+      },
+      "sha256": {
+        "regular": "7862252810604f995488c3a964b6defda5c2cf86c4fd437f7b28d98b42b64115",
+        "filled": "79da41aa72291ed030cc727af04d8e80b6b927e6592d7a53210552aca0405810"
+      },
+      "sizes": {
+        "16": {
+          "regular": "db5301a8c81a475553faadb9462720cafa1cb458e8ac634a29bce0b9689f1cc8",
+          "filled": "835f0de238e11fa89c48bb2f6dcdf91ca24bd7778fa7345d03ce7b9eb35b9461"
+        },
+        "32": {
+          "regular": "78eb1743b23215fa555c20ad91cb00c79ebe22300cec954c20d14d88cfda5cd8",
+          "filled": "1aa40da1304c0520faca578ecfff46d73e685eb70cc78dbd90273e727a82a5b0"
+        },
+        "48": {
+          "regular": "d2d160d7a103e84c441c6e2dc1b6306fd4a3b3ba584e35359a00e37d35f2723c",
+          "filled": "303e689ede926aa3f1b8eb03231e3a40bdd32526e736aa0a6d0ee908270a71cc"
+        },
+        "64": {
+          "regular": "398f87082c7f492593b0a80e309864be1f6d6987c720ee653cb3f0f6485ec87d",
+          "filled": "a89ac346d2c46dec67e816e17b6dc0bb312c73a55a3a85e170ed6168467f57b7"
+        }
+      }
+    },
+    {
+      "name": "scan-text",
+      "category": "Workspace",
+      "tags": [
+        "ocr",
+        "recognize",
+        "capture",
+        "document",
+        "read"
+      ],
+      "aliases": [],
+      "componentSet": "721:228418",
+      "source": {
+        "regular": "721:228425",
+        "filled": "721:228451"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/scan-text.svg",
+        "filled": "icons/filled/scan-text.svg"
+      },
+      "sha256": {
+        "regular": "37e4df9c0c511399cd2265e8b6ca27b712bb13aa18067c43172c031d45db06f9",
+        "filled": "f2e1f4ffd229014ff84a44b5bdff925b021b2f4109329d526d4679dc0a17d170"
+      },
+      "sizes": {
+        "16": {
+          "regular": "a96990c84ce4bf5254452eae992a01da994c714147875797521813b892d424a2",
+          "filled": "6ed781614faa2bf511f70bdc4d451ef55b2f0b9222ecea9c41ca6a4d043d0d11"
+        },
+        "32": {
+          "regular": "187c88efbb7b86b3a6b2e353f87cd4b7d5f9934333c977a2be29947ad41c75f1",
+          "filled": "4926c15a3961c330811766807403ac066985bb71d63082e4edf44f34b72d1968"
+        },
+        "48": {
+          "regular": "12f6873dec931ae44cbbb9a135d10c76392b5862818a5a317d3f51040418453d",
+          "filled": "f449c6efea1e2e143c54ceb28ddd5ccef063f5caca1cff83fafe585fe95a227b"
+        },
+        "64": {
+          "regular": "4c3624db1ef285d0fbeb7d9b15be362bcfa23271949d33ab5378871e1f758731",
+          "filled": "945b29f6edd231259bbd12a36b25a5f8ddfacef07ef722198b7b7bcd3ba9346b"
         }
       }
     },
@@ -96950,6 +100050,156 @@
         "64": {
           "regular": "c27c64b0c5009553240c7b0072dd88f14f23bc7814d092c82765e62c32d9c1c0",
           "filled": "36d4bab4c50131b5848f43a6f791f50927a65c71c66afbd7ff1c563394d2713e"
+        }
+      }
+    },
+    {
+      "name": "scratch-blocks",
+      "category": "Workspace",
+      "tags": [
+        "block coding",
+        "visual programming",
+        "kids",
+        "puzzle",
+        "code"
+      ],
+      "aliases": [],
+      "componentSet": "721:228624",
+      "source": {
+        "regular": "721:228631",
+        "filled": "721:228657"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/scratch-blocks.svg",
+        "filled": "icons/filled/scratch-blocks.svg"
+      },
+      "sha256": {
+        "regular": "74e0ac9ad93a082ece1501f229739673276e6d502aacfe37d52ecf685d8b6dab",
+        "filled": "a9977dade3bc278c9fca79be284b8d426bc630ccb429ba16431176891ab9d855"
+      },
+      "sizes": {
+        "16": {
+          "regular": "cfac701775b84f845d327f9779a3cdc67a6baba008607ab869cc034ab51f5ef5",
+          "filled": "e69ed68f15e0d9f18493370c85d72ebe8f21d936371b4644f9816a07b1bb016d"
+        },
+        "32": {
+          "regular": "3113ee19dcf9e7199d22938a828937a6656741823587c03577cc1f165bcbc925",
+          "filled": "6c5747ee80acc84d9496fb7ae1563c977e3b9756fa4a29a6bc231fd68017e7b4"
+        },
+        "48": {
+          "regular": "98490117eacb44d38dcf9e3b137fda30cb35e93636fb3faca0e61ae3bc5adff7",
+          "filled": "0075e8a7eef822d015e3737de7fe0d28d8e5bfbef42e40c71855470a834f70c5"
+        },
+        "64": {
+          "regular": "f7c408acb68efdf6a40aeba182db6d0cd3d52c3d34a3fa7a79f33c0ca4379a7b",
+          "filled": "06767bfc268dfb0517a82b3b6360b70c316ca58d7bda52d3ea2fa3fd67c7ae74"
+        }
+      }
+    },
+    {
+      "name": "screw",
+      "category": "Professions",
+      "tags": [
+        "fastener",
+        "bolt",
+        "hardware",
+        "thread",
+        "fix"
+      ],
+      "aliases": [],
+      "componentSet": "721:228830",
+      "source": {
+        "regular": "721:228837",
+        "filled": "721:228863"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/screw.svg",
+        "filled": "icons/filled/screw.svg"
+      },
+      "sha256": {
+        "regular": "894c68a0511c0c99733d6f2a85f94a01cca3adec1bacd81c183d1867284b13bd",
+        "filled": "d6048cf6b7ad48fe181e294e2547466590bd0bcde8e0bea9c1ba18bd47c805dc"
+      },
+      "sizes": {
+        "16": {
+          "regular": "cd66967f5a052477e6da82b6a5a7b6c1d4475b138534960927adb4aa5b8b0823",
+          "filled": "54753278b1f5ace9f068bf7a4b2b715925b584d4f0eee25f3d60c56c19e9445c"
+        },
+        "32": {
+          "regular": "27636d8a853737e9424872a764b4be4dc053a271a444e22df85f75a86b035182",
+          "filled": "3dd9b7ac4cf26d1f27a5e0c55223710da2e0d3c9b3ee03958ee2ad2f57053711"
+        },
+        "48": {
+          "regular": "a6b4a4235c628fd7f20c8c23eaacb8e5eaef6a53c471ad6c3e16097cc04c121f",
+          "filled": "dd668f98febc2b711aa6b8b9fb832b1b1e55eac16b81c0577268f41a403bfcaf"
+        },
+        "64": {
+          "regular": "e480969758206658a965581e4e5dd4fe1f986212e0f70f1474fc02b773af9110",
+          "filled": "695b37faf31200caabf30450c84b06d627ab7a369e067bc451d4cf5cf946094c"
+        }
+      }
+    },
+    {
+      "name": "screwdriver",
+      "category": "Professions",
+      "tags": [
+        "fix",
+        "repair",
+        "tool",
+        "hardware",
+        "maintenance"
+      ],
+      "aliases": [],
+      "componentSet": "721:229036",
+      "source": {
+        "regular": "721:229043",
+        "filled": "721:229069"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/screwdriver.svg",
+        "filled": "icons/filled/screwdriver.svg"
+      },
+      "sha256": {
+        "regular": "b36540e372ec744f3d6bc778101f81a735f7ae849973af4d4b133d3693c51725",
+        "filled": "b88f6e7c1f212f21023d6fe855687d68f0db9808e3976921b7aa6b2147a112c8"
+      },
+      "sizes": {
+        "16": {
+          "regular": "a0c33066ffd279263875e362403896d1e6514f35a43bf40f73a5ba6143e07ee0",
+          "filled": "51d0a7f215ef8eba6ebe43174e62c59cab6138d170b874893d6ca441c0665e46"
+        },
+        "32": {
+          "regular": "fff1603d2940516a59680c0cb8507624283f5c33537d741e16e94ccfc7ebada0",
+          "filled": "ba3a3d9fd116acf2db1590fc3fbda94e87abde37438c6b2ded905e8277df3c90"
+        },
+        "48": {
+          "regular": "72c6494569b9ff79f9ef9126522dc33a256be28b34cd1a7529a621fe1f749594",
+          "filled": "d12349aa3bacf5c5b5e6e90d70bd9707bbb516996e2a4e3a7bba42d69b089696"
+        },
+        "64": {
+          "regular": "75fd6a89bfa307c307ee42f3c240050aa224c1ac9a60b8d27344fa3eff6bfca0",
+          "filled": "7fb038ec9ccc47ee52cf04c810053865715b4eacf3a11e42af4914ecd1ee8f08"
         }
       }
     },
@@ -100752,6 +104002,56 @@
       }
     },
     {
+      "name": "shredder",
+      "category": "Workspace",
+      "tags": [
+        "destroy",
+        "paper",
+        "delete",
+        "confidential",
+        "shred"
+      ],
+      "aliases": [],
+      "componentSet": "721:229272",
+      "source": {
+        "regular": "721:229279",
+        "filled": "721:229305"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/shredder.svg",
+        "filled": "icons/filled/shredder.svg"
+      },
+      "sha256": {
+        "regular": "119e0940ca94618b63cb5a9dd2d5c7b56cab5f41c73b7d0bbecf1a618dc226d1",
+        "filled": "9d322deff8fdbba550e74c291cb654697698a4c21acfc49fa200232a2d2671a5"
+      },
+      "sizes": {
+        "16": {
+          "regular": "5352e6fefad35665b908320840defd4708fddfca879235cb5d94b55eb49ffe61",
+          "filled": "4ee1922010b9b2157dcd429471c8120bf57cbec1f81587fd7e7fbe09af725277"
+        },
+        "32": {
+          "regular": "a21c944a39dea7c7b107c7940792e0cb9ffaa9801c195c0d2bc428441147f286",
+          "filled": "19a3990b546e65aff709f138526b5a21182b63281dbf2f535acf0da39d98dc1a"
+        },
+        "48": {
+          "regular": "03716304b6c9b13f78519abdc259796833b4fbf3ad202db2e838aec89bc1a1b1",
+          "filled": "9eb4fb525743c31f7eae2326dabeac0dc83208d712b0608653d7f32db0d4055d"
+        },
+        "64": {
+          "regular": "10953dd6368a031f2b1d3e8468d5a36810e551f04150bad7719330fceb11b96b",
+          "filled": "11d942eacffd91b2b455f3dd82967422427261fe755cc6138f0170f18222dfb1"
+        }
+      }
+    },
+    {
       "name": "shuffle",
       "category": "Arrows",
       "tags": [
@@ -103777,6 +107077,106 @@
         "64": {
           "regular": "e56cefe77d518244cae7331bcaf6f99af3d16b868e790b47507bd66a1d1f4361",
           "filled": "10373f553e6c84fae082fc4b4757e94c0aba931fb9f740e19375f20aeff3f096"
+        }
+      }
+    },
+    {
+      "name": "spline-pointer",
+      "category": "Workspace",
+      "tags": [
+        "curve",
+        "path",
+        "bezier",
+        "pen",
+        "cursor"
+      ],
+      "aliases": [],
+      "componentSet": "721:229493",
+      "source": {
+        "regular": "721:229500",
+        "filled": "721:229526"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/spline-pointer.svg",
+        "filled": "icons/filled/spline-pointer.svg"
+      },
+      "sha256": {
+        "regular": "e8aba8585802711f3d37816a6fcadbc75e31f6a6221d41ee6351834a5d2a33ae",
+        "filled": "d44e0fb00f7dbf643f6dbdcb7f52331c035416f90fe7121b567d094804e335e3"
+      },
+      "sizes": {
+        "16": {
+          "regular": "cd5ef8b4e22154fc8a8da1a0a4a5019d2f96519b0229c1c5d3213e235a433c88",
+          "filled": "75201f9e81dd1d47d427febe453277b854faceb88c4bf67c15749241a7f89429"
+        },
+        "32": {
+          "regular": "f2961675d5698d1c9316f3bbd7d52bd93ba236ff8dc670f1019076b2653ff04b",
+          "filled": "0796efb92c5049ac50e4a9f45c2799e3808511ef73104bfcd19b184c4a16fb72"
+        },
+        "48": {
+          "regular": "1e58a429d0ca517443a185ae51243a44b15677ef8c4a82d53f1c7f7c62d1d54e",
+          "filled": "e6d834b0fba4557df53b0e088ebaf938bc8f131155b0d52afba2198f2ea7de0b"
+        },
+        "64": {
+          "regular": "8035da9a220bd86b3175362f1a7acd40074e6c1f84a78b5140b3946563e4aea7",
+          "filled": "79e289adcfbc696f74885e807734aac7d3941c06e5f62324a610f945c3f0c3a1"
+        }
+      }
+    },
+    {
+      "name": "spool",
+      "category": "Professions",
+      "tags": [
+        "thread",
+        "sewing",
+        "yarn",
+        "bobbin",
+        "cable"
+      ],
+      "aliases": [],
+      "componentSet": "721:229734",
+      "source": {
+        "regular": "721:229741",
+        "filled": "721:229767"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/spool.svg",
+        "filled": "icons/filled/spool.svg"
+      },
+      "sha256": {
+        "regular": "b68d80cdf3920d27bb91bdcaf8b02ca501cec400c0843505375567198b1e90c4",
+        "filled": "aaf30d62cbbe0044d197519ea90a9e612c6454264aedc37131d67593c9891f25"
+      },
+      "sizes": {
+        "16": {
+          "regular": "ea30f9f4284f401cb025999a217475e6997d79d8470c9e002692dc558555cc96",
+          "filled": "27b88ff793257db9dfcef8e2cbaa9ca3f6f279cd3bb0b57d1087a85bf0aae59a"
+        },
+        "32": {
+          "regular": "970c80327cf3c06fe3602f99ad758c2bc9980faa442f34d848274845f678917d",
+          "filled": "332f48b66c1ed249edae4fe82ed397c5aa84942fb76d19f99913fc9461d35644"
+        },
+        "48": {
+          "regular": "d402e0d12ad9749cbbacaacc38d027930cedeaee78567a64b4232c15bc7f540a",
+          "filled": "170c61ed2ffafea3344d7c0432be40b2459c825dd26940cf55522f22f52eecb4"
+        },
+        "64": {
+          "regular": "1eb8eba36ac727241098f2ed596b368ac6d6931b16b57cfd7a951c38be93dab8",
+          "filled": "7da1298df21cc8cd94289cd21188486c0f5a50d7c7233d03b2a2c444f716d3aa"
         }
       }
     },
@@ -109472,6 +112872,56 @@
       }
     },
     {
+      "name": "tangent",
+      "category": "Shapes",
+      "tags": [
+        "circle",
+        "line",
+        "touch",
+        "calculus",
+        "math"
+      ],
+      "aliases": [],
+      "componentSet": "721:229940",
+      "source": {
+        "regular": "721:229947",
+        "filled": "721:229973"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/tangent.svg",
+        "filled": "icons/filled/tangent.svg"
+      },
+      "sha256": {
+        "regular": "bdfcc43baf4b16013920257809382aaccfe6c5020dff5aa22f4dc3fbb97b3b8b",
+        "filled": "543a3b53de25017244964bb68cc19aebdbaee693aba7143dc78f2b53ec92f806"
+      },
+      "sizes": {
+        "16": {
+          "regular": "ba935c29c16271906d0a5fb48d5f9ad09a25773c67eb7f2138f0057f7682f83c",
+          "filled": "ac21c181f425efc595dafa4f16b35f336e994cce1f236ccb006847e4ad680a3d"
+        },
+        "32": {
+          "regular": "d201db54184f4aceeec96e4bbcf44d9ce63ef9f884f65067662d6cf122a1e22e",
+          "filled": "bb48bf893be346855e1d318effc83e7238ff5c6c9c1028469334e15b0ed3028e"
+        },
+        "48": {
+          "regular": "72e9dd232a27306cf9198c62c36b0bff4be210a6ea06dbd4c05d2d411652402e",
+          "filled": "8ddd0795797fe88b10db415a49a7e71217adcddeb0d0c8f2c97eba8338f2152c"
+        },
+        "64": {
+          "regular": "537016ff225255bf45d224198372beeb20cd532195024f0f694559e8e1906619",
+          "filled": "c4aab0defd626eec8ac13b848e1326a7fe01b91ab01fa283e018340400b3e38e"
+        }
+      }
+    },
+    {
       "name": "tank",
       "category": "Transport & Buildings",
       "tags": [
@@ -110593,6 +114043,156 @@
       }
     },
     {
+      "name": "text-align-justify-center",
+      "category": "Workspace",
+      "tags": [
+        "paragraph",
+        "alignment",
+        "justified",
+        "typography",
+        "even"
+      ],
+      "aliases": [],
+      "componentSet": "721:230146",
+      "source": {
+        "regular": "721:230153",
+        "filled": "721:230179"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/text-align-justify-center.svg",
+        "filled": "icons/filled/text-align-justify-center.svg"
+      },
+      "sha256": {
+        "regular": "fe0b56b5e28627eb627822ba54c4e4bc84b7f2458f0c998fe28687c3319ef745",
+        "filled": "a0d8572430f9a9f0d60693e202561a5ae6e2536ee457ba43cc325ded144bc660"
+      },
+      "sizes": {
+        "16": {
+          "regular": "8dcfa6b76e5612b71f7c1412098fa15814119027d325467df215cf0f37bc52cb",
+          "filled": "17a1381586158187f5072e271ab07022190cc4ffb679a1af6787f667e7bc0ae3"
+        },
+        "32": {
+          "regular": "5d1e733dacb9769f915b36af84e97bd03da0e8b2680e66d1103ff863fdafc9e9",
+          "filled": "a90a3bb07e0b1105ba1921d01b6a624423f31676d230cd3acf5931b5ae3156bf"
+        },
+        "48": {
+          "regular": "02c8ef8d3947a329ae65675eeddb40db39d71695000b92048465993b3f48b103",
+          "filled": "0d63f56a7df012672be36aaa049ac71ec439abc96143b7e7a03da69403533835"
+        },
+        "64": {
+          "regular": "e2a8e261f5dda88779602dcd08066df26575261fbc366885f768f987e3305905",
+          "filled": "a04063636e8bc7ba1153fbba8c9352556d31fcde41f8d578de4444adc9abd8cd"
+        }
+      }
+    },
+    {
+      "name": "text-align-justify-end",
+      "category": "Workspace",
+      "tags": [
+        "paragraph",
+        "alignment",
+        "justified",
+        "typography",
+        "right"
+      ],
+      "aliases": [],
+      "componentSet": "721:230332",
+      "source": {
+        "regular": "721:230339",
+        "filled": "721:230365"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/text-align-justify-end.svg",
+        "filled": "icons/filled/text-align-justify-end.svg"
+      },
+      "sha256": {
+        "regular": "cd65ccc9d57087f3d5ade48bb0e63c265650228a6d9a2d8b0d1277ab13342a6e",
+        "filled": "bb60596bd7770f671bab9cea5bd6889a7ee681525f2586c5be55c8a8aea16b53"
+      },
+      "sizes": {
+        "16": {
+          "regular": "5d3f69d5355e02c2e146aa22a58c08c68fcc37d21820c3943addd02b8c04e8b6",
+          "filled": "6d678a8a65217032eec64b38f5f25ce5c5f6910ca5c966f2b3d76439f46cf02f"
+        },
+        "32": {
+          "regular": "f81426022f7e30e6bcfd8210410ddd153dba0b17852bdd8ce521f847d29e045c",
+          "filled": "c1ccf0db27a5a5ba18364b38947adf0529d99abbc96801d7521de8ad0b73cbc6"
+        },
+        "48": {
+          "regular": "7db379b86b069fb90db45db1fb29462747a5d178494c77dab67aeb28f307bbdb",
+          "filled": "a6c5a6f8637082e6607d79ded7b65dc0727e0862f04f65ba8ea18e5af8f39049"
+        },
+        "64": {
+          "regular": "d8530666c78bd7cb0d9e729a97c81a2b256a774abb3a9c31961c235de8becac0",
+          "filled": "d12531fd3ce8c882d8d3dd7d3c8a73c693fd486a1c70ac5e71e156562115cbc2"
+        }
+      }
+    },
+    {
+      "name": "text-align-justify-start",
+      "category": "Workspace",
+      "tags": [
+        "paragraph",
+        "alignment",
+        "justified",
+        "typography",
+        "left"
+      ],
+      "aliases": [],
+      "componentSet": "721:230518",
+      "source": {
+        "regular": "721:230525",
+        "filled": "721:230551"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/text-align-justify-start.svg",
+        "filled": "icons/filled/text-align-justify-start.svg"
+      },
+      "sha256": {
+        "regular": "abc284b44790262998685021f82f3e65f11f8046cfc69beacd806f499fb21f77",
+        "filled": "0dffee3f1b30ff3f9df2985607b8e001c1f44479217aa112d2f0c9d3451cfd11"
+      },
+      "sizes": {
+        "16": {
+          "regular": "633ce3108b9665fb438f3e6f9b8c3e664d5d18d0fe5db0985c7e7d31bade2ed9",
+          "filled": "290894f66f4ac7a523f2c990e434712e71a0f37607265ee937eab0be02d137a5"
+        },
+        "32": {
+          "regular": "cb9f1061a03dd0a7f954d234ed77d487d92c83d206966bfad328f0f727d06655",
+          "filled": "b62bee55e6d9347782bdc59147c760461d95f5d90bdc97a8464ec59ecdbfa5d6"
+        },
+        "48": {
+          "regular": "d998fff55874de1a0b71d3903798b8406f1bf923f28edb227947f5ef08041566",
+          "filled": "bcb1b374ce3dccc41d2c2a7dc20ebec71ab9ba02d2333e7204cd6ebda79956d1"
+        },
+        "64": {
+          "regular": "4e837eb522914c2af634a79640e934319c277fa27dce988630b9fe0de24a6a07",
+          "filled": "da65222aa339d0994277157a89d3da7a7cfd5bb6647c51698436943821f1feb8"
+        }
+      }
+    },
+    {
       "name": "text-align-left",
       "category": "Workspace",
       "tags": [
@@ -110796,6 +114396,156 @@
         "64": {
           "regular": "ce0860c0934f5729e8bfcb7143bb2af260f84ffbf50855cb9805192cfe9247a3",
           "filled": "f9b0ff60155ff3520c477867892facc6e15726f76f63b143d805bc77b0a8de93"
+        }
+      }
+    },
+    {
+      "name": "text-quote",
+      "category": "Workspace",
+      "tags": [
+        "citation",
+        "blockquote",
+        "quotation",
+        "excerpt",
+        "reference"
+      ],
+      "aliases": [],
+      "componentSet": "721:230704",
+      "source": {
+        "regular": "721:230711",
+        "filled": "721:230737"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/text-quote.svg",
+        "filled": "icons/filled/text-quote.svg"
+      },
+      "sha256": {
+        "regular": "508e7a1663b3dbb9b6f809eb49fbcc32b2905a93c22fc8ce8b2c7f2519d12cc4",
+        "filled": "3d0ed2e4ca2522f76bef32846f54cef9ee7af2335c02e979d37625550ad56b15"
+      },
+      "sizes": {
+        "16": {
+          "regular": "c939f954e34ba0b5ee19ef3212f23828ec3c908fec8249a0e94dee3de1585199",
+          "filled": "16bcbd315f3bd561c38810759bdd7ff3f75dddb820afdad61ea7446085e5e325"
+        },
+        "32": {
+          "regular": "5ce408e46eb8cfeb34c981654c626b710783ee33c51a259bf630b6a7bf288816",
+          "filled": "0fad7832c23e6a1cbdfaaf51b7e6235bc2f4b62260258cacd798e420665836e6"
+        },
+        "48": {
+          "regular": "108ca40fe45d2b627cff1c6ca2f0f258c7a54daa64420239ed14ad268cd5d98e",
+          "filled": "c619b16bd2eb21c06c3cd3b074c6b45a1d6f367bb51358a92579e3553630b0e3"
+        },
+        "64": {
+          "regular": "07c5effe321c9b1af7125c8c1bf25277f9f5f76fa7a13ab10296c6e75e97dfc2",
+          "filled": "23f34f28920e711e38783aacddd971eda1e3d7555d621f8abe3388a8fd4e123b"
+        }
+      }
+    },
+    {
+      "name": "text-search",
+      "category": "Workspace",
+      "tags": [
+        "find",
+        "lookup",
+        "document",
+        "query",
+        "magnifier"
+      ],
+      "aliases": [],
+      "componentSet": "721:230910",
+      "source": {
+        "regular": "721:230917",
+        "filled": "721:230943"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/text-search.svg",
+        "filled": "icons/filled/text-search.svg"
+      },
+      "sha256": {
+        "regular": "d0aae5edfccab853507ded7b0a0f3b7b0e177d208880398657d590fe7a83534e",
+        "filled": "2401dd0fe05b24f263b072e4b6bff9927aa5a637c1544482fd093ca9ec24acc2"
+      },
+      "sizes": {
+        "16": {
+          "regular": "3caa06b59d6cdbc4444a14717a8636a5c4fa50338a21350e9afecc985ccd5425",
+          "filled": "ee05c0efaa9b60a75bb4e66e5c77df63532da11e409ad7cd84d1754764a941cb"
+        },
+        "32": {
+          "regular": "308e77b391a3f86377956b73bf20dfbbfad784599b345fd4e1a0b029f53c6faf",
+          "filled": "7aec585626d6c5d2f2959a0f4b6d21b097a974a2d62b34b8c3cf734aa861db15"
+        },
+        "48": {
+          "regular": "823b56747a18d70db4c3ed9886ac5ace81c2cd855d040bbeb80872c20eec4720",
+          "filled": "196c411fc4adc861932a711ce6636a75cf8fab25d8161fb11654fc6a5df91d7a"
+        },
+        "64": {
+          "regular": "8816546c11df0db683d868f405fc6f0e5ba46e70243ceba83b7f074425bd95e0",
+          "filled": "42ce5214cd2f136aa19acd2cfd25f8e2e700da75b7060ec3d2d2fa00ee31d9ac"
+        }
+      }
+    },
+    {
+      "name": "text-select",
+      "category": "Workspace",
+      "tags": [
+        "highlight",
+        "selection",
+        "marquee",
+        "copy",
+        "cursor"
+      ],
+      "aliases": [],
+      "componentSet": "721:231131",
+      "source": {
+        "regular": "721:231138",
+        "filled": "721:231164"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/text-select.svg",
+        "filled": "icons/filled/text-select.svg"
+      },
+      "sha256": {
+        "regular": "f898e015db11ac0b3bf5eca7ae04b08441fe3a67535dfff4cd8c187f2f853fb9",
+        "filled": "0206b1962198980537736747de9924307b2fe9cc1570a2d63d891062bcbe04fd"
+      },
+      "sizes": {
+        "16": {
+          "regular": "3ac3f59cd04082b1011c02dfe1f99d3ef44fcc71a115c43da240499b758104a6",
+          "filled": "e062f471db10a6c169776d997f911e80984f9caaee0b9735f8d5594d182b6953"
+        },
+        "32": {
+          "regular": "9fca19e43004fc63b7bdbaa6bcdaeac223bd80bdbcd4a93d0cadd8264dba7aec",
+          "filled": "b88309e45867df94116cce437d5836c6717ca687ffe4eb248aa07710287b0a8e"
+        },
+        "48": {
+          "regular": "786f48549cc85b41be2f97936cc8cffbb2860e6c8a886d9b47584674c274f9b3",
+          "filled": "34eff857b2d8c27b1ca0abdf7e3b2ee9b91a6e2b30ab22611cc36fa20d2fa159"
+        },
+        "64": {
+          "regular": "323606c0094545a7c6341dcd2d8655b756409a66832c7e91d4f0fd98890165a1",
+          "filled": "813c35255bb573890d95d0f2d7b799568da80b752a138860bd539b673018e29c"
         }
       }
     },
@@ -111418,6 +115168,56 @@
       }
     },
     {
+      "name": "tombstone",
+      "category": "Religion & spirituality",
+      "tags": [
+        "grave",
+        "cemetery",
+        "rip",
+        "memorial",
+        "death"
+      ],
+      "aliases": [],
+      "componentSet": "721:231532",
+      "source": {
+        "regular": "721:231539",
+        "filled": "721:231565"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/tombstone.svg",
+        "filled": "icons/filled/tombstone.svg"
+      },
+      "sha256": {
+        "regular": "3aa7595ffe5a0ac44a6c0aeb27558167c3f93edd5792784e9deb66f9cabd6b76",
+        "filled": "665376afd66d95813aa8b612e3922352596d869f0c4b9c91da3c029c38d4f2a3"
+      },
+      "sizes": {
+        "16": {
+          "regular": "96c5b5923f03f9fe56c3014dfddd442d83b0b82d2316d6decff2aa36e3970525",
+          "filled": "9bef7329cdd007a124f8cfff3fdab95a4bc3bfbb6eb27c794304bc3ca260fda1"
+        },
+        "32": {
+          "regular": "643cfd57cd89f7360962e18d664e25c410490141b6b980039e2ee705d1300e10",
+          "filled": "0157be16f82836346dc6968f09256f4d096f8cdf6adffc13d2c64bbdb982a8bd"
+        },
+        "48": {
+          "regular": "24144d2565c6605f72dc95d4dba95d9a941974daf6659ad8ee0433011d9fcd59",
+          "filled": "dce6fca55ac7858f260e26a45e3ea5aac78850f559f50593a431af538d27b206"
+        },
+        "64": {
+          "regular": "038dc60cf27c14f2ea2b58e7f9c05d1efea6a9055d6f96f82175b19f5960093c",
+          "filled": "cfc52e8fca9ba9eeb2a03559e737136532406e06a2700d91eef5f2832db09b3c"
+        }
+      }
+    },
+    {
       "name": "tool",
       "category": "Workspace",
       "tags": [
@@ -111772,6 +115572,56 @@
         "64": {
           "regular": "ddb63b198f754d0c75ac2947012e4a6d14f3b7b639eeb86ec80767e0a2a8fb53",
           "filled": "6f3c0ef118add0ed90a131bedc66992c6beec032c5760564cafab4cec98d1bcb"
+        }
+      }
+    },
+    {
+      "name": "torus",
+      "category": "Shapes",
+      "tags": [
+        "donut",
+        "ring",
+        "three dimensional",
+        "ring torus",
+        "solid"
+      ],
+      "aliases": [],
+      "componentSet": "721:231753",
+      "source": {
+        "regular": "721:231760",
+        "filled": "721:231786"
+      },
+      "keyline": {
+        "key": "Horizontal",
+        "width": 20,
+        "height": 16,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/torus.svg",
+        "filled": "icons/filled/torus.svg"
+      },
+      "sha256": {
+        "regular": "e2cebc52f39ac2739211319c93d1636e84a8f1a27798c487f469045056d6d918",
+        "filled": "172e1a1608f91b71408bb1f672bf52fadda9e4e5aadf5fe6cac1dc5eb8096fc1"
+      },
+      "sizes": {
+        "16": {
+          "regular": "5821a9d1d745f52917833e8d5c001f4c6f2f43668686ff3661de45e86ea2304e",
+          "filled": "3ca2f4ad922bda19e1005c063d276f6436337ce2c256e1ec0a2bc783ce56ab8b"
+        },
+        "32": {
+          "regular": "29fb5781aefa8a93a98c9649efb72788e2c553855493c118f729a8a883540e02",
+          "filled": "2af080c0dbb07651820d43e5c67ca8aa0fb6aa4b5e411d590876d8a71ee52006"
+        },
+        "48": {
+          "regular": "f978c57fc6f1300ed4b18aceeae795e257e5d6cca08c6113aeb645eb1903e77b",
+          "filled": "348c500d59bcf43f48ca71be23eefc6914a895bf7d7bc981b10deb83f0fafedb"
+        },
+        "64": {
+          "regular": "0b93edff351c3e4cac3edaa3057645e34e8ad1a15e2010d6254977a1831e781c",
+          "filled": "0022571d6aa173844144b4f084b6f9113d8a2084f72085f84fc996b1bbabb7a1"
         }
       }
     },
@@ -113718,6 +117568,56 @@
         "64": {
           "regular": "ad967021631317a6eacf3e27b5f91107a5213f088f71eb998f41dee401289c24",
           "filled": "22af8176590f4d20fa94242a01866cae1c815c8463bf5c52a32b82c8e412ff64"
+        }
+      }
+    },
+    {
+      "name": "type-outline",
+      "category": "Workspace",
+      "tags": [
+        "font",
+        "typography",
+        "letter",
+        "outlined",
+        "glyph"
+      ],
+      "aliases": [],
+      "componentSet": "721:231959",
+      "source": {
+        "regular": "721:231966",
+        "filled": "721:231992"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/type-outline.svg",
+        "filled": "icons/filled/type-outline.svg"
+      },
+      "sha256": {
+        "regular": "3f34af54e1f67e7ea162fb82ebb4b96dc971bc168a3966ca82b92540b4622652",
+        "filled": "188bef3962b7da9c413feae406439169919fce114bcbb9b411ba1cd7ce12c7fd"
+      },
+      "sizes": {
+        "16": {
+          "regular": "566d3cf07aa2bfe2a1ae4a1da0c113e28f73abe34a0c9fc8f4b008bb9d284dc6",
+          "filled": "f4ff302bba7817229e82c36c29c114c13dccf45ff457aecad976ab5bfbfb302b"
+        },
+        "32": {
+          "regular": "daf193abc615fc544e7a830c60231d86295e938c099540e5c011f381a3d44c65",
+          "filled": "a0b10cd0d2c5cf449d7ffe0125d503af3ed0cb05595b2f4a1599ecfdc08c05ee"
+        },
+        "48": {
+          "regular": "ad0866ea549d6b9f3a9078342654a140f2482b0588a696ac5f56b85b0e37563b",
+          "filled": "c149eea0a33393124e57148fb00d5c191e610a80ef4d0e090e43c63f153c106c"
+        },
+        "64": {
+          "regular": "9dc54d6eea6e60a3eb34fe131dc89082c7ab368dde1e1fcf191ff749fa998c51",
+          "filled": "258ca776a268672c41c209735ff8edb7f234a01d2e5e80ab45153c871464bd2c"
         }
       }
     },
@@ -118462,6 +122362,56 @@
       }
     },
     {
+      "name": "webhook",
+      "category": "Workspace",
+      "tags": [
+        "integration",
+        "callback",
+        "api",
+        "automation",
+        "event"
+      ],
+      "aliases": [],
+      "componentSet": "721:232145",
+      "source": {
+        "regular": "721:232152",
+        "filled": "721:232178"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/webhook.svg",
+        "filled": "icons/filled/webhook.svg"
+      },
+      "sha256": {
+        "regular": "2d63fe3b0c803c5e10d7ea01ebf0c701c820feb088edbfb4e285c1de3f4fe89f",
+        "filled": "46dfb21bd5aaac0bcc391084cfeeb05616c7567a31bf6cb3b3589310263c6142"
+      },
+      "sizes": {
+        "16": {
+          "regular": "feb47a8e39f6e034193322d6d0f94542ca98d11391a50b231ef5ce5aca12c4d6",
+          "filled": "bfa56b90c40d44c976466e68c63788817d5bedf80dc30e8619600aba9ceab663"
+        },
+        "32": {
+          "regular": "efb7b3408435f624dd5787db8d9e6a34c66f4140fa8b023529b7096fc47ecb9e",
+          "filled": "911e0c8e358c3928372faf8dd815c12015f0670bbedaf166ee7986811f9e4fe4"
+        },
+        "48": {
+          "regular": "ffd6fafb36a4e448859b63320a7d2b2f79d17741c3c233c516899d5a5c5251ba",
+          "filled": "412a11e620c1ec3d5de8a8dba4e78173471e9184d7a4a475d4259357a771a12a"
+        },
+        "64": {
+          "regular": "2404a5a6845c3274653dd8c91844bb9a9478987f9822774affca69c3999501f0",
+          "filled": "4e4ce2ab4ae8f1aaa63b0837f2b944dd5e1804483173b166f58481a65eda148d"
+        }
+      }
+    },
+    {
       "name": "whale",
       "category": "Nature & animals",
       "tags": [
@@ -119819,6 +123769,656 @@
         "64": {
           "regular": "af2a585ac43e60d87c60d1d07bdb8c1c502fe99b72e2f17ecf4b8ca09298e798",
           "filled": "3c64e143a20da58d076a583514122f3a4bb6765bd9614036cb767670dcfea4bf"
+        }
+      }
+    },
+    {
+      "name": "zodiac-aquarius",
+      "category": "Religion & spirituality",
+      "tags": [
+        "astrology",
+        "horoscope",
+        "star sign",
+        "water bearer",
+        "january"
+      ],
+      "aliases": [],
+      "componentSet": "721:232361",
+      "source": {
+        "regular": "721:232368",
+        "filled": "721:232394"
+      },
+      "keyline": {
+        "key": "Horizontal",
+        "width": 20,
+        "height": 16,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/zodiac-aquarius.svg",
+        "filled": "icons/filled/zodiac-aquarius.svg"
+      },
+      "sha256": {
+        "regular": "9b8e5d9b2e9c1fdf480a935ec37d210223d66411ddc247753860caca0cbe193c",
+        "filled": "d7b5e6fb319ab6473c9273bfa2af240992b5ffff9b8fcb1f3d29c9fe8b8a26a8"
+      },
+      "sizes": {
+        "16": {
+          "regular": "1a301aee57c71efe7cadd7891d1db487d27550f1ebd79053f016f13e894f809e",
+          "filled": "dbff4b1edc0866ac8b304294e35bc4e081af45d89521665d83f4d666121771e2"
+        },
+        "32": {
+          "regular": "d43f47bd4eb9191c31ad271703682393976acf387626ffe15b13e3a6b7a6ebc6",
+          "filled": "845ce5ee0265a9ae665bfbaf80e6e673583cd3e1321268333ff7e66058d70a23"
+        },
+        "48": {
+          "regular": "b4074c01bc6e18a0b208b1b62ea98528bce1af12fcd437ddc567f5daa44cee2b",
+          "filled": "5b0c97f61e8446c2763ff10967db44bf13baa55cc8562af25e7c4a82c4673527"
+        },
+        "64": {
+          "regular": "66c33c733b47b5e44035a4667a78f4c9abd708bb57d235f2da149ec5a08e543b",
+          "filled": "ad794c39cbb3602dfaf101dac973fd4156b5d08751586dd941e67adc6003c428"
+        }
+      }
+    },
+    {
+      "name": "zodiac-aries",
+      "category": "Religion & spirituality",
+      "tags": [
+        "astrology",
+        "horoscope",
+        "star sign",
+        "ram",
+        "march"
+      ],
+      "aliases": [],
+      "componentSet": "721:232547",
+      "source": {
+        "regular": "721:232554",
+        "filled": "721:232580"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/zodiac-aries.svg",
+        "filled": "icons/filled/zodiac-aries.svg"
+      },
+      "sha256": {
+        "regular": "1d278c20e96fd91943ec0ce9e2a39e8bb045ccc1bd9b2799b8252d03a12607cd",
+        "filled": "12d0fd9f13fa9f112384cb49560b2e598d33f6a4299398008585087a0dcec006"
+      },
+      "sizes": {
+        "16": {
+          "regular": "e877ff67bcdacf155cd568f1113b4e4754597b30826897ef0812dd21e87c7563",
+          "filled": "fbe380c5b4f55e40ca0bec896efe65020a479220fc5b6dbab1de85e315dfb237"
+        },
+        "32": {
+          "regular": "c3708ce3100165d5a6c6bc0b725dc5798b6277e813645512bb3274dbfedcac89",
+          "filled": "7c47ae3e6b53bf4922a82586da5dc902400123512431b68984d997a83ca8670f"
+        },
+        "48": {
+          "regular": "e39aef61bdd262ebf4e12774de386b735a5af3428f79bc77f3e3aace040c5715",
+          "filled": "ceaebc81a1daf6a72ae327ce21741638b2c1852310cb740a413d9f06da81be8a"
+        },
+        "64": {
+          "regular": "cbf9785839e313461a24a55b812fcc1366399ed6e30c73f64d3e867ff1506995",
+          "filled": "e2e5b7bf733278ff5950ec7be81cf04c6c2e15d2d4924a021559f25658ff54ad"
+        }
+      }
+    },
+    {
+      "name": "zodiac-cancer",
+      "category": "Religion & spirituality",
+      "tags": [
+        "astrology",
+        "horoscope",
+        "star sign",
+        "crab",
+        "june"
+      ],
+      "aliases": [],
+      "componentSet": "721:232733",
+      "source": {
+        "regular": "721:232740",
+        "filled": "721:232766"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/zodiac-cancer.svg",
+        "filled": "icons/filled/zodiac-cancer.svg"
+      },
+      "sha256": {
+        "regular": "67675b2011993a3f5ecf68e4103eaa7e38f1e78fb0352e91c7496ea50a5054fc",
+        "filled": "793e8fb2f08ca80d723e73207765bec3bbb347dc381791da50a429df1c60f5a0"
+      },
+      "sizes": {
+        "16": {
+          "regular": "cd7043af21a0796d839fe0a30dfdd9835dc07d62ea1bb01253494513d5df1157",
+          "filled": "c19610a4ed328836d60f012add5fd64b6441cb6087517ab09d7eb07c390ed5aa"
+        },
+        "32": {
+          "regular": "7ad13252a26cf322a3ea4dcac43f16a700b0fc7c88e961833c67634849244319",
+          "filled": "487e2ddcf13fbe94ff39fd2e23ba3926846900d227ea8d709b3f56414644072f"
+        },
+        "48": {
+          "regular": "ba796ee0e0495d7e2dd6ee7c2cbdd66d788f39495e547388c44fc826eddb8909",
+          "filled": "c91d3410783c9d3a33b268f1f1beb3bd6957721caeb2e97d40c372f16941f377"
+        },
+        "64": {
+          "regular": "56d2c0a96d9dd70341c37a6753f6317afc871ac239dc7e9f6a43c222115e0129",
+          "filled": "deb2ec4083e4f9ea76c6b3dabf6552778161d5c8d4c37bdf8ba13b1b0863616e"
+        }
+      }
+    },
+    {
+      "name": "zodiac-capricorn",
+      "category": "Religion & spirituality",
+      "tags": [
+        "astrology",
+        "horoscope",
+        "star sign",
+        "goat",
+        "december"
+      ],
+      "aliases": [],
+      "componentSet": "721:232919",
+      "source": {
+        "regular": "721:232926",
+        "filled": "721:232952"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/zodiac-capricorn.svg",
+        "filled": "icons/filled/zodiac-capricorn.svg"
+      },
+      "sha256": {
+        "regular": "c6f53a7fe97053fbed9fa3e5eabdf57510fba8dc5ae6691f7a9a2bfe1ade53eb",
+        "filled": "ab85b9869342d3dc3d076bbe210918bbb0026cc8557deebcda5f1bd675c72443"
+      },
+      "sizes": {
+        "16": {
+          "regular": "db78e3d3691aa2480ca201412e2211faab0e5d105bc6941256c05a86054a5823",
+          "filled": "d4ed986b0a33a02c90ebf4a54be3cf5bd50aad9e6e8e84440738863a05c21cf7"
+        },
+        "32": {
+          "regular": "25e1923919b2ec843f23b3479fe64aba58e5cb5ce52f31e4bf9adf8fed5bf5a6",
+          "filled": "65d69f204c8ee7f48d78802ce8fb54384d0de4c6d36deca194a2e196b5daee98"
+        },
+        "48": {
+          "regular": "45ef493ab86d72554060fc3502e084c904f7e3b9d651f20ac3593614ecc72cc1",
+          "filled": "89d8ec513442ec0caf39e9b55d37a3a49fe156f3a32d7aa27c3bc61d083fbcb5"
+        },
+        "64": {
+          "regular": "261667406e511d6cfcd214c06d293581dca7f6b355f7352b253cd5a8ed65eb24",
+          "filled": "f7f298fada49fcbec1e0f9cdc470e9143ddebce7f20d15996976a24650ac0fb2"
+        }
+      }
+    },
+    {
+      "name": "zodiac-gemini",
+      "category": "Religion & spirituality",
+      "tags": [
+        "astrology",
+        "horoscope",
+        "star sign",
+        "twins",
+        "may"
+      ],
+      "aliases": [],
+      "componentSet": "721:233105",
+      "source": {
+        "regular": "721:233112",
+        "filled": "721:233138"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/zodiac-gemini.svg",
+        "filled": "icons/filled/zodiac-gemini.svg"
+      },
+      "sha256": {
+        "regular": "0ab38b2a551ddd0bc12a7b55797464d3006431805624addd8fcdb3fbde41206c",
+        "filled": "7c173d9c640795df6b912260dd8f84650f91d39ada2afb9c296cd4d1c4332a4f"
+      },
+      "sizes": {
+        "16": {
+          "regular": "44fe40d5452183e3bff970d5cf4d625d6af0d2a25e469e6d7de4066d94efffcb",
+          "filled": "17bafced31cc1bcf1f918d4a87d79f14afdf170f1ac7e762b227d91e04613972"
+        },
+        "32": {
+          "regular": "0ea130ff96696d301cbe083102dc0f9d6652e294362cec74c39fd45d58d6bca1",
+          "filled": "110752bf872413ba0e42fdc68ef3340fdb5ee016d5411288ed7a666f44a880af"
+        },
+        "48": {
+          "regular": "d6dbf605cb2b0b15181c87e08f5f522a879eb9a272ca789240a0fb98f6c1ff64",
+          "filled": "2d32a65feb93010eb1a4693b0e62eef88888981a8a7094111646918a9bdd4ee1"
+        },
+        "64": {
+          "regular": "883941b6fffbb54eaad09c6d3d3edacdd9c5a5c16f15c2230a47a3b2ad0b5674",
+          "filled": "7cc0b2f15a6ae0dc8d22589821a96517fc78039710706b2b0c2faccb10cd9b7a"
+        }
+      }
+    },
+    {
+      "name": "zodiac-leo",
+      "category": "Religion & spirituality",
+      "tags": [
+        "astrology",
+        "horoscope",
+        "star sign",
+        "lion",
+        "july"
+      ],
+      "aliases": [],
+      "componentSet": "721:233291",
+      "source": {
+        "regular": "721:233298",
+        "filled": "721:233324"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/zodiac-leo.svg",
+        "filled": "icons/filled/zodiac-leo.svg"
+      },
+      "sha256": {
+        "regular": "302cc4bf94332a4cae36a6b5bc10138435ddfddae79cc4998b79aaa1a994d575",
+        "filled": "274c888de13432c3f1f016f82648f86596b79d73903a2d725e7d461630dad48c"
+      },
+      "sizes": {
+        "16": {
+          "regular": "9a7e5108a57a65794b105815f6a5f3bf0c36f6bd841b3c88f9a63fc42877b5c1",
+          "filled": "ed831eaaf528b865b483e20342dd4812486708d25655fd87acc7708290c29f61"
+        },
+        "32": {
+          "regular": "8a4c80186f69cc70afa50a013c9b6e0acd1314f5946043364f938b23c5e7395e",
+          "filled": "321919000f1478ea108c9676b7f199621e3ce444b556edd6df5652b328b80b8f"
+        },
+        "48": {
+          "regular": "a27d7c6860df717e9d606df30e14b74953eb7be0555e1fe2865ec7201bd01822",
+          "filled": "acc74e377ec0485b2bea8f30941c51f23d0e742724bd7fc647b2b4c01e0c8c25"
+        },
+        "64": {
+          "regular": "095ea5472746be77b6b92ec6bc860b0a1f5d64eaf5e08dfd4ff0781c34727f1a",
+          "filled": "012c7818e71119b1a4998e4c2c7c61c3dc6bd737647edfdbb1ee9d50334e1612"
+        }
+      }
+    },
+    {
+      "name": "zodiac-libra",
+      "category": "Religion & spirituality",
+      "tags": [
+        "astrology",
+        "horoscope",
+        "star sign",
+        "scales",
+        "september"
+      ],
+      "aliases": [],
+      "componentSet": "721:233477",
+      "source": {
+        "regular": "721:233484",
+        "filled": "721:233510"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/zodiac-libra.svg",
+        "filled": "icons/filled/zodiac-libra.svg"
+      },
+      "sha256": {
+        "regular": "32c5b4ac81c3257dc8938d22f079e41de59abefa7b77c4d646f206e6621fe4a2",
+        "filled": "cbcaa2c9a44c7fd055ad9fa8f8f2596772a4161dce322e1a34e9e85facea3d7a"
+      },
+      "sizes": {
+        "16": {
+          "regular": "218810a82b9a49aa565c9650d20e4c38340374c6155b94f8888914dd4591278a",
+          "filled": "1f839868c9863c82bb77880b0d8e45c5c50350f3afb10d1bad95e016be1a3de3"
+        },
+        "32": {
+          "regular": "bbada118cb289f45e6a8a4f3cdd83e0606d3671bd53d15514bdf71027f077432",
+          "filled": "7dcb672c944ed38fa218c71e4b900796a5a86df35c76af49817e9c604266e78a"
+        },
+        "48": {
+          "regular": "2cabdbb394c4681a8c731f2d932fbe98289494e29ffe4a8e220949539c8eb6b8",
+          "filled": "855111380e0de809ffdc92e805163c7fdf2f7c77132cef2a94847a67d24142a4"
+        },
+        "64": {
+          "regular": "23de6effb7565187fbd8bd682faa9dfbdfde16e5ba34cedf691acfa269bbc415",
+          "filled": "e09e5dcaf27faf18d73efda7d5118ac3b00b3c2842431dff8a59a32471ae7111"
+        }
+      }
+    },
+    {
+      "name": "zodiac-ophiuchus",
+      "category": "Religion & spirituality",
+      "tags": [
+        "astrology",
+        "horoscope",
+        "star sign",
+        "serpent bearer",
+        "thirteenth sign"
+      ],
+      "aliases": [],
+      "componentSet": "721:233663",
+      "source": {
+        "regular": "721:233670",
+        "filled": "721:233696"
+      },
+      "keyline": {
+        "key": "Horizontal",
+        "width": 20,
+        "height": 16,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/zodiac-ophiuchus.svg",
+        "filled": "icons/filled/zodiac-ophiuchus.svg"
+      },
+      "sha256": {
+        "regular": "1cc7d967ec4fff3a5914baed27b9be8dbd2cb5bd816bc57b3923e2ea1406a57a",
+        "filled": "36cd2751af0e00c0580edeaf77f870167d3a796507398270837b1f478b6671b1"
+      },
+      "sizes": {
+        "16": {
+          "regular": "c3bcbd781aa1f7f156f1dfd5e8a3193f0b00768b6d4414aab5edc140a2b063e8",
+          "filled": "d806423c4fc952d749a0b933c7a71d7de917689116d57b4096319ba20a0ce5e1"
+        },
+        "32": {
+          "regular": "b381e87a81cdff839da708858ba9d800b7de4203ecba0a2c16780abdbf67956f",
+          "filled": "585c7d104f7525aa9fa0834f6d6bb4d80b3c9f06272089b7fae34a83892a6e74"
+        },
+        "48": {
+          "regular": "be1fe3945be5a3693ae80b197df4e31db6462192eae3cb64b492872e16cd5641",
+          "filled": "4bb52fadcc2c6aeb9ca3de2205a375326d17b6648eb0377a6760274ad4b8e843"
+        },
+        "64": {
+          "regular": "244c206700cb54daa43ad32d9bb49d809601e71c4bf5585c60f941c17cba4abe",
+          "filled": "9487f1200c4499e225b1f156fb46a915218e855bdda0a10a03537cbe7eddc30b"
+        }
+      }
+    },
+    {
+      "name": "zodiac-pisces",
+      "category": "Religion & spirituality",
+      "tags": [
+        "astrology",
+        "horoscope",
+        "star sign",
+        "fish",
+        "february"
+      ],
+      "aliases": [],
+      "componentSet": "721:233849",
+      "source": {
+        "regular": "721:233856",
+        "filled": "721:233882"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/zodiac-pisces.svg",
+        "filled": "icons/filled/zodiac-pisces.svg"
+      },
+      "sha256": {
+        "regular": "6e605c9b4bba49382a14fff94aa12112b171625d3f1e6b9b4dfa996cef4a5cfc",
+        "filled": "686586133fbaa0969c68c962c44df35fd173efc1ab401e56506a1d4d034cc0c8"
+      },
+      "sizes": {
+        "16": {
+          "regular": "69a3caed37aa4046770bfef7033e1441c322ed7ec2b003993e549eed1b3559ba",
+          "filled": "9ae4558e89080f9078e580fc6daa2b903ce78a5d558cf73fa68739392120dbeb"
+        },
+        "32": {
+          "regular": "6076d8ea98ee5447fb9388f86cbae49a0f46aeb22504408794b57b97ccdb4500",
+          "filled": "00e87e0a5e646a72936bc594792000ab8fe25bc9df22582f1883ffed4717a92a"
+        },
+        "48": {
+          "regular": "1bfe6a74391ea5932bbf40d09cc0ae1312ed306245b745227754bc463838fa2c",
+          "filled": "02c6973d460c07ca3bfbec5b408d581b21bb3798647c5453a60ddd578c115c97"
+        },
+        "64": {
+          "regular": "4649231bf2b4160f60fb6fe6c6bbc9fda449149e1ba3670d4f298c684a391b0f",
+          "filled": "2be18e7328c14a8762a260afe094f978901f603c0413a49089615ec64ed377f1"
+        }
+      }
+    },
+    {
+      "name": "zodiac-sagittarius",
+      "category": "Religion & spirituality",
+      "tags": [
+        "astrology",
+        "horoscope",
+        "star sign",
+        "archer",
+        "november"
+      ],
+      "aliases": [],
+      "componentSet": "721:234035",
+      "source": {
+        "regular": "721:234042",
+        "filled": "721:234068"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/zodiac-sagittarius.svg",
+        "filled": "icons/filled/zodiac-sagittarius.svg"
+      },
+      "sha256": {
+        "regular": "70e7355299bd73af53e869687b270c996462f86e163ee9951fc1a391214573f3",
+        "filled": "5648ef597e25efc007d29c8273fd0096f181b5c29233f4c635dab21ff93995c9"
+      },
+      "sizes": {
+        "16": {
+          "regular": "50623a5db52456fa0ef149a56bb587beb3649cb542ebb46d4e6a4272132058d8",
+          "filled": "f1f5c79d7a308c499903b54ae5333198543cb40a4a1d38605d8e69aacc093ebe"
+        },
+        "32": {
+          "regular": "ce8e1e4505999e64c4a133d3bcde124ec888f9b88c2b542f3ecdcbbf13fad31c",
+          "filled": "3176d960cfb7e7ca99fc2db7c30f76bfa0e2f3980888bf4c5aa9610a3627b960"
+        },
+        "48": {
+          "regular": "a7dc5effbf5cecfb0e811e2159ba6eec45a29f89c88aad63d707ea24c0dc03fd",
+          "filled": "5cfca44fd6b45107ae7d1d7e0319a558b2f6ef759128780bb24bc578c9869642"
+        },
+        "64": {
+          "regular": "0a550adf00ad2df3f0c2b97502e256e5adb7084fcd89150ab5b9a3f6927dc9b0",
+          "filled": "07383cb0172cb03afa0a4b8243aad444d548197d65d4a4fd9df95a833b041991"
+        }
+      }
+    },
+    {
+      "name": "zodiac-scorpio",
+      "category": "Religion & spirituality",
+      "tags": [
+        "astrology",
+        "horoscope",
+        "star sign",
+        "scorpion",
+        "october"
+      ],
+      "aliases": [],
+      "componentSet": "721:234221",
+      "source": {
+        "regular": "721:234228",
+        "filled": "721:234254"
+      },
+      "keyline": {
+        "key": "Horizontal",
+        "width": 20,
+        "height": 16,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/zodiac-scorpio.svg",
+        "filled": "icons/filled/zodiac-scorpio.svg"
+      },
+      "sha256": {
+        "regular": "56e0b850fa25714121c896f04f241eed732522d8a1b162d0a0766776c075930c",
+        "filled": "f825cab5eb26c16158645c2c3e99c77c5ec4e405f5c3e6d53b59306c174b4147"
+      },
+      "sizes": {
+        "16": {
+          "regular": "f464993c2912c4a2488659187a35c8986adf88438a71414d7c0154ade90f7a78",
+          "filled": "f916ba884f23ce934801ea3c2cec030012b78901f7a5b8951cf31da11f846e6a"
+        },
+        "32": {
+          "regular": "82b08323d5f907bf5129eff77d145499621f6af03b4f7083396348f6472c2dd8",
+          "filled": "14494de6806c3d25fe8fd3ece5870ed6f71e05fca0dbdf4b6b0847d7359c5e90"
+        },
+        "48": {
+          "regular": "0c49001601697597bd878f9bd17a974e4c75c47962cad4b692fe79c6eda62853",
+          "filled": "562f6fcc73d5144c2c7436149b12c2c4c6ac01ffc27ef10d4e846da4885d1976"
+        },
+        "64": {
+          "regular": "3ab40b92ba50d677a156b33e534aea5a94d316de241298e1ca1f5a02bbe8ada1",
+          "filled": "9bc2a163f42f5df8d292a9c34b413a68f2721da2c68bc053279491473912ae6d"
+        }
+      }
+    },
+    {
+      "name": "zodiac-taurus",
+      "category": "Religion & spirituality",
+      "tags": [
+        "astrology",
+        "horoscope",
+        "star sign",
+        "bull",
+        "april"
+      ],
+      "aliases": [],
+      "componentSet": "721:234407",
+      "source": {
+        "regular": "721:234414",
+        "filled": "721:234440"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/zodiac-taurus.svg",
+        "filled": "icons/filled/zodiac-taurus.svg"
+      },
+      "sha256": {
+        "regular": "a9d72bd51045233380ab6f27b1d94f94fa80dc138ad4b44bd63fe7321fc91f1c",
+        "filled": "4fba69ad9f2599483586e052cbc06c52967020e8f0796c57ab38558185809a15"
+      },
+      "sizes": {
+        "16": {
+          "regular": "0284016c483c01de274371e772b2f109bbb65f6638dcec322592a8aac9b6c0b5",
+          "filled": "6983e8d84f7490243d69a2c071c2634593b7a6cde807ab30144e942a3d71c69a"
+        },
+        "32": {
+          "regular": "130b2d9460bddc4eb0f9026d8daf1c16d44cc1d5cbaa33faa0b4b73c82ff9f26",
+          "filled": "f8222cf803f6dea33bf4329e3ed3ca7ed36f5027e695792a91a6a9d27104093d"
+        },
+        "48": {
+          "regular": "429051add8957c3104525c176135d5374885923b4bbb3cf990873a561321ceb7",
+          "filled": "a7ca923c449a64db1969b6b620f8bf6beab8b0e1d7018d82f0874bd61bacb874"
+        },
+        "64": {
+          "regular": "ceabd2fab899d530c246dbcfca7c4b79bbdfc3b419b7b374dbb3d8c7e0177165",
+          "filled": "82dac4f2056736d22b427e51fdeb2bfd52a8ea61593eab24c81baa365c7b37a2"
+        }
+      }
+    },
+    {
+      "name": "zodiac-virgo",
+      "category": "Religion & spirituality",
+      "tags": [
+        "astrology",
+        "horoscope",
+        "star sign",
+        "maiden",
+        "august"
+      ],
+      "aliases": [],
+      "componentSet": "721:234593",
+      "source": {
+        "regular": "721:234600",
+        "filled": "721:234626"
+      },
+      "keyline": {
+        "key": "Horizontal",
+        "width": 20,
+        "height": 16,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/zodiac-virgo.svg",
+        "filled": "icons/filled/zodiac-virgo.svg"
+      },
+      "sha256": {
+        "regular": "a55200ad303119d4ee0c7c702add85b9e8192f8e2ac5189b303f31040812d640",
+        "filled": "127e0e7afd080707d7174ab3ea29f326c09d2341cd498b5b1a0030d1f9686a59"
+      },
+      "sizes": {
+        "16": {
+          "regular": "041784b8937cceaa741d3b451e6075f57cc1d66c196007b895e52acbf892ef62",
+          "filled": "fae6b22c3a9bec3f69dde6d644dcd626c28fafc28e04447c95cbe59de17106e5"
+        },
+        "32": {
+          "regular": "886a4b7d5a70b8c153fd785ed4cd439050eccccc755328567cde4d3f3ef59354",
+          "filled": "ab98a33008bc03dc1405af7d8b873f60dd1b59dca902b7e9661048df23d2c5a3"
+        },
+        "48": {
+          "regular": "96d2a13c1365acda78b21316acf83b6d0bcaff7e8f1df0ebbdb6836ee33343de",
+          "filled": "8a0f23d09532208a56b24060c7b1fa372e93bc70d25af3276346af349d72020c"
+        },
+        "64": {
+          "regular": "e308c0a366bf4af21273c3eb4743ee3f6bdf3b71d20ed7cf92045ad9a720e3b5",
+          "filled": "c99c096c381f80ff7e42385b7d266ecb51f78fe24d37282f12e66fa302fb4354"
         }
       }
     },
