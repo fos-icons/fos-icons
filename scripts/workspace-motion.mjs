@@ -137,6 +137,15 @@ export const workspaceMotion = {
   eyedropper: write([3, 2], { span: .66, reverse: [3] }),
   feather: write([1], { span: .69, reverse: [1] }),
   'flip-horizontal': splitPlane(0, 1, -1.4, 0),
+  // Lucide gap batch 5
+  'bug-play': [step([11])],
+  'bug-stop': [step([10])],
+  'weight-tilde': [move([0, 1, 2], 0, .7)],
+  proportions: [move([1, 2], .6, -.6)],
+  ratio: [move([1], .8, 0)],
+  'lens-concave': [step([0])],
+  'lens-convex': [step([0])],
+  'table-of-contents': write([0, 1, 2]),
   // Lucide gap batch 4: books write their cover mark; lists act on their badge; scans sweep.
   'book-a': write([3, 4]),
   'book-audio': [step([3, 4, 5])],
