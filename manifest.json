@@ -8,7 +8,7 @@
     "regular",
     "filled"
   ],
-  "iconCount": 2648,
+  "iconCount": 2720,
   "source": {
     "type": "figma",
     "fileKey": "5zcUV9E4Bu8FSssDfhyOWw",
@@ -3353,6 +3353,56 @@
         "64": {
           "regular": "5e5d5671fb7f6294d48997c6bf8effd504f3defbb4007a3c6be1744fe4704f0b",
           "filled": "a9acd5f0a27fa11728159c1eeb0c113252246606fdc035bb9dc91d114bf19d5d"
+        }
+      }
+    },
+    {
+      "name": "amphora",
+      "category": "Food & drink",
+      "tags": [
+        "vase",
+        "jar",
+        "ancient",
+        "pottery",
+        "greek"
+      ],
+      "aliases": [],
+      "componentSet": "723:320177",
+      "source": {
+        "regular": "723:320184",
+        "filled": "723:320210"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/amphora.svg",
+        "filled": "icons/filled/amphora.svg"
+      },
+      "sha256": {
+        "regular": "bcaf448b2e5593f4f8d0b61cdd47aa9b0cb6011904faffc46c32b9725aba8d30",
+        "filled": "bd751dcff902c628bb05ff292e66241a6ac299b71c8496f18184d633735783a6"
+      },
+      "sizes": {
+        "16": {
+          "regular": "6f0e72ab374cb697051cb3e63cb2b6e3b309c7b9567278ab02932855aa136c3d",
+          "filled": "a1f5dbdac5c6f5fddf5ebe5014664330e640a76cec59fc92d0d7b627e24cf795"
+        },
+        "32": {
+          "regular": "8ca79e1999b22d497fb13c7606b34544ab034f74023009a8899faf036ca1eb35",
+          "filled": "1224631d1aa95e97a6f75329935445544c0827a3942a1ae3d11d07f684de55d1"
+        },
+        "48": {
+          "regular": "20c81023afb8961cb28259ed6e064cfc18f3a07452ea6163dd357603bb8159b1",
+          "filled": "7eb351519218b065f8e3db906243674d106898c10fe923dbc5b58bfbdee12984"
+        },
+        "64": {
+          "regular": "80eb9f796b5c3f89497d6e2a92d480bdbab5ef3420463b01a75f6d766840c5b9",
+          "filled": "02eca85dc1f5e75ee5069e56e7d48c49aabfd597ce57986647f2708b1cb2f6c0"
         }
       }
     },
@@ -14805,6 +14855,56 @@
       }
     },
     {
+      "name": "avocado",
+      "category": "Food & drink",
+      "tags": [
+        "fruit",
+        "guacamole",
+        "healthy",
+        "vegetable",
+        "green"
+      ],
+      "aliases": [],
+      "componentSet": "723:320443",
+      "source": {
+        "regular": "723:320450",
+        "filled": "723:320476"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/avocado.svg",
+        "filled": "icons/filled/avocado.svg"
+      },
+      "sha256": {
+        "regular": "2d9c797b3f9e673fc90b49a1bae2e588403aada57950777a272485ab4576df50",
+        "filled": "769e7f3721732b4aea04770924a333c1d0097b9efc073c876acfc20d2d1d485c"
+      },
+      "sizes": {
+        "16": {
+          "regular": "cd6e4aec7124eb14c0dfe68a159b4c79b317619dbd41051f88cff9166073f86e",
+          "filled": "17f139a08a69de439ab6c6bd1ad70cac67da1a636d2dfb55cfcceb300067d0a1"
+        },
+        "32": {
+          "regular": "29597401cbc2b9f672c3ccd2bd0b1701f9b161f9ed5e54f5e62e1c00d9acaf9f",
+          "filled": "b938b6f6f476f3d1f02f71bfef1cd62570e701e09159ade175b6acafa1354ff6"
+        },
+        "48": {
+          "regular": "3e48d4d4f5613480c0124625794c9bafd731cc62810860d996bd96596f1d03dd",
+          "filled": "d680f9b60e482a57ce0deb43ff80ea2f4d7f14465939bddfb6636ff08a2bd124"
+        },
+        "64": {
+          "regular": "5dcb654bc4850ffab7cd412d790431ad531ce933308b54e69dab659cb659138d",
+          "filled": "f309e6a5e1968838c232613e9640be600cf465bb1ce3f98c9533105247c1413a"
+        }
+      }
+    },
+    {
       "name": "award",
       "category": "Sports & fitness",
       "tags": [
@@ -15109,6 +15209,56 @@
       }
     },
     {
+      "name": "baby",
+      "category": "Communication",
+      "tags": [
+        "infant",
+        "child",
+        "toddler",
+        "newborn",
+        "kid"
+      ],
+      "aliases": [],
+      "componentSet": "723:320649",
+      "source": {
+        "regular": "723:320656",
+        "filled": "723:320682"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/baby.svg",
+        "filled": "icons/filled/baby.svg"
+      },
+      "sha256": {
+        "regular": "98ba1fc3ea70699684449ff86c6a37d90d82c21535965695a306b385c06297dc",
+        "filled": "71001a3806c509a4b985963a163b9de2996abbf46b2b9be7c7ef99ce426e35ce"
+      },
+      "sizes": {
+        "16": {
+          "regular": "94836cb014ec965791887d0f833391869b57ced0755c130093147c52c7ad3f3f",
+          "filled": "a5da1675bc19ae95ad11a0d731642e20e0f97ee6e478083c3a1ea229a1729353"
+        },
+        "32": {
+          "regular": "24c7148ef3451fb7b94e343af8242f9991f4df13e43fb95799ba34c661f02774",
+          "filled": "bc19755889f70e1168653760ce436be3a5c5f6fd8fa4bf22f25cd03fc8b72a74"
+        },
+        "48": {
+          "regular": "8ca015bcd5d573605a1f1ef5a5dfde1d2f3ceb379f091ac2ad388c581d75210a",
+          "filled": "10bbdfd1280c8396c76e6c67c02c98744a81dcd7ebbf3d6bbaaa6d30711d54cc"
+        },
+        "64": {
+          "regular": "a7b2e6f3aa55ec064d96074950097733f5f7b7575d17efd453b14be98f68d6cb",
+          "filled": "7efc6488a9403475406a829252ec8d40a8a16672035b9cef0e4cd430076bde00"
+        }
+      }
+    },
+    {
       "name": "backpack",
       "category": "Transport & Buildings",
       "tags": [
@@ -15157,6 +15307,56 @@
         "64": {
           "regular": "6e98837283f004608adea490967c4a1c7d92e946be3760f39044e33728becd4d",
           "filled": "dff1e82515475e1c19c1af2c2a6a8d792004eb37f0b6743e3842eb8947e990cd"
+        }
+      }
+    },
+    {
+      "name": "bacon",
+      "category": "Food & drink",
+      "tags": [
+        "breakfast",
+        "pork",
+        "meat",
+        "strips",
+        "fried"
+      ],
+      "aliases": [],
+      "componentSet": "723:320885",
+      "source": {
+        "regular": "723:320892",
+        "filled": "723:320918"
+      },
+      "keyline": {
+        "key": "Horizontal",
+        "width": 20,
+        "height": 16,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/bacon.svg",
+        "filled": "icons/filled/bacon.svg"
+      },
+      "sha256": {
+        "regular": "8f1d3400a3f38fbca7cdc6348175083f8e8176b185953019189da787f2784b8e",
+        "filled": "0eb9597b7dfdf1fbc611f2f16bbe242a22b88a126250d652a4a2520d45ddbdef"
+      },
+      "sizes": {
+        "16": {
+          "regular": "703fab85e29603406d52c39e3010d733bc83b626166c9a9686cf19de97e5df89",
+          "filled": "17fa86416d7345d93950d54e2d38a601083e5eb379cc1338246c0399879a28ff"
+        },
+        "32": {
+          "regular": "94524ea1c5df7272a4d38d1bce2d47ef8ed39a077dd8c6ec07e2b5c8b9373c43",
+          "filled": "68b15e6e753da6807db319f7d50ef69284c169e384bc1d1b5cc927327895ace5"
+        },
+        "48": {
+          "regular": "e4f3643e9517a222c8517cfa7e798f8eae1fbf78b9922e3762a7916dfd3230ed",
+          "filled": "a9be021e8826d1eb879833f4ade8217747ecc661f01214bcf67b10e26bbe48d2"
+        },
+        "64": {
+          "regular": "ad5cb85cec44accb06958360d38fc398f891ca14e6bc43cc0f71b61c92382e41",
+          "filled": "3b791a97a522f86a13c0a1d04a714a0f2b603c0064743e8534d59846e0f76b1c"
         }
       }
     },
@@ -15212,6 +15412,306 @@
       }
     },
     {
+      "name": "badge-cent",
+      "category": "Data & commerce",
+      "tags": [
+        "price",
+        "money",
+        "seal",
+        "discount",
+        "coin"
+      ],
+      "aliases": [],
+      "componentSet": "723:321091",
+      "source": {
+        "regular": "723:321098",
+        "filled": "723:321124"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/badge-cent.svg",
+        "filled": "icons/filled/badge-cent.svg"
+      },
+      "sha256": {
+        "regular": "12a6fca6de0318a2f7ab09ac41efbb8cb38c4d451c0c685536aab63335e16ab4",
+        "filled": "55c604c8b0310d18fa9a0a5401d38e5191eeb7b7117a8c0c1a15168e8819566f"
+      },
+      "sizes": {
+        "16": {
+          "regular": "6fba626da771fa973df1c697eb0c227459dc1abc2e00fd8b9bea619fc10d965c",
+          "filled": "80103a729e3a8ad243d5faefc1c982ff6d3483c2e5a2e6dfe01ce590ba03dd69"
+        },
+        "32": {
+          "regular": "6e044fb8fc30c4dffe7bc083be6041d04832fe732b84be8f803cc956d4a35f3d",
+          "filled": "a447b7eab0a9fbe8b0941c783b05d6cab2b64f606da72c77cb1031a2d10306ed"
+        },
+        "48": {
+          "regular": "187b571f46ec6d56f8375843474763d248932b2d7f8be666c85d2c8c8acf7f44",
+          "filled": "aefefec3c6ab3357f9176fde94c591eb1850c9b34d9bf0b497010dbbf45e359a"
+        },
+        "64": {
+          "regular": "79cb59e9089eef099d528bcbc06b0ce58e3b73b56e682a8bf79c21bf2f434639",
+          "filled": "8c9766b40eedc85b1ddc88cee3dc21a06b28fece00afa2dead14beef8fba126f"
+        }
+      }
+    },
+    {
+      "name": "badge-dollar",
+      "category": "Data & commerce",
+      "tags": [
+        "price",
+        "money",
+        "seal",
+        "usd",
+        "sale"
+      ],
+      "aliases": [],
+      "componentSet": "723:321297",
+      "source": {
+        "regular": "723:321304",
+        "filled": "723:321330"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/badge-dollar.svg",
+        "filled": "icons/filled/badge-dollar.svg"
+      },
+      "sha256": {
+        "regular": "83d94b65a33738152965b84b632ce729046aa3b29e7ab9edede637bf4f95e7f1",
+        "filled": "f9e1346f03473b2888182d59fd3a981c9556c30ff7a0860f16e25351944da75a"
+      },
+      "sizes": {
+        "16": {
+          "regular": "54ce3400465fb6b39a57e2ab499062392f13628cea90b4522e68a597ffdd07db",
+          "filled": "6e33274892a8842b2e8c7eefbdacb9311ca90dbc54e86e8cdccb8b6e733a024d"
+        },
+        "32": {
+          "regular": "be145e5df7bb31bae014b6bc874600b2b34ad3917769cf6dceb6f3aac0d428a7",
+          "filled": "dc8f1680975dbbf18bcdd9c9a54a3565d26c8018df0b494597c54d0305244f84"
+        },
+        "48": {
+          "regular": "1cc511ea064a49df78737d67430f3de6c61e368f0fa76c4c5fe165663b45ad50",
+          "filled": "05829a8298124a3a03b70d006ba29c2f97d0da1537db99e66ac05a0305c0734f"
+        },
+        "64": {
+          "regular": "a5fb0ae22e19f59e40f358720d2a66d099b860cb5fad809b143f146700a04d62",
+          "filled": "f164b85905ce2d951abfd670cbf7688dae5b1751d80a16c12fbab85d2b1d8d7e"
+        }
+      }
+    },
+    {
+      "name": "badge-euro",
+      "category": "Data & commerce",
+      "tags": [
+        "price",
+        "money",
+        "seal",
+        "eur",
+        "sale"
+      ],
+      "aliases": [],
+      "componentSet": "723:321503",
+      "source": {
+        "regular": "723:321510",
+        "filled": "723:321536"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/badge-euro.svg",
+        "filled": "icons/filled/badge-euro.svg"
+      },
+      "sha256": {
+        "regular": "97d4e3ea96869fe62fd137b0c4bb940d0872a0bdb1b8d2ae14ff4f9079186716",
+        "filled": "a81242f221a91715bcd2ad459d36cbae5b2a165ce0068f32ff19756fc6cdf225"
+      },
+      "sizes": {
+        "16": {
+          "regular": "5a61d359d3e5f18a8c9f4b0ee9ad2e249eead29be49fdc3834f99872a5658e7e",
+          "filled": "7ca4d114a50ff8ffc3d183681ccdda087be755760119442d004f7b8c90772d36"
+        },
+        "32": {
+          "regular": "39670fb93d0a33aee39f52abd420b75721c1a3a80c92447e1613cba19c1a259b",
+          "filled": "e59aeb3f84a4fa55a6bca503004c5881477647a95b51420ca523a316e7f6053c"
+        },
+        "48": {
+          "regular": "afba9397bbc413a3dc97412ae732fde475166c3266abf34d61280f8876c7b5a5",
+          "filled": "e25edf25539cf86473390c2ded388320970ffa5ce5fcb1fd0c07aea91c94266d"
+        },
+        "64": {
+          "regular": "4b1ccb755ae68c5597c3d4235df8b24fc7424a46c6789633ab71c8baee8b1c0f",
+          "filled": "3e32ef1e850121d84042ec642e38a4c75d25319dee770d266d10d4d17e2bc912"
+        }
+      }
+    },
+    {
+      "name": "badge-franc",
+      "category": "Data & commerce",
+      "tags": [
+        "price",
+        "money",
+        "seal",
+        "chf",
+        "sale"
+      ],
+      "aliases": [],
+      "componentSet": "723:321709",
+      "source": {
+        "regular": "723:321716",
+        "filled": "723:321742"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/badge-franc.svg",
+        "filled": "icons/filled/badge-franc.svg"
+      },
+      "sha256": {
+        "regular": "43c7a5fb001d4cfb312aa890cf53cce6cf0b78ada8aea65a6d6b39f352491310",
+        "filled": "5a00a25f1dc0851c4867544e59058c6af4cf44f55afc3f7800a284e35e0f6c7d"
+      },
+      "sizes": {
+        "16": {
+          "regular": "2924cf48973e847e4233e784550629a7455d9b972aa7e9843a05288aa92028a2",
+          "filled": "4c5325155f3d342ed222e03c9fb729c8f625827ede6597eb632335138617cd4d"
+        },
+        "32": {
+          "regular": "51416606892bcc6f8715273f33e500b9b052c03f11e11c5aadb17f644a982442",
+          "filled": "3b4af08803ef7b337fcce9adf0f28ef8d537d0d066b588c39101d9b4ab766d47"
+        },
+        "48": {
+          "regular": "9ef5b6eaae353817705495c863bc2dc8b6f52691b5694faae6a51c9589a7bef7",
+          "filled": "99ac66e15aeb82bc8a833c48de794b2af75cb6ea85b954ec8c104f2719da8d69"
+        },
+        "64": {
+          "regular": "08122d80c047e2f30e28695052b6ce8696a98db357258d28d0e579eefb5726a4",
+          "filled": "400fcbdb29402b073d6735137826a424812b2a1c9e0b56051beddcc6818d9c5b"
+        }
+      }
+    },
+    {
+      "name": "badge-info",
+      "category": "Essentials",
+      "tags": [
+        "information",
+        "about",
+        "seal",
+        "details",
+        "help"
+      ],
+      "aliases": [],
+      "componentSet": "723:321915",
+      "source": {
+        "regular": "723:321922",
+        "filled": "723:321948"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/badge-info.svg",
+        "filled": "icons/filled/badge-info.svg"
+      },
+      "sha256": {
+        "regular": "e11f971c3e4682ab8f07506d6f03d00cff3ae195a5647e30d52536d7d74133e2",
+        "filled": "cd441716d0f14feb235cb334a0033b1ceaab125e2a03c2586ff3a9a61e48657f"
+      },
+      "sizes": {
+        "16": {
+          "regular": "55a78bbb7bc438d5a58af3034aab65968455f2557d82e03b6c09411b8649d110",
+          "filled": "d286b3b5f2a000d430b35de4a08458fcce06ca2d4f66ab98121322483aa5ddd3"
+        },
+        "32": {
+          "regular": "2b5a7e49a2a6920ba7d1ff228a8255af1aab495a83a82491810bd7c88ca52e98",
+          "filled": "66895256a1231b3072fe7d4a6ddf3a4e443f0b8b7f394a2e4b3b4e5971b16e97"
+        },
+        "48": {
+          "regular": "693aca9c51ca579fd78adf95c37f4822e22dd4328dd94f06a55698f58fed765c",
+          "filled": "38bcf91891ab42380de914dfdbe5f6ae8bf432bcb54c26b96bbc64868dcea0dc"
+        },
+        "64": {
+          "regular": "c9317727cc72d595d714fb3311148737577050be672247a2f9028ef00bf0e8ed",
+          "filled": "7a9c757208d9492945311af7c6fb314f1f3bf7cc77fdfe561123c9c8211ee051"
+        }
+      }
+    },
+    {
+      "name": "badge-lira",
+      "category": "Data & commerce",
+      "tags": [
+        "price",
+        "money",
+        "seal",
+        "try",
+        "sale"
+      ],
+      "aliases": [],
+      "componentSet": "723:322141",
+      "source": {
+        "regular": "723:322148",
+        "filled": "723:322174"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/badge-lira.svg",
+        "filled": "icons/filled/badge-lira.svg"
+      },
+      "sha256": {
+        "regular": "dd1f58d77732cd0f7ce0ffc9a6a656a1c4475d253a109bc0ed3a757906fcd72f",
+        "filled": "55759db0524aef3bdc903a803839b67e6c497f9cdfd545a6483b94eaba0dddd5"
+      },
+      "sizes": {
+        "16": {
+          "regular": "3d01b5df52a149b8a8856568fdf80d5a068f5c1fc41d4c58333bb1b0806b366c",
+          "filled": "c45ed8b707e92300e5b2ff315e6b4a25b4c5ac89660f0c1a12f5987a50538d34"
+        },
+        "32": {
+          "regular": "0285f85454920714edc427da7e93e172d40c4376e4d68b385772f7b3bac3ae41",
+          "filled": "930f7910c3add6a98dc96cddf34bf566e17bed5bc40622a763c2ad0f605deeae"
+        },
+        "48": {
+          "regular": "96bf6449cf7d078a4d802d0be81e0971992cc599311f0ed8617b7670414a6cec",
+          "filled": "421fdb6ed8857a81e1d0720c9c6417ff276efbd465327b2e60af1f4c033f00ec"
+        },
+        "64": {
+          "regular": "209b914caaa52083ab2c2c8d45f0efb471292a747bba122de353116b1e77fc01",
+          "filled": "c35112f3132eb94ed10a112e611e2cd3ae052e8dbce198487bd7347eef4299b5"
+        }
+      }
+    },
+    {
       "name": "badge-minus",
       "category": "Essentials",
       "tags": [
@@ -15259,6 +15759,56 @@
         "64": {
           "regular": "8edbe9c18108f5ca867b9f08e44ce7e1d9450624b37c8a16e75ec354c7f557eb",
           "filled": "44b0201f71f4069a454b1e8d55aa1af58f71172822007171b2dc2ead8399e4e2"
+        }
+      }
+    },
+    {
+      "name": "badge-percent",
+      "category": "Data & commerce",
+      "tags": [
+        "discount",
+        "sale",
+        "seal",
+        "offer",
+        "promo"
+      ],
+      "aliases": [],
+      "componentSet": "723:322347",
+      "source": {
+        "regular": "723:322354",
+        "filled": "723:322380"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/badge-percent.svg",
+        "filled": "icons/filled/badge-percent.svg"
+      },
+      "sha256": {
+        "regular": "d21b62ee076ea908ed057d4849746ceb3a6b16d81a50eecceed821b0f58a7750",
+        "filled": "5ace95e5c9b7f7aa551fbd30abc4f9ec619b3f587174abcbac0fc80b2eaa170a"
+      },
+      "sizes": {
+        "16": {
+          "regular": "72a120d5e7b820dcf0198768ea157c4f87b792cd55f75ebfa63b9de1d0ae018a",
+          "filled": "a26e22a9df0af320c714930f272bfdb32b011944fba54fff0c946c6ab8f61527"
+        },
+        "32": {
+          "regular": "cd16d813589fba2b6d94d919c93eb4554f2f03753fb6368d3bfc66f13daeb929",
+          "filled": "27f63c4edebbd994e3ef36b39823913dbdc0b0673a1e2e3e2e6c567a0cae9d11"
+        },
+        "48": {
+          "regular": "f1755103212f28f124da5dbc7dab8a71e6d851f0bc3aec66c3189d6d13377c60",
+          "filled": "c2141a39d36fb1c355ace77f1aa38b4b6c3786d7c8e9880a1eb5fbf985bf51ad"
+        },
+        "64": {
+          "regular": "c49e68c44f1fe07fd1820073b07ab6ca455bdf0ca9519cefb8237f9f28c09cad",
+          "filled": "40dbe2afbde43ee7de0a2e41da3656422878764b3e989d1d37171b3aee40db56"
         }
       }
     },
@@ -15314,6 +15864,156 @@
       }
     },
     {
+      "name": "badge-pound",
+      "category": "Data & commerce",
+      "tags": [
+        "price",
+        "money",
+        "seal",
+        "gbp",
+        "sale"
+      ],
+      "aliases": [],
+      "componentSet": "723:322553",
+      "source": {
+        "regular": "723:322560",
+        "filled": "723:322586"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/badge-pound.svg",
+        "filled": "icons/filled/badge-pound.svg"
+      },
+      "sha256": {
+        "regular": "2f11a88fb54d6b30005d73a1f8b32e3854e34423296108c3ecb8a2e703f6d17d",
+        "filled": "d8b0fad93dc4444ba5c46be4dfa2ad422e3c3742e799cd2ed1162ed9a3a404b5"
+      },
+      "sizes": {
+        "16": {
+          "regular": "fb67d8137223f8cb87612c56691be673381aa134fc09b6faa881f0321d9300f0",
+          "filled": "857e15e477d0b931bb9bc195dfb616271fbc211b948e65bef285ad5e01bd74e3"
+        },
+        "32": {
+          "regular": "9b9d1c822ba270d563df78b5faac46b8449493d09b08aaa3eafb1d3a516a6d0b",
+          "filled": "bf0b2df2bb750d52bc9880f3f21fb81ccc46351952ea1b96f627c193b0798ef4"
+        },
+        "48": {
+          "regular": "f09ef179b8b2f660b4809e21742de71a25823e0144cd92d7ef1316ef2fba1e8d",
+          "filled": "e2f316fa373d813de8524578e2c870e8f488354887e2b6acc9bba6af583e835f"
+        },
+        "64": {
+          "regular": "864f88aa308a07ea6e314d4b0441859f5e285fd247897ede0cd550cd0e880c6a",
+          "filled": "fa67e926f3f912147bc4c07f2a900f93667a494cdbfba02e553955236d2f01ea"
+        }
+      }
+    },
+    {
+      "name": "badge-ruble",
+      "category": "Data & commerce",
+      "tags": [
+        "price",
+        "money",
+        "seal",
+        "rub",
+        "sale"
+      ],
+      "aliases": [],
+      "componentSet": "723:322759",
+      "source": {
+        "regular": "723:322766",
+        "filled": "723:322792"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/badge-ruble.svg",
+        "filled": "icons/filled/badge-ruble.svg"
+      },
+      "sha256": {
+        "regular": "25120181e11f31dacdaafbebdeddaa7d984505ba7a1ba694428028688958eafc",
+        "filled": "22f4f626d256c9d1a7ac74ff7f6451e0bbaec07b50c7b259919a92e0fa40fe16"
+      },
+      "sizes": {
+        "16": {
+          "regular": "b95abd842bf6bd062c3e841d7d6ae64243dca2fa3637b8aa65202e25f6b73295",
+          "filled": "071413e07de65ef1782f3dcca77e72e856ccf5db3a69d196020f8d75a15c1567"
+        },
+        "32": {
+          "regular": "6cedb8be2ba19a42014511120554a5654c3a01bf842c5a36e6cd63a15a86022e",
+          "filled": "f4cc42472768649145ce0644079a8a58f56f5ccbe9f4cfb6df82a8e97dba503c"
+        },
+        "48": {
+          "regular": "ec854df732517d826b7d8b4a09ddd4596e9f40dfcaa1d740b2b83a7b13def6a5",
+          "filled": "75aa4a9f40c10fd143824d17c7a4d36a61690bf1e3d1fb224c6e727f33d8ee20"
+        },
+        "64": {
+          "regular": "01e3c050d3a19cb1a380a574a21607616e9cc8a0cc2e536a6d594274b588a72b",
+          "filled": "b31a7e1565ed9660f3fede1c6c5fb91f804e58ee7843158d859e48cf1becfd1f"
+        }
+      }
+    },
+    {
+      "name": "badge-rupee",
+      "category": "Data & commerce",
+      "tags": [
+        "price",
+        "money",
+        "seal",
+        "inr",
+        "sale"
+      ],
+      "aliases": [],
+      "componentSet": "723:322965",
+      "source": {
+        "regular": "723:322972",
+        "filled": "723:322998"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/badge-rupee.svg",
+        "filled": "icons/filled/badge-rupee.svg"
+      },
+      "sha256": {
+        "regular": "fb4698978f58cf08aaa38341024211c244d4cedeb01f79326dae7a9ace638f34",
+        "filled": "33d49a0e735aca5fc50bf9c364d1c57afde427463aa13c80915d790027bd24ff"
+      },
+      "sizes": {
+        "16": {
+          "regular": "af9fe4755ab469f2028a8679d0015b0d9d12b8eff835148f033099e8dea4373e",
+          "filled": "ebcebca9992c6c3e65e86cb018a2b3b2d96e8bc5228149bafc952891401142a2"
+        },
+        "32": {
+          "regular": "a1b812266b67d620654a88785767ee297e51be76590a6678ff391da09ad8c732",
+          "filled": "47f2733b562dec3b84ef348634ca432deb8f43d806d93732d7a0f70220076f1c"
+        },
+        "48": {
+          "regular": "cada0430bcf0952f698b28364c90813dfc6a0f955bd1744c106257f16ed39f3c",
+          "filled": "9d060f3ee52ce4fe65f6ac3e42d24f33bc4cbd7bd705aa3eac9aabcfcd408309"
+        },
+        "64": {
+          "regular": "e561881e8ad0b09bc4280c260f66ca2a19be84166350acd624e811600c1bdacb",
+          "filled": "58de032055bfbc86251a5051b28d1ff3e3777a8c3187e1cf3448d7e719d848fa"
+        }
+      }
+    },
+    {
       "name": "badge-verified",
       "category": "Essentials",
       "tags": [
@@ -15361,6 +16061,56 @@
         "64": {
           "regular": "f853e502d0dc62581e567fc70413881ed86ca83cf0aa9588aabd374b4fd3ff35",
           "filled": "8f05817ef991c310a7e9c06a1e6365ae240ef89241d74a1491a0a45c157f2d1e"
+        }
+      }
+    },
+    {
+      "name": "badge-yen",
+      "category": "Data & commerce",
+      "tags": [
+        "price",
+        "money",
+        "seal",
+        "jpy",
+        "sale"
+      ],
+      "aliases": [],
+      "componentSet": "723:323171",
+      "source": {
+        "regular": "723:323178",
+        "filled": "723:323204"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/badge-yen.svg",
+        "filled": "icons/filled/badge-yen.svg"
+      },
+      "sha256": {
+        "regular": "531f9d3941736e7f0aff04e00e0e482698194a2ce4917b79d04f61db7f0bc9f2",
+        "filled": "e1431d96ba66c677b3f8c4d0ad96c998ea8ff485f4c66e88a8e8e1db7beca1e0"
+      },
+      "sizes": {
+        "16": {
+          "regular": "24d28210dc94f686afd541ff467f5b1e20469a7608c1dfa769aa730394a40e23",
+          "filled": "b2c4f9e4f1c659d84b36d83d6984e6916fc905c2a28abbb3a3b5d9aabac9ae12"
+        },
+        "32": {
+          "regular": "eb581ddb7f0ca56099b29e2d2b53d071a0eec5cd5f753a65405b1987971a361f",
+          "filled": "60d17d00be21356b9f0d3d0713e7302ca140d75efd9ba6f38805e7635724c15d"
+        },
+        "48": {
+          "regular": "91c89c81c5bb24ed8ec4256a5e23b065dad96e666efa7462911d5ef5ea32418c",
+          "filled": "29fa944d3b271aa5e4e5309f590bba41778a8f64d9633c69cbeda2e2c6469b77"
+        },
+        "64": {
+          "regular": "95193194529edb6ad8cb90b0635eeb9f09b0fab672755177cef2c4f287ec6cae",
+          "filled": "0e8987ffe3c4669039ff768a5230d3020b9d61fef993138c672e0c2762497952"
         }
       }
     },
@@ -17648,6 +18398,56 @@
       }
     },
     {
+      "name": "bean",
+      "category": "Food & drink",
+      "tags": [
+        "legume",
+        "coffee bean",
+        "seed",
+        "vegetable",
+        "pulse"
+      ],
+      "aliases": [],
+      "componentSet": "723:323377",
+      "source": {
+        "regular": "723:323384",
+        "filled": "723:323410"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/bean.svg",
+        "filled": "icons/filled/bean.svg"
+      },
+      "sha256": {
+        "regular": "8ca6e3f8116e145bd2cea6e6bc96dc213f71f7a7a83db1871c880ab3ecaa5377",
+        "filled": "aeaf43c5350e83df8b23fdbb189d39e1bdd4fdf58ccc96a0399631ba71f19cee"
+      },
+      "sizes": {
+        "16": {
+          "regular": "1d3a771823ae91a43a9fd2211ff04bbaaedc762107ca65ebe1de116548a921b5",
+          "filled": "c093af56c853eaf25cb7713b8c518b3d20454e51ce943d3c20657859b6fc978c"
+        },
+        "32": {
+          "regular": "d3b9619c52faa6a54a81b66b1bc919493228c967dba06ba1cadf9fb38900d596",
+          "filled": "6bc8091749a702ec55cfd181f1c339e7eea26d5960c9f97eaf7411158a4a8deb"
+        },
+        "48": {
+          "regular": "1af543ff61fa002c45751a87366dd1979d6a8ebeb852f9380a08bc4bb04c0a8c",
+          "filled": "57f7e855096aee9c75f723d631c2208f4cd29cb656cfb8a65854c4fd5c1bbf51"
+        },
+        "64": {
+          "regular": "eea00115675d1a888694102f8c5b838a48e6b38003359cba9d09681c6043a82d",
+          "filled": "a896cd6c04455998970b3c6bedb16d8638890e463cb10e3c5cb8c76434e436f1"
+        }
+      }
+    },
+    {
       "name": "bed",
       "category": "Transport & Buildings",
       "tags": [
@@ -17747,6 +18547,56 @@
         "64": {
           "regular": "1355cf73ad6505915b7d42c8137507c9065be18135a6907d612ce140edfdb70e",
           "filled": "54898472a7646d8479c8ee1abda96aece5a3a714b765de5d7d92f09b7be48f4e"
+        }
+      }
+    },
+    {
+      "name": "beef",
+      "category": "Food & drink",
+      "tags": [
+        "steak",
+        "meat",
+        "butcher",
+        "protein",
+        "bbq"
+      ],
+      "aliases": [],
+      "componentSet": "723:323583",
+      "source": {
+        "regular": "723:323590",
+        "filled": "723:323616"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/beef.svg",
+        "filled": "icons/filled/beef.svg"
+      },
+      "sha256": {
+        "regular": "d1b97bf7099cb69bdadd054a79e8e3a4904d931742bb7d1aa0ccd246a1503c4e",
+        "filled": "dad5573a3e28da99af3e508d622ce417da8f73dad1dcde4ed4ef6d0ace6ed853"
+      },
+      "sizes": {
+        "16": {
+          "regular": "19962474f424f0182f67a96cc2c6b69eb82f0ea6929c31184385887a65e7a786",
+          "filled": "baddf026a32ad18c5b110f918e5d4d6d28291141ea48b57282101c84f12e7095"
+        },
+        "32": {
+          "regular": "32acb37eb6ed377af44f5520ce0ca3a39f503ae496825fdbf6d898bc6edb3eb1",
+          "filled": "ba4afbb1689052548854c8a22ab1d829422aeaf65945baa2fec84d598fd6701a"
+        },
+        "48": {
+          "regular": "956c926a23ceaa7deaffb28e5931bf3fed5b71943cbcd2fb78a1d74ca0090602",
+          "filled": "7f4fdc0b86dcef5744ca056107fbcff6b78a51ff76b4d21858eddece591e6ed6"
+        },
+        "64": {
+          "regular": "8fdaadcd520fcb0396fd1083cfd6264f31f6addecef9aed7aaaa820063cb7a4b",
+          "filled": "12e7b4a335062b58c48ecc3a0001f07fdea2e925b64ba9a7df255df78da3f81b"
         }
       }
     },
@@ -19024,6 +19874,56 @@
         "64": {
           "regular": "16789b5fac0c594c52a7e17eb6a46da6126526b4bf21101897234e0ce8720537",
           "filled": "8f44f845554db06dfd8bfd782a758e89595a0bc031bd2a7ad34538ae96b8cfdc"
+        }
+      }
+    },
+    {
+      "name": "blender",
+      "category": "Food & drink",
+      "tags": [
+        "smoothie",
+        "kitchen",
+        "mixer",
+        "appliance",
+        "juice"
+      ],
+      "aliases": [],
+      "componentSet": "723:323804",
+      "source": {
+        "regular": "723:323811",
+        "filled": "723:323837"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/blender.svg",
+        "filled": "icons/filled/blender.svg"
+      },
+      "sha256": {
+        "regular": "2694609341389b128ceaec0d8cbe856584d18c4e2e7e9e3c1c0c0bc62a182959",
+        "filled": "402c66c620a3a74fe88d83f2e2f2d5b2dd94121df7c1307f0c55656053dcf43d"
+      },
+      "sizes": {
+        "16": {
+          "regular": "c799472cc834ef6825c00575e253a8e8092bfb707337f1b2c56a839e742121f2",
+          "filled": "102796a9c13c60d77015304d228e356e2fd9124bee0bb29713dea9fce2dde56b"
+        },
+        "32": {
+          "regular": "503c05ce1e3434167f3dd6dac147de819cc089c6d11b4bc6ff22d137263a7805",
+          "filled": "4a7d49935d4d455ad1de6e222b9635f6d746d61b036e14d84d74fb5a6c72bf95"
+        },
+        "48": {
+          "regular": "c9f234918803fd406c2c33c1b4af057c0603b9538b91b9fdd5d5ecc17ba7644e",
+          "filled": "7841808148498fa603ded455537ca2204ff89d94be85452e59baa43689d074ea"
+        },
+        "64": {
+          "regular": "1fce391205a6316bf27636a1d5b494d845c85a21ef4409d78989caeb77abc0bb",
+          "filled": "bd127cfa1e86e2ffbaa19bf8fc83db054a66fd28af3fd3d147ef0a08f3c8bd46"
         }
       }
     },
@@ -21068,6 +21968,56 @@
       }
     },
     {
+      "name": "bottle-wine",
+      "category": "Food & drink",
+      "tags": [
+        "alcohol",
+        "merlot",
+        "red wine",
+        "bar",
+        "vineyard"
+      ],
+      "aliases": [],
+      "componentSet": "723:324055",
+      "source": {
+        "regular": "723:324062",
+        "filled": "723:324088"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/bottle-wine.svg",
+        "filled": "icons/filled/bottle-wine.svg"
+      },
+      "sha256": {
+        "regular": "11d8d2717045546bcd7d940be3cfbb02ee6abe6434073d3b6ee8f94c0902739c",
+        "filled": "5b16e331712fa68fb0691d9ad939daca45d7342590faa1defc32af5e68ef9c0a"
+      },
+      "sizes": {
+        "16": {
+          "regular": "c924fd4aa9caf5a338873ac3cc3757f108d94cff350debb33df3a342e2792a1d",
+          "filled": "3d010921b282cd4864af269e650bc3b0004e47a4e2825220e1ce0963e4a49fa0"
+        },
+        "32": {
+          "regular": "d755d658fed2c842a90f3c96fc42a5145524bcff9052bb090f9af9d89413616e",
+          "filled": "a85e95dec2ab4b425233ff1f640c5fb74148947fb430ef0efddc8f367cbef8e4"
+        },
+        "48": {
+          "regular": "84a7c2e4a3977704678235cfdba6c896fbf53b5cd8b9ef77c0a7309f08d64354",
+          "filled": "3a954d1a5337911bf65c929b7d21e8e96d6e319cc58c8560d2745c1981df07c0"
+        },
+        "64": {
+          "regular": "42e6dd8aa5499cf4a83bd1adeaa71159631907f12d9fcae84f2c57128fbaf6c0",
+          "filled": "98810756ed40e243b04d98e769c226d16b54b4a28404ec9390c2048f08ea67bd"
+        }
+      }
+    },
+    {
       "name": "bow-tie",
       "category": "Data & commerce",
       "tags": [
@@ -22545,6 +23495,56 @@
       }
     },
     {
+      "name": "broccoli",
+      "category": "Food & drink",
+      "tags": [
+        "vegetable",
+        "greens",
+        "healthy",
+        "vegan",
+        "florets"
+      ],
+      "aliases": [],
+      "componentSet": "723:324261",
+      "source": {
+        "regular": "723:324268",
+        "filled": "723:324294"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/broccoli.svg",
+        "filled": "icons/filled/broccoli.svg"
+      },
+      "sha256": {
+        "regular": "3a9f013fdfbaf6a31f1ee07fcc500d3ddf27751a0653d280df3bc5f37db0f510",
+        "filled": "ab0f2fdcacc32b7618e68423bbf8d736bd5390d774ef91eff4c792bfb5c2a504"
+      },
+      "sizes": {
+        "16": {
+          "regular": "9e537a874030ca804d39aaab676dabb23a2a53896f5836079f92a025a8c32ca2",
+          "filled": "b2ee81688b177cf6fd338a8bfcbfbf101fd7ce91024d52bad5abfb77c51d3d2c"
+        },
+        "32": {
+          "regular": "b7ee9a636ed60a47fdc1f071c661367fd82efd92df2a4984b3263fcea9e6f2ac",
+          "filled": "f72b25c0b261951ffc8cd3c7006267d8ff624cb4969cd99e84a554e19b52e7c5"
+        },
+        "48": {
+          "regular": "12d9e4cbfdd4e9d9b11fe2f4209338d6b8f5bf0a46e42cf2914693d4b3299764",
+          "filled": "5d1cd4181c70b4d006c8781e47cc05c70247ebe303bff19e95aaa8fe76f18090"
+        },
+        "64": {
+          "regular": "d1524435061851819182a5bd720ef4ca8ede45e89681f58ea882b5fcaa5f225e",
+          "filled": "f5c5aa69f0641adc3730e092a3f5778bc988f48277c369036bc804133db849e7"
+        }
+      }
+    },
+    {
       "name": "broom",
       "category": "Transport & Buildings",
       "tags": [
@@ -23820,6 +24820,56 @@
         "64": {
           "regular": "f536e3533fc89f59cc600c6137ece1150b599f6a4b43221036953c5422275a02",
           "filled": "266f40284563b92a1389c57fda1fc63a5c178fb9663ff04ce050c243f68bc6e8"
+        }
+      }
+    },
+    {
+      "name": "cake-slice",
+      "category": "Food & drink",
+      "tags": [
+        "dessert",
+        "birthday",
+        "pastry",
+        "sweet",
+        "piece"
+      ],
+      "aliases": [],
+      "componentSet": "723:324467",
+      "source": {
+        "regular": "723:324474",
+        "filled": "723:324500"
+      },
+      "keyline": {
+        "key": "Horizontal",
+        "width": 20,
+        "height": 16,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/cake-slice.svg",
+        "filled": "icons/filled/cake-slice.svg"
+      },
+      "sha256": {
+        "regular": "bf6fa15b30ed6b53a03862e2cc6d258f70a07be0ab42d0ee643dc7c66a05d471",
+        "filled": "00a867e1722273ff72462282e8c3fa6907bcbaf610c8dfa40b702e278d4d92a9"
+      },
+      "sizes": {
+        "16": {
+          "regular": "989fcfc6e951671f772085c1355b184a69973c99b80396635c5af50262b9bad3",
+          "filled": "fb97efa404371b8607f2d9fd33c3af296364abf709f8600f7f99843c16454624"
+        },
+        "32": {
+          "regular": "1a0f2d22a9e7d69f7c741230080266069dcf694182c35feffa31cabf69e854d0",
+          "filled": "e520e43435267d21671445b7b1a40c01fed977894bdce265f84ec95831775289"
+        },
+        "48": {
+          "regular": "431a19390e98b511e4ae4ffde0416cb067a6345b2d0a85f22e5587bcff2f01be",
+          "filled": "91a654cb4a2cdcdedfc5b3bc64340e96a5530e732f0c142c2ab90e3cdac3bd72"
+        },
+        "64": {
+          "regular": "2f7ce599682fa5e2f6d579516e3431d722f93e77ccdac01ffbd163d8feb428a0",
+          "filled": "6384b335bb4d1f714c67932fdfa3ae7321148689b1029784726b338a28aff47e"
         }
       }
     },
@@ -26186,6 +27236,106 @@
       }
     },
     {
+      "name": "can",
+      "category": "Food & drink",
+      "tags": [
+        "tin",
+        "canned food",
+        "preserve",
+        "pantry",
+        "container"
+      ],
+      "aliases": [],
+      "componentSet": "723:324673",
+      "source": {
+        "regular": "723:324680",
+        "filled": "723:324706"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/can.svg",
+        "filled": "icons/filled/can.svg"
+      },
+      "sha256": {
+        "regular": "31a363b001bea4dd0b486bd835e340a4f432836e55c94a8e9154e2364b3d1703",
+        "filled": "dfd4f5ef27da100bb3fc1ca243897ebc852c2d5157aeff79d1d11f9c8aa1e850"
+      },
+      "sizes": {
+        "16": {
+          "regular": "ab697f043ae5a9497029a0fc05667338a505d055c2590490a43f861a1ee1b76f",
+          "filled": "9d4befdf5733247835a0b978952a61961d83b3b6510782de87246be4999d4c4e"
+        },
+        "32": {
+          "regular": "51ec7c2a05e7f3c096cf4f93a6015105ae9852146a111fe285b417288d66dc02",
+          "filled": "402af97f0b3dea550446f4f193c069f1ff121e8cb5d205b68d1140fd4524e3bf"
+        },
+        "48": {
+          "regular": "7dc9514988c2e2f7c5aadfb8bd32f751819e113933ccd70b90240f978cb5b59c",
+          "filled": "33ce1b0a2c51ff17177c8e6ee69fbc9f05d493b8b7c3f681951ece1430101756"
+        },
+        "64": {
+          "regular": "f73c202dbec6ecc93c44da161f3505f99009e2302326e77d9e9e1b559ccc6c69",
+          "filled": "f46abb24ddbaa7852eb3cefa42a92d79e6008cb408b7fbc7cc14980371c11645"
+        }
+      }
+    },
+    {
+      "name": "can-soda",
+      "category": "Food & drink",
+      "tags": [
+        "soft drink",
+        "pop",
+        "cola",
+        "beverage",
+        "aluminum"
+      ],
+      "aliases": [],
+      "componentSet": "723:324909",
+      "source": {
+        "regular": "723:324916",
+        "filled": "723:324942"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/can-soda.svg",
+        "filled": "icons/filled/can-soda.svg"
+      },
+      "sha256": {
+        "regular": "05de27878d5aee87eec726bed19b0f3fe29d67d64129419a4d290d0ad2addac9",
+        "filled": "49d7f88bf3ba66d95a2d9d9a791d2ebefd4e4d4ec6f20e3e79fa21c18b3feb96"
+      },
+      "sizes": {
+        "16": {
+          "regular": "11bafeb32806775663c1dd02d8474754e1deefb3aeacfab065fcc8d82a631703",
+          "filled": "ac6e25e8f2a76d7684d8f79c066d44ae28905b47afa956719ed47e1f7a9f06db"
+        },
+        "32": {
+          "regular": "6cbba7b5f1eb126f7bc7be3ab7bef45f8d31a396ee7dbeddc435877bc3a994ef",
+          "filled": "794221ff0da25908603232aaec9964fc0534f36c28f4c3c7d6636be5e3fdb300"
+        },
+        "48": {
+          "regular": "839da56255cd7c0e01cbedf0ef0f1965b7a53f84d5ea8105fe274727a62b07ea",
+          "filled": "b2b8f3644aa911dbb98ff3bd15afde6760c815bb0c6e54d9a5ffec0faedb7e5d"
+        },
+        "64": {
+          "regular": "e2155454a0e45f9f823f2e29279203cb96500325bed26b19cdf5ddfa9b4c02f8",
+          "filled": "9a3b83dc48af9992379832d15f08c6ac7186d917857f1d187f4d10db98daabb9"
+        }
+      }
+    },
+    {
       "name": "candle",
       "category": "Religion & spirituality",
       "tags": [
@@ -26233,6 +27383,106 @@
         "64": {
           "regular": "c24aeaa329022c40de2de3b617dc397b5e1faf009bf06cf22a26c21f0ed6d932",
           "filled": "8e19020bb2ad1f008f8eb47ed8d31a86f1e4aea819b625d0606d5debb436ec1f"
+        }
+      }
+    },
+    {
+      "name": "candy",
+      "category": "Food & drink",
+      "tags": [
+        "sweet",
+        "bonbon",
+        "treat",
+        "confectionery",
+        "sugar"
+      ],
+      "aliases": [],
+      "componentSet": "723:325115",
+      "source": {
+        "regular": "723:325122",
+        "filled": "723:325148"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/candy.svg",
+        "filled": "icons/filled/candy.svg"
+      },
+      "sha256": {
+        "regular": "4c7514551e98cb13ab272870d94d725ba2eb6e71de3cca9276a6cd20ed80687c",
+        "filled": "e9b722c4ecfef112845029aae33a7e781ea6d637f18db59a5b75e4432f61de51"
+      },
+      "sizes": {
+        "16": {
+          "regular": "9872e93d6ffd3facfc4ef52f224940bee17e8bc1e422ced6461097addaedb266",
+          "filled": "f1951d6809d34a9b5aa4ee533324456744260c0b112831a0ba9239a565f4192b"
+        },
+        "32": {
+          "regular": "4471a690653833e5719da7798dabcdd5a63f4e379851313f978f2d35381d4091",
+          "filled": "28638e226793944f65a0286f2e92a14affa213ac061cf275b0b446c31a4d6deb"
+        },
+        "48": {
+          "regular": "a38ecc613247a0d0c6541a7ecf6314e9cc5d099b2c3ecfc684e354eeaefdd98c",
+          "filled": "c3c57083f463a2f33949d1c60da3ed6b7057a050a51e73c0972ff97b2ed02a9f"
+        },
+        "64": {
+          "regular": "3c95ef2b79c52cd5927cc338b897ad34dd6885db6e6d6dac5b4e9d572f5fdd94",
+          "filled": "b3d35ae1207f21219232cac59f1f919e01449206661c63f430ed43307fc9d319"
+        }
+      }
+    },
+    {
+      "name": "candy-cane",
+      "category": "Food & drink",
+      "tags": [
+        "christmas",
+        "sweet",
+        "peppermint",
+        "holiday",
+        "treat"
+      ],
+      "aliases": [],
+      "componentSet": "723:325351",
+      "source": {
+        "regular": "723:325358",
+        "filled": "723:325384"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/candy-cane.svg",
+        "filled": "icons/filled/candy-cane.svg"
+      },
+      "sha256": {
+        "regular": "5fd38726e59f8683f2fb0e5d7439e2be4e9cef44a703de52512972717e84bb26",
+        "filled": "35b132498c262a2410c8828b376a5ce94b33a4bb41dc300afb083719588263ea"
+      },
+      "sizes": {
+        "16": {
+          "regular": "e4eb629e98e3c88e19835cbc44ea6056198bd86851c98249dfdf274f6ab764d5",
+          "filled": "803ae5401e5a3450d774d81104cc5d62eaee88b729dababcd0c186f5f1b2f0f1"
+        },
+        "32": {
+          "regular": "eaaed2d7467317e6f534f4a3ef51ae5526f9a23b01f55d42c478e47187450dbf",
+          "filled": "e7801d9b00d53b429da10d60d82e17244389ee9ef403ee98c752775e582d5102"
+        },
+        "48": {
+          "regular": "5e300bc373e27bcd99d8cf20af1b8ad46a8af21891e9777bb2da95583b44157d",
+          "filled": "8f57dd0741e1433cf3966b2c11ec564d440a45503e1829f1f6273233a481733e"
+        },
+        "64": {
+          "regular": "f111948d4433799c7b10e93ab50168a9d31f2bf2bf98b4a8e13fff1f7cebc3a9",
+          "filled": "cb25cf3ff0bb7040da9694d76c2e62f83763be7922edcf7526e282d13b6dfa17"
         }
       }
     },
@@ -27092,6 +28342,56 @@
         "64": {
           "regular": "4c01e329ba6777e8d4d6a871eb77ad76a9dff6c476b30422744d3811d7fe1d93",
           "filled": "719fbb429a73c8850248d225bbe19326d732a48e98d8996a649a7947a0d13a2e"
+        }
+      }
+    },
+    {
+      "name": "carton",
+      "category": "Food & drink",
+      "tags": [
+        "milk",
+        "juice",
+        "box",
+        "packaging",
+        "dairy"
+      ],
+      "aliases": [],
+      "componentSet": "723:325557",
+      "source": {
+        "regular": "723:325564",
+        "filled": "723:325590"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/carton.svg",
+        "filled": "icons/filled/carton.svg"
+      },
+      "sha256": {
+        "regular": "de05d2efa15df73ed1bb7ccd0e88e4095594f30f87afa582e705328651463f93",
+        "filled": "876029a9d54f7a671de7aa39c874d60434e63f076ac1c1f6b1212659fabdb7f3"
+      },
+      "sizes": {
+        "16": {
+          "regular": "08aad4c3d567532b9ae2a2b5cdb883e1fb8316ab83dd6398132d12be54c4b076",
+          "filled": "b6207f6391dc172c9a5bd3001850e7186a7503450346732bf2c1b8878abe87b5"
+        },
+        "32": {
+          "regular": "247793181f8f04190fccd1fa6bee8ecdadd6323f31aa28340367191bfdcb982f",
+          "filled": "be1c4ae62e30e3cd8e386f2e2135b08c9bc6381b5b60664b6803d46a24da12d0"
+        },
+        "48": {
+          "regular": "1a2446a08377e7b8cb3ba74ba87fadad22b84926bbd427a7feb9cd467d3fdaeb",
+          "filled": "873a8547c5102eb1450b74258c97bd3fb08ad5547767c15eeee3326345f5fa0f"
+        },
+        "64": {
+          "regular": "6f26dd85bb065595283e385b684d22e6247c413685cac7a4940fa82dff16f570",
+          "filled": "c0dff41ef2809ceb768e12a701e932eb9093c8ce2f0ab70acd84aad840bb7420"
         }
       }
     },
@@ -29636,6 +30936,56 @@
       }
     },
     {
+      "name": "check-line",
+      "category": "Essentials",
+      "tags": [
+        "done",
+        "confirm",
+        "complete",
+        "tick",
+        "underline"
+      ],
+      "aliases": [],
+      "componentSet": "723:325778",
+      "source": {
+        "regular": "723:325785",
+        "filled": "723:325811"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/check-line.svg",
+        "filled": "icons/filled/check-line.svg"
+      },
+      "sha256": {
+        "regular": "d99dc9f6ee467cbed265096d51de95e4725a74ddc6b39774eacafdadb4bc1845",
+        "filled": "76df1d917c1f26b6a651a02e1e03694339cd5ab679671256039da160743c2f1d"
+      },
+      "sizes": {
+        "16": {
+          "regular": "90799faf2bd70ba7a9dff9b38655954bf6b6323982d471274b630409b5e4c4ae",
+          "filled": "0d9a4fe6f1fd409dfa1fb2b94ae0c62210c8786752f9d6a5e85c31f11bce87d4"
+        },
+        "32": {
+          "regular": "efdf8f70297f31cf0da1b3472519f5184e9853a2b08fee7a4b4b461d73f87542",
+          "filled": "c97dff90476537a055e8662300776a83b160e062eb2bf477159a3ec1c10715cb"
+        },
+        "48": {
+          "regular": "8e90f34ebad582a5fda8ec5f0b5ef88160e44d6812769fec65618f4247700d3c",
+          "filled": "cefbcb29a0c5b83fd5e84c48f200d67f712017952f81c3cc29b2fbcf1ee96b1a"
+        },
+        "64": {
+          "regular": "a86053372dfff9c5801d805708412ac5d5c44e3c9826a593203380330ea0d4cd",
+          "filled": "7474f4d62ee9cf936b7662d9ff4fc1e94ef048be29cb9623c9726376261c04fe"
+        }
+      }
+    },
+    {
       "name": "check-square",
       "category": "Essentials",
       "tags": [
@@ -29791,6 +31141,56 @@
       }
     },
     {
+      "name": "cheese",
+      "category": "Food & drink",
+      "tags": [
+        "dairy",
+        "cheddar",
+        "swiss",
+        "wedge",
+        "snack"
+      ],
+      "aliases": [],
+      "componentSet": "723:325984",
+      "source": {
+        "regular": "723:325991",
+        "filled": "723:326017"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/cheese.svg",
+        "filled": "icons/filled/cheese.svg"
+      },
+      "sha256": {
+        "regular": "622fa7773852904c88b8476bf55517ece6d931583664bc1a13943272addc8d7e",
+        "filled": "b0af05dbbe18182095f1b1241a9674a4397bd1c6d611eed448c2aba54ba873c0"
+      },
+      "sizes": {
+        "16": {
+          "regular": "a877d656172eef828ed1c0979578164e9e97977202df3d627b82a7d518e5aeee",
+          "filled": "12f9ab51870d0ff7ec5442c8828040ec8435281a544a81bbe760b225a6ed8b32"
+        },
+        "32": {
+          "regular": "d95815c450f723a82886d8a294acb2d64c9b11748de0271f2143d5eb8ecc68f3",
+          "filled": "338c9443177d671f022499199d338d9c3adda29fc3b97172d9b7b41c9821429c"
+        },
+        "48": {
+          "regular": "ae35621eb3638e5eae6152cc69c4e55dd3e145a391fd9ddf2992b3658c19bb35",
+          "filled": "458a7621baf1309e55a802cd3044a909b77d9a4047438390fe2bf6a63548bb54"
+        },
+        "64": {
+          "regular": "43697c8eff73d2e3cc2154805b202d93c696e5c11cfbf1280940ef2e15862f53",
+          "filled": "632e4e05ee621c675f9cbffc6653e32e9d8e502747ca3cf9c6e4388289713bdb"
+        }
+      }
+    },
+    {
       "name": "chef-hat",
       "category": "Food & drink",
       "tags": [
@@ -29838,6 +31238,56 @@
         "64": {
           "regular": "02ce4908f6e86416e4769cad32e4fe462d971f00be08aee45a2552b119d10908",
           "filled": "c6411a00824444a6466ec3b29c4cfa6639511b3b9d713732d93f2e347c788c81"
+        }
+      }
+    },
+    {
+      "name": "cherry",
+      "category": "Food & drink",
+      "tags": [
+        "fruit",
+        "berry",
+        "sweet",
+        "red",
+        "pair"
+      ],
+      "aliases": [],
+      "componentSet": "723:326220",
+      "source": {
+        "regular": "723:326227",
+        "filled": "723:326253"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/cherry.svg",
+        "filled": "icons/filled/cherry.svg"
+      },
+      "sha256": {
+        "regular": "167159f9158e88784d9d491d301095543cd1d36d591444b841de3322419615a3",
+        "filled": "ae53bf541e89bde3512f1741de3f4963d1668ea626957cae9a75447dc45a16b8"
+      },
+      "sizes": {
+        "16": {
+          "regular": "ee5ded56f8e3fedb09b172f346c6461f7629dd5f9ee3921e1aa2aa58f435bdfa",
+          "filled": "f1c8ff43ac3ff775e92d2ee8f0a2111f4c9a7dbe72ccbc9cf8525233e6f3cfb0"
+        },
+        "32": {
+          "regular": "a8e2f355ec28996023462d00eb190259578838898d3f2c227b7a14140b599acc",
+          "filled": "4f81a51f964f5b5424897e63b6e5752154ff501dc454877244215de13ae39d91"
+        },
+        "48": {
+          "regular": "2655ef4e83fe2dcbcec9c68c33d1792e28a12637bbb800a22b85e79fdad3d40d",
+          "filled": "42dccde5fd838c753d23d849f3115f1b8fb51aadc937e06924fa89a1dfdf835a"
+        },
+        "64": {
+          "regular": "326f2cf16421823a295d6b404fd88786a13971ade34c937e0fd62008655567f0",
+          "filled": "9d95260b6aa567922693050ba9fdf88303cf13e7a6a0c6443a2678af02c7d144"
         }
       }
     },
@@ -32583,6 +34033,56 @@
       }
     },
     {
+      "name": "chocolate-bar",
+      "category": "Food & drink",
+      "tags": [
+        "sweet",
+        "cocoa",
+        "snack",
+        "dessert",
+        "treat"
+      ],
+      "aliases": [],
+      "componentSet": "723:326456",
+      "source": {
+        "regular": "723:326463",
+        "filled": "723:326489"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/chocolate-bar.svg",
+        "filled": "icons/filled/chocolate-bar.svg"
+      },
+      "sha256": {
+        "regular": "c5f49d4760cc030d098994b8fae491e0277e2ba144d77df02fbea9c776a27409",
+        "filled": "3600a5c8bb8ac73119700373049ee28198ffa0b9531d76afd907ad2a85c425cf"
+      },
+      "sizes": {
+        "16": {
+          "regular": "e00b4ecae71db8afd00e62a71b2fe9b5dfd05b2d9ecc6df5de4b7d721234cc4d",
+          "filled": "fbe73d599777247bba22d63eb17191fed636b7eaaf245a69052fd217357f8571"
+        },
+        "32": {
+          "regular": "27352b7efe139b4e7419dfce6a44772a35dd0b0bd5e769c4b26532b3213d2a02",
+          "filled": "b7ca4e342235dc4fac583fa6341b3ac57d0c45bd38c4f8f57c1efb8636b4a10a"
+        },
+        "48": {
+          "regular": "5edc08414d7e42c183ae81214092076dbfbac06315c503d3b184bb26e8346c40",
+          "filled": "30bc0f0e13b461e5d8ec8fd29ee9b2d76b41f210de49bc7d47e0cbcb2a2dfd36"
+        },
+        "64": {
+          "regular": "db58ac0c7756c4e43ca51508afe5b0aff8691dddd5343e13c461a743bb752ffc",
+          "filled": "ee89870b8efe82f35284867efe2b00882f4d758c906ec56a17ad418c97b33708"
+        }
+      }
+    },
+    {
       "name": "christian-cross",
       "category": "Religion & spirituality",
       "tags": [
@@ -33487,6 +34987,56 @@
         "64": {
           "regular": "5d4a3deafdcb304a9a7877584530c33983b4cc61dfbf4f3906f4fa4262389f0d",
           "filled": "2972d40bef55036dfe48b77a0cad9bf8e7dbedc543a5050507641b3ed7d18494"
+        }
+      }
+    },
+    {
+      "name": "citrus",
+      "category": "Food & drink",
+      "tags": [
+        "lemon",
+        "orange",
+        "lime",
+        "fruit",
+        "slice"
+      ],
+      "aliases": [],
+      "componentSet": "723:326662",
+      "source": {
+        "regular": "723:326669",
+        "filled": "723:326695"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/citrus.svg",
+        "filled": "icons/filled/citrus.svg"
+      },
+      "sha256": {
+        "regular": "6d59792b2e80b440adb5edd333adf7332eea65aa07396d46036353e51849463e",
+        "filled": "54c9f486686e97c5434db83aec894e771ad55c60adb04172151c70b1d4c56052"
+      },
+      "sizes": {
+        "16": {
+          "regular": "9a58bcc01f28ca8cc8ca8f00b27dd092b9aa31732b92b4939d09d91655ba32f4",
+          "filled": "b6a34b5cf0d73fec74929907504a92e7ba64050c80f24a9c2419d11c0aab4b1e"
+        },
+        "32": {
+          "regular": "970460c666b1275960e2c3f77be29d8b1c0c24ace432eb0dff6f4447c4c6ad00",
+          "filled": "6fa89f73f4cc422b324969b02c42f9c3bfad9c740f02a5034c3871f0e7900dee"
+        },
+        "48": {
+          "regular": "4a27b6ec2577af18d486792ff5b740ab001810b6048e4b2b618da4e3438b4ec9",
+          "filled": "b2b915b3edbb4a5a33b301e1d4cc39237bf5af04fc19ba400bcf6fa8b6ae88f1"
+        },
+        "64": {
+          "regular": "6f4d40082e989517f9e83673d8fee4d2b890dc0858c2d27343e9852f7795766c",
+          "filled": "df698438c5313e4f66e9604ec89344a1bfad5d8ea863a505d71f4369881b0eb3"
         }
       }
     },
@@ -37776,6 +39326,56 @@
       }
     },
     {
+      "name": "cooking-pot",
+      "category": "Food & drink",
+      "tags": [
+        "stew",
+        "soup",
+        "kitchen",
+        "cook",
+        "saucepan"
+      ],
+      "aliases": [],
+      "componentSet": "723:326883",
+      "source": {
+        "regular": "723:326890",
+        "filled": "723:326916"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/cooking-pot.svg",
+        "filled": "icons/filled/cooking-pot.svg"
+      },
+      "sha256": {
+        "regular": "20768ebbbf82eeb027475e369bd809de65ddc550441b6fe2d3329c305336fef0",
+        "filled": "8505be8424745346bb45f766ac30de1809013b6b02de40e846747f8b84fc8f8c"
+      },
+      "sizes": {
+        "16": {
+          "regular": "dce321ccdad162c36ea1d28ac96e7309aff50f7df21b57f22f50771017d7cced",
+          "filled": "fef519513ba8c7788e659cd34503c2fbd766555cc33141a8673d66a341d76720"
+        },
+        "32": {
+          "regular": "79ef3b0af2ae48bb6376a5f2419cad29f3af117276a50548fd17bd456107fe18",
+          "filled": "dc9229be932f9b29b7f71fc573161af3f1765297511954954d5b63a4300ab596"
+        },
+        "48": {
+          "regular": "bd65424c67e98fc31a74393a704a44530c718aea91405aa6b172c8ee06e62f07",
+          "filled": "c9591cede01aac992670a9a7bbf70feb18dbbe9cef6efcf23d00b0dd7a22a51c"
+        },
+        "64": {
+          "regular": "efda9fe096766a057bdb2b5173f99c0a0de24fe4048338a2b36714b3a1b05209",
+          "filled": "d8bb674ae6f35ff8023f18fd27e4e5a58dc6d96cf5a36111b1b955538ca338d5"
+        }
+      }
+    },
+    {
       "name": "copy",
       "category": "Essentials",
       "tags": [
@@ -37873,6 +39473,56 @@
         "64": {
           "regular": "3edaaf06d7a75925e72b67dc8af33075afeb6ff02dd318a53926feefcd7d17d7",
           "filled": "7805d2bbc7f52fb1a531a7ed9b799ae68ff656ad8ed382733a81296aef3ac29e"
+        }
+      }
+    },
+    {
+      "name": "copy-slash",
+      "category": "Essentials",
+      "tags": [
+        "no copy",
+        "duplicate off",
+        "clipboard",
+        "disable",
+        "forbidden"
+      ],
+      "aliases": [],
+      "componentSet": "723:327104",
+      "source": {
+        "regular": "723:327111",
+        "filled": "723:327137"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/copy-slash.svg",
+        "filled": "icons/filled/copy-slash.svg"
+      },
+      "sha256": {
+        "regular": "9d11d1f17d9cc5555168ebf5f0b3d2609a494fa12fae24a9a147eaa4ff16c491",
+        "filled": "1f7e9319dd7167b78564910627f1bb870693e997e28e4c3228c9607e87d8ab0d"
+      },
+      "sizes": {
+        "16": {
+          "regular": "b208276a4b1c47220b8fd6c535aab84461af933e7edc9fd9b2092e60fe39c7d9",
+          "filled": "a61b744dbe607cc1bb116caf9190cb0081a508ddb95481e6d0c0dd189061f2c4"
+        },
+        "32": {
+          "regular": "f15a70832ed1793a24acf4acb678f3deec914fefccd1d2718f2a8569ac519a65",
+          "filled": "3407c8bbc9ee304251fe25d5d6fbddc160588f9c844f51879594e7032c6b51a2"
+        },
+        "48": {
+          "regular": "87b8a5a679f45b962e1b9fd9b4e31902dce179274b725c778f2597dc156b3f8e",
+          "filled": "9ece1b98075e7c02405747d41d5a929b7b0a5c3d6f1c2823d354c125227fe28d"
+        },
+        "64": {
+          "regular": "829b13e58efb9c706114dac5c5d792cee52149f338a71daf0fa20c55b635f988",
+          "filled": "38286ea691c0daadafbd499bd11d64ab9a466879c9300152d8a95c6b154b2fc2"
         }
       }
     },
@@ -39699,6 +41349,106 @@
         "64": {
           "regular": "74a5f7575df941c5f8fe861557bd526c3fb7bb4145b80222566f0e21074f211b",
           "filled": "358f02b7c4f28e678739e10f712d6ac7724a56a02d6756f06e99b0f39bb442c6"
+        }
+      }
+    },
+    {
+      "name": "cup-soda",
+      "category": "Food & drink",
+      "tags": [
+        "soft drink",
+        "straw",
+        "takeaway",
+        "beverage",
+        "fountain"
+      ],
+      "aliases": [],
+      "componentSet": "723:327325",
+      "source": {
+        "regular": "723:327332",
+        "filled": "723:327358"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/cup-soda.svg",
+        "filled": "icons/filled/cup-soda.svg"
+      },
+      "sha256": {
+        "regular": "cc78bedd48b3cf09117b63b5d01260d673ab917e2cd470de53d6f94c2505ca27",
+        "filled": "da7716fe3968cdfa1a1ec9979898914482ea8f4e6840740ff529ba1eefef8fae"
+      },
+      "sizes": {
+        "16": {
+          "regular": "2fd597519a834a29d83aaa1de808c9d7f93a41755070eb98ac761d41cb0aee3a",
+          "filled": "4c76e31ae8159e065cf45e5c602f0154c7ac6f367227503223d9af5ab5fca3f4"
+        },
+        "32": {
+          "regular": "b62649bc0b1eee1e04eec9b1380d076519d63bb8412d81f4b5640c06822c324b",
+          "filled": "8fcb3ba53e49d941aa184c72ef7db26b9548702d7fd5bc39eac70a6b0be04bbb"
+        },
+        "48": {
+          "regular": "c5145b5cc03f88620f0d0fc7c1b8021256f104187b799c4c752c07d4b54e4172",
+          "filled": "a2c58c35bddde267dd0173ad4533bd06dbd034261b20d770b853fb0ed8918a3e"
+        },
+        "64": {
+          "regular": "6eca5c31b5c65296693d98532bc53c52d6caba9d0314880fd0592b60f5ffbf0e",
+          "filled": "d150d48e3236b43f4445f00b8171eccf2457ce0dd2e611b9606e28d0caffa6ed"
+        }
+      }
+    },
+    {
+      "name": "cupcake",
+      "category": "Food & drink",
+      "tags": [
+        "muffin",
+        "dessert",
+        "bakery",
+        "sweet",
+        "party"
+      ],
+      "aliases": [],
+      "componentSet": "723:327561",
+      "source": {
+        "regular": "723:327568",
+        "filled": "723:327594"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/cupcake.svg",
+        "filled": "icons/filled/cupcake.svg"
+      },
+      "sha256": {
+        "regular": "2a428050125f10643387ff94b6e25d4f52a1e22513d7e1c096d54d98bbf2303e",
+        "filled": "c6a8c71b4cf8fa3c034095ba0259d9087529459000910d9debfadce3e6b6cac1"
+      },
+      "sizes": {
+        "16": {
+          "regular": "996165d52054f6f58020aa1de44f8997e349e3954841f76e33c1b45e31160879",
+          "filled": "c2b52fcc892f65e8c9c8d1177aaab27b255156671d5db76feab8723ff8d09adb"
+        },
+        "32": {
+          "regular": "a76516900aaa64edf4539170b20d4f287a49d226bffe5b10491808ab35cef12b",
+          "filled": "80301bea5ff51f8c32587d6db0c430beb7adbf080fe97de3480d24d5a9539134"
+        },
+        "48": {
+          "regular": "1bdcd9c92f426857260200db0eaf4474aaae2fa6c106f1b5ad1824e85fadfde6",
+          "filled": "dbabe40ebda193e738095ff57b72062e85e91f0f8eb09a7f182ff4e16238781d"
+        },
+        "64": {
+          "regular": "4c4d5205063ab8284a1f6bc5f2743cc717e2e02927211901739345a77be4c0c5",
+          "filled": "bdfdd6a74e409e07f021b501e69d232546778eb76d47d9ebbfad1a7f5b728f06"
         }
       }
     },
@@ -46093,6 +47843,56 @@
       }
     },
     {
+      "name": "drama",
+      "category": "Communication",
+      "tags": [
+        "theater",
+        "masks",
+        "comedy",
+        "tragedy",
+        "acting"
+      ],
+      "aliases": [],
+      "componentSet": "723:327782",
+      "source": {
+        "regular": "723:327789",
+        "filled": "723:327815"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/drama.svg",
+        "filled": "icons/filled/drama.svg"
+      },
+      "sha256": {
+        "regular": "9786aa9dc7b6730b429060856da9ca076c41cc97153bf561a7745bd47b3222dd",
+        "filled": "b950c6c6225514ed89b9c2a6a208961cd2d8d8dfb5b360c8734990af1549573e"
+      },
+      "sizes": {
+        "16": {
+          "regular": "487e37fe428aa9b435137631082d80057c34361cbb9d5ab6aa3619dd693c3c2e",
+          "filled": "e23f0ab1ff7ad7bf058fcb530071263b4fd849835072cab4c43635db9606a466"
+        },
+        "32": {
+          "regular": "99df885b5fed8bb55f9310d7775a72603435e2d30552313cc9512f701e82b7ed",
+          "filled": "1e30d35ff74ae25daa41882c9ac78aa0bb9617821fdb5d516100fe08e34613ea"
+        },
+        "48": {
+          "regular": "a48384ba85c4131b128ed9b91e60f5d05be1d7802a55c3d6d977dc7f32c0531a",
+          "filled": "665539026e1d1da6a424b253eecc6cdcf8669ee2623f7381f146ddb9be3c3526"
+        },
+        "64": {
+          "regular": "d9a8379af39d55b5d76cc6415ef92a13b28e148136b10dab06a22e9c56bf26f3",
+          "filled": "8009cdba2a39750a2d611798ee85557e38cf5c4ab0203aba5e1b242f68ea62be"
+        }
+      }
+    },
+    {
       "name": "dress",
       "category": "Data & commerce",
       "tags": [
@@ -46929,6 +48729,106 @@
         "64": {
           "regular": "1f85a7f1957985c36df67b1baca3bf83ed3fa01117be2d95a834ba3e411e310f",
           "filled": "6443644952eecc2ae8261ed16e13fc02ee489b3641d562546a87aa4f5fd1a1fb"
+        }
+      }
+    },
+    {
+      "name": "egg-crack",
+      "category": "Food & drink",
+      "tags": [
+        "broken egg",
+        "cooking",
+        "breakfast",
+        "shell",
+        "bake"
+      ],
+      "aliases": [],
+      "componentSet": "723:328018",
+      "source": {
+        "regular": "723:328025",
+        "filled": "723:328051"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/egg-crack.svg",
+        "filled": "icons/filled/egg-crack.svg"
+      },
+      "sha256": {
+        "regular": "4974487b3f91b8c010013e27e6451767423026011f78a80f879b43b8e34af59c",
+        "filled": "4b04528253c8dda81360ce79035ab04adb68ada77676e7677427ffb5d5d6a816"
+      },
+      "sizes": {
+        "16": {
+          "regular": "c524529ad2b6c5666e738b6679b12ae7e6a7b1563139a821f2babacc81378864",
+          "filled": "ceb66211aae76c65d73961ddea9a9acfb74568bc3b26f89d5ad29c25d190bb65"
+        },
+        "32": {
+          "regular": "c7bc9ec54ae05268dc295291e8fc9d17af1ea1aa2de9292255c8e8f6076e8c0b",
+          "filled": "59ab1e47bfb41e3352a1bf68c3614dd93260cfdd8958e3d2d638e8552be0e590"
+        },
+        "48": {
+          "regular": "86a2135c36ead1ff9305962d47bfec987ab330e0ecd643dca7b8712b5505a694",
+          "filled": "6ec48654bdc8cc3bcfede272ddbae55ffc804d4453adf244a868bfabd0b884ad"
+        },
+        "64": {
+          "regular": "f6d37765059ee1aaac8d0dd153cfb4c6d735dea9d18835b6f1526a4fe197527a",
+          "filled": "5999adeddc82b5b3cf9c402866c4525fa5d0ec264bf030a883a47013e776d773"
+        }
+      }
+    },
+    {
+      "name": "egg-fried",
+      "category": "Food & drink",
+      "tags": [
+        "breakfast",
+        "sunny side up",
+        "cooking",
+        "brunch",
+        "yolk"
+      ],
+      "aliases": [],
+      "componentSet": "723:328224",
+      "source": {
+        "regular": "723:328231",
+        "filled": "723:328257"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/egg-fried.svg",
+        "filled": "icons/filled/egg-fried.svg"
+      },
+      "sha256": {
+        "regular": "8d64687243a14aa7fb6043e10cb600d99c1a965bd55aa606221aa1dc22378a41",
+        "filled": "5b9d1b9d74829d61229139109b50121e3ddf7dc33418a7781585e9a4a2e5d672"
+      },
+      "sizes": {
+        "16": {
+          "regular": "9c24e716bac54064adee41b2711c8545e8224f479ef81b7e6a78d29a445ca9d8",
+          "filled": "7c24f17673aaefabe9a5e54d1b718d3f06f42212477b95fbe479e59d5120aa9b"
+        },
+        "32": {
+          "regular": "271e1d0198767d80a22bc07d8e9f8c8cd2cef5b01e88f48a35362500f1bcfefe",
+          "filled": "3748e9f152f0d2508365763995f37648b60f4e194695abf971b84c52aa49fe5f"
+        },
+        "48": {
+          "regular": "c0b1a32c74c05dd22c52e68454c7fd43da3cc86ca869dffdbb54e72534841ae9",
+          "filled": "16793c4d70d833c8b6b230165f54605949bce604be8393d0d77e987cc80b8738"
+        },
+        "64": {
+          "regular": "378adfc809dc18b9907250e3f2ffb98558c6cd6c8421ea1c5fe1769f8de408ac",
+          "filled": "42dab951b165017aec5e1747d0286f085e9d54f3dcec2a49759461d32bc6d59f"
         }
       }
     },
@@ -47996,6 +49896,106 @@
       }
     },
     {
+      "name": "eye-closed",
+      "category": "Essentials",
+      "tags": [
+        "hidden",
+        "sleep",
+        "private",
+        "invisible",
+        "hide"
+      ],
+      "aliases": [],
+      "componentSet": "723:328445",
+      "source": {
+        "regular": "723:328452",
+        "filled": "723:328478"
+      },
+      "keyline": {
+        "key": "Horizontal",
+        "width": 20,
+        "height": 16,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/eye-closed.svg",
+        "filled": "icons/filled/eye-closed.svg"
+      },
+      "sha256": {
+        "regular": "dac1baea7ab244d7b13371820487daff1b519fe79e0a5a7a00bfc24c22f4bddb",
+        "filled": "36cb8649bc61697dba544b5e6de0ec29fe21eefdc687118e583ceb7dc020abe8"
+      },
+      "sizes": {
+        "16": {
+          "regular": "0e0e9011c746c65aac5b8e34342836ec88092d67d26b262f0395aa73d9ef6066",
+          "filled": "383129e36bd36cc86c6320830adcb2e212bbfe71d643cc74840d725c9ce8660f"
+        },
+        "32": {
+          "regular": "4fdc460049d6df41cb4bf26ab4b3028f7f6901a57c292097e2e1b5307050ae5c",
+          "filled": "6675ba9dcd08f9debe86d973a1d5c1717c9185189c807d692a773128c072d5d0"
+        },
+        "48": {
+          "regular": "6dfe91f7169dbdd706938af88e87006fc18e2eb2f7918ddd3bc0021b1c403921",
+          "filled": "c07ff8d28885d4048cd85c9d7d6e3dea8630ed024130e1787289a0033b88b059"
+        },
+        "64": {
+          "regular": "f7b8386bdc87b0c481465967a6bd98045a3f909617a0fe52cbd45a857f51804f",
+          "filled": "e18a34c9582070492667b6ed60574e8eba56941a38224096b78fb3db3a57e992"
+        }
+      }
+    },
+    {
+      "name": "eye-dashed",
+      "category": "Essentials",
+      "tags": [
+        "preview",
+        "draft",
+        "visibility",
+        "partial",
+        "hidden"
+      ],
+      "aliases": [],
+      "componentSet": "723:328651",
+      "source": {
+        "regular": "723:328658",
+        "filled": "723:328684"
+      },
+      "keyline": {
+        "key": "Horizontal",
+        "width": 20,
+        "height": 16,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/eye-dashed.svg",
+        "filled": "icons/filled/eye-dashed.svg"
+      },
+      "sha256": {
+        "regular": "80e044a98c9afca0a195ccbc31a93a7d52b1ded1e1adeb59bcff48314e3cb1d3",
+        "filled": "b7538bb22f4326dbb75b6d228cbe1599b5dae200124d5ed6cb6f806b118ca731"
+      },
+      "sizes": {
+        "16": {
+          "regular": "1081f981d8d06dd73ee5fb20f7634d0f3668677a514707f78fe6047ed1037756",
+          "filled": "f0a1e5515913068a9f814c437c66bbcdabcddc3ee391a3faec15132ca0382556"
+        },
+        "32": {
+          "regular": "6556aa0405f32ccef34861948479ec8da1a3e4eeef9999ceefd365074fda2ab7",
+          "filled": "2c595dc97f75a376478b9ffdcde952c5f513c4a375e5a822371cdc79e259c4b5"
+        },
+        "48": {
+          "regular": "ebe979c25a1304d284033cb6ea1340af307bb51628df42d2cb865d9be4fda2b5",
+          "filled": "aeb28a0995b17e2842ad6da8d0ea1de57e044b75b3d830dc44765e9c5bafd912"
+        },
+        "64": {
+          "regular": "51b34f29f44ed353cad31af17d95f2006968e7d0e5ca8f3e9469ef64d75ee5d6",
+          "filled": "58807f7cbf3aea4afd319dd9cbddab2ceeb85de7fcb89150fa00b3fbccfa0c63"
+        }
+      }
+    },
+    {
       "name": "eye-off",
       "category": "Essentials",
       "tags": [
@@ -48148,6 +50148,56 @@
         "64": {
           "regular": "bd709bcc2b8deb956037d93d7f3b3160438911a35d7a5dedccabf8f558e706c9",
           "filled": "3dca6b86c28e36e31b1194f26a32c38c973dc6450f9ab3b0534ae3e4b680b5c3"
+        }
+      }
+    },
+    {
+      "name": "face-annoyed",
+      "category": "Communication",
+      "tags": [
+        "frustrated",
+        "emoji",
+        "irritated",
+        "grumpy",
+        "mood"
+      ],
+      "aliases": [],
+      "componentSet": "723:328857",
+      "source": {
+        "regular": "723:328864",
+        "filled": "723:328890"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/face-annoyed.svg",
+        "filled": "icons/filled/face-annoyed.svg"
+      },
+      "sha256": {
+        "regular": "daf1c39b9c3d066dc990cc9b5fb6043fbe733121f7ad97d1c34779da24a14224",
+        "filled": "14e210553c860b37077decc2e740bb6817eb10348d7316401a80ffcd730d0017"
+      },
+      "sizes": {
+        "16": {
+          "regular": "061d54cd9f7741427873cf072473108dc99c9c0535a9b5224b504b8ecf0ffb39",
+          "filled": "5077663d7d439f1fabbef01f72bd604e99b1d19386216c7b7068ca21e4d6b115"
+        },
+        "32": {
+          "regular": "7e4b0e557e49a6bd6b860c13f73c86b49783e5b9c93272b05b0e488f7c2cd636",
+          "filled": "2de56083fab712308d2c182a581f4cffd57238dc49c8abe270384049edaafc36"
+        },
+        "48": {
+          "regular": "e2d666f2eee63dc5f8a65533370bb4335ba4ef5196e61dde5881054d58c8d4c9",
+          "filled": "8c38ccc23509936160d3242825b10f99e440e1cbb5b2c790a3d57882acab8a0a"
+        },
+        "64": {
+          "regular": "c1bdd42b6d89c491ef51d63df52280b95583cffd83344e2c06ec0de7b37f1eaa",
+          "filled": "890015d100e262daa3f61df26288bb9255ae8d8d8a6f8637f42395616d9fbe29"
         }
       }
     },
@@ -64427,6 +66477,56 @@
       }
     },
     {
+      "name": "groceries",
+      "category": "Food & drink",
+      "tags": [
+        "shopping",
+        "produce bag",
+        "supermarket",
+        "bag",
+        "produce"
+      ],
+      "aliases": [],
+      "componentSet": "723:329063",
+      "source": {
+        "regular": "723:329070",
+        "filled": "723:329096"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/groceries.svg",
+        "filled": "icons/filled/groceries.svg"
+      },
+      "sha256": {
+        "regular": "cc5c0ae0032a0c2147312630c8981edbdd2c42bd6c55d642d6deab2e3c8199e5",
+        "filled": "38f4fd4df6ddeeff1126d6ca10c3bb805e6d8dc2685b5fbedc9073bf566a6add"
+      },
+      "sizes": {
+        "16": {
+          "regular": "5f5ae140e1d319ecce1389a17fa1819e08466e0f710b0492926fb36b376d419f",
+          "filled": "32e56e11d03b2b8d2c849d8f4d3418da9f7142ce2bf86ed8f86a77c63f49bdb3"
+        },
+        "32": {
+          "regular": "5801b6060e6835a15a57f6dfa60fc05e4435c821400a6d333b9e51adf0840cb1",
+          "filled": "5f04cf231c17bb3828f822cb897513f5664289e031b910d225f231734fae091b"
+        },
+        "48": {
+          "regular": "22503886fc05240d6c16fdcafbda4708e0d257624dbaabb756b7310e18cc2218",
+          "filled": "3eec0ead17656f23ecb4509c0ef558e926a1048ffcec18934211a8fdf962afc8"
+        },
+        "64": {
+          "regular": "77a2529359f1e333f7614bd03ff29fc6f5df56aa9bdc6e01ec76222da45255a2",
+          "filled": "4ddb28eea52d16c2562a2ef860422c4a9cafbb86774be2ecc273f3142bb401a3"
+        }
+      }
+    },
+    {
       "name": "group",
       "category": "Interfaces",
       "tags": [
@@ -64626,6 +66726,56 @@
         "64": {
           "regular": "efd1a1940a49ac118cc5a949112601da04ac4199cceb1c8fd1b5512df3404f7e",
           "filled": "c8d3ba41854f3509455370003fb6feca15c78e908d80b627ac6a5db08e408daa"
+        }
+      }
+    },
+    {
+      "name": "ham",
+      "category": "Food & drink",
+      "tags": [
+        "pork",
+        "meat",
+        "roast",
+        "deli",
+        "holiday"
+      ],
+      "aliases": [],
+      "componentSet": "723:329299",
+      "source": {
+        "regular": "723:329306",
+        "filled": "723:329332"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/ham.svg",
+        "filled": "icons/filled/ham.svg"
+      },
+      "sha256": {
+        "regular": "c7c32d34a09997f176309bf1476bff70f47781d30bae6102455bb10667bed85a",
+        "filled": "079fbd98c94c1e66479087b92f22f281a95fe0002c270a538a559f878e09d0e1"
+      },
+      "sizes": {
+        "16": {
+          "regular": "027c8801b8201f432ffa67cabe5ae70b36faf2c30944c50d2d04854e081c1cf4",
+          "filled": "770ea237d34366eee64325b89a6f1a465a1b192d1f9a9df2fddd4a7da298a7f0"
+        },
+        "32": {
+          "regular": "8ac9b20dfcc981d1f919c57948ea756160bcf5bcaeda95b83c21908d0e59fbc9",
+          "filled": "cd81ea3c77cac7cdc7c6ee09bf3cf4e306f51cfd68dff1556d6bb286227a43fe"
+        },
+        "48": {
+          "regular": "268442cfbb13f309702f77cad2a232926b43a5554c2f2a58d7d9f2286bee4f47",
+          "filled": "8f41d98510f3472f25f814cae6b9da7477ee3c29fabeee131c998c4db0d2be73"
+        },
+        "64": {
+          "regular": "b25780d07bcf868a1f9c7e104f8ae04a7a401396b2e5226b18366f6dee4bcc55",
+          "filled": "9eaae9656f696636a5722a459789a65e4f82604f059e28ba2ccfde76c6a8df4d"
         }
       }
     },
@@ -66380,6 +68530,56 @@
       }
     },
     {
+      "name": "heart-crack",
+      "category": "Communication",
+      "tags": [
+        "heartbreak",
+        "sad",
+        "breakup",
+        "hurt",
+        "love"
+      ],
+      "aliases": [],
+      "componentSet": "723:329535",
+      "source": {
+        "regular": "723:329542",
+        "filled": "723:329568"
+      },
+      "keyline": {
+        "key": "Horizontal",
+        "width": 20,
+        "height": 16,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/heart-crack.svg",
+        "filled": "icons/filled/heart-crack.svg"
+      },
+      "sha256": {
+        "regular": "e33e082be5fffedbde9229d2d2f8a50f87bd8038dacc7282c1b36abced12e9e2",
+        "filled": "c98a9b15b168889bde2a7b1ac4188138e634944e3b946302cbbbf958489b8b37"
+      },
+      "sizes": {
+        "16": {
+          "regular": "f297ff153f9705eece7322884590ab4c791db3dbf9f267b7f7168dce42bf3e57",
+          "filled": "3dddc3d2799204ba10e1aadc38686ca2d6275d044a7164e8dc6e8b2fd859296f"
+        },
+        "32": {
+          "regular": "9e6d7f7ca2e441d19be7f23d25fb72aea46a093f5ca9effc0879b871c0e91801",
+          "filled": "d9e6a0d434a9aa133ad78bc539f70f4bc2c27fa414bfef8e77acce8b7698407f"
+        },
+        "48": {
+          "regular": "3cca5af6e8424f03c707e2a1d67c74588844e59077801df1b8def107b6b480ac",
+          "filled": "1707e1dfddcaa5fca153079120b295bf3ce647bd366736796ec4137f157e8bb1"
+        },
+        "64": {
+          "regular": "32bcaada6d4bfaab22f9c18530a537983e3f81c695c86e9d010e8ede2d714de4",
+          "filled": "6afd8819950fc5c4fc6aa803dcf54ee674d1aac674344485515f62e8c7c84274"
+        }
+      }
+    },
+    {
       "name": "heart-hand",
       "category": "Essentials",
       "tags": [
@@ -66428,6 +68628,56 @@
         "64": {
           "regular": "5b5ecf3989ca2cce2c654335e68a7b7f583a1d12ca3f981fddbd5385cea1d69a",
           "filled": "414389bbe1877839eedc12631f0e3167558aed4bc95a1440624745c12e06cdd2"
+        }
+      }
+    },
+    {
+      "name": "heart-handshake",
+      "category": "Essentials",
+      "tags": [
+        "charity",
+        "support",
+        "trust",
+        "partnership",
+        "care"
+      ],
+      "aliases": [],
+      "componentSet": "723:329741",
+      "source": {
+        "regular": "723:329748",
+        "filled": "723:329774"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/heart-handshake.svg",
+        "filled": "icons/filled/heart-handshake.svg"
+      },
+      "sha256": {
+        "regular": "1c6f058ec67a87779ae1656a651346e5aa237ca3247e58c4be17e0d9fb900852",
+        "filled": "855f41076ceb03a724f71e59b51c3d65453ca6c3cc923b24209ed46ea487ee64"
+      },
+      "sizes": {
+        "16": {
+          "regular": "592702c786c55a6b8db96d3d10bfae05c1f82e37a77aaebf104150fd301139d2",
+          "filled": "e5de6214dc85eb5c39a0470992b44c1ffc67602720e88b02383483b883a7d6b8"
+        },
+        "32": {
+          "regular": "e5cc8118946a0f44ceb5a025a1bed2a000ad65d630443fb3c1fe940867ee51bf",
+          "filled": "4ced8122644a98c96a6d217f6063acc3046af840d7902a9b72a5f04b74aa9f96"
+        },
+        "48": {
+          "regular": "2348147220e502b954c3991c97fb5da042d34cc71079958192cd1a13ef7ba3dc",
+          "filled": "8606e1093ef2ba81bb1e41caabcfcb491eb5af79ddf78f87a05cb7464dc2f84c"
+        },
+        "64": {
+          "regular": "a666c5beac34c6306e9a7e61877043fbb73adc0a2d203c545067671c4a444902",
+          "filled": "f73d7bd523b769df63ec8ff8dc6b1618ebe49318e212a0f62e70e04034198064"
         }
       }
     },
@@ -83374,6 +85624,56 @@
       }
     },
     {
+      "name": "link-interlocked",
+      "category": "Essentials",
+      "tags": [
+        "chain",
+        "connect",
+        "url",
+        "together",
+        "joined"
+      ],
+      "aliases": [],
+      "componentSet": "723:330037",
+      "source": {
+        "regular": "723:330044",
+        "filled": "723:330070"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/link-interlocked.svg",
+        "filled": "icons/filled/link-interlocked.svg"
+      },
+      "sha256": {
+        "regular": "24215a8665b535444a98e5017965bb98e765f4ebe422fcdb76f38e1d247b7542",
+        "filled": "f4e217b60a0eef79e72ee7e17f261126b5748cda87d27fe943c7087e3d7f290e"
+      },
+      "sizes": {
+        "16": {
+          "regular": "b39442a1bf756c22295df538855f1dac1f572c771576cdeba21420bb5bd0a4b0",
+          "filled": "a8508ff49b69bd8fae24b6efb21f5659e807ae43113d9bd759bddaa6452209fb"
+        },
+        "32": {
+          "regular": "1420054cb2bc5416a9cd5de56d68b198a620c535b1374c0987abb2e68d37a407",
+          "filled": "1c42b2d692db09e39000ed98f6b1e564d337d3751d2579b9bf7f58d95ae16e7f"
+        },
+        "48": {
+          "regular": "2ec24337e78ab8491dc2458a014de972b882f97258e47317f2c43ef5f777342e",
+          "filled": "cafdf400052cf9a1c181052d111977d40dfe6f92b59b238f33d96bf8f45b9210"
+        },
+        "64": {
+          "regular": "e82c02fe6f55dbd8f0b31494ca88ba49ae498d3aed7f0f851ec6ae2a8bc6d041",
+          "filled": "fef7cadafe1eb9f2a5b9b84a1203669f288d8b84407361cda0286a0de3aadd0f"
+        }
+      }
+    },
+    {
       "name": "link-off",
       "category": "Interfaces",
       "tags": [
@@ -85322,6 +87622,56 @@
       }
     },
     {
+      "name": "lollipop",
+      "category": "Food & drink",
+      "tags": [
+        "candy",
+        "sweet",
+        "treat",
+        "sucker",
+        "sugar"
+      ],
+      "aliases": [],
+      "componentSet": "723:330238",
+      "source": {
+        "regular": "723:330245",
+        "filled": "723:330271"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/lollipop.svg",
+        "filled": "icons/filled/lollipop.svg"
+      },
+      "sha256": {
+        "regular": "dec656ab5da924b9c22b7a33bbb84145ab50482369e3c3ebf54084cf8a6ff80d",
+        "filled": "e966da603216fa07b22fa74f4f573714ea343512b4d8d5c7ee4f3a69b59e40c5"
+      },
+      "sizes": {
+        "16": {
+          "regular": "f1be938a754b2889158e3e75c0dbadf54f0357e942cc8e862bd4bef840557aab",
+          "filled": "f1c374f4baeb6f6a996d18bddd7c5152183be1d5c4a7fa1025ec43d86c7c783a"
+        },
+        "32": {
+          "regular": "8301c520d71f2293caadefd51c2fdf25e84f33095778f97e4e056f14b4bc741a",
+          "filled": "2934ba7dec2459bea28281e661f076e8e41d4c4900d824ccae0fa6cf737183d2"
+        },
+        "48": {
+          "regular": "b0f76981ead37c41d6725e0091b1c3af2c9f6910c03a97bafb0a6d9de8b2a72b",
+          "filled": "ac4673538621b785fd9f1bfc7b68b6c362a2cdca31a87ee02d08eb801ba56d3e"
+        },
+        "64": {
+          "regular": "16adfac1111cb7a1f206a9b03b6605a613fba478b0d8de5921cf5441432441f9",
+          "filled": "732d028e971a3a1aab1d28f961d31028e0f569946ed49c5f83c17d2de586832e"
+        }
+      }
+    },
+    {
       "name": "lotus",
       "category": "Religion & spirituality",
       "tags": [
@@ -85635,6 +87985,56 @@
       }
     },
     {
+      "name": "mail-clock",
+      "category": "Communication",
+      "tags": [
+        "scheduled",
+        "send later",
+        "email",
+        "pending",
+        "delayed"
+      ],
+      "aliases": [],
+      "componentSet": "723:330459",
+      "source": {
+        "regular": "723:330466",
+        "filled": "723:330492"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/mail-clock.svg",
+        "filled": "icons/filled/mail-clock.svg"
+      },
+      "sha256": {
+        "regular": "fe4cb8e0f61a3bc2429d4cb0d63150f9e2cdc5b17336a5bd0ac051c6e8751009",
+        "filled": "69834cb89181e18ac05d6b9ab2aab5b008f6faa5ce848e544161933c82b17762"
+      },
+      "sizes": {
+        "16": {
+          "regular": "17928e51702e90de9a7d4c06f5cfce40f9662a4837617d8b8c6e858370438d0c",
+          "filled": "059f7b9006726ca10047485542b8c271d699392ad6129eba471e9e3312253c9f"
+        },
+        "32": {
+          "regular": "e194ba09ebb53d46873fd582d31246d5689efe7e95b91d99b902b98b2b3d2d80",
+          "filled": "8427976b205b84547f46c3b59955f802a5f04244e525041fc3d0db79e935287f"
+        },
+        "48": {
+          "regular": "93e728cc95cbef44695e15af607a0317560ae04dea6efe3959baf3abbe0ead6c",
+          "filled": "5c3fcd0395ab00e54c5d5ff9aa5fd5f68953e5fb20e12bfdc02287f4ffd10403"
+        },
+        "64": {
+          "regular": "3e12017084fafd99b224fa751b97fb860d714eb40c69e82eb298ec2e8b7bce8b",
+          "filled": "c72ca9170e671d34da6fa76908de9a79b18f7b6cf16c4590c1b7bf484780005b"
+        }
+      }
+    },
+    {
       "name": "mail-letter",
       "category": "Communication",
       "tags": [
@@ -85843,6 +88243,106 @@
         "64": {
           "regular": "fe911d7bfc93f7a4308d2fc0957d3aa0b16b7f559660d931883c69fe654c94c3",
           "filled": "e4f6d7394a0cda24315b10662b1c9ecdda9d3272689d49d5c836e7c968cce50f"
+        }
+      }
+    },
+    {
+      "name": "mails",
+      "category": "Communication",
+      "tags": [
+        "inbox",
+        "emails",
+        "messages",
+        "stack",
+        "envelopes"
+      ],
+      "aliases": [],
+      "componentSet": "723:330680",
+      "source": {
+        "regular": "723:330687",
+        "filled": "723:330713"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/mails.svg",
+        "filled": "icons/filled/mails.svg"
+      },
+      "sha256": {
+        "regular": "5c91a95cd6bc7c22dfa87b41bb609c227027de1508732debf9ff339a13d8738b",
+        "filled": "10e2a9321c2f19a3b405f46b43362f935f34018b651ac2ce0f88d3646ff6e17b"
+      },
+      "sizes": {
+        "16": {
+          "regular": "ea9bc91d7ebd2b490e0599ad07dadd4439df84828956d52d9b4a502ba01ed205",
+          "filled": "9de1e4bcbd8e3e6b2b487666f0702286decde0fe9487c7be587204d38a757e20"
+        },
+        "32": {
+          "regular": "f52b3dca520f991af892aff0ab88bd6b89b6c84a05de5d14dcb2fa849ff50ae1",
+          "filled": "a5d9baafd51e3e3c35986c303a9fa45122469abbb9c9e6d21d0dd16d91bb86c2"
+        },
+        "48": {
+          "regular": "6a555bc3842b3ebae148544a7b9c94a57a604c7fd3467d345d25be3f72e82fb4",
+          "filled": "dfe115469317c5a0738f78d1b692f20c1959714f8a030922350e8fb520232f1b"
+        },
+        "64": {
+          "regular": "c66d36f23c5eab6970e5c2a190b95f26551350eed5ed91abae6a32a148308463",
+          "filled": "2b7db910ddb8758402228d7462165b2b505f7655e0ddbc6355dfd03e5a11c51e"
+        }
+      }
+    },
+    {
+      "name": "mango",
+      "category": "Food & drink",
+      "tags": [
+        "fruit",
+        "tropical",
+        "sweet",
+        "juicy",
+        "summer"
+      ],
+      "aliases": [],
+      "componentSet": "723:330901",
+      "source": {
+        "regular": "723:330908",
+        "filled": "723:330934"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/mango.svg",
+        "filled": "icons/filled/mango.svg"
+      },
+      "sha256": {
+        "regular": "9f9fa0e2022e3aa09cd7b08c0fcc19d949ba80c2de306078c55b213a35739ce5",
+        "filled": "53c11602944d084402471f61387c453836e6bbb0539d21dd982f6e09ae579124"
+      },
+      "sizes": {
+        "16": {
+          "regular": "ba76b6fc725b5302554f9beefede690beaaa2aae38a49716fac59d168eb60171",
+          "filled": "35e01e69a66b7577b1145ba526a94399acdfabd917c6371d82b5834bd3cecaaa"
+        },
+        "32": {
+          "regular": "0e2d7ec658f4e99e5691fc6c2f8636c3341cd557c4be690a014464b36e94d1a4",
+          "filled": "02b7da2a46f856fd7b496a36cad6fff8caef68d5a52d994e4973dd8b8fbfd18a"
+        },
+        "48": {
+          "regular": "ef8bf6d1eed4b0d8e0704e732295077a51b70ba63e3d6d97dd5dc80435c9ab88",
+          "filled": "13d294313fcd2ddb8524071468c7482d0aab2d3bdf5b0a5afd5531fef230ba9a"
+        },
+        "64": {
+          "regular": "1d7787f853b392026e3e427e0b0ef5c24cc5026b39b79651e3a6f8074c4ee354",
+          "filled": "b33a95b3c233f87ea693346630d726ca446f63bdb9ad803df3c24c1797756e20"
         }
       }
     },
@@ -88015,6 +90515,156 @@
       }
     },
     {
+      "name": "message-circle-dashed",
+      "category": "Communication",
+      "tags": [
+        "draft",
+        "chat",
+        "typing",
+        "pending",
+        "bubble"
+      ],
+      "aliases": [],
+      "componentSet": "723:331122",
+      "source": {
+        "regular": "723:331129",
+        "filled": "723:331155"
+      },
+      "keyline": {
+        "key": "Circle",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/message-circle-dashed.svg",
+        "filled": "icons/filled/message-circle-dashed.svg"
+      },
+      "sha256": {
+        "regular": "09291cffab627522cc39c7c695dd5dc21a7132586650e05eba2774bca3ad6576",
+        "filled": "b4efb0c35b77c3420c4c8ec6ffe1e69a96a6e2425cd67d536319085d2560a0d3"
+      },
+      "sizes": {
+        "16": {
+          "regular": "599c5f0b81abd8349dfead95113cf33e2461fcae2b8b4461fc28339878fbee78",
+          "filled": "0640ae3760d3978494d6b97acd83d1613f7df1a917b5cb4928c0ca204fcd6c40"
+        },
+        "32": {
+          "regular": "5f858c93bf08fc9a15b10a579f1f4998d8b5b74b16207bf10204997f118f8bcc",
+          "filled": "3a0befae7099ae47bdd6377d5db7ad4827eacf6a47501a946005239eaf51c297"
+        },
+        "48": {
+          "regular": "00a6c2d4ec0633d6c925e207e23e89b5084eaa5886015231ee51bcd04b0a7de4",
+          "filled": "d7ac67d4cb86b3d3d78c7e0f498c821360aadaa458874d1650845c360aa80ee9"
+        },
+        "64": {
+          "regular": "28e48501ae6f57e8cdd4e38c89665ccc5d301306e3aad72506af92c37ebe956e",
+          "filled": "f031844e933a2dd447a1831e0d9f3a39142a023a33068d2d504ff1f9f0ac58f6"
+        }
+      }
+    },
+    {
+      "name": "message-circle-dashed-check",
+      "category": "Communication",
+      "tags": [
+        "draft sent",
+        "chat",
+        "approved",
+        "delivered",
+        "bubble"
+      ],
+      "aliases": [],
+      "componentSet": "723:331303",
+      "source": {
+        "regular": "723:331310",
+        "filled": "723:331336"
+      },
+      "keyline": {
+        "key": "Circle",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/message-circle-dashed-check.svg",
+        "filled": "icons/filled/message-circle-dashed-check.svg"
+      },
+      "sha256": {
+        "regular": "f4b4bc81122091e5092f6d13d5983877be8a000b47f0e161c0ca2466b2410f09",
+        "filled": "f2c4cf4ce824781aab0a749d10bf91aac68f9a4240dd7a389d4be8a0fac79ccb"
+      },
+      "sizes": {
+        "16": {
+          "regular": "a5a988ed2256e2fd3da7aa073a2fb7ccd8f6e7f15328d2d318ae2d20d48a8da6",
+          "filled": "a3e2870652c9d90860983e2e52a08e5fdb116a24fe5905bc1b968e7e95413716"
+        },
+        "32": {
+          "regular": "e0bac18bdd8add48b8d12b24764159722c7bcdc75c190f485402ea7ee585cfab",
+          "filled": "86afdb5f7979243db2d8d7f0b9cea181be36301e64530290ed3840ea9a94dfad"
+        },
+        "48": {
+          "regular": "1b590fa87a387a2bafce272a7e2afeeb444c941d13ff9f44f6bb74d2b060e76e",
+          "filled": "063c1dafe271db2ccc51b4c1a9c8d71c76b36d0b2f6f9e954fe4399409cb9f28"
+        },
+        "64": {
+          "regular": "40a835a28162e0422c10c10e02ff941945fbc36c1e4c5a167440837f7b9c4ae5",
+          "filled": "d7874150a0006b0e307a6096357ca93b8d83a4465f00aba7e13f0bb50e5ff29f"
+        }
+      }
+    },
+    {
+      "name": "message-circle-reply",
+      "category": "Communication",
+      "tags": [
+        "respond",
+        "answer",
+        "chat",
+        "thread",
+        "bubble"
+      ],
+      "aliases": [],
+      "componentSet": "723:331509",
+      "source": {
+        "regular": "723:331516",
+        "filled": "723:331542"
+      },
+      "keyline": {
+        "key": "Circle",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/message-circle-reply.svg",
+        "filled": "icons/filled/message-circle-reply.svg"
+      },
+      "sha256": {
+        "regular": "8080611e4cec1acf3dc150181a7c84113c1e334eab93554be6849b3dd8ff5321",
+        "filled": "71e2f2e29f8c1d1c4b0825c6a23e0d02a418a28f29db00169f4a791e96e0fd7f"
+      },
+      "sizes": {
+        "16": {
+          "regular": "0c9fae6b361f0857ebde25f147736f207c8943c2dc05c94bd862114b2026e054",
+          "filled": "87d15cd33acce85d23fe298153dd494b19fac8839d6c6afff92a18a8530464de"
+        },
+        "32": {
+          "regular": "0d69e6eec393f42c84c23d716c5eae350b6165923114fbea9293da85936d76ba",
+          "filled": "f800862c8775463abc9af9fb8b886d6ed6242a213e273d11d3d3cd5df71aeafe"
+        },
+        "48": {
+          "regular": "a8a950f83b8cf5c3e8c514acbdacdd5ca87cb027c70852ed3c479c2b8329da18",
+          "filled": "e56f3b629143d3734ec120103fecc86174e86d8e7d7657a677696555a97a53b6"
+        },
+        "64": {
+          "regular": "b5e20cf0a603d12baa540a79044b39580c09e8e191a849f4146408d680e30cde",
+          "filled": "b0c7bd0cb27a9898843457ba60dccfe1d6822645c73ef6c733753d2b9f5a7798"
+        }
+      }
+    },
+    {
       "name": "message-dismiss-circle",
       "category": "Communication",
       "tags": [
@@ -88907,6 +91557,206 @@
       }
     },
     {
+      "name": "message-square-dashed",
+      "category": "Communication",
+      "tags": [
+        "draft",
+        "chat",
+        "typing",
+        "pending",
+        "bubble"
+      ],
+      "aliases": [],
+      "componentSet": "723:331715",
+      "source": {
+        "regular": "723:331722",
+        "filled": "723:331748"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/message-square-dashed.svg",
+        "filled": "icons/filled/message-square-dashed.svg"
+      },
+      "sha256": {
+        "regular": "5ba86767927d6d0ea8a0ee349f9fbbb510885ce50760b0928cbb060e29f079fb",
+        "filled": "58335bf6322e4f19a1f51bf4d0a311344bd34965dca189ee6dbc33cc05cd7c5b"
+      },
+      "sizes": {
+        "16": {
+          "regular": "1b8b33dea82c398cc6e1b4d83a47d083667af36aebe95d11a93a428b6ca0e599",
+          "filled": "031673275446ee89885724de3cbaab9d7c103dca6c897bd86c85106e690698d0"
+        },
+        "32": {
+          "regular": "3aca98bf67a89bac1dc41064c82affdda5618710306aa727c1f241bdcca9f107",
+          "filled": "a83e48c2bf79c5333e7e14479426318ef17631d105a8a0e3135e74b69ec13ba0"
+        },
+        "48": {
+          "regular": "bef2716cb9332a522759e3c4965117b0a8d1a10bbf4ff7092d6204feebcd086a",
+          "filled": "9a2ef7473a5e06a52bdc4eed4df5dea367d17a9a83fc938fee36c818e354681c"
+        },
+        "64": {
+          "regular": "25ceaaa32be140ea4fbcec6cbded31de75e1d46501fd1252df139048240815a9",
+          "filled": "ab716020218e20ef1335e7137d248992f2e8be5020896b60cb9b4102c92eb021"
+        }
+      }
+    },
+    {
+      "name": "message-square-diff",
+      "category": "Communication",
+      "tags": [
+        "changes",
+        "compare",
+        "review",
+        "chat",
+        "bubble"
+      ],
+      "aliases": [],
+      "componentSet": "723:331896",
+      "source": {
+        "regular": "723:331903",
+        "filled": "723:331929"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/message-square-diff.svg",
+        "filled": "icons/filled/message-square-diff.svg"
+      },
+      "sha256": {
+        "regular": "ef68d2f572b8961a2327f90a0160dbeea289650e254ae3c050f8487bd7a1761e",
+        "filled": "822ee9e1a49da2bd09b68c2aa9662519864205e9d70e2cac69010b4ee044e008"
+      },
+      "sizes": {
+        "16": {
+          "regular": "74ff40152fa15e34e593a29adfe28264fab236b9e92a9c84a2567b191f0094f2",
+          "filled": "a877d79c57af815e8dc6ba079f3456ddcd18ce531e6c37b4067da76deed9d359"
+        },
+        "32": {
+          "regular": "e6670cdd780860f6d0983f5131cb7d62abbfd78313aa1d283f7ca4c932dc42ce",
+          "filled": "6bae574e09a66e873ef918472e0033df45d32b167bd26245d8b7e3e5c92bc05e"
+        },
+        "48": {
+          "regular": "df07df4631010a2e94a224f3de89ec6531fec18939fb4ad10f612fe635673e0d",
+          "filled": "d925629b3fc8e88e9374816f4fd668ecab8fc1126242ad96b3f760d0de707354"
+        },
+        "64": {
+          "regular": "ebb1f8ebf56e05393d41dedc4d40e33b2739921b030a01de0920040a08faf0d6",
+          "filled": "d82b861ed5c1bdc0d335806e658b06e18451973d76ae24106edbcf7871802cc6"
+        }
+      }
+    },
+    {
+      "name": "message-square-quote",
+      "category": "Communication",
+      "tags": [
+        "quotation",
+        "cite",
+        "testimonial",
+        "chat",
+        "bubble"
+      ],
+      "aliases": [],
+      "componentSet": "723:332132",
+      "source": {
+        "regular": "723:332139",
+        "filled": "723:332165"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/message-square-quote.svg",
+        "filled": "icons/filled/message-square-quote.svg"
+      },
+      "sha256": {
+        "regular": "b2493c6356cba5c227a3d11fac1e2aa1b54503e38f02967e56c42f976d498bd9",
+        "filled": "94b068389289751275ba10fc87405c9a1c8af0a12e8bdf4044d8f16d62c68c55"
+      },
+      "sizes": {
+        "16": {
+          "regular": "ab436d9e583e6f1548abe3066905a13a19433efc32bffecbb2bcd14469054c2e",
+          "filled": "9703d1f697f794995dacb9a5194755b77b79429af6ba871b272604c7dad1d1f1"
+        },
+        "32": {
+          "regular": "bd7868ad390e0de8ba38ad3796c7b546ce5f8fe0a02fcdc050f8b593f23d1334",
+          "filled": "d4ffbf9f8ce54bde9ab4b051a35c4214760c1cd2457e7e653725534a338c60a1"
+        },
+        "48": {
+          "regular": "8f27f482eb6ed610bc32258238632ea23935aa5fb1f73ccb670a5ee908da067d",
+          "filled": "894a6ebed4f05fb04451cfa7fea3867673b58d7bf1fd877c49f779dffb97fe38"
+        },
+        "64": {
+          "regular": "4fc30754e6230362a49261fe9b5d9edfba04fdf91910dd6823a27083cb8f3d02",
+          "filled": "07ab22d5a0a266231e44baf3e61b732e0cbb4504f7efe4d8f4250eecdc44e7ef"
+        }
+      }
+    },
+    {
+      "name": "message-square-reply",
+      "category": "Communication",
+      "tags": [
+        "respond",
+        "answer",
+        "chat",
+        "thread",
+        "bubble"
+      ],
+      "aliases": [],
+      "componentSet": "723:332358",
+      "source": {
+        "regular": "723:332365",
+        "filled": "723:332391"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/message-square-reply.svg",
+        "filled": "icons/filled/message-square-reply.svg"
+      },
+      "sha256": {
+        "regular": "5bf2a13c6c4e9873f29014b18d7ad2ca6bc4775ea73df86b730cb53c93858fe5",
+        "filled": "dd482ef02b8bd13c68c4919c4c9612d3b82d9995ca36fd54404a9cf65d1ef37e"
+      },
+      "sizes": {
+        "16": {
+          "regular": "99dce54358e4df2eb298878c1108ea49bb13d54d20f0de30042a1a11a95925a5",
+          "filled": "bfbd20fe8c6ef6378054b3dd2b589ca22b8278710d462b497436b3bbdfc206a9"
+        },
+        "32": {
+          "regular": "1e16022c918541225cd927afcd8e78907dc0357c628fc610ebf3dd95b481602e",
+          "filled": "0340bb17faec172aee0426c355817d0b6c33e4fa756ab79f3ef262aab56b4ced"
+        },
+        "48": {
+          "regular": "9ffb68c85f272b116fdc9ba32e9426a237b1cd9cba6d96c393749aba19906b2b",
+          "filled": "f55de77e3df9b1b0f75d72bfcb9ddfe7916aa9244eca52de9d31b420d3962567"
+        },
+        "64": {
+          "regular": "d6a5fe128570ef8a8e6f0c091f8c73d7070b5091c12791e3ca5939b625a4051e",
+          "filled": "45a70dd5e8a349f4b356bbc4f3276a6aa9726a4b30785a9e848f4025912f6cb4"
+        }
+      }
+    },
+    {
       "name": "message-text-circle",
       "category": "Communication",
       "tags": [
@@ -89633,6 +92483,56 @@
         "64": {
           "regular": "85264d60d270a74f460ccabbbf1c2533644e5bd3aa29efbe4aebe70552ef6d19",
           "filled": "9c8334175f6fa25205b9bc8c6579d30b4999e23d04d0a8a12062cde0d907fbe3"
+        }
+      }
+    },
+    {
+      "name": "milk",
+      "category": "Food & drink",
+      "tags": [
+        "dairy",
+        "bottle",
+        "lactose",
+        "breakfast",
+        "calcium"
+      ],
+      "aliases": [],
+      "componentSet": "723:332564",
+      "source": {
+        "regular": "723:332571",
+        "filled": "723:332597"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/milk.svg",
+        "filled": "icons/filled/milk.svg"
+      },
+      "sha256": {
+        "regular": "101b450a6e3f7ad30eb922c60e32a7eb05976d8befe46c623d6f941ceaaa4e3e",
+        "filled": "7d07d693f6bc3ccecfe68751beac788f9fc9be2e2cdb160a6f937c1d9afabb8c"
+      },
+      "sizes": {
+        "16": {
+          "regular": "844a954cfa5ba28aa00bcebb2f24020755f9c6e2b0fdfd38da3d496cd4b40148",
+          "filled": "e9e70b9ab05123608f0951c7153826aff8e4b036fbce4de7cd6e1dbce9b2c38f"
+        },
+        "32": {
+          "regular": "cadc24dd405c2ad619e21bfc2542ead40b25ab7295cea74af889a9c070aed649",
+          "filled": "81b4f682aa462cfaa5c19f5d1977f921511c2bdb7066135bc78355199b50c8e1"
+        },
+        "48": {
+          "regular": "f17cb2b6a393873480a20d3b517c365fb05ef66eabfc26c4ebd2f2a243f533af",
+          "filled": "e7f699f0f7088581c7e9a74143faf33b28e902b453d884bfc83223636064cbbd"
+        },
+        "64": {
+          "regular": "c8116769565b53321eb23d685bbf155956ec4adeaacb1c247e388de69bf5a39c",
+          "filled": "3319c842dd7b1a47a427e84852bea999b738ff8e65301f3adb228c51d78f12e9"
         }
       }
     },
@@ -92353,6 +95253,56 @@
         "64": {
           "regular": "ec7bb74dcfdabf3316bfb2f668130a53991d9e3efa5f0de39f40906c2c081d43",
           "filled": "bc1ecfc93bb3be6c375872ce6ebad7627d0bd761e2abcd5da7a8ca45bb7035b4"
+        }
+      }
+    },
+    {
+      "name": "mouth",
+      "category": "Communication",
+      "tags": [
+        "lips",
+        "speak",
+        "talk",
+        "voice",
+        "kiss"
+      ],
+      "aliases": [],
+      "componentSet": "723:332785",
+      "source": {
+        "regular": "723:332792",
+        "filled": "723:332818"
+      },
+      "keyline": {
+        "key": "Horizontal",
+        "width": 20,
+        "height": 16,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/mouth.svg",
+        "filled": "icons/filled/mouth.svg"
+      },
+      "sha256": {
+        "regular": "9ba4d2201b3153fc637f6d97ded37b64a492b8781845a5cdcb6316c4bf928a4f",
+        "filled": "7e5e7b304b748b1477bc3c3290220f009992ac3726ed9728b1ccbf9efb40b09f"
+      },
+      "sizes": {
+        "16": {
+          "regular": "d81d70a978faa3f7052f9f5628f351aa0061d4ca69d74072d6a1a42a4d16664f",
+          "filled": "c81a9b178da129caf2fb1d14c2261f6bedbff6cce0ce3ade899d203f615adf77"
+        },
+        "32": {
+          "regular": "dfa77d5926ac44dcc5da29f7546a26774413291eff5fefb0495e4da228e59aae",
+          "filled": "121b3e635b4249ccea0b0844464244c9d8dddaa0c45de7e960206c1495a96e87"
+        },
+        "48": {
+          "regular": "67dfabce0033972d912460abf4a42b8d48d2d021640ac7ef3a527fdbce34b1d4",
+          "filled": "f4c09aae7fb580423abeffefb106e3b2a3eedd41e8fbf6c2e729904a27a76169"
+        },
+        "64": {
+          "regular": "b4ee29fb03fa45cc11dc99352d32adf31570e729737a3e48a18f7245371a584c",
+          "filled": "e5d9c35f5c443b33ef79e138f1c983cb8de4f3572af88cc88af5dd8886857701"
         }
       }
     },
@@ -99565,6 +102515,56 @@
       }
     },
     {
+      "name": "persons-holding-hands",
+      "category": "Communication",
+      "tags": [
+        "couple",
+        "friends",
+        "together",
+        "walk",
+        "relationship"
+      ],
+      "aliases": [],
+      "componentSet": "723:332991",
+      "source": {
+        "regular": "723:332998",
+        "filled": "723:333024"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/persons-holding-hands.svg",
+        "filled": "icons/filled/persons-holding-hands.svg"
+      },
+      "sha256": {
+        "regular": "14e52b7ae91aab09b28586ea257ad7fea9ca2409b9bf22223ed653431a9fb53c",
+        "filled": "cc3e8b38fc3ea58f56e9e1c95c60f122051dfcba7a88246a9327e68490c7c365"
+      },
+      "sizes": {
+        "16": {
+          "regular": "59ff8ace1bd91454ec30a0f2cc6f62b11c09a8eb528bfd2a92c95c673623c374",
+          "filled": "811e16afdcfc7652ac632868999c1212a940be23f43a2f4c9ad6a5deb1eb31f8"
+        },
+        "32": {
+          "regular": "ea1c7c9e4bc6e3c3fefaa891c5d29eb6ef4da117ff0bed24926dbda707387deb",
+          "filled": "1be51396ae93d40b092acb3cbf45d054d0168c4c0702b664d862990c35bf9a95"
+        },
+        "48": {
+          "regular": "433a46023fb3dd5fd2912e48dbb99cc86a098a3796e8c1afc674cd7c1b278f36",
+          "filled": "6fc08c88e297e1ff6539ea794557c7a37965b16d8af1cce384f4872d2d4f69f3"
+        },
+        "64": {
+          "regular": "d19dbc2c6d6a68429c33ed4551a67542895b16f0a73d502e0ffbfffd06e1f675",
+          "filled": "8609b8158ff636e4fc8a467722262bdc721cdcfe39a8651949b4d9e7a8112fe6"
+        }
+      }
+    },
+    {
       "name": "perspective",
       "category": "Workspace",
       "tags": [
@@ -102410,6 +105410,56 @@
         "64": {
           "regular": "8e9ce9900dac1ab48fe9a2b11edeb3854f7f91d017a87a023d4051722060d304",
           "filled": "e1e2ed020f5fcfd3baedb6287469a4a3c47213c107a173e1693385bd1b3d38c2"
+        }
+      }
+    },
+    {
+      "name": "popsicle",
+      "category": "Food & drink",
+      "tags": [
+        "ice lolly",
+        "summer",
+        "frozen",
+        "dessert",
+        "treat"
+      ],
+      "aliases": [],
+      "componentSet": "723:333172",
+      "source": {
+        "regular": "723:333179",
+        "filled": "723:333205"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/popsicle.svg",
+        "filled": "icons/filled/popsicle.svg"
+      },
+      "sha256": {
+        "regular": "65ac1c732117ae95b0c0749e4a10687d376c83a9136d5ebfb728166d1f661fd4",
+        "filled": "588ff95a63dc90981e39ea749030b14388280bac7b1bf824a398ce64c75ceda6"
+      },
+      "sizes": {
+        "16": {
+          "regular": "1fd60f72b9f934631a77ddbd2ae58e928a2cdc2ede87192d62c7dc94382a67fe",
+          "filled": "aae0ed4786d6d421f1bcb69a4c74597fff21dead23a7fd34c67ac27a6b0f9e24"
+        },
+        "32": {
+          "regular": "4a17e3998abbd01809f0cf74b1ea06643399a3fb561204e3c987bc278bd3caca",
+          "filled": "b607d158911477005ab37f920ff61d5022b148b9f1d07a171ac58318e56c617d"
+        },
+        "48": {
+          "regular": "eb00effc468d3dd3170566a5c62e57fcd27e4a4291be195d87cf23f363b93c7a",
+          "filled": "1c334bc7d82dbd64d54ba81cdafe892b7868f84b4c74e939e5f1c7cb45f20e0f"
+        },
+        "64": {
+          "regular": "1e24f02852c555b5fbe90e3a9a6bc9370803c11b4b819e71e3aee2fef53d7f24",
+          "filled": "07cd5c53b5e41dac5ad9c4994537d30fe61f753d3d3a8d2ec3206f0f426a0396"
         }
       }
     },
@@ -109658,6 +112708,56 @@
       }
     },
     {
+      "name": "search-slash",
+      "category": "Essentials",
+      "tags": [
+        "no results",
+        "not found",
+        "search off",
+        "find",
+        "empty"
+      ],
+      "aliases": [],
+      "componentSet": "723:333393",
+      "source": {
+        "regular": "723:333400",
+        "filled": "723:333426"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/search-slash.svg",
+        "filled": "icons/filled/search-slash.svg"
+      },
+      "sha256": {
+        "regular": "d55d29ba5d26cfd6a9e083f33963ec0eeb301dd0284f5b40fa50ccdd4b6fb5c5",
+        "filled": "f787835a763be95ac4abb0825322e73672e546e3cd09804fb51dae078a0b17a0"
+      },
+      "sizes": {
+        "16": {
+          "regular": "e118c69d6151a6ef0a276dcf450a92b6b778ded107e255c262c0f3873d860598",
+          "filled": "faf7b5b1bda3ed05080587d4560e5eaf7e2eb68f0c996cd03d6cde533e3e5d45"
+        },
+        "32": {
+          "regular": "5bb4d0732231531ba651f21717e7cb85a6ab4f8bfe2c1d7ef6887821faa7c8fe",
+          "filled": "bd1bf13c10e1f2e1b1a1c559574c40a107a92d864ac28ad86fb724e9247dbbb8"
+        },
+        "48": {
+          "regular": "d5bc1c49e4d2f5f0f4cf0674f36fae112229015686e14541af1ed94273929dc7",
+          "filled": "7626692ff134ccdc0a2c7d2758e712b0bf00f5789b691ed741ae93bd1c377e2e"
+        },
+        "64": {
+          "regular": "0b54e6fa214b2ffb439108ecffff8710dcd470151524bdacece510cbc657951d",
+          "filled": "040adb49532f51a9dd9783f2209f0add7f043afc6bfa2daac74f3e9d1e2f5864"
+        }
+      }
+    },
+    {
       "name": "search-sparkles",
       "category": "Essentials",
       "tags": [
@@ -113502,6 +116602,56 @@
       }
     },
     {
+      "name": "shrimp",
+      "category": "Food & drink",
+      "tags": [
+        "prawn",
+        "seafood",
+        "shellfish",
+        "ocean",
+        "dinner"
+      ],
+      "aliases": [],
+      "componentSet": "723:333614",
+      "source": {
+        "regular": "723:333621",
+        "filled": "723:333647"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/shrimp.svg",
+        "filled": "icons/filled/shrimp.svg"
+      },
+      "sha256": {
+        "regular": "6988a5b5db541e7d829a6afce9260ce695a4b1bda003c0e4e96fa94ecd1b6360",
+        "filled": "4628ac0396929301a3b330631333f29ab48868973f21951e59ea76fbd5c5117d"
+      },
+      "sizes": {
+        "16": {
+          "regular": "ef8d148e1d17512da80d2871d2fefc6e32ca3ba709f5a935879b9cae7b6df3c6",
+          "filled": "362ab256e46c39d1112032dd7825d34e70beed13214068bc8831b63987ca7166"
+        },
+        "32": {
+          "regular": "8273ec8d0628c53edf80601114f52d4e2b85d6ccb7ce88428a70ac6e11847470",
+          "filled": "3138b34e824ecfb469e10298eefdb358b1254618050afb340ce96173174287ad"
+        },
+        "48": {
+          "regular": "fdf9f503e1e2e62ac1b5ef50aa48bb3e8d2c26274ca63276ec6845ebf2347275",
+          "filled": "3da7e48ee243b171f381c8a3efe1066ccdcca02561315dd1541503c98d156ace"
+        },
+        "64": {
+          "regular": "cf862c841acce5a77afde067534a47909eda0730bb676755489b94f6b1726af6",
+          "filled": "2f40edfd6fd16cdaa294a9e18cf3b05af784565f61e22c992d46ccb3ee2fc1ea"
+        }
+      }
+    },
+    {
       "name": "shuffle",
       "category": "Arrows",
       "tags": [
@@ -114986,6 +118136,106 @@
         "64": {
           "regular": "557337ff36c188e768eee8cf3ec054389f2651e54a26575171fde556356e0f43",
           "filled": "14597eb6031ba6f4737d928a4c724d07d00cdb9e80e71b3446e83b8c939d7c55"
+        }
+      }
+    },
+    {
+      "name": "slash-square",
+      "category": "Essentials",
+      "tags": [
+        "divide",
+        "separator",
+        "forbidden",
+        "stroke",
+        "tile"
+      ],
+      "aliases": [],
+      "componentSet": "723:333870",
+      "source": {
+        "regular": "723:333877",
+        "filled": "723:333903"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/slash-square.svg",
+        "filled": "icons/filled/slash-square.svg"
+      },
+      "sha256": {
+        "regular": "206582c4b107b567b3ed9e423c0c725b12fbeb8a9332583638b42ae3d2701905",
+        "filled": "1af8a69cd2810da81d98397438c3c6b08681c83552b143c7b88868fd80a22662"
+      },
+      "sizes": {
+        "16": {
+          "regular": "a63f8f82f98ae4b3fa3400d538d57d469a8f0687bea75708d9324969de654217",
+          "filled": "623a362226255f644d12bf26e8ab839bf13add2dda09f544795de206cfedd2e2"
+        },
+        "32": {
+          "regular": "ad8fdbb928a8dc84689cc4aa1b4b3e5478e9f930bdba5f4e857782c752e09cdb",
+          "filled": "d6c8e767206305082512e8e1842c48751d475dee941681af339202c226c1f91b"
+        },
+        "48": {
+          "regular": "4f821efc14de1e180b03ddef59a75ed6600fe52255b44eaf5a2d2c38a70a6fc6",
+          "filled": "6f78c982b719ace3827cfdbe8eab17604d9903896badc77dfb8c2d861e32ed53"
+        },
+        "64": {
+          "regular": "6a4ad6ec75a8a5b4bd83dfc6e8f4b25adc29af758eae2768d03ce00839b33236",
+          "filled": "3d2f29889999d9c2dcc7f800a5ca7b565d51d8bef90157806957f88112192b7c"
+        }
+      }
+    },
+    {
+      "name": "slice",
+      "category": "Food & drink",
+      "tags": [
+        "cut",
+        "knife",
+        "chop",
+        "kitchen",
+        "blade"
+      ],
+      "aliases": [],
+      "componentSet": "723:334076",
+      "source": {
+        "regular": "723:334083",
+        "filled": "723:334109"
+      },
+      "keyline": {
+        "key": "Horizontal",
+        "width": 20,
+        "height": 16,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/slice.svg",
+        "filled": "icons/filled/slice.svg"
+      },
+      "sha256": {
+        "regular": "8e7f290723a4d23270a3b8979d798d0f41285892463b605e0cd45c0d8422d843",
+        "filled": "7ce9c3517a381ff1bfb5c4822f55d47b5ea680dbda7627c39af32d6aa591ebdc"
+      },
+      "sizes": {
+        "16": {
+          "regular": "5c8a6f5f7424492f0dc9703bae716972a35598de9603b9b900df4d3d288ed477",
+          "filled": "8f3a66855c938afa4a89086c4937c2ebcf717ebd9b75c227c13e4c97c5affcb1"
+        },
+        "32": {
+          "regular": "f9671b88a5f5d5ddc420ddfdf6fe4913240e1e4b16c7e415a6142db9fbafcbe5",
+          "filled": "1152c772962c431e31fc6c28bc5014c50ffbf0fdb80668633a1eb110d6a772a3"
+        },
+        "48": {
+          "regular": "e68c95187243bae1b6a99c3cdb8858d618f35dec68ba2c925972f85eb42bc305",
+          "filled": "b3f500e814b371e7d810cb38f4b6df44add0bd678ee757624b572e0a3b3585f6"
+        },
+        "64": {
+          "regular": "57eef40d28a63e98f7f7890ef671f97b2aeab27b88961253c345bdfb0ae9dc99",
+          "filled": "d58e8e0ab487c0c6d9722b01f55aca59cc40dfe537fa28f936b0f7cbb5fbe1aa"
         }
       }
     },
@@ -124851,6 +128101,56 @@
       }
     },
     {
+      "name": "theater",
+      "category": "Communication",
+      "tags": [
+        "stage",
+        "curtains",
+        "play",
+        "performance",
+        "venue"
+      ],
+      "aliases": [],
+      "componentSet": "723:334262",
+      "source": {
+        "regular": "723:334269",
+        "filled": "723:334295"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/theater.svg",
+        "filled": "icons/filled/theater.svg"
+      },
+      "sha256": {
+        "regular": "137d80002ae6f4f091e347fed072a3771e0d5ae92458b4d88c642ebba4627b92",
+        "filled": "a4a08ce3b9ed298054e7d1a32703d5361d5d5cb48fb6b704a9d482de00ecf9eb"
+      },
+      "sizes": {
+        "16": {
+          "regular": "4ff50ec6e5eca642a1dc74ef93a3a890d8ed32ccc51109017bef1ceeb0fe2558",
+          "filled": "844586c432c4a254490d1b6f4ef1fb0344e1303a9e1ba0539919c08bbc284d5f"
+        },
+        "32": {
+          "regular": "c14c1432426fe33ba35d89d79d6b034d0504886ba35aba414c536206dfb93675",
+          "filled": "188ef44e3dc2a238e55962f58f994162113f1b246734bfd611e16a864b6544b3"
+        },
+        "48": {
+          "regular": "932353b5dcbe723033228797361304d419b7a69e58c96db5df7528d90b46fa69",
+          "filled": "6f736cb8d6de129904b86aec5d661c0555c88f9c2e6ffd70c4580785346dcbec"
+        },
+        "64": {
+          "regular": "9ab284b5c907c914c95656d8e510f3d4dffd9683bcb89697d68e6bd8b5af4ebc",
+          "filled": "bb0f77405ebd72321933835e89e11f7c407adf41463d2987f5b9828a0d58521b"
+        }
+      }
+    },
+    {
       "name": "thermometer",
       "category": "Weather",
       "tags": [
@@ -126987,6 +130287,56 @@
         "64": {
           "regular": "efdaddd5e49146c07842a81b728bef020809d7c8ac34001523d16e85806beb34",
           "filled": "69ce5cbe0dcc1328a251ef6789912a4ddbf342e42da0c7cdcde975a665ca96e3"
+        }
+      }
+    },
+    {
+      "name": "trash-leaf",
+      "category": "Essentials",
+      "tags": [
+        "compost",
+        "organic waste",
+        "bin",
+        "eco",
+        "recycle"
+      ],
+      "aliases": [],
+      "componentSet": "723:334538",
+      "source": {
+        "regular": "723:334545",
+        "filled": "723:334571"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/trash-leaf.svg",
+        "filled": "icons/filled/trash-leaf.svg"
+      },
+      "sha256": {
+        "regular": "cc360dca12bc27b04b2307c56d45620ea867375227a5ff6651f5536917586db2",
+        "filled": "1f61761fe58fd4947cc1c2d70bd4029e65d09d6a0a6fdb4f6c568f0e7258145c"
+      },
+      "sizes": {
+        "16": {
+          "regular": "0012cfb08198214c89b4a91bfc5d004711685e28f3cda319b42ed2dfacf4acba",
+          "filled": "92d79c9a6e6cc92bba46f1c53770cc1d78518b22dd06332c1a6ec4afdf2b72d3"
+        },
+        "32": {
+          "regular": "dfce877706bea090b9afb842ff73087109714094da98c26a0f04ecaa98671f35",
+          "filled": "47c0662afce3acf0f6ed83cd06c7e349fe168358eaf3bc5580d4b2cf8aeaa9b0"
+        },
+        "48": {
+          "regular": "c19203956632af950c40001740ebab7785ddcf4d9d6ec1ebe6a1afdcaa9cd8f8",
+          "filled": "e919b1d55a314bb7535a05efc8d70bd44a6ecdee85bcd338bf3fae6d5c2abe6b"
+        },
+        "64": {
+          "regular": "129d20a64345327503c28c507131ce69d5fa1f33cb47c5932b5e20716966b416",
+          "filled": "805e0a8922e5bfe301a350928594b23504c7625241421ac108d8e7b368e98127"
         }
       }
     },
@@ -130166,6 +133516,56 @@
       }
     },
     {
+      "name": "user-clock",
+      "category": "Communication",
+      "tags": [
+        "schedule",
+        "availability",
+        "shift",
+        "waiting",
+        "history"
+      ],
+      "aliases": [],
+      "componentSet": "723:334759",
+      "source": {
+        "regular": "723:334766",
+        "filled": "723:334792"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/user-clock.svg",
+        "filled": "icons/filled/user-clock.svg"
+      },
+      "sha256": {
+        "regular": "9713068f826d46d5e320e7ac600b797ec989cf8160ef3bf16ad831690a510ae0",
+        "filled": "6bd2e8235d30d11dec3ef4cfdadeb40c9b0cafb09b1967d89c0cd04ae06cf8e6"
+      },
+      "sizes": {
+        "16": {
+          "regular": "39844aa8fe90a51cf21cb94ee9dd2af892de52665012b98244af38374f69f291",
+          "filled": "6cfaf81fb61d58a5ddb53306ac1cd4251778e376326feac0fca2890d20d9cb3e"
+        },
+        "32": {
+          "regular": "fd15101e1f795a7d157c49ccdb0005d48dd3e211c6e1d30cdd6729ae6ead2a5b",
+          "filled": "6c48a2a00328ed34698efe77e7e2bf861da13b4572058db97113dbe5ea0a81a5"
+        },
+        "48": {
+          "regular": "8dbe06c84ea8a0f9c41a2bde390a9e12fbc1b8754fb16bd747d8a19726d04aa7",
+          "filled": "d51d35f5a7195cb286d9239baf9f3ca4c00144f97cbe963a58380f2dc031eca7"
+        },
+        "64": {
+          "regular": "b67a338e62388fd87a8c1d6986495fd9c26d61d11dd93d2bcbfb0b90d6566563",
+          "filled": "2619652d5fbfd9f049179528b9bae32f2813d188037c5341f4e9b7bf9f94516b"
+        }
+      }
+    },
+    {
       "name": "user-down",
       "category": "Communication",
       "tags": [
@@ -131126,6 +134526,56 @@
       }
     },
     {
+      "name": "users-collaboration",
+      "category": "Communication",
+      "tags": [
+        "teamwork",
+        "group",
+        "partners",
+        "together",
+        "team"
+      ],
+      "aliases": [],
+      "componentSet": "723:334995",
+      "source": {
+        "regular": "723:335002",
+        "filled": "723:335028"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/users-collaboration.svg",
+        "filled": "icons/filled/users-collaboration.svg"
+      },
+      "sha256": {
+        "regular": "07a792a706453d86283c4826bcbd922387bf820d7a980432570c4fe1d6a65e92",
+        "filled": "df094237003bf77bb70d432659027a4b1e0e7805d4e27fa4b547ca41632a5fbd"
+      },
+      "sizes": {
+        "16": {
+          "regular": "3f2100932f0c8c45f8941f944ecf703df11befeca5a65a40d187c29b3718faed",
+          "filled": "c7f9a26e1e892ed06d1f0942c0006c81b55fa12158f31ae1ce54e25cc60496e4"
+        },
+        "32": {
+          "regular": "ef4b3e0d6dc4a6a82a251e006c43f43f12b8390419e864259087713a74c9e8b1",
+          "filled": "adafd3f0a32d284977fc307bd2f71de20a62e97e7a205d372cd4baaa553856e0"
+        },
+        "48": {
+          "regular": "3fb32d6674027a2823ba5130ef9e7dca439c2f89a9f1d2d159bcdb07017d4ea1",
+          "filled": "6aeb2349f12a50de9b5c0f28144b873c8f1df6dcf8afdcb150998347ccfb65bd"
+        },
+        "64": {
+          "regular": "fc5e77a80c62651f97e1e3ad114c4827fcb5d1cbdaa518cf9da65ac7159a3865",
+          "filled": "14c7dd04ee2ae70d9f67f38ca4fd359756bd659b94ca457f4d65514b843b319d"
+        }
+      }
+    },
+    {
       "name": "users-down",
       "category": "Communication",
       "tags": [
@@ -131474,6 +134924,56 @@
         "64": {
           "regular": "7624d7234f186c99aa42a6f89a9d097ba2a2cd6f3a404a11277d6599794b38e7",
           "filled": "15120527fb97e4dddced68c7847b6e8667165b9a081cc14d6c3803f18ee54aa9"
+        }
+      }
+    },
+    {
+      "name": "users-round-collaboration",
+      "category": "Communication",
+      "tags": [
+        "teamwork",
+        "group",
+        "partners",
+        "together",
+        "team"
+      ],
+      "aliases": [],
+      "componentSet": "723:335261",
+      "source": {
+        "regular": "723:335268",
+        "filled": "723:335294"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/users-round-collaboration.svg",
+        "filled": "icons/filled/users-round-collaboration.svg"
+      },
+      "sha256": {
+        "regular": "b76ae9da257a186863f43eaf6589a90658f1cd55ce5e7d0ac954c918f0fc1f37",
+        "filled": "3052662396e86c8f4d427feceb177fdf17d2879a226f622b4a88bf7acb385e78"
+      },
+      "sizes": {
+        "16": {
+          "regular": "68639f813ef081296a3e7550e27e3e94bae347070f6e3df67b0d4aef2af2cb29",
+          "filled": "982d56be3ce51499351ed6273590f166552f0984a7b254bedc823669547a980d"
+        },
+        "32": {
+          "regular": "b27f5bcf5f3afdea845586d70c3055059bc518a2e04bc786dae8d3e15b7d555e",
+          "filled": "0ef25dac5595a05f4f727a04937428eb93d6cf0ce95067e8b7f5a69603f44e13"
+        },
+        "48": {
+          "regular": "c7c861e93eaca8b47f43848191455ea8adce5fc970eacb47ffb61483d83b758c",
+          "filled": "860b4abc8dcfe9e60ef863bc6472d8b6db0209d05d8e42741a750bf5f363a7f6"
+        },
+        "64": {
+          "regular": "6591e8a3e04a64562da384668fea147c0f638159dde1631a946ab673aa68e0d3",
+          "filled": "c976bcafb1bb8423e3646910eb5b4b12aa1306829a81b95946bdc7b147a676d6"
         }
       }
     },
@@ -131946,6 +135446,106 @@
         "64": {
           "regular": "31e6a8fe9658eb12056b8bb0136e879db1c63e634793b6906673c51362176f71",
           "filled": "4533655e0279db74e3ca78733db711658e48fc14996914c99e6d93689087dc13"
+        }
+      }
+    },
+    {
+      "name": "vegan",
+      "category": "Food & drink",
+      "tags": [
+        "plant based",
+        "vegetarian",
+        "leaf",
+        "diet",
+        "healthy"
+      ],
+      "aliases": [],
+      "componentSet": "723:335527",
+      "source": {
+        "regular": "723:335534",
+        "filled": "723:335560"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/vegan.svg",
+        "filled": "icons/filled/vegan.svg"
+      },
+      "sha256": {
+        "regular": "bf79c00b830776372d8a81cfa012ee18f96b8ec31431636d8bb2f87c9c71b2e5",
+        "filled": "89dedbb9a60cdb8c8e28003399efcc3187fc7ff4e82af6f5e76c2128c3183259"
+      },
+      "sizes": {
+        "16": {
+          "regular": "a9219bd2be929337a4599a8bc37066e94a664d9a27b38cc1bd9a449e544e4926",
+          "filled": "8bb8da34faacd09d4cf0939906a511099224e28b25ae2d51340d554d9432fdc9"
+        },
+        "32": {
+          "regular": "36c50cd6f08af8433f31e3c1b9d0349ffd1cb7e0f4ba5fc7d72412ef5f782b64",
+          "filled": "09bec222002d4637b8f940cc2c7707280c2c711e9538ae27bf516e2cde33cadf"
+        },
+        "48": {
+          "regular": "4f9c07195f5624bc5b7eefe3a90567e8a9a3b8d19a40b1e3b873337f3e9c74c6",
+          "filled": "b8cea6c893b87c441a47b433f7c2836582b9c834043d061f0af10956e3769695"
+        },
+        "64": {
+          "regular": "3bc600b30875020cf954df50875ebc30c7898023bc9c935255a525e46d446027",
+          "filled": "1ccd514de63669499fef4659ae85cae0b57adcedb76b9af150b3947f4fcda82e"
+        }
+      }
+    },
+    {
+      "name": "venetian-mask",
+      "category": "Communication",
+      "tags": [
+        "masquerade",
+        "carnival",
+        "costume",
+        "disguise",
+        "anonymous"
+      ],
+      "aliases": [],
+      "componentSet": "723:335728",
+      "source": {
+        "regular": "723:335735",
+        "filled": "723:335761"
+      },
+      "keyline": {
+        "key": "Horizontal",
+        "width": 20,
+        "height": 16,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/venetian-mask.svg",
+        "filled": "icons/filled/venetian-mask.svg"
+      },
+      "sha256": {
+        "regular": "c7c0bb91c42ba1cb47e4f7670d3c6f2b5f4f70a0f8001a5e0afe1752e68a37f8",
+        "filled": "f2f467c76a9c537a6c251574098c9a9337c81096f711b88a7071e5e8c4744213"
+      },
+      "sizes": {
+        "16": {
+          "regular": "bd757100fe27197f22e28e40ef0055b32c1c9d2bd0ee66270be16a65b15defdc",
+          "filled": "a27f4005cf05611b16b56fdc41572f9fe7026b32dad0465aab6d07ee0b3de385"
+        },
+        "32": {
+          "regular": "fd9338650ebef8bab5ce47c258396856b0b277aa563f8263105e92c9b8a87d7c",
+          "filled": "5885ec49d6a4433563a35df6153cbc11307d5942b801f0009de3447d11a05062"
+        },
+        "48": {
+          "regular": "624278f79b9eeb4bafca59fc17d3ec982596604fa7c0bfd7b3fa73ec6da735c6",
+          "filled": "039bc21cf2aedbc3894979e1b2f231c204a95a4df3ef0f9bd034799b684f90bb"
+        },
+        "64": {
+          "regular": "fd028af27c30caa1db305dac4fc29293b03bb04df8d3e028946798e92c0e5682",
+          "filled": "9c5aaa3b8df762ca52c05bbc55f3f51a9c035fd2457c564fc61c48c393fe1753"
         }
       }
     },
