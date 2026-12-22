@@ -8,7 +8,7 @@
     "regular",
     "filled"
   ],
-  "iconCount": 2720,
+  "iconCount": 2804,
   "source": {
     "type": "figma",
     "fileKey": "5zcUV9E4Bu8FSssDfhyOWw",
@@ -1359,6 +1359,56 @@
         "64": {
           "regular": "cd60b82e85b1a8347e8887300fbe8e6ddf868fd298da53e437317e91b73a2fab",
           "filled": "0970f1d5fafe59deba955a2c372eaebb0c05cbfef81fb0552ff4926d73202aad"
+        }
+      }
+    },
+    {
+      "name": "alarm-smoke",
+      "category": "Security",
+      "tags": [
+        "smoke detector",
+        "fire alarm",
+        "safety",
+        "alert",
+        "ceiling"
+      ],
+      "aliases": [],
+      "componentSet": "723:344320",
+      "source": {
+        "regular": "723:344327",
+        "filled": "723:344353"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/alarm-smoke.svg",
+        "filled": "icons/filled/alarm-smoke.svg"
+      },
+      "sha256": {
+        "regular": "83681668ba05a2ceccec58f61ed47d19d2a2dc1f7716d85aeae1eddd2979a76c",
+        "filled": "187694b639638fb0087dc6f09d296b9473748a0ad5a98e2712ee2b39794e3e03"
+      },
+      "sizes": {
+        "16": {
+          "regular": "6cb8506e213f9f0fd2499276c06c5af69ff73f7efeb334ad6ac580a9e225f001",
+          "filled": "9cd561fb75c882e83b5450cf0e9f54206a47b6250c2ed9fa3d68265b50b16fe2"
+        },
+        "32": {
+          "regular": "aab030c547ded179b94488485ee27acc3ccb008e819e42e7ac9e0fcc147e843c",
+          "filled": "71b15f2722d4f66b1f1938950a9b03aadc480f7d8a90d6ca1fbab75c867076bc"
+        },
+        "48": {
+          "regular": "efe74c9b6200cb0de7b0324237b5f7cf5e5fa2db0c2bbf444fc700b7cd0522bb",
+          "filled": "e8e1d649dc39e53429bbf71d7d4a29b315cb77d1f3a810633b1a5422f10b9788"
+        },
+        "64": {
+          "regular": "a8456da01fd5092cb24324efcf5bf07ba37bd7a98f8fee17118c5a86712380ac",
+          "filled": "d9f9b0aef57d54897a518d03a22f1e1767c8f2813ff1b1554101e9b87ad3c7cd"
         }
       }
     },
@@ -16619,6 +16669,56 @@
       }
     },
     {
+      "name": "ball-wave",
+      "category": "Sports & fitness",
+      "tags": [
+        "volleyball",
+        "beach ball",
+        "play",
+        "bounce",
+        "summer"
+      ],
+      "aliases": [],
+      "componentSet": "723:344571",
+      "source": {
+        "regular": "723:344578",
+        "filled": "723:344604"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/ball-wave.svg",
+        "filled": "icons/filled/ball-wave.svg"
+      },
+      "sha256": {
+        "regular": "5e7a260260e021a38e7e8fcba80b698c4cf3848efd44e029b610a9418e711f94",
+        "filled": "3a7164a4f650370e0bfe584a24d4ad289f25c121aaaed2020f5e26b84176f8c7"
+      },
+      "sizes": {
+        "16": {
+          "regular": "8f5b899458c96ba5aa07745aba6479b00707499c52e0a95e794681dd870cf143",
+          "filled": "f894378e1c9c10d406ba3a0e093e1962215adc73d715fa4e03cfaee386491a4d"
+        },
+        "32": {
+          "regular": "740e9938a14d78eb356f7d127eb0084c3e474a04449a17f88630f9002da04e12",
+          "filled": "7a52fd910e7eebb2680082245459ab2c34c7c5313a563051ccad6b89f0172dc3"
+        },
+        "48": {
+          "regular": "bded804a4d5c1b43d58f9c08d0b3edbd89f913ccc09845a7ca0e57f2cc66bd4a",
+          "filled": "73c322b53dec2a61424e9f79ca01f8fffaa4ad141b484612ab969f673e8c8c03"
+        },
+        "64": {
+          "regular": "bed40d35c8698f65e2ef0e75dc6415e071b209530abafecd840f9d157ee95324",
+          "filled": "258faadbe0528a66db1b141f8147b93bbfcd4ab3bcbf1070c82cdd6c6b7bd27b"
+        }
+      }
+    },
+    {
       "name": "balloon",
       "category": "Sports & fitness",
       "tags": [
@@ -19417,6 +19517,56 @@
       }
     },
     {
+      "name": "big-wave",
+      "category": "Weather",
+      "tags": [
+        "tsunami",
+        "surf",
+        "ocean",
+        "swell",
+        "sea"
+      ],
+      "aliases": [],
+      "componentSet": "723:344792",
+      "source": {
+        "regular": "723:344799",
+        "filled": "723:344825"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/big-wave.svg",
+        "filled": "icons/filled/big-wave.svg"
+      },
+      "sha256": {
+        "regular": "8c0faa85beea53311e0025474fded3eb33a6ca2467b9b42b38091d3fff36d91f",
+        "filled": "d1a769fe1cd9e183ea41a13edda24f89a8704a80b9e0d5ecda999fec49ec1fd3"
+      },
+      "sizes": {
+        "16": {
+          "regular": "d958cc93e369c71ab40da15e72ee97ce89665dd9a35cb45fc95c7f2d4ded48a3",
+          "filled": "87f43e885ab6736b938453a81194c87db1b507424e38ce1f32e2b821482f7d65"
+        },
+        "32": {
+          "regular": "7d05694d26d05e1216909ed111aa39aab12eef01245acd4709f6975111104bfe",
+          "filled": "35667675bd48b1c95c0b93e3885e405e97b47d6e9afcc643ed213991df2f819e"
+        },
+        "48": {
+          "regular": "ee3a90b45208d853eab0919bc67a14e86aaf4b237d6376eb2105350a72cb0131",
+          "filled": "19634c7995d012dc9b2d669b5fdd161e03c4b2dc23a838ff28090e8e8ee350bf"
+        },
+        "64": {
+          "regular": "ed8998ffb8338833edbe92c6440d909f2b0374c688ba42c9a4ef85315092986d",
+          "filled": "776a5f294252b21522bfd1521303fa0056aabf3e50d9fbd4c2b723f82fee1a59"
+        }
+      }
+    },
+    {
       "name": "bill-tag",
       "category": "Data & commerce",
       "tags": [
@@ -20544,6 +20694,56 @@
       }
     },
     {
+      "name": "bomb",
+      "category": "Sports & fitness",
+      "tags": [
+        "explosive",
+        "danger",
+        "blast",
+        "game",
+        "detonate"
+      ],
+      "aliases": [],
+      "componentSet": "723:345013",
+      "source": {
+        "regular": "723:345020",
+        "filled": "723:345046"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/bomb.svg",
+        "filled": "icons/filled/bomb.svg"
+      },
+      "sha256": {
+        "regular": "f3f511a35b8e9b6e94e130ad3419d480cc66f85dcb26677295e3aac1751039a7",
+        "filled": "46be44a5e74709939e8612d245904907995e51cc37c41bb0e633797b5526aeb3"
+      },
+      "sizes": {
+        "16": {
+          "regular": "04a826155c8182d9d3281e2aff5af068541aba71c13c22f992e9cddfb573bf7e",
+          "filled": "d764873e8add611ad5f3020191a310c7165ea5a453c498a1f54a833c75f08e42"
+        },
+        "32": {
+          "regular": "93f5bd2e35db559497bfb7727e8bc035061345894a803ff50bba1d58c193bc7b",
+          "filled": "40725e256c8ca5ee7a9ca2263608e720d8ae056aea5e70c984949fad3515fcdf"
+        },
+        "48": {
+          "regular": "3aa5c78b7ff2a2be8cf950fd8e87ef8658cc1e96e892514851eb19a5b2e5319b",
+          "filled": "583ea449908008caddbe7d2c9d3b95deb4722e18c7a732f60ebd059f9d428c21"
+        },
+        "64": {
+          "regular": "d3afa23ebf5edff477dbdce2038f57b56f56d5d4cd0da4e18569e1ad48e90f02",
+          "filled": "a8ee5ea760c46ccb03f519f5723112bc8625bdbe2b0499379c8e8caf80f1363a"
+        }
+      }
+    },
+    {
       "name": "bone",
       "category": "Health & medical",
       "tags": [
@@ -20591,6 +20791,56 @@
         "64": {
           "regular": "2b3912e9b7f5ac95344b44f34a997e1218a1509f97c3de37afbf94a179983cca",
           "filled": "a86d8f2293f2e2b23e7b7d5a9f36abf9008501fa621f8d959ac2e587b3527bd0"
+        }
+      }
+    },
+    {
+      "name": "bone-fracture",
+      "category": "Health & medical",
+      "tags": [
+        "broken bone",
+        "injury",
+        "x-ray",
+        "orthopedic",
+        "cast"
+      ],
+      "aliases": [],
+      "componentSet": "723:345264",
+      "source": {
+        "regular": "723:345271",
+        "filled": "723:345297"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/bone-fracture.svg",
+        "filled": "icons/filled/bone-fracture.svg"
+      },
+      "sha256": {
+        "regular": "6dd0e3d7ed9c5c4d4fbac1822af22e0c6e22ce3511ac1c8a4ed1b1a1f30e4ba4",
+        "filled": "f11600999dd7527a1ab4d721a30fc183bfe20cc138271533f4f45609f9647600"
+      },
+      "sizes": {
+        "16": {
+          "regular": "b564064df9943c50fe6448ae3e04fc55b423ac625f5bf1a8c5cf1ffa88d161af",
+          "filled": "d0b04cbf3198e7ed71e2d932f5dc6511233cab217e5b54ed62140270d7119d1a"
+        },
+        "32": {
+          "regular": "bdeb9c7afce86cc4c84180fa5afaed52f34322fc07d158f0b2116d81105629f1",
+          "filled": "08b569e3014627d568685698d3ace7cfd778cf61af37a4fcc10e6788691c447b"
+        },
+        "48": {
+          "regular": "060fbb43fa500074bfca3f2b3671557df630531a2ae0d0c645322c767a43a80e",
+          "filled": "90c055b0d5d9ca854dc65b5a4561d75806848b32546e8fc421307744fa728094"
+        },
+        "64": {
+          "regular": "4b3b9cf7cd5f95ce411b541ccdf2818cb3d0f4e4b8fd731abe3a533528e37b88",
+          "filled": "1dcc1a33f23af0b98d033aa1a799ffe1a44beb9a27d43a7a4384b96849d987dc"
         }
       }
     },
@@ -23394,6 +23644,56 @@
       }
     },
     {
+      "name": "briefcase-medical",
+      "category": "Health & medical",
+      "tags": [
+        "first aid kit",
+        "doctor bag",
+        "emergency",
+        "paramedic",
+        "medicine"
+      ],
+      "aliases": [],
+      "componentSet": "723:345450",
+      "source": {
+        "regular": "723:345457",
+        "filled": "723:345483"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/briefcase-medical.svg",
+        "filled": "icons/filled/briefcase-medical.svg"
+      },
+      "sha256": {
+        "regular": "bba7c55ca5b798eeb214ac587442f0bf2489c1ab8f990c9768822f63ed9467c2",
+        "filled": "dbfccec16ca1b92264b7a0707b426028ae58b7506e94053d18b996b99221c184"
+      },
+      "sizes": {
+        "16": {
+          "regular": "b70e0e6fa0ef36ad7e6acdb83fb27f8b984048a9fdfa0375822c59009d9c6fbf",
+          "filled": "e4237431b8e56b7ccd872e5fa1b196b582841a8a6837aed87a443a07e0bc3bf4"
+        },
+        "32": {
+          "regular": "a952ede50806968d14393e4656b8f0b5a93c9695060ead0ac4b4f41f5e17a5a8",
+          "filled": "b6c19a2551fda6514708eece908676cd6f7795352fc8d3aa9de32ad333f84456"
+        },
+        "48": {
+          "regular": "9f455a40404cf2aa0757b488677138fc9c0243e25c47c03969097333482e34de",
+          "filled": "364110de827dee066d245eedd9759ba8508d44ffe30066dcbc107e6b849256bf"
+        },
+        "64": {
+          "regular": "98400f3e1c75b9c077e11c370baab24be8f34eb23119d78901ee73cc1904a51d",
+          "filled": "e0f276a2cfab6af946f03fc56e761023361d55bdad7532f16ae147d3e80fb730"
+        }
+      }
+    },
+    {
       "name": "bring-to-front",
       "category": "Interfaces",
       "tags": [
@@ -23800,6 +24100,56 @@
         "64": {
           "regular": "ce26e86a75332a6e3ecb17f61f2e07fc73844310886d3bcd1ab8ccfdbfd06a0c",
           "filled": "02af95dd2c335ad2d5d6545cb80c2d01cc357c57c427435affb0cf0ba118ec2c"
+        }
+      }
+    },
+    {
+      "name": "bubbles",
+      "category": "Health & medical",
+      "tags": [
+        "soap",
+        "foam",
+        "bath",
+        "clean",
+        "wash"
+      ],
+      "aliases": [],
+      "componentSet": "723:345686",
+      "source": {
+        "regular": "723:345693",
+        "filled": "723:345719"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/bubbles.svg",
+        "filled": "icons/filled/bubbles.svg"
+      },
+      "sha256": {
+        "regular": "97d5a075304f356837175297468e53717e97a5a4c5d7e80cee238dc9517a86c6",
+        "filled": "8a17f82464aa941b03f28e0f2eac31aa25c335ce40c887fc109f331d031637d3"
+      },
+      "sizes": {
+        "16": {
+          "regular": "b2640a913ca0b4a29711a05e491b77ca8955d721b8bcdc65566e33cef97ba97f",
+          "filled": "8abee52d5a970f7b598cbaafa957e9cbbe3f38f5f3913ce739ab985c21d283a2"
+        },
+        "32": {
+          "regular": "17eab4256bc57d770984c2fd1d535fdb09fb3f0bc7715997fba49fb0ce2d5c27",
+          "filled": "305a066cd5b37d7cf5396620eb0e53994a583551794792a27bc0969f65df31cf"
+        },
+        "48": {
+          "regular": "9b2df48151cee2bf19773fc133a239d497765da15fec63de6dae7fd2ad0e2550",
+          "filled": "bf710d81f32edfde9f9569f81e022231d28fca262ce1379d44b7c6ccaf9fa1e6"
+        },
+        "64": {
+          "regular": "287ab9ff184afe27f46846cc68888ed28b3260d05c9fcaa13b0e908028d9cae4",
+          "filled": "04ebd3c2485e8b2fad298d9fbdf605e1fcd4047bdc13a43b65de50539a791d0c"
         }
       }
     },
@@ -25257,6 +25607,106 @@
       }
     },
     {
+      "name": "calendar-chevrons-left",
+      "category": "Time & calendar",
+      "tags": [
+        "previous",
+        "earlier",
+        "date",
+        "schedule",
+        "back"
+      ],
+      "aliases": [],
+      "componentSet": "723:345937",
+      "source": {
+        "regular": "723:345944",
+        "filled": "723:345970"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/calendar-chevrons-left.svg",
+        "filled": "icons/filled/calendar-chevrons-left.svg"
+      },
+      "sha256": {
+        "regular": "ed0d6bd29d2dc916a3043e58b636259bb8587f9d50091876b78a3c76b30b873f",
+        "filled": "f6e22602f9ef257c0155bcbc3839a1f00345364a7239f605338be50ec3a80e99"
+      },
+      "sizes": {
+        "16": {
+          "regular": "b8d18647c29e3308cf31f75dc8b2cd0979fc261f597f9d71afd1c96666567d40",
+          "filled": "bf4b128e7412cf014c7b0f1032b7ab649d8182a8e58baed22697bcbede79dd63"
+        },
+        "32": {
+          "regular": "833e2666396fd2708bdfc23cac94fa2d9edbf55a4fdd207eb518ed6b68cc4a09",
+          "filled": "0d51f12fe29e01492666079e6a1e8e4d7b17f8c5fe0408bd5926b85acb0e7bac"
+        },
+        "48": {
+          "regular": "c1f1fdced1a6dd22a1137b20089f62ea86065963288839e3b7950817d9e01760",
+          "filled": "de386ad45fdd7992b61c693f8b03228052f57b1c67778fbad0af74ebfabce17f"
+        },
+        "64": {
+          "regular": "15629b8451ed1fbac95cac967eaf6474647e5d5979d71bcce6ae03ef0974efcd",
+          "filled": "0593bab700bac06210efb0dd349ec3457faeb11d5358366168cf6e9b7c9b389e"
+        }
+      }
+    },
+    {
+      "name": "calendar-chevrons-right",
+      "category": "Time & calendar",
+      "tags": [
+        "next",
+        "later",
+        "date",
+        "schedule",
+        "forward"
+      ],
+      "aliases": [],
+      "componentSet": "723:346173",
+      "source": {
+        "regular": "723:346180",
+        "filled": "723:346206"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/calendar-chevrons-right.svg",
+        "filled": "icons/filled/calendar-chevrons-right.svg"
+      },
+      "sha256": {
+        "regular": "b6404c459edb5284f059f7cf4c228abab723c00d45c5111a1a9e3b0420c57eb8",
+        "filled": "2b59db007c1fb72694b7284c6aa8d157683473b1902fbd0bc6caf405c17a1643"
+      },
+      "sizes": {
+        "16": {
+          "regular": "943842ada4327f4355e4aef6d296b8460a974a0bc63d16e13b6b685fc47d347b",
+          "filled": "c3fb318c014a3e38562b781c4954b856eaea11a399f09926f377ff1af2713138"
+        },
+        "32": {
+          "regular": "8019cfaf2968edf70b27714a517def89bfbff604b3a2cbe98635697312c8a38d",
+          "filled": "f8f416a5d4eb4cfd2f3bb1c92d4e0f86e6fefc3468af02481a0fa8b8581b1f09"
+        },
+        "48": {
+          "regular": "bffbfa527c89de336a4bf020255ca3149ec20fb2599e2ba8c30f507f53e0a252",
+          "filled": "9d6b4a9931ed1db92dd679c7f4b547aaf0c869b74a6eb026b783630fa70906f2"
+        },
+        "64": {
+          "regular": "345c2aa285311bef75a987bb5c07a943c6a7ea783d7b95459ff0f66134a4d51a",
+          "filled": "13a9e56f8a4580ed5f07350599b1824f8febe7e302e3c44485bb3f85a1d7e7bf"
+        }
+      }
+    },
+    {
       "name": "calendar-clock",
       "category": "Time & calendar",
       "tags": [
@@ -26589,6 +27039,56 @@
       }
     },
     {
+      "name": "calendar-range",
+      "category": "Time & calendar",
+      "tags": [
+        "period",
+        "date range",
+        "schedule",
+        "booking",
+        "span"
+      ],
+      "aliases": [],
+      "componentSet": "723:346409",
+      "source": {
+        "regular": "723:346416",
+        "filled": "723:346442"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/calendar-range.svg",
+        "filled": "icons/filled/calendar-range.svg"
+      },
+      "sha256": {
+        "regular": "a3bcd38e14dd005834b969055741354cc5d0b5ee49bbf8ecca1ba06cc112d8e8",
+        "filled": "f076686998f5fcb9f1f1ed23a1b168105b492f32e62cff3d2dace8091d9c29dd"
+      },
+      "sizes": {
+        "16": {
+          "regular": "c5418e08d7e6fd71746ac3776fbf3b828181dfe69e6d06ea926defe5477c52c1",
+          "filled": "7cf055e72067be15b8f616147e705f4e8ce4eb3f48e1ddd1ce6044e74f01d8be"
+        },
+        "32": {
+          "regular": "3fa553bc0f22afc2dfaea78df627f9b221e0e2f332a250a1296f24cb12e7e701",
+          "filled": "de1285d68eb017ee6096a23a32b09a0deb8370fcf2c01506a6f4773d715f509a"
+        },
+        "48": {
+          "regular": "f4614f76f14f3b4c75a4b0a2166c410fedc6ee133ef874890c63ceaccad59db5",
+          "filled": "5983c2120792954f232bafab527b779c4d91dd36285c72a5f9be42cade444a93"
+        },
+        "64": {
+          "regular": "09dca8145073c92383a770501f50b1a4b53ecf8136935726e7b0b29c181af723",
+          "filled": "58333ea89f6aaff09e66e24bb84f7c3d8c488d3a08f76f37ff6e2379cd67302e"
+        }
+      }
+    },
+    {
       "name": "calendar-record",
       "category": "Time & calendar",
       "tags": [
@@ -26756,6 +27256,56 @@
         "64": {
           "regular": "88e1d8e5951562b7f5d7b39984c64a73f035f9d9853555c7193e45a6659f74a8",
           "filled": "a646526d9fa8d4500f71c6d5b57a50be3b6295e23a5bb443dcf2531a3a29df4a"
+        }
+      }
+    },
+    {
+      "name": "calendar-rss",
+      "category": "Time & calendar",
+      "tags": [
+        "feed",
+        "subscribe",
+        "ical",
+        "events",
+        "sync"
+      ],
+      "aliases": [],
+      "componentSet": "723:346650",
+      "source": {
+        "regular": "723:346657",
+        "filled": "723:346683"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/calendar-rss.svg",
+        "filled": "icons/filled/calendar-rss.svg"
+      },
+      "sha256": {
+        "regular": "8c54f6e9de6f02c56401fff6344be0f6273c3eeb1ea00c5a65d50a79866c194e",
+        "filled": "0f7eea9bc9f5b5a2db72b9f26491367bc5782c14fd252a29832ce24647fb105d"
+      },
+      "sizes": {
+        "16": {
+          "regular": "835b9f59381e1e9c83fb69927be7fd6f627cf6cb1842b201f9805b2c258b9179",
+          "filled": "89f795a89cb8693f3596c2a9d45549fefd9181bfd25bcc417fcd28bbedf15eb9"
+        },
+        "32": {
+          "regular": "c4ef727b931ed5bc92434124abb00f967ce862df2d28e87ea74365346be29353",
+          "filled": "c5303e03f95291e81087810ea87637b4de72c1e7791f4e2c03d48df900a78c40"
+        },
+        "48": {
+          "regular": "ac6ff8df4e706781f484c6c61d20387de35c5851a914455d6148119966533778",
+          "filled": "6085d1837f0939ed5f408da29c7fb6961f89872a82027a6e0b582ccfd31c787c"
+        },
+        "64": {
+          "regular": "6c14a2fa8e0a3388df2f7fb389538bf12b35ff145b430dbf61b2d06fafff5227",
+          "filled": "d307df171ac9beefd3c33c876f91eb45b2c16b792b8dbe2194b74fee687ea6ad"
         }
       }
     },
@@ -27483,6 +28033,56 @@
         "64": {
           "regular": "f111948d4433799c7b10e93ab50168a9d31f2bf2bf98b4a8e13fff1f7cebc3a9",
           "filled": "cb25cf3ff0bb7040da9694d76c2e62f83763be7922edcf7526e282d13b6dfa17"
+        }
+      }
+    },
+    {
+      "name": "cannabis",
+      "category": "Health & medical",
+      "tags": [
+        "marijuana",
+        "weed",
+        "hemp",
+        "plant",
+        "leaf"
+      ],
+      "aliases": [],
+      "componentSet": "723:346901",
+      "source": {
+        "regular": "723:346908",
+        "filled": "723:346934"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/cannabis.svg",
+        "filled": "icons/filled/cannabis.svg"
+      },
+      "sha256": {
+        "regular": "98baa5267802f4373291ae1d66a3af1999f939d2dfcb9694cfbec67b3a2c9a5d",
+        "filled": "fe9b6a3c4cbc6200cb26529d151f8ca27f3f757add629225d6bd4a08568bed1e"
+      },
+      "sizes": {
+        "16": {
+          "regular": "38896132f8126ebba020ef6f4fec26e90f563c1cbf9ee18a49ad671b855d8f82",
+          "filled": "79809cf80a909b6856698ca852a87f2c7fd124f12786a35f515053e7a7b4b111"
+        },
+        "32": {
+          "regular": "b78d7d8db42f2d55a2a55cee24a14efb4120e12f6a7b597149bf26bdf95c9bc7",
+          "filled": "2ed81fd99fc1c816bb69e60d3a5fed4eb2b8b96ba027610f4f54590e592d3c2a"
+        },
+        "48": {
+          "regular": "bc0f7f3eb08215415d12319f793d976a1ca2111c9561ef665fc60966e0f041b3",
+          "filled": "948c91db64efec5a5223fb30411942e536e26ff7b2f998132597badb075d1fe1"
+        },
+        "64": {
+          "regular": "d8efa3e15aadcfc1cfedfa54dc8f2a24e5c4c419945bd1778925c83066068449",
+          "filled": "78d37611db020b306c1187543eaf819e977066818078df794877f79d12adc0c3"
         }
       }
     },
@@ -35194,6 +35794,106 @@
       }
     },
     {
+      "name": "clef-alto",
+      "category": "Music & instruments",
+      "tags": [
+        "c clef",
+        "viola",
+        "tenor",
+        "notation",
+        "staff"
+      ],
+      "aliases": [],
+      "componentSet": "723:347102",
+      "source": {
+        "regular": "723:347109",
+        "filled": "723:347135"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/clef-alto.svg",
+        "filled": "icons/filled/clef-alto.svg"
+      },
+      "sha256": {
+        "regular": "82fb4cc7a35e20b61b601f7b9eaca1a13af86c78bfb91208fbf69bbaaa4a6161",
+        "filled": "d94043ab9dceb8bbaabc39e9ade2ae29ebbb0ce52f116ef7d24bb4375e73a56f"
+      },
+      "sizes": {
+        "16": {
+          "regular": "3b38b1a9522f2ecf56be68eab5515a09153d51ff69211879d4b90404827077d9",
+          "filled": "16cd8d60a311c82a93f044a043f0167be9557fe85129632b09773ebd213f10fe"
+        },
+        "32": {
+          "regular": "c4054ae58048d5853daa5b53f8378253db054ab23158cf8d29612283a9004497",
+          "filled": "f903b00eb721a922ce019851995b4a1cc85cd973bb663be88fdbcd196835b425"
+        },
+        "48": {
+          "regular": "a8045e0288807742af20dea5b586ac3084daeb45ede2c41c3660b10aa8916981",
+          "filled": "89c988bebcd830fd51d1f2ef3f0fc84ffaaded6446c8c9592ee9a2f74a298a34"
+        },
+        "64": {
+          "regular": "89aa6e4cf17475bac369af59bbc36c295e2d8ff0c6c37629d284f8cc3a2eee30",
+          "filled": "7319081ba674a43348d5cced1ad7761b0d7e581e1a28e369f0305c08a1c207c2"
+        }
+      }
+    },
+    {
+      "name": "clef-bass",
+      "category": "Music & instruments",
+      "tags": [
+        "f clef",
+        "bass staff",
+        "notation",
+        "staff",
+        "low notes"
+      ],
+      "aliases": [],
+      "componentSet": "723:347318",
+      "source": {
+        "regular": "723:347325",
+        "filled": "723:347351"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/clef-bass.svg",
+        "filled": "icons/filled/clef-bass.svg"
+      },
+      "sha256": {
+        "regular": "2d511369546ce471aeeeb0cb8184a6e337ac52f6be15facb221b26d8fb08cfbd",
+        "filled": "52c5d76dce0e869658bb27bea9e7df5972cc7462890d5ecfc973eb6750588840"
+      },
+      "sizes": {
+        "16": {
+          "regular": "2da4407123b327c0ba2317091a3faae2a3dfe64310b1ff974e31c444bc5410e8",
+          "filled": "98717bc0f9cfddb9cf7f18663d213f149f8f09d6e49d0eb4b9b129a04f55f39d"
+        },
+        "32": {
+          "regular": "bedc27473257340fd0d4b10c9dcc3c9ced872c599c6241d05e378c15c8b33062",
+          "filled": "95b182639ea5cbf2ed7d291b6c4e1e119ee8b56b320a726536c648d7cb188390"
+        },
+        "48": {
+          "regular": "fb97d04ed7ebc268d51c94a07dd32da294bce4ecc6beb6d040f22dc5b1fdd057",
+          "filled": "8c6afe92309bc3e6a1b40245906a7c314cdaef5f2394a96a8191d001c5419425"
+        },
+        "64": {
+          "regular": "ada76e396c648885d4f0f706e35042b98b7456a841afdb05f9aedfd2c07df9be",
+          "filled": "04bb0fa504eb50da12941fea06554758371765def4677c9d3e46ee7900340b18"
+        }
+      }
+    },
+    {
       "name": "clipboard",
       "category": "Files",
       "tags": [
@@ -36093,6 +36793,56 @@
       }
     },
     {
+      "name": "clock-fading",
+      "category": "Time & calendar",
+      "tags": [
+        "history",
+        "recent",
+        "elapsed",
+        "timeout",
+        "past"
+      ],
+      "aliases": [],
+      "componentSet": "723:347549",
+      "source": {
+        "regular": "723:347556",
+        "filled": "723:347582"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/clock-fading.svg",
+        "filled": "icons/filled/clock-fading.svg"
+      },
+      "sha256": {
+        "regular": "8ed2e0bca6c9e39ac4a84e352623a569db9dc4deeed9beb159908bffdd5815b9",
+        "filled": "d06a8074af20456f03227cff9915d3485c801c068159a22aefc17d08c4b8ea1b"
+      },
+      "sizes": {
+        "16": {
+          "regular": "6dcb8dbf43f83352a5716fffe2d525ac28dfbc1b36277711582f87c6950f9f0b",
+          "filled": "fe46e1560c38c920ca5b27bc30e09fdcb2ec87d64561bb397e542aac217def6d"
+        },
+        "32": {
+          "regular": "e643cfa2d9a6dfbbc86f5be189bf8d10f546eb72cb42590775c346a27dcd3c29",
+          "filled": "5c72b1b16de2a0fc481f049156030758329e133b013b60836e413440b0b49013"
+        },
+        "48": {
+          "regular": "fabd0f071320c40130ea7b6547a85a15cb99d0df0b96747e48c619084f808291",
+          "filled": "83b3ce27ab08e8ae5366650bf6ed29bb50c4ffb78302fc4c26c2ab4be5cef15b"
+        },
+        "64": {
+          "regular": "886316035eedc9c1dc185d4354854bd61eda3017a54c9049e6c45f148289695b",
+          "filled": "323b918d59eb26f8fc472461621014fbc80d69a7a4491091062c25be6e672a20"
+        }
+      }
+    },
+    {
       "name": "clock-forward",
       "category": "Time & calendar",
       "tags": [
@@ -36141,6 +36891,556 @@
         "64": {
           "regular": "398473c3b9453884fde282276156de829488e09b1acab7e1e323fb04cb2691f7",
           "filled": "84a29a3180cdc51ffa7125f33a5aa2be3bd2213d72e39a675edc94569c846407"
+        }
+      }
+    },
+    {
+      "name": "clock-hour-1",
+      "category": "Time & calendar",
+      "tags": [
+        "one o'clock",
+        "watch",
+        "schedule",
+        "analog",
+        "dial"
+      ],
+      "aliases": [],
+      "componentSet": "723:347830",
+      "source": {
+        "regular": "723:347837",
+        "filled": "723:347863"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/clock-hour-1.svg",
+        "filled": "icons/filled/clock-hour-1.svg"
+      },
+      "sha256": {
+        "regular": "6b16b1d2cc9f3def9cda62d5cfd38d32a559d122f14d2bdae42dc0a184d54efb",
+        "filled": "5ec281ac1bb73f9c158abeabeabe8e925b7f87521cfa9c5de3715a6e96ef8ecf"
+      },
+      "sizes": {
+        "16": {
+          "regular": "1904f126108c93dc260c2fe0cb35d78c9ea9766f6a95b7f6d2b00ab0c4920bc7",
+          "filled": "36f104ea7aeddfe64d128849cd378098e40bd2779acd1ab4ce84894b42db2eea"
+        },
+        "32": {
+          "regular": "ab2605e33afa67dfb336ba0a77f4a909dc1b7243aeb97b26f25d5295f567eaa4",
+          "filled": "f7e5c063eb800df69571579f6ab439906585db1b1f6d0560af182e18212da42d"
+        },
+        "48": {
+          "regular": "e3b9ffb719c015cc7010fdca7e59cfca976be8dd219589184ca5006ca0952803",
+          "filled": "9a8a513a6a3c13aaf0677a3b2ce4b2dfb226567b82191c5a3364587a8571038b"
+        },
+        "64": {
+          "regular": "e6108f6e1b67379f4e519d6fb5cb92051592fcdea9ded5125f68705ccb7c46c5",
+          "filled": "94b8fc5389095e765174e39d456e31c11eba16404e7b712023b99a4920cb1f25"
+        }
+      }
+    },
+    {
+      "name": "clock-hour-10",
+      "category": "Time & calendar",
+      "tags": [
+        "ten o'clock",
+        "watch",
+        "schedule",
+        "analog",
+        "dial"
+      ],
+      "aliases": [],
+      "componentSet": "723:348036",
+      "source": {
+        "regular": "723:348043",
+        "filled": "723:348069"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/clock-hour-10.svg",
+        "filled": "icons/filled/clock-hour-10.svg"
+      },
+      "sha256": {
+        "regular": "3b7de6ff3e10fe767b41fceb2e8922f950c25b8cf63c01dbdaf145d3e520c393",
+        "filled": "b57ce8b9c451876d3923de2347d548b96aee4aacdd631fc272a2035ac73e31a2"
+      },
+      "sizes": {
+        "16": {
+          "regular": "a63b067d5da27af07d6e127fd57b4d333e5ca0c6ae5e16725f85930ff0cf227b",
+          "filled": "134165a4e451f9d3eddd762a966b9a521343096f6e3bde9cb1844bcd83560ac4"
+        },
+        "32": {
+          "regular": "c6cad71c6fe3d47d36f3abe99e44efe25b741a32849a038e1af4293b2a8b8db1",
+          "filled": "ba7d6d36ed45d5b74967d4766b5c05d75551a9f9601f318ec2fcb0574bf6b78f"
+        },
+        "48": {
+          "regular": "38dad28b016e0b60fd174fe614070c1a59d38ef1a3504f4cce470bded7bcd751",
+          "filled": "b82d64a6872bf8d756607f1d147fabf87037dee9e6ce519aca51a473bd360f7b"
+        },
+        "64": {
+          "regular": "8779f0b821777090ce9ea9ce6e6f2d3c12e004287baa26f8a9a157e29efafbfa",
+          "filled": "21738859d434d515f860d21aca961a5e30d520c05aeb8b6cf6e9a6cf32cdff32"
+        }
+      }
+    },
+    {
+      "name": "clock-hour-11",
+      "category": "Time & calendar",
+      "tags": [
+        "eleven o'clock",
+        "watch",
+        "schedule",
+        "analog",
+        "dial"
+      ],
+      "aliases": [],
+      "componentSet": "723:348242",
+      "source": {
+        "regular": "723:348249",
+        "filled": "723:348275"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/clock-hour-11.svg",
+        "filled": "icons/filled/clock-hour-11.svg"
+      },
+      "sha256": {
+        "regular": "ac848a96b33e95cdad7b72e22f56854945427b59ec8fa7b21258bddfe2aecd94",
+        "filled": "c84e69450709787ae93f72bd6a932ef0b705a90a434ffd5b12b57efbf214105f"
+      },
+      "sizes": {
+        "16": {
+          "regular": "d8e9ddc3ab1b6e2c55e755bb8476574fc49e1e1294d77a6e1164e5e19fd340d5",
+          "filled": "be67c7afc896c6f98edce9f30231c9e88959bff50769cdd7a5a159d83a33aeec"
+        },
+        "32": {
+          "regular": "8be3704f1941efc30542542843b49064d20c6f4554af0e8121d4b5194c5434d3",
+          "filled": "37d35b77b11e958b006fe60513a4db5342ecf044c038068b3f54c366ea8c3ced"
+        },
+        "48": {
+          "regular": "dbbe5dd84070d5b91ad21a04f5b52e8662e43e9423fe277566aab045159904c7",
+          "filled": "d3c7f06466536b4fe36e98bfaf3f9358330f2a242386c85813602a7f16b347d2"
+        },
+        "64": {
+          "regular": "1d8ca31577f6a8d95c0f58900a052e7f4f0a04882397be1922786f7455fd0c5a",
+          "filled": "73f779b071c9657cbc4b1d9339ffea42b1dba1f3e5b5b6a8a021ba2a58dc980b"
+        }
+      }
+    },
+    {
+      "name": "clock-hour-12",
+      "category": "Time & calendar",
+      "tags": [
+        "twelve o'clock",
+        "noon",
+        "midnight",
+        "watch",
+        "dial"
+      ],
+      "aliases": [],
+      "componentSet": "723:348448",
+      "source": {
+        "regular": "723:348455",
+        "filled": "723:348481"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/clock-hour-12.svg",
+        "filled": "icons/filled/clock-hour-12.svg"
+      },
+      "sha256": {
+        "regular": "92b3d15d37a5f8f3d2c680eef115cc7d74f4246de00970f9f22786991b888f5d",
+        "filled": "3e592783d642bdb087c50988dd7fd6ad8cbb597f7e9af5f24aa4c5e118415e90"
+      },
+      "sizes": {
+        "16": {
+          "regular": "d42282cf8d084422edaac6f85cafb66263de7d9a5d2ca19241cb5ac31c94bbde",
+          "filled": "51cd032c5f8d08f9a3eb1ab8537d30c27c98b1535c5010208452a1a52a388125"
+        },
+        "32": {
+          "regular": "703de1ca482c220f56c1b2e8ad3832ed302ec3cb3c8c3ac5bcbf900d98093c13",
+          "filled": "e76ae40ac29f589c6318100fef590e83b9bf700ebaa69e2899af3ba5d2367d53"
+        },
+        "48": {
+          "regular": "2e941f7cdbb997f1e14ffb41a433e0ee7290b28ca5d29eb2e78c818e1d5538fe",
+          "filled": "f89dc69b89c4e981925235087eb46a824f9edcba05de73a9ec7954e9b996619f"
+        },
+        "64": {
+          "regular": "f81f281e743a965292f10a8c5c5dded7c8be9c6785bd31119c68fd3bdf6e1e46",
+          "filled": "7b81747ae01f85650aa583d46fdfd560fad3b08b35b99dd7b1d3e0569f60a574"
+        }
+      }
+    },
+    {
+      "name": "clock-hour-2",
+      "category": "Time & calendar",
+      "tags": [
+        "two o'clock",
+        "watch",
+        "schedule",
+        "analog",
+        "dial"
+      ],
+      "aliases": [],
+      "componentSet": "723:348654",
+      "source": {
+        "regular": "723:348661",
+        "filled": "723:348687"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/clock-hour-2.svg",
+        "filled": "icons/filled/clock-hour-2.svg"
+      },
+      "sha256": {
+        "regular": "6dfd14cdebe1f135f84247f85190d3464a8bc8e8656dc2891e2b884be791a999",
+        "filled": "828460bc5f810e506ec52b3a9fee8304dd773569fdc98b8f6cfc4762f895bc00"
+      },
+      "sizes": {
+        "16": {
+          "regular": "79bae3f3557814d041a4c30c23d12edcf6a246fd00b636cf1d3eccea81958aa3",
+          "filled": "2112adf58615f20451727b06afee1a7af8297bcde5e2edea62357c419701bc05"
+        },
+        "32": {
+          "regular": "927bd29e807f3f1e34db118fc5f2ad46e9f7acee7395a69990a0f04626281d49",
+          "filled": "756d6b6b307ace7edf851ec56a9d351a3cb7ccdbbbe75efe81babf7628f18441"
+        },
+        "48": {
+          "regular": "2f6366dbc2cf20a7db752f778090996003e05abcef8efdf121ca17b620c9b96b",
+          "filled": "27950c0037d8a497ed58acc3dbd402ac0e1dd07049deeab6073ce576032416b4"
+        },
+        "64": {
+          "regular": "710d28d6ff9e5e7e331d8498d69b0ded0841ac257339e55b70c9fa1ed4644df7",
+          "filled": "1c0615476b288318a2a990052ef06ac789e974e173c785073fa9b0cda47c5cf7"
+        }
+      }
+    },
+    {
+      "name": "clock-hour-3",
+      "category": "Time & calendar",
+      "tags": [
+        "three o'clock",
+        "watch",
+        "schedule",
+        "analog",
+        "dial"
+      ],
+      "aliases": [],
+      "componentSet": "723:348860",
+      "source": {
+        "regular": "723:348867",
+        "filled": "723:348893"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/clock-hour-3.svg",
+        "filled": "icons/filled/clock-hour-3.svg"
+      },
+      "sha256": {
+        "regular": "9e99ddf06cfc3334c073012280c3e1481991113dcd3f6bda50a80747f45933d5",
+        "filled": "2eca04a867de71849b8dc9a64712d17cef256ddfd78fc8b73f97df1e9e2d6353"
+      },
+      "sizes": {
+        "16": {
+          "regular": "bfc0115ee36ff196f84539af17b6d0cf3658bf7eedc7d15a2da9d28c7145747a",
+          "filled": "21f4afa386f3912c84dc653e9ec2313ae1b954d9d56a59316ed8fec92451dc94"
+        },
+        "32": {
+          "regular": "7679285b0ecac4825f661a9ecf4c91c9ae3c556ecd769c53206b8d897125c62a",
+          "filled": "cf43bc5744a47f5d3a881ac02d95cc8433bd9d979727516a09b7c48dc26ecbad"
+        },
+        "48": {
+          "regular": "067f28fc95de293dc5fba79d7f181b2f43e6a6131d3acdf3c91e3d7c0e49c4aa",
+          "filled": "cbfe840f7641638dd23240560de29b432ed3ac7590edde4998de437262d7e196"
+        },
+        "64": {
+          "regular": "7113d6ee1512c97944884e6e123bad02c5c72b0a16885f143e1e6b7d6fe6d4f8",
+          "filled": "df0fe707c3cc20acf6eb77b7ed45d58a3f6f484ccbd85d99212e3b4b98f9b6e7"
+        }
+      }
+    },
+    {
+      "name": "clock-hour-5",
+      "category": "Time & calendar",
+      "tags": [
+        "five o'clock",
+        "watch",
+        "schedule",
+        "analog",
+        "dial"
+      ],
+      "aliases": [],
+      "componentSet": "723:349066",
+      "source": {
+        "regular": "723:349073",
+        "filled": "723:349099"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/clock-hour-5.svg",
+        "filled": "icons/filled/clock-hour-5.svg"
+      },
+      "sha256": {
+        "regular": "bcc2e8d2b2e146294036b2d2d38ae2c56f1c54b22ae54ce5dbfba6a3ffebac2b",
+        "filled": "35899427ae49d521e73032690c87af001623a85ddd12f7ba323953581474230f"
+      },
+      "sizes": {
+        "16": {
+          "regular": "52f21523379b9c29a4c37ff163bd11fc36a42ee4efd14c14ba3f6413e8eb3583",
+          "filled": "f67b416f632bffc6f6e47e11a0324503a3ec07c3ab7ed4c1d90d467e8861bb85"
+        },
+        "32": {
+          "regular": "15766b3d42d4993811b59a0eec0b1b9a622eda6f951467c74e053f1640abaef4",
+          "filled": "572daeb87a1f5efb566bf19bcc220de57260b730365ec0276e789ed07fb872f3"
+        },
+        "48": {
+          "regular": "f919811091ec2e72835afe8d694aec5f4215733b7980b796eea21bbf8d21287b",
+          "filled": "730b729a01387faca9eab922058537341b7d5e8297973b9b102ab9f7393e6bc6"
+        },
+        "64": {
+          "regular": "24137e4b78bf11e9c820f742228f0c16d027e833db259b16db424e557a623e99",
+          "filled": "d49ab127c3402fd567629b6cc7ca7d84649dc0316fea493c1cb9a377511e0f43"
+        }
+      }
+    },
+    {
+      "name": "clock-hour-6",
+      "category": "Time & calendar",
+      "tags": [
+        "six o'clock",
+        "watch",
+        "schedule",
+        "analog",
+        "dial"
+      ],
+      "aliases": [],
+      "componentSet": "723:349272",
+      "source": {
+        "regular": "723:349279",
+        "filled": "723:349305"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/clock-hour-6.svg",
+        "filled": "icons/filled/clock-hour-6.svg"
+      },
+      "sha256": {
+        "regular": "2c922c4c4727644842c2fbb7a06caf3bf4453236b2acf28e7f5e7ca6b3c33cb0",
+        "filled": "751c24f56d2151ef856cb5d2ae03d20852e3d22dff5f087b2b28d00c92a9477f"
+      },
+      "sizes": {
+        "16": {
+          "regular": "fba6e72dfc776033dbdc1370d9f13d374c5751fd9940ccf405d8fb68b90d4add",
+          "filled": "12c2b9c0f34c4d33fc157bfe2f11c6485d258497bb2a7401a822dd47c2b7ce61"
+        },
+        "32": {
+          "regular": "aa8a355eec227369b374536a6cc103bdfe90993dfb25c8ccf1851db9c6bd3266",
+          "filled": "c8539e452df3a381cd35a8250dafc348ecf324420f7ca38cbb817db89abda04c"
+        },
+        "48": {
+          "regular": "757828453c6d99f547453606104f36351dc5c2302e622522f3cb47f362f15fd4",
+          "filled": "dc5c491f04f197d3ca4ab1c027cfed7c51f299f0da19609e8672f96b2e70ea9c"
+        },
+        "64": {
+          "regular": "56053ef69406498de63bd0eef8c271fed9bdb574352c83e24ad85600b90a0b14",
+          "filled": "5dc4efde930d3f60570888bbfc61dba7a6c7ab53f62b7fffc22bd9a3bdaed855"
+        }
+      }
+    },
+    {
+      "name": "clock-hour-7",
+      "category": "Time & calendar",
+      "tags": [
+        "seven o'clock",
+        "watch",
+        "schedule",
+        "analog",
+        "dial"
+      ],
+      "aliases": [],
+      "componentSet": "723:349478",
+      "source": {
+        "regular": "723:349485",
+        "filled": "723:349511"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/clock-hour-7.svg",
+        "filled": "icons/filled/clock-hour-7.svg"
+      },
+      "sha256": {
+        "regular": "aff35083beba91b582951ad290d1a76dfe3a24644350c7a63fc9a05183f5ca6c",
+        "filled": "601b3f9d44a58fc5734d0f7692220e174f6af0accbc6418f7a7dd21f3939a7eb"
+      },
+      "sizes": {
+        "16": {
+          "regular": "7ffd6e5c500c4b9853cec50d4ed0d6b7d62e05ea29190e906a6ce1f8b8c3f86e",
+          "filled": "28538f91520331dec0394c010cc2cd43a668b2ccbdf5d45ebbddfab5b4454a36"
+        },
+        "32": {
+          "regular": "5fe6f2283f3d450cdafa92eeaa08eba392a378dd829c6aeacd4fc0731ee92403",
+          "filled": "aa3f831622f447f5e1f4463cf1008d2f521a4160a6d1db85988237a9ef92de81"
+        },
+        "48": {
+          "regular": "4588ddfd20b1af747dbd2e96180cb84bd3df795411a77a261efafd57d28ed13b",
+          "filled": "948711efd9f5bc16eb0e50fedabba32ff642d8d48c700d58535b1cba3c2359f3"
+        },
+        "64": {
+          "regular": "b2895c1df5008630c97387ebffc562c4b330182809ac4775c99d9627463a7496",
+          "filled": "c2c0906102afad9e4a370e6c257b1bc75d1fae792894520d86eec85249427893"
+        }
+      }
+    },
+    {
+      "name": "clock-hour-8",
+      "category": "Time & calendar",
+      "tags": [
+        "eight o'clock",
+        "watch",
+        "schedule",
+        "analog",
+        "dial"
+      ],
+      "aliases": [],
+      "componentSet": "723:349684",
+      "source": {
+        "regular": "723:349691",
+        "filled": "723:349717"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/clock-hour-8.svg",
+        "filled": "icons/filled/clock-hour-8.svg"
+      },
+      "sha256": {
+        "regular": "6ff06f17f43198df76a1fcc70ad4de5ccfd2c8310f0a6e9608fb7ca8755741e8",
+        "filled": "30b7e1098eea39849f0df78c3ddeb5a4b4f3aeab06bb509836dbdf6605b5b8ce"
+      },
+      "sizes": {
+        "16": {
+          "regular": "0c1eaf3b875bcb46c451490be5b905d7d41e00685087be83dcea2530262f30fd",
+          "filled": "f70c524edace2018d74ccd542580e57e294c43058b22797a3cfdac68895ebde7"
+        },
+        "32": {
+          "regular": "769c407b95ef91df0971f57b5dba384f3f0510cb3ebadf2d8ae82bfc6c8bc431",
+          "filled": "fae990fa93ca5fff7e80141123f248bab867946a3f11302e1982e6bc00004810"
+        },
+        "48": {
+          "regular": "eeef4472a093a7b0f420428ff375e235efedc78990b6456197ab2298576140f9",
+          "filled": "d32bdb20e3e888b6343d05eae40864faa7a9a8ce482a895e744672b9a51807bb"
+        },
+        "64": {
+          "regular": "a2d8025689f120bdc6fb0a5cf27ba41823cf33ccfe4ff7a5179a2eeb9cae15c5",
+          "filled": "6a913822d4b5afb8956e15f8d7e2da3a478c8cd1aaa7c4409d19524bb6a43407"
+        }
+      }
+    },
+    {
+      "name": "clock-hour-9",
+      "category": "Time & calendar",
+      "tags": [
+        "nine o'clock",
+        "watch",
+        "schedule",
+        "analog",
+        "dial"
+      ],
+      "aliases": [],
+      "componentSet": "723:349890",
+      "source": {
+        "regular": "723:349897",
+        "filled": "723:349923"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/clock-hour-9.svg",
+        "filled": "icons/filled/clock-hour-9.svg"
+      },
+      "sha256": {
+        "regular": "55984f84abe8789340dc813e522161c2c6292949b4f8826ac4080db5b1deed8c",
+        "filled": "d9f85ebbefd804b06cbb563bd91d372a68c5c187a1172e8f960d80b06366f5ee"
+      },
+      "sizes": {
+        "16": {
+          "regular": "fcdda7d3c9f06dc9067744183f960b86a1845055271d2eebf4ee28e156eaf681",
+          "filled": "46db6db9fb26a9675746c06646c83c0a4abc52e5db16b5c40f7f6b828da00b16"
+        },
+        "32": {
+          "regular": "ff136a6f6a29cdfc50ac94073b0980f27f0680fca6d03cd6a78c848dee4613e7",
+          "filled": "f17fbeea701f9d9a517d7574c1d40988de62ec2d15951917cba2172e50775f68"
+        },
+        "48": {
+          "regular": "c0b876376bc2ba2693c740c3e8e2034f64051158b8d4c21fb613ff25af4de905",
+          "filled": "d275f51b11419a9c77e1e4cca3acecffa237a4ab7e21d8d5a9279e3bc462d643"
+        },
+        "64": {
+          "regular": "f8a8548694aa378bbac063edf426e55f48e10833ab7d80444c8298e204f799d1",
+          "filled": "eac1bed3cbf656ceb930607b03360c79317181cd5c9090f994fc46d89902c86f"
         }
       }
     },
@@ -37079,6 +38379,56 @@
       }
     },
     {
+      "name": "cloud-rain-wind",
+      "category": "Weather",
+      "tags": [
+        "storm",
+        "showers",
+        "windy",
+        "gusty",
+        "drizzle"
+      ],
+      "aliases": [],
+      "componentSet": "723:350096",
+      "source": {
+        "regular": "723:350103",
+        "filled": "723:350129"
+      },
+      "keyline": {
+        "key": "Horizontal",
+        "width": 20,
+        "height": 16,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/cloud-rain-wind.svg",
+        "filled": "icons/filled/cloud-rain-wind.svg"
+      },
+      "sha256": {
+        "regular": "6b87f8f479ec29c5c99d65122ae90a2033282f687bda7570e22a16955d116a66",
+        "filled": "bcc3dbf137feee3c26ab09596c49eeb137f1b04059f938983a7d7785927c4869"
+      },
+      "sizes": {
+        "16": {
+          "regular": "818bd4f7b79f49d37abdc2720366e6d8c4e6a681d8f6059c7b550c6c54207b6d",
+          "filled": "ae1548753fe47e83b72b0f9bba7a9e8534f01bf88bea1881f2f2852e386db1f3"
+        },
+        "32": {
+          "regular": "4bf159a64ece80677801a2bf3e280150862faf2e844c13ccef8c5c6970bd9a11",
+          "filled": "3fb80800562e7d0511b7e3d1635d467d75a57f499762f1d59ce4a45eb70930f5"
+        },
+        "48": {
+          "regular": "2fc7554dc863476a1ef7549a4c58a1ad220440d9e425470e88a7f4569513440b",
+          "filled": "cc24a517e5f557469796c614373996fa899c1a5b862442596d109ef08fab941c"
+        },
+        "64": {
+          "regular": "872157e657ccc13a8dfa1809150197a7f42a3b1b50c9ba6f3cb9d8575fd1fad3",
+          "filled": "74d7a4b1abef0c87e1b89a33a94a85bef40778edfc03322b84906ec63a3e35ee"
+        }
+      }
+    },
+    {
       "name": "cloud-rainbow",
       "category": "Weather",
       "tags": [
@@ -37475,6 +38825,56 @@
         "64": {
           "regular": "d75d2c6d5d520ffce792e170527d9769b066343db2f5cf497773baa4e1aa53f7",
           "filled": "79e112c343f0552a81662c3a6c7ef8f2a55f4484e1f41b4eb8c540704c2f173f"
+        }
+      }
+    },
+    {
+      "name": "cloudy",
+      "category": "Weather",
+      "tags": [
+        "overcast",
+        "clouds",
+        "gloomy",
+        "grey",
+        "forecast"
+      ],
+      "aliases": [],
+      "componentSet": "723:350302",
+      "source": {
+        "regular": "723:350309",
+        "filled": "723:350335"
+      },
+      "keyline": {
+        "key": "Horizontal",
+        "width": 20,
+        "height": 16,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/cloudy.svg",
+        "filled": "icons/filled/cloudy.svg"
+      },
+      "sha256": {
+        "regular": "622fe854db678c171b772df2e3f2405439a3ca46a28d79068e6887a32d951836",
+        "filled": "399715d7b6fac16f99361387cbbf0c110ba2ff462c168dd8f866c0e32b4e087a"
+      },
+      "sizes": {
+        "16": {
+          "regular": "05c6cd51e5318931b41cf4ce4846b6aaa8db9e0a22b8694dd8d51e779f871fd6",
+          "filled": "f970ae3a110b366f2e252bc3701839be20279e89094e773da585b7f3b6454b35"
+        },
+        "32": {
+          "regular": "5c0a7e79e7cb4a2d6530866b008ce678ad7fcf9fce4aa8519934ff7443ac80d8",
+          "filled": "5208270105614a0f231c99519c5f0cf9384260120b9e0f0e42471199b42eb439"
+        },
+        "48": {
+          "regular": "1495aa8d74ebfa8201d382edc19cc0a5db23c41ee382000fe8ef69f3d1cebd2a",
+          "filled": "eb6ca14bbd1b7df283a845b3cc196c6d9298937a8e885c397d66aa080aa44f31"
+        },
+        "64": {
+          "regular": "f4569614bcd842b62bd7d0c485e795d902b8674fb47b6dbc44eb5b9271b13659",
+          "filled": "6a7919b4d2b109b155d6a347425914f0dcb259f22602f619f899ec47da1c3057"
         }
       }
     },
@@ -46047,6 +47447,56 @@
       }
     },
     {
+      "name": "dices",
+      "category": "Sports & fitness",
+      "tags": [
+        "dice",
+        "game",
+        "roll",
+        "chance",
+        "board game"
+      ],
+      "aliases": [],
+      "componentSet": "723:350508",
+      "source": {
+        "regular": "723:350515",
+        "filled": "723:350541"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/dices.svg",
+        "filled": "icons/filled/dices.svg"
+      },
+      "sha256": {
+        "regular": "a687e31062b94a112c7dc0ff557738def6b53b541d665ca8ac833f4758c1cc67",
+        "filled": "71ec8e1c07b40b80adb113176d3e3aaad361b0db57d08231ab9f5eeaeb6f31d7"
+      },
+      "sizes": {
+        "16": {
+          "regular": "431a26d00144914daaa11a59bccf5f51933877c453797546416aa068d9018cb6",
+          "filled": "e677ef19453e201f08f7f32458010751c3e1e967e387d5aa36adf2a758eb1bdc"
+        },
+        "32": {
+          "regular": "064b6ea2846c8b2281c76f46d1881bdeb48d6ad323fe47212e9a40aa4041f76a",
+          "filled": "fc0c7d536582ebdfb22be6d5931ee33045e14dd913cdaa151e9dec1e182e1240"
+        },
+        "48": {
+          "regular": "4f6a2dc721b5b3ca0c63e271352dd2200516792fd289d80d527d0a4e63016753",
+          "filled": "f1d6b91cd18273f20c3c7549ae4435c755fc292a4264b7dc3b23b2484b9b8c07"
+        },
+        "64": {
+          "regular": "f9795c3400db597a52001552babea0eb54fafa46eb2b75984e2a82af5ca982d2",
+          "filled": "818592ae6d55beb78976e34447ddd184639437111eda7fca0a8f6280af94f859"
+        }
+      }
+    },
+    {
       "name": "disc",
       "category": "Media & devices",
       "tags": [
@@ -48250,6 +49700,56 @@
         "64": {
           "regular": "4c1f50aef4063d5a45f33fef426628f280f2d5247e2f67715b49397cde1228b7",
           "filled": "39a746657a40afd275d22be3a5ea8b086a1e67fab95309ecd2dde500095fb2ff"
+        }
+      }
+    },
+    {
+      "name": "duck",
+      "category": "Nature & animals",
+      "tags": [
+        "bird",
+        "pond",
+        "quack",
+        "waterfowl",
+        "animal"
+      ],
+      "aliases": [],
+      "componentSet": "723:350789",
+      "source": {
+        "regular": "723:350796",
+        "filled": "723:350822"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/duck.svg",
+        "filled": "icons/filled/duck.svg"
+      },
+      "sha256": {
+        "regular": "6731ec18c47888fb4ebf0459965efbd8f62806e4d24306c58dfb75bce6a8fb69",
+        "filled": "37642c3c0c8080a2807e84242be7ea1939281f616189111f3bf3301b2e112eab"
+      },
+      "sizes": {
+        "16": {
+          "regular": "51409cc42a9c6628c174f980ee559009be1e4dde13ae3fbe5a0b6b890be379b9",
+          "filled": "e0be730986e83c75831426d0064366a0113c4e6143ca370637b6c3f2d36df5fa"
+        },
+        "32": {
+          "regular": "471d9db4f462438ede010e89fbb6dc99ad005fdd45b4ad6ea0071e1a07a896f7",
+          "filled": "522da75945ea4f12b6ceef661cb86040554061d6ee765a044e38ea119c15040e"
+        },
+        "48": {
+          "regular": "e8f0cd4db1eedbc814e3dcf77473da9355838aec5ad8f265029c4cca1959a219",
+          "filled": "488e39f56be2cdeca481430a62197556b578ba1e93d3ade001b68194b9ef96d6"
+        },
+        "64": {
+          "regular": "ec2ae51a80e65da37093e7b69510052d6cd8ae75861419daa5042d6e6c0d1ca6",
+          "filled": "c8c4be29adb97b4c81876e8053c1a0139fca5964fe26d16e8853b5ecabfc3d2e"
         }
       }
     },
@@ -56253,6 +57753,56 @@
       }
     },
     {
+      "name": "fire-extinguisher",
+      "category": "Security",
+      "tags": [
+        "fire safety",
+        "emergency",
+        "extinguish",
+        "red",
+        "safety"
+      ],
+      "aliases": [],
+      "componentSet": "723:351010",
+      "source": {
+        "regular": "723:351017",
+        "filled": "723:351043"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/fire-extinguisher.svg",
+        "filled": "icons/filled/fire-extinguisher.svg"
+      },
+      "sha256": {
+        "regular": "ddf6c67e55832e75839316600b13998a75ab4afab1c47540a0daf10e79dfa078",
+        "filled": "4fd14499ac041293b2baf5ed629a3e749ec8696b1b6d37f3482567ae0ff27120"
+      },
+      "sizes": {
+        "16": {
+          "regular": "312a92ff979ec77822b2f00f2261056f216a243895fc76e3d774e224523ac5f5",
+          "filled": "b87239e6a839216a8ca2febd45972e320c163ae5c4ca938ab04b278c2ba1e2fd"
+        },
+        "32": {
+          "regular": "662fd4a32445e58eb9d163b5afa2d87069a2fa166c0812be74e1753f69b2907f",
+          "filled": "cac1985291dc1cdf84c4b314a63bf2b083a16fc97592fc1527a38bb940cb5dd6"
+        },
+        "48": {
+          "regular": "5c904b59019402d5757652332ee3160ccb1898251321526ff2222b5f80db1311",
+          "filled": "9d3519a40ccdc2a01e76d76efdc409b015c9831a4596d3017603a5cb975be1eb"
+        },
+        "64": {
+          "regular": "2eb2d2a74ef76a54c2fc081e9df80bcf4239472e2702474aaad4a6d65f991a24",
+          "filled": "24f5167128f5138c251c67f1c443d437494b84854e60f4fcc98c88b440de0c19"
+        }
+      }
+    },
+    {
       "name": "firewall",
       "category": "Security",
       "tags": [
@@ -56400,6 +57950,156 @@
         "64": {
           "regular": "7aca252444593fa27f5f1e66be7d342953bb463c6b137b8be58d3bae4daa43e3",
           "filled": "4629126247d86a2bddc7c7aea1a98f4f5dc2dd457e3f5959d4c5209d91aafdcd"
+        }
+      }
+    },
+    {
+      "name": "fish-symbol",
+      "category": "Nature & animals",
+      "tags": [
+        "ichthys",
+        "jesus fish",
+        "christian",
+        "sign",
+        "seafood"
+      ],
+      "aliases": [],
+      "componentSet": "723:351246",
+      "source": {
+        "regular": "723:351253",
+        "filled": "723:351279"
+      },
+      "keyline": {
+        "key": "Horizontal",
+        "width": 20,
+        "height": 16,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/fish-symbol.svg",
+        "filled": "icons/filled/fish-symbol.svg"
+      },
+      "sha256": {
+        "regular": "0f447277c4255275e6c32cf0da641c4ec35bd8b9e791711386ed0142a5904469",
+        "filled": "1e22a57d965c00da4e5e8ed39b52700f02dd5629cf52908a34b2c4bb5a78f25c"
+      },
+      "sizes": {
+        "16": {
+          "regular": "0f7e9bfb4a924cd41315b0c9135bc65383c81c7813610144deae6831cd0e2ced",
+          "filled": "783f723dc6f4f0c093098f9dbf68d7a31afb6af06c83c559be559a2c44fd0dd3"
+        },
+        "32": {
+          "regular": "55b54e7dc464c868c42ff6be3bada35ff4ab242557c4c805d5f35f1805bd74ce",
+          "filled": "f29786e551d960634b6f497a64fc77af0c5d89f45974b7c852e68f7ab5b39c40"
+        },
+        "48": {
+          "regular": "b0aead51acb3e47d4ec20471429aaea66734977833fd72c317690b0301e296a4",
+          "filled": "08a372c125262630d06bcfb4fe94303bcce299a1853c00e1483ad32e94fe846b"
+        },
+        "64": {
+          "regular": "63bef22987e26b141bc21e4be66f57c5cc1428cd5bd3e3b1319add8b069f2fe7",
+          "filled": "7a086b7c2c3be50674e3593e40c8365b5024f51804d620efa71b88315ab69b12"
+        }
+      }
+    },
+    {
+      "name": "fishing-hook",
+      "category": "Sports & fitness",
+      "tags": [
+        "angling",
+        "catch",
+        "bait",
+        "fisherman",
+        "tackle"
+      ],
+      "aliases": [],
+      "componentSet": "723:351432",
+      "source": {
+        "regular": "723:351439",
+        "filled": "723:351465"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/fishing-hook.svg",
+        "filled": "icons/filled/fishing-hook.svg"
+      },
+      "sha256": {
+        "regular": "b92eddb3e8b5f64f93cc33dc7955b8c1a7ef1fb70ed9b64b9fb43f94039c1f6d",
+        "filled": "46362f0a42cffb62a0f1482175eecaf9ff957e438da1743cfb542abea853dcc1"
+      },
+      "sizes": {
+        "16": {
+          "regular": "d845e1073d94374541aa5248856ec9fafa13698dd0e9f184d8f26686149d26e3",
+          "filled": "d7d6f69493c094c6329b4511412e77eb375b9faf602963711e4b719885301dbe"
+        },
+        "32": {
+          "regular": "0fd048b77012b797b1843d801ab41afdaff228576dfcdeb18946bcb35fb5082d",
+          "filled": "0f7e9f88f38e09d6d83bccfbb326ec991c236df930fc03ccbbfded55b56cf68d"
+        },
+        "48": {
+          "regular": "971bed383026487bd75c7d190d369038359d158ea653aa126b6ec940a86c00a9",
+          "filled": "b252123e2d5411ba2a6bfb90e2d6c7091abe9e586cdbf9b8d0b7da98aaa05df0"
+        },
+        "64": {
+          "regular": "044ad3bba67a05aee39e9b852513338585f146734d2d757ebb1b39c488f0ef85",
+          "filled": "004c990569bb2cf776f9d8b8f1101b53844e9789862556d736d796a2c0a6cde0"
+        }
+      }
+    },
+    {
+      "name": "fishing-rod",
+      "category": "Sports & fitness",
+      "tags": [
+        "angling",
+        "catch",
+        "reel",
+        "fisherman",
+        "tackle"
+      ],
+      "aliases": [],
+      "componentSet": "723:351638",
+      "source": {
+        "regular": "723:351645",
+        "filled": "723:351671"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/fishing-rod.svg",
+        "filled": "icons/filled/fishing-rod.svg"
+      },
+      "sha256": {
+        "regular": "806bcd16e5102e935e445b05e8d7e436ebb20e2465eae63d11dd50ba2a249041",
+        "filled": "cd33257519a55f4aa527e5c62a3fdd361bb729a670b0c6b03a09f5116ec5ac6e"
+      },
+      "sizes": {
+        "16": {
+          "regular": "8fe176b248c3d2487bfe32c6b5991cf84664525214db45532e7a638ba438da29",
+          "filled": "d3764407e5abae16c6eb9e6b77b1380413bed58a21926e5e1e4cedbc864d578f"
+        },
+        "32": {
+          "regular": "72f0069e9e728b26ec7b7d7b8ef2037a9bd4e01436ee7226ddd80d5e5c69df98",
+          "filled": "bc5f1fd88a2d6d2d9ce1c1f531114823f18e81d6ca25708ee160b0ca7ccabb9d"
+        },
+        "48": {
+          "regular": "5162436a00cea9a57913da4ee6aacded3567f44c8d590ff51814b0849317911f",
+          "filled": "1e96138b5349d713239357cc9f17ec9c0b73b10e4a3b8bd1b6762c426adfc3a4"
+        },
+        "64": {
+          "regular": "c71aaac05a1882dcd8daee88d2c98c26ada90b6249245b50687646fea69ca87d",
+          "filled": "7c4608595144b1eb250614a171280810abe1cdf188b154922df39616240829d0"
         }
       }
     },
@@ -56557,6 +58257,106 @@
       }
     },
     {
+      "name": "flag-triangle-left",
+      "category": "Sports & fitness",
+      "tags": [
+        "pennant",
+        "marker",
+        "golf",
+        "banner",
+        "signal"
+      ],
+      "aliases": [],
+      "componentSet": "723:351859",
+      "source": {
+        "regular": "723:351866",
+        "filled": "723:351892"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/flag-triangle-left.svg",
+        "filled": "icons/filled/flag-triangle-left.svg"
+      },
+      "sha256": {
+        "regular": "2f89ee23b798ff605e5dfd811355d247c52ab8a89206c3051fb0c6f3b44f8957",
+        "filled": "991df5af0a9755935d6e99be109415ef0bf9318352ea1839bb8a6ea4c0a15cd2"
+      },
+      "sizes": {
+        "16": {
+          "regular": "5c72d20def1852147f6ecf666e5ff5badf21aa36d46c269a12390ce080aa0be5",
+          "filled": "23349bfff451d4ca94dfc76708dc7817ec8d5c14b2ad4bbce37eccb33f50f4a4"
+        },
+        "32": {
+          "regular": "681271a7915b3704df5e873753cc8b9433938bdd46dabdb10662e67a788344e5",
+          "filled": "b2d700ea1d68b9e890adfd0d2e6731463d88c62307e65747d907732e1bfb53d3"
+        },
+        "48": {
+          "regular": "5858d4bdbb1b3bdf3fbada27e8aa58c9cd410b02123505c92bbe77d20daa7e73",
+          "filled": "e035c5a642e883d4ebb84a4ff8fdf39744626a2a8cd4e38245876028478e8623"
+        },
+        "64": {
+          "regular": "ea95ac8ffb5b4bff252648b252c40021f5849f64d0b546e7fc783e737c581482",
+          "filled": "63af54e80b85a4369bd493cd477491f0c0bd7c0e24923421a8febaf46720a96d"
+        }
+      }
+    },
+    {
+      "name": "flag-triangle-right",
+      "category": "Sports & fitness",
+      "tags": [
+        "pennant",
+        "marker",
+        "golf",
+        "banner",
+        "signal"
+      ],
+      "aliases": [],
+      "componentSet": "723:352065",
+      "source": {
+        "regular": "723:352072",
+        "filled": "723:352098"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/flag-triangle-right.svg",
+        "filled": "icons/filled/flag-triangle-right.svg"
+      },
+      "sha256": {
+        "regular": "2c51e435e94c8c0d4c6aa513a76e277cc4c3da78b9a3d2ae62c8fa545f5aac83",
+        "filled": "e2185f9a6cf3ea177f98f9e0bbab00fbe52a2177956d3c96a72ed961a2054a76"
+      },
+      "sizes": {
+        "16": {
+          "regular": "7c80838d323d75662ab7ea254ad4e10d08e860cddf7c9524a027d560fb3717ec",
+          "filled": "644c8dbfd39e1b28e63875b042f2de77a53258b20cc77564ec0825e432328084"
+        },
+        "32": {
+          "regular": "e361dcd0a84c035d18ec4822a35938debe4609803edf78913f55432b2ba78225",
+          "filled": "d311eb064ac9dd25d16725ec31bdfc04394e6fbc8a8944bf211856650d588ee8"
+        },
+        "48": {
+          "regular": "e2137c08f008949367e576fbec4416aee0f8a05b84ed16c4b87571fbe89dee55",
+          "filled": "b2343114fce6b63dcb6bc9d81856b3ccbff0f2d3a80c4d838f617ba17721dbc9"
+        },
+        "64": {
+          "regular": "77b851c85a0750d6efb1f813964b73226a27976d2cc7cb6682e825822608c377",
+          "filled": "69a6262de00f6137f3e9b5a63eb39134069694f46fb2d9560790d0f425558d05"
+        }
+      }
+    },
+    {
       "name": "flame",
       "category": "Essentials",
       "tags": [
@@ -56604,6 +58404,56 @@
         "64": {
           "regular": "024375e708c15911e1317c3f29dbad93427f43be816f49138e4c8a6e68866ba5",
           "filled": "9e3f4886e934cd9c0e145f98803bc6eb4365cf070980ecce148dbd1600bab3d3"
+        }
+      }
+    },
+    {
+      "name": "flame-kindling",
+      "category": "Nature & animals",
+      "tags": [
+        "campfire",
+        "firewood",
+        "bonfire",
+        "fire",
+        "camping"
+      ],
+      "aliases": [],
+      "componentSet": "723:352271",
+      "source": {
+        "regular": "723:352278",
+        "filled": "723:352304"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/flame-kindling.svg",
+        "filled": "icons/filled/flame-kindling.svg"
+      },
+      "sha256": {
+        "regular": "b2994036a2c67f30ba107e6e2175dba5b89916e5410706ca2b4258a42601a031",
+        "filled": "fd49622e9c392e5a0de594c47f6256249957cdb86138f69d3a3a52d2841633f7"
+      },
+      "sizes": {
+        "16": {
+          "regular": "a39970d4dca2833c872dfea1a381a64785a06509a0290f0e1edec14500b5fbe9",
+          "filled": "bdc80f47c90fe4f6ae1a1ec1b76fd445c11d53150b1ec59c21ad366860f3b11c"
+        },
+        "32": {
+          "regular": "51ce95ad3053d4407e830a78a93b5826779eb591e03ca207577c9526a84ffac7",
+          "filled": "4d65dada5001a5b81837c0fbff3388df3042202026b365e90ae3630cf1dc4201"
+        },
+        "48": {
+          "regular": "15e48ea3046787f37dcb248bf6a0a8de9b580f8923d326ec0743fd4e78663143",
+          "filled": "19c77ac7a782823dfd50608bb480a88e80cbb63af90f538cb04593eb901ecfaf"
+        },
+        "64": {
+          "regular": "c2779e2b91b0e7f45b02f3bea030a32b161fb965337765f08d8f884f7c521e04",
+          "filled": "34a19586663609be0249db96d2e1163384da47c131d7d94bc0b1ae39e1e20152"
         }
       }
     },
@@ -56808,6 +58658,56 @@
         "64": {
           "regular": "7fd74c55899bfb1fe4ea553018ae8c4c793e4f0a56191eaa9e10d1ddf3e8aab1",
           "filled": "f101a804708859cba68f0cf4971a909f1b8d4b4e8b2f504a459e8d91e02c1b0c"
+        }
+      }
+    },
+    {
+      "name": "flask-round",
+      "category": "Health & medical",
+      "tags": [
+        "chemistry",
+        "lab",
+        "potion",
+        "experiment",
+        "science"
+      ],
+      "aliases": [],
+      "componentSet": "723:352477",
+      "source": {
+        "regular": "723:352484",
+        "filled": "723:352510"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/flask-round.svg",
+        "filled": "icons/filled/flask-round.svg"
+      },
+      "sha256": {
+        "regular": "8823536dcfd2d3f62328568112796b6ecc2dc58423acc9d5817bec44d2c6db14",
+        "filled": "07bb9e1bc9a6a8f58c031d208df9a5ffdd5da093972889410011da9a3a50acda"
+      },
+      "sizes": {
+        "16": {
+          "regular": "132717f441beda9dd321e7f25b65b79647a25f4e1d2f475e1868f89baeafd42b",
+          "filled": "6ea37a02cd06b0a96160bfcd925ff0cf9c1231c6da7431dd214ca636a60d9f8d"
+        },
+        "32": {
+          "regular": "217c407f32c0cd7d8ce34dbce9d9c72bd003f2619a06ff9809a800f924d38db0",
+          "filled": "c6a89953d9c48607af6bd420d403c2d4a9ddd4a6dd012f28c138b40c9796f093"
+        },
+        "48": {
+          "regular": "786947e19b5a0c65e573dc6ab42f4d00c2db43a851bb731f915ff3ff3d6c912b",
+          "filled": "27a64b32637d521d839e064d8b339ae20eff48f5c90553cfe15f268324ececcb"
+        },
+        "64": {
+          "regular": "13bacef0da219c64b3dce6b05e2c1d7d809bc13191bbed76d566614b357eb664",
+          "filled": "ea6ce44f9a22c1f20ade9b65bc594c0c80caf3f9ae63d4ce6ed8e6efd63fe368"
         }
       }
     },
@@ -59237,6 +61137,56 @@
       }
     },
     {
+      "name": "football-helmet",
+      "category": "Sports & fitness",
+      "tags": [
+        "american football",
+        "nfl",
+        "sport",
+        "protection",
+        "gridiron"
+      ],
+      "aliases": [],
+      "componentSet": "723:352698",
+      "source": {
+        "regular": "723:352705",
+        "filled": "723:352731"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/football-helmet.svg",
+        "filled": "icons/filled/football-helmet.svg"
+      },
+      "sha256": {
+        "regular": "44883ff1cf47833360ebf434979546ed458b2bd8a09a12d497b6ea630ef15b9b",
+        "filled": "92e0702199c6d6034c103da08422404daf5f528e025a634fca19b059dde9bd4a"
+      },
+      "sizes": {
+        "16": {
+          "regular": "432212d86af458188f218b5c73b4540751f234818e3f05eb3fe6919aabedf8b4",
+          "filled": "ab701dd04add97dc5c6743b0f734662e88bf81de4808261a6354bc12ad8d5c36"
+        },
+        "32": {
+          "regular": "9df0808ba3a17f62fa3e24eb862a8e93477dd18213a6505f02e059e0be253f24",
+          "filled": "973fe2dfc2613ad731099f8b5e595efe0be3737a0fd91d8adffd6effa531acfa"
+        },
+        "48": {
+          "regular": "c39bd6b3bd0e64fb2087c130edbd64ec2c3bb762dcaeea1b772d980c86878413",
+          "filled": "a0ed551ea2cf01ac54d365d114af37d9da14066af86cb78fea7c05a8506278c1"
+        },
+        "64": {
+          "regular": "bacad465073148b7348d9c8ce5b6a65418345d27b970412bc456c452c7b046f5",
+          "filled": "da9f66435e2ee93190e3f53d45bb018f5973fa00a700e2ee09ffefe8eb6de766"
+        }
+      }
+    },
+    {
       "name": "footprints",
       "category": "Health & medical",
       "tags": [
@@ -60148,6 +62098,56 @@
       }
     },
     {
+      "name": "gamepad-directional",
+      "category": "Sports & fitness",
+      "tags": [
+        "d-pad",
+        "controller",
+        "gaming",
+        "arrows",
+        "console"
+      ],
+      "aliases": [],
+      "componentSet": "723:352934",
+      "source": {
+        "regular": "723:352941",
+        "filled": "723:352967"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/gamepad-directional.svg",
+        "filled": "icons/filled/gamepad-directional.svg"
+      },
+      "sha256": {
+        "regular": "5a67d9d83af4c43c0848875e056b7905eabf876f2c4544c8896537e9c6bcc624",
+        "filled": "3ecbf9cbc67934ba4b00a9a88a6a695528c2c2d1ab7086530e06e6f4d483c2fd"
+      },
+      "sizes": {
+        "16": {
+          "regular": "adb6f77ded9a2eb3e66fed35adc6cf91e242f0531b090958c51b9862a2368164",
+          "filled": "53c65fbddde1a91155978e03939ca79141dc877cf0dbf7b61f1c505cb998c970"
+        },
+        "32": {
+          "regular": "1105354a784648d00183eca3ad3b83e8a90dad609c2a690b8c80714721038cb4",
+          "filled": "f46eab792d26c21f3dca3ace47187d033055eb8a5250001a867ae8430b2d1361"
+        },
+        "48": {
+          "regular": "305ef25ae2917b10f06d305972b915f014eabc0f91fdcea312a67a291c378257",
+          "filled": "6ce594d10ba95595aa3a4276b028193f38f188b09f5fbeec08c8bdecc102dea7"
+        },
+        "64": {
+          "regular": "acdd95af37d1a4a0710a3b0d3a9be24553764c160bdaad3189aa3af2182c0e2c",
+          "filled": "c0bb850d47a277f27a696b5a7c780b8b4c517d8a15ef09d0d057cf4beef1b589"
+        }
+      }
+    },
+    {
       "name": "gaming-pad",
       "category": "Media & devices",
       "tags": [
@@ -60600,6 +62600,56 @@
         "64": {
           "regular": "13011a8ebd453d695b016ceabb41c9b7b92cb27a8a48b92a943b731a968aa02c",
           "filled": "8440e9957aa558f091d14b1fcc13557b261a7f068fbd683b87997a4c570c0bb4"
+        }
+      }
+    },
+    {
+      "name": "ghost",
+      "category": "Sports & fitness",
+      "tags": [
+        "halloween",
+        "spooky",
+        "phantom",
+        "boo",
+        "spirit"
+      ],
+      "aliases": [],
+      "componentSet": "723:353165",
+      "source": {
+        "regular": "723:353172",
+        "filled": "723:353198"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/ghost.svg",
+        "filled": "icons/filled/ghost.svg"
+      },
+      "sha256": {
+        "regular": "e271cb6100db2962d929b9453c44baf14dfdf2bfcf233049a82bc26aa9bd200d",
+        "filled": "1e5cd6d36b25775776ce72d185a45961dec6220baec69f9d045c903cb071befb"
+      },
+      "sizes": {
+        "16": {
+          "regular": "36ed789a9f8d063177fa2c06f30b6de9b07900eb65c6745ef390c7830d8b2813",
+          "filled": "c72c6827b49b8c69c93d612962ab1f86c8ff1715f5c821d456f8fc732cd81917"
+        },
+        "32": {
+          "regular": "4dae06d01a04fbda1a48de9e6cdd3fcdbb4c517648fdf88f1a8a54914f732306",
+          "filled": "86dcd24f4706f61fcdfaea6104771d105d8fe426bdb9aa6e9c419c287e1769c6"
+        },
+        "48": {
+          "regular": "d49966fe59ffbcbc92ca0b90a1be6150e0bd3a8a4624fb3ff9d9044dae0fc166",
+          "filled": "9840215ce2a894973a6858bd1ca3f99659b1530a8a00d964bc6856ac26652751"
+        },
+        "64": {
+          "regular": "f76f6e4149a8263231f9e9504cea70ae899fd080beed64294bc304034a155b17",
+          "filled": "bcaec020ae18e086b33f2ad80c470d7376b13fd753be6d63b240e9c9f87487f5"
         }
       }
     },
@@ -61773,6 +63823,56 @@
         "64": {
           "regular": "ad8cc47e605a0cf933e9e1a0ca17f8b2c16b98115c3e96139c79c412ba2cacaa",
           "filled": "4532693e218679d932a230d4b34d71b28d1df2d07bb8b714f26825a7a5b64a24"
+        }
+      }
+    },
+    {
+      "name": "golf-ball",
+      "category": "Sports & fitness",
+      "tags": [
+        "putt",
+        "tee",
+        "sport",
+        "dimples",
+        "course"
+      ],
+      "aliases": [],
+      "componentSet": "723:353371",
+      "source": {
+        "regular": "723:353378",
+        "filled": "723:353404"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/golf-ball.svg",
+        "filled": "icons/filled/golf-ball.svg"
+      },
+      "sha256": {
+        "regular": "04b02992e87daca70d1bd86295ed252977ffa82d3770488b01197134a44ef9e6",
+        "filled": "4c7ee17c3713d043fcce39c9f145bdce2e1e91bcd23d265fc3efc70e17191ada"
+      },
+      "sizes": {
+        "16": {
+          "regular": "a7d51f6e98af6e68a27ea41a568d3e48b4377a5631d2ababf33a1fcf07cdf3ca",
+          "filled": "ffab093b08ad93c660c93b7fb5bfe70b338fe1719a190d4d8aaf1168ab9b6c05"
+        },
+        "32": {
+          "regular": "a97b90534063d4e705b320d78337b730dc1ebcfa845a97658357561f015daaea",
+          "filled": "06434d581a706ea69aaf37849840bc1c0784f57f804fdce988b795a7c06cbbec"
+        },
+        "48": {
+          "regular": "da7ee996e135d0306d796fa685f3063c1da0d7ee6e829ff9de7b482626ea04e0",
+          "filled": "0a6dd256e2a7ea0ddbc2a4d3d13bd542eb6a1a45521f7e467e5c70213c13b413"
+        },
+        "64": {
+          "regular": "37537f66e0eabe2f34de80a0678ed02ebb4f61abfd7746fcc5266530fbb10f0f",
+          "filled": "05eca177c9f1c3276af14a0509ba10519355aa2a4e00e4c2bef9530f346c6ced"
         }
       }
     },
@@ -66932,6 +69032,106 @@
       }
     },
     {
+      "name": "hand-fist",
+      "category": "Health & medical",
+      "tags": [
+        "punch",
+        "power",
+        "strength",
+        "fight",
+        "solidarity"
+      ],
+      "aliases": [],
+      "componentSet": "723:353652",
+      "source": {
+        "regular": "723:353659",
+        "filled": "723:353685"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/hand-fist.svg",
+        "filled": "icons/filled/hand-fist.svg"
+      },
+      "sha256": {
+        "regular": "aca687f46cb18abeb271f0b7e66c77427d74ad5cc5ba18bd6b61f392cba6b77c",
+        "filled": "8104ded3c574732ff22a51c3e79d161a529ac2d60c0803d7dc6f083adb7d32da"
+      },
+      "sizes": {
+        "16": {
+          "regular": "fa59a0839b188e53d7d2b470bd6b8817120dbcd5a235f94f1c2183d97bd121b6",
+          "filled": "326343ffb45aca4838dfe06e80a7e9d3d3c3be651f079432e7a522e73a28f661"
+        },
+        "32": {
+          "regular": "38781854c049ac073517be4b183a1cbb9c37853e78ffd039fbb4f138b8bf0e8e",
+          "filled": "754e0db6b5eacd690283fabc1eb975ccd4ed51fe95eca09a23545046791b7342"
+        },
+        "48": {
+          "regular": "5d1d33e8e40a134a9520dfeb1455ed82d8f5ef3d7dafccc16b01e5df1b632839",
+          "filled": "9c5031b618953295f098a793e88fb02522777e0778bf2dd1da96bcfec3d1a3ea"
+        },
+        "64": {
+          "regular": "9e126596f195280c9758852413c90fa5910e33812bd7afeba6fe6ae7d6a4f6e0",
+          "filled": "2778f477928b5adc27bd4ddb8104551e88735a570d5c086795eb09a55ff9c435"
+        }
+      }
+    },
+    {
+      "name": "hand-helping",
+      "category": "Health & medical",
+      "tags": [
+        "assistance",
+        "support",
+        "help",
+        "charity",
+        "care"
+      ],
+      "aliases": [],
+      "componentSet": "723:353888",
+      "source": {
+        "regular": "723:353895",
+        "filled": "723:353921"
+      },
+      "keyline": {
+        "key": "Horizontal",
+        "width": 20,
+        "height": 16,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/hand-helping.svg",
+        "filled": "icons/filled/hand-helping.svg"
+      },
+      "sha256": {
+        "regular": "6602eb23e52637687b9cb8e930c7f8eb851ab7630af8c2ae1959553a5f83b209",
+        "filled": "8d313f3ec3511627c3cd5c1fd9a6b35e636f7513c37a2ed6fa6c9d2bc694baa5"
+      },
+      "sizes": {
+        "16": {
+          "regular": "bca4ed9fb96ac7d403da20a6a02b848215b6c7c0c802ecf303798fe668a8063f",
+          "filled": "ee2618e92c2a04553c7fc66d0ea6f3c8ab7757f834a6f593ebed4cbe0e86a907"
+        },
+        "32": {
+          "regular": "08da95a73b431a6ccedcb4b5b24e4adc369b0031d01f78c2776e4bd1bd9f0618",
+          "filled": "c47e41b28e89c841c4266d940288b7e3e8f0251e8cc4de6d18d0f5f24939641b"
+        },
+        "48": {
+          "regular": "1f5e3203fd513cfbd12d9488c8ba92aa1a74d650a795499014b8633f6886849f",
+          "filled": "3d050138b448140b0325d7c57be3a25a9f19276390b4ede167e8a1dcf0f9789e"
+        },
+        "64": {
+          "regular": "4af904179799c71925948e24439487f60c282f3ec9a67ae2d78290d1fe54bbff",
+          "filled": "fb675cfdb90eb83fce5c43b01f970f0c923970689aa118562f08273ded34ec84"
+        }
+      }
+    },
+    {
       "name": "hand-lock",
       "category": "Security",
       "tags": [
@@ -66988,6 +69188,56 @@
         "modifier": "lock",
         "position": "bottom-right",
         "fit": null
+      }
+    },
+    {
+      "name": "hand-metal",
+      "category": "Health & medical",
+      "tags": [
+        "rock on",
+        "horns",
+        "gesture",
+        "concert",
+        "music"
+      ],
+      "aliases": [],
+      "componentSet": "723:354149",
+      "source": {
+        "regular": "723:354156",
+        "filled": "723:354182"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/hand-metal.svg",
+        "filled": "icons/filled/hand-metal.svg"
+      },
+      "sha256": {
+        "regular": "6c5fd867d495a35ae8cdaeffef179076e936787a44c8da66f82f3c4ffccb30c8",
+        "filled": "ff6d735ec26dbfc56fe722065fa2b762dc5168c656d53a8cf290ad2264cc890a"
+      },
+      "sizes": {
+        "16": {
+          "regular": "5ac6fead2e2823728cf81dd2f3c370ea53dee6c8a589e48f5ba7d6735c3cca1d",
+          "filled": "496fdbce3fa679bb478edcb2c95135f5971af5f90e7fec5e0028e94d822bbdd2"
+        },
+        "32": {
+          "regular": "b5db09a5c2eef07d85991ae721d8074a3ca6cc71cd07362cfcfc7c911a9d6a14",
+          "filled": "4261ef6249a47ef588a6a4e635d5b964ed7930d25184b0232b1173b783ab7bb3"
+        },
+        "48": {
+          "regular": "f90e5e0059aaf6d7022b0a1c338756f41f5a480b6e4c673d604e71a934f07120",
+          "filled": "729422982ce520b4092b9e561221c9944ba556b79e5947bf24f7762b741f885b"
+        },
+        "64": {
+          "regular": "3bebce2f7c27f22622b4aec9d0eeabdc452693628601c44ef95144649ee05394",
+          "filled": "6e70e3a676e605f58412f866c685b020ec513e36ef3ab08fddaf9fa6167f8a92"
+        }
       }
     },
     {
@@ -67088,6 +69338,56 @@
         "64": {
           "regular": "50b95c1b2944662e5e7458dba3e1de7653d06e2f4335114f70efe97211f9b731",
           "filled": "e2fe2659db23c7326d020af724d0c13a15a5fe90f6fb4e2088c949c232687e80"
+        }
+      }
+    },
+    {
+      "name": "hand-platter",
+      "category": "Health & medical",
+      "tags": [
+        "serve",
+        "waiter",
+        "dish",
+        "hospitality",
+        "restaurant"
+      ],
+      "aliases": [],
+      "componentSet": "723:354380",
+      "source": {
+        "regular": "723:354387",
+        "filled": "723:354413"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/hand-platter.svg",
+        "filled": "icons/filled/hand-platter.svg"
+      },
+      "sha256": {
+        "regular": "b308ed562a20d6721cf3a615ecb54cef72872895989af49c78feac7a1c529fe7",
+        "filled": "3a67eabe80c6e30196e706f1a2c3730f77f9b606a25fa6d71e806a3920bd9778"
+      },
+      "sizes": {
+        "16": {
+          "regular": "031c1f007b870a12cc663b0780f620b5679f51bfa07f842620c8ab9aad579209",
+          "filled": "241e7902460a2dfeff14c345e85abe5b1e8f6bd9c51c77b3b792abb64a0f7ca6"
+        },
+        "32": {
+          "regular": "201afa3ce21815fd0e193c1cbe3b604307adc887199fb802e5dbffddcc0630d1",
+          "filled": "240235914634fbeaa529847a9ac9e7bbabceccede20abcc6b236e1d2f15cfd53"
+        },
+        "48": {
+          "regular": "1067f8734f70f8bf8b22235f921f191692734192db1eecf649a9871c74eacea3",
+          "filled": "fbfdf83a255084d382d181599349eb4e0d0dc76fb3c8bed8442adec9e041f870"
+        },
+        "64": {
+          "regular": "115a38fdc3881aa635079a1e83ad0d4b69f106285c69f0848a8f4aa85390309c",
+          "filled": "20fd1b459ca8a14381c2194fe5597e9b24989070c13a60f5b706b4a4511c95e6"
         }
       }
     },
@@ -67796,6 +70096,56 @@
         "64": {
           "regular": "91b70df76b47d8da18c5d22bf5c70acd01532c905ef3d5e635274e1c4e98bece",
           "filled": "4af9143b278a4a661db2db0c15ccae91230c17f8ffae3319cc0f23ffb44b49df"
+        }
+      }
+    },
+    {
+      "name": "haze",
+      "category": "Weather",
+      "tags": [
+        "fog",
+        "mist",
+        "smog",
+        "dust",
+        "visibility"
+      ],
+      "aliases": [],
+      "componentSet": "723:354691",
+      "source": {
+        "regular": "723:354698",
+        "filled": "723:354724"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/haze.svg",
+        "filled": "icons/filled/haze.svg"
+      },
+      "sha256": {
+        "regular": "da0a21f3182aea190a4fa9e2f2ac95eb143cb4f171dbc73ef9c67bd57e423c4b",
+        "filled": "df46ad96b61759a773ec4c49e23f0cbd52e65b0d58f6008de417cc5bd4904546"
+      },
+      "sizes": {
+        "16": {
+          "regular": "911e9c6629b0bdf52885c23f8158fc8e12f5ab73b80aa19a24c9c6b3eb05cb78",
+          "filled": "94cb79976bc58163c2198701af944a2eb46bba72457242b4438159b12b0f1787"
+        },
+        "32": {
+          "regular": "2dd43af83e136f0a0e771f4d996cb73f95d7a7d2fe7a0e0f5946efb945a027e1",
+          "filled": "e737d325cc82694dd7fa2a3a4b1184bbbb6c39dbb3f72f57056dcec2109205a3"
+        },
+        "48": {
+          "regular": "2ae2e8535175aff72aec2ec65879a38610f53bcfb486c9d6de109d2d6f2fc773",
+          "filled": "82d3cc1a4be4833ff61c5128d344282007525d8b84ecb81d5422b06fa82e09b7"
+        },
+        "64": {
+          "regular": "fc222ccf55339379be041a2c37b127df39f3ebf67128d0d842e67af26c52ace4",
+          "filled": "a33197b449f2fea106e68cdcb9b81aaa0aecbf41c5b46e9a539fd2c46054e4a5"
         }
       }
     },
@@ -69761,6 +72111,56 @@
       }
     },
     {
+      "name": "hole",
+      "category": "Nature & animals",
+      "tags": [
+        "pit",
+        "burrow",
+        "dig",
+        "ground",
+        "gap"
+      ],
+      "aliases": [],
+      "componentSet": "723:354912",
+      "source": {
+        "regular": "723:354919",
+        "filled": "723:354945"
+      },
+      "keyline": {
+        "key": "Horizontal",
+        "width": 20,
+        "height": 16,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/hole.svg",
+        "filled": "icons/filled/hole.svg"
+      },
+      "sha256": {
+        "regular": "474a23e750bbd7ca6c68c1f415b46937c04e1558c999d5a338214897aca6b3e3",
+        "filled": "23981d98491ec5c72eef17ae32bad8e5d39cca62e23343d277c88e807f80c03b"
+      },
+      "sizes": {
+        "16": {
+          "regular": "596ed41d17223fcf80737a0754c427cbcecff6cf1fd55ba794dca387c2f72e27",
+          "filled": "504b4ac02241a60390fee0ba1cb4bb8906ad4de3a4b45d7e6d8ff5f95290a4bb"
+        },
+        "32": {
+          "regular": "5a0ad419ef30059c8ba1e2bc5f3676c90d32317997ada7cf5a2f732c425b58ac",
+          "filled": "61aab2b0702b0fa09aaab9d5de1fc46b2bba731574bcdae1f8f0e55a0e833c50"
+        },
+        "48": {
+          "regular": "4bb058b697bc6217a9fa8c154f0c6336f8835a13f2cd61bd1822f1f8a2c0da74",
+          "filled": "d580f94e51925e47b39dda94a364051f72155c7a64c7998cd43ec90942956bd5"
+        },
+        "64": {
+          "regular": "4b478fe75c355bb3d9b095d7926614edf8eeb50a7c65207e5e9fb46b9dc6238d",
+          "filled": "3e1ae4c93878ed65ef1463d134937133965cfcebae1b61c4d26d0bb18a453d6e"
+        }
+      }
+    },
+    {
       "name": "home",
       "category": "Transport & Buildings",
       "tags": [
@@ -70484,6 +72884,56 @@
         "64": {
           "regular": "1bb8d12ded3a2950d688b56ad16209ec97e97b863b92ead1f8f245782520e306",
           "filled": "e34ce9c8cca62b48765ab49115511eb3c92ffd9ae1d0b4b3835c3f8525cd349d"
+        }
+      }
+    },
+    {
+      "name": "hop",
+      "category": "Food & drink",
+      "tags": [
+        "hops",
+        "beer",
+        "brewing",
+        "plant",
+        "craft beer"
+      ],
+      "aliases": [],
+      "componentSet": "723:355118",
+      "source": {
+        "regular": "723:355125",
+        "filled": "723:355151"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/hop.svg",
+        "filled": "icons/filled/hop.svg"
+      },
+      "sha256": {
+        "regular": "58c3ba69e4b69ba6f0ce4d77a7d126e29b6516bb82a8227a77a7c5a145dffb22",
+        "filled": "0942446f9ba0be79ed9cde77418c4cfd97fc8fcad88fb2898ba4d381db01decd"
+      },
+      "sizes": {
+        "16": {
+          "regular": "1d7f094ed0cc8bc8c88e2eaee70870e7e0a9232a2caa45bcd2bbf875378b8798",
+          "filled": "cdd7e4cf31ae24ce8c18fa23e9c57023cc5318f1a36e0d5de91af8bcc30655ab"
+        },
+        "32": {
+          "regular": "f785d0e2438e24e42f238477c626547a0093ffa4d13d09b749d891af0132eb76",
+          "filled": "eee9dc745ac79cb16108a3ec066d1ee786e80cda154672ab1c85bd02fa6572a8"
+        },
+        "48": {
+          "regular": "37220a82877f68fd94fbd39ebba34ec5b34f0a04433a5be43c2ef082f0b481d4",
+          "filled": "3f23c5ff55afa2c2e21354e0bc4250d18f2c11607af7dab75f556948bebbacd1"
+        },
+        "64": {
+          "regular": "d7cdb47df46651217fb8dcb9fa6db959aef77e371e54b95ef03744af027e5ed5",
+          "filled": "c4f2ede71800438a8385122408f8555a5c4bc58a0a46d95aac5ba2626699ebb8"
         }
       }
     },
@@ -71707,6 +74157,56 @@
         "64": {
           "regular": "6b2115b4884243794ff3d7e1c43d54f5a55e053b56b6967950969a016465fa7e",
           "filled": "cb719b6a84aa5e86d60c51fbc4494267b2c51e270386a52f0360fc91352dd146"
+        }
+      }
+    },
+    {
+      "name": "id-card-lanyard",
+      "category": "Security",
+      "tags": [
+        "badge",
+        "employee",
+        "access",
+        "identification",
+        "pass"
+      ],
+      "aliases": [],
+      "componentSet": "723:355369",
+      "source": {
+        "regular": "723:355376",
+        "filled": "723:355402"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/id-card-lanyard.svg",
+        "filled": "icons/filled/id-card-lanyard.svg"
+      },
+      "sha256": {
+        "regular": "a7ecac16e0175e330df36f413a9753b850c076422d8be11de6abddda26e83612",
+        "filled": "3033db5620c25ad20020d1e5551c056bafc7d2d73dbca28682ce8c3d6bd6615d"
+      },
+      "sizes": {
+        "16": {
+          "regular": "de7680a30946edbb54f10ca742165c68da5efadf171a430b666faeb133dd94d6",
+          "filled": "c5e5e92c12a89a40da37045b6505d77f6ac93e7bc19874066aac237a26d32008"
+        },
+        "32": {
+          "regular": "50089a4cab32e7b3a7214b4cfe79a7da8a145c1fb692fc8decf922ec95c9366c",
+          "filled": "76402fb8b7866edbdcd4227bf33673b6599e6b22fd610a47012fcc61efee5045"
+        },
+        "48": {
+          "regular": "cdffc9fc465664eeecafac28f97a24b019482303b637a921e717b0fa47572db2",
+          "filled": "679ea699e91f64b9f891285652d7db5d364f0ee96e4ad78f8b955d8a9ebd4323"
+        },
+        "64": {
+          "regular": "251136b1e5e0845fcedcab3c0a90fbc6e3391d62a996a49cb6c0e2c79f28053a",
+          "filled": "08709e3c20c80ecc918c913b208e41c4cfcd94031d1a040063379d918811a021"
         }
       }
     },
@@ -74355,6 +76855,56 @@
         "64": {
           "regular": "aa63e5f595ee59b6dabd2f08225b865afec3bceeae15cb1b9f45eb2d52368ef8",
           "filled": "3363c3ae064d42aadac3059cfcb1e4de5cf96fa11f1dc9aab14f77bc09c896a5"
+        }
+      }
+    },
+    {
+      "name": "iv-bag",
+      "category": "Health & medical",
+      "tags": [
+        "drip",
+        "infusion",
+        "hospital",
+        "saline",
+        "fluid"
+      ],
+      "aliases": [],
+      "componentSet": "723:355620",
+      "source": {
+        "regular": "723:355627",
+        "filled": "723:355653"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/iv-bag.svg",
+        "filled": "icons/filled/iv-bag.svg"
+      },
+      "sha256": {
+        "regular": "2202f06b27f138e3c5c79181ea781015d96778d60ee99e7de7df15a8d8a24a5f",
+        "filled": "a39a849ff5ff4fed46266b4e969a2f82bbb21214d97dd4c6f877af1eaed8d2db"
+      },
+      "sizes": {
+        "16": {
+          "regular": "d232e8d5294342433938ba897873118ddfe106fc9b3042fe472018e160d17d88",
+          "filled": "9b2e563df63216610d789d8982727de16df9d1acf08e48e425950af8f8e2ffbc"
+        },
+        "32": {
+          "regular": "111ab89cb9f2968f0e284a893b391165b47fdad32b4d609486fee80477bcb67e",
+          "filled": "e8cefac40895838b20d3eef4943e8c21157be9ad60d1bd12b49177e25c3c36d2"
+        },
+        "48": {
+          "regular": "876eccc50a6c122677fe7c931b5c4fce070f187c0f311c0ceecc63c6d4bfcc5a",
+          "filled": "3cdabe13dfd87b6a27ec38008f00f11e868d2fd0feee46f5a0f1ad2778a5cffd"
+        },
+        "64": {
+          "regular": "dbe88ab9e6c64a9a81d529c591d6742db1d5d76628a37d36a687ef3454e98cb1",
+          "filled": "7c89c3a494c22c72914ce32a9a97f37dc37d1c748082a5229c3beddc93ba55bd"
         }
       }
     },
@@ -79086,6 +81636,56 @@
         "64": {
           "regular": "2d30450f2605ba1b8d77402166e1c7c1c2e8931977e0b233a7b1cd56b346b40f",
           "filled": "a44ec08b5e4d6b5cc43ce7aa3eb18fdfd73a4adc42e0e9a4ee465f4c6cfa9123"
+        }
+      }
+    },
+    {
+      "name": "leather",
+      "category": "Nature & animals",
+      "tags": [
+        "hide",
+        "material",
+        "texture",
+        "craft",
+        "tannery"
+      ],
+      "aliases": [],
+      "componentSet": "723:355856",
+      "source": {
+        "regular": "723:355863",
+        "filled": "723:355889"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/leather.svg",
+        "filled": "icons/filled/leather.svg"
+      },
+      "sha256": {
+        "regular": "a8f091297de1dc3f79bdf585749e3b705565f1035266ec9336ae77c4c714cae4",
+        "filled": "ea9cd2bf67438d7cbf36253b4c7ad8a722f57aba04e059d8e0172985584a901e"
+      },
+      "sizes": {
+        "16": {
+          "regular": "74b7c7bc355b78e190cfc9381669e5d9eda9fecf1ac467911827c3eaa474f18b",
+          "filled": "7d402a6b19a4d426386229e96e9eea931b3ca213f38f83bd5c941cd21dfea6b0"
+        },
+        "32": {
+          "regular": "d3d7509e43bd73e2eeee8df788237c5bed32453c5c4d1f83cf916a1f5932d07d",
+          "filled": "7c5e5e6c0659e2fdd81734724c0b0d326bbd19ce895fe951a1d1ee54a3069da5"
+        },
+        "48": {
+          "regular": "d7d32188261d3576d4fa9f4aa7b8e3c8252c91dc772e2581c17e55de214d9e9a",
+          "filled": "5c938a402a92b451feca989dd381ac01f4f71e0c458092e6ee55c737aad45f2d"
+        },
+        "64": {
+          "regular": "7d6f67dfdc26984c56d20af3106a29a9a44477c4a379cc14d4cf3ffe672f991b",
+          "filled": "9a5ffa761f688aabc239db210de713fc9b746c96f7cd90f7ba3b336fc5a0329b"
         }
       }
     },
@@ -92126,6 +94726,56 @@
       }
     },
     {
+      "name": "metronome",
+      "category": "Music & instruments",
+      "tags": [
+        "tempo",
+        "rhythm",
+        "beat",
+        "practice",
+        "bpm"
+      ],
+      "aliases": [],
+      "componentSet": "723:356042",
+      "source": {
+        "regular": "723:356049",
+        "filled": "723:356075"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/metronome.svg",
+        "filled": "icons/filled/metronome.svg"
+      },
+      "sha256": {
+        "regular": "ce493d0d5730d38e3eb20cd2d17c74e71c578b1b6df140fcc40262bde526176a",
+        "filled": "d9372725e965930235de755cb27b345ad7f53d7453183b4dadc08e2890028865"
+      },
+      "sizes": {
+        "16": {
+          "regular": "5e1fc608d87875b593a5f0541f6c39e9fc2a4c44e51cc82359431599d5619607",
+          "filled": "a8e33e3e6f6c8b992192f42821d6130a0dce2c3c4fa25ecc29bc830e550dd1d9"
+        },
+        "32": {
+          "regular": "2d9082b4edffe074d4510e8a29a571cb76693b1b49fe9926194d8a5e0955a766",
+          "filled": "6e8cee2ffe7c7195d8a9b958af19e43e367a0983f744be69f20e2ad7c89ab006"
+        },
+        "48": {
+          "regular": "9ac09e40769f115b11772f26c6dcfc3fe0074f5fec59c1e60844f6862e0102b4",
+          "filled": "3eda116056c6c7c4c2f8dd11089f57f93ed99f9bbc4d4846c797b65ab7222db2"
+        },
+        "64": {
+          "regular": "b3dc94a21b0e211b9fa1a88a56c8c2cdd838eb70d30a7ee7310e9f3b771330e1",
+          "filled": "6cc389443f61c8ae558f34227b2448bd179a3ec6b9949845c73660e7cad24755"
+        }
+      }
+    },
+    {
       "name": "mic-audio-lines",
       "category": "Media & devices",
       "tags": [
@@ -99653,6 +102303,56 @@
       }
     },
     {
+      "name": "panda",
+      "category": "Nature & animals",
+      "tags": [
+        "bear",
+        "animal",
+        "wildlife",
+        "bamboo",
+        "china"
+      ],
+      "aliases": [],
+      "componentSet": "723:356278",
+      "source": {
+        "regular": "723:356285",
+        "filled": "723:356311"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/panda.svg",
+        "filled": "icons/filled/panda.svg"
+      },
+      "sha256": {
+        "regular": "a03609eec728f2fc78b7998656077203a33b28a4bb72adc0f6ebf7620853777d",
+        "filled": "9cec01106706045cb54e7b4d7d33f5626fc6662922d652ef55541f9e2b88ac04"
+      },
+      "sizes": {
+        "16": {
+          "regular": "6755da2da4e4d1f2fd09b516e013e8f7887bb675d9b56d89e852856d3aee9caf",
+          "filled": "6014a8bce53acefdb6966402b71b66721979a497ac6cb69c23b8cf579e4727ab"
+        },
+        "32": {
+          "regular": "36b9af617ecf6c43ee7a19b337745a432ae0ffa56851d7ccb0b690a1886dbf0c",
+          "filled": "2ca8d1652fb1535c81c0fc6ca1f0a1b6aab50e1d957ccd1a13d2ec32c93818ed"
+        },
+        "48": {
+          "regular": "d139899e377377d8599057e0ef5ffde5d473d19a1f7eac12a768f87378a06e2e",
+          "filled": "6d867f9add4c0a6fe84e363b8e0112330961b7df3b2cab5c24f362661d1f0a1e"
+        },
+        "64": {
+          "regular": "39376ec00458ba219a50c206fa5f25c3198d811981b9351407a8ea3fe2974c16",
+          "filled": "ed5d89b13d0094087e12d3027f71711ccef67dc762cedbff064da88e6fc27447"
+        }
+      }
+    },
+    {
       "name": "panels-left-bottom",
       "category": "Interfaces",
       "tags": [
@@ -100358,6 +103058,56 @@
         "64": {
           "regular": "27b220d733b100d0bb3ada324c5af195f3d949dd555e35318e9308c7400eb433",
           "filled": "55bfa4c57d15816d7ae82435959f0b996433358e324ee5a5cb91c74273e7e410"
+        }
+      }
+    },
+    {
+      "name": "party-popper",
+      "category": "Sports & fitness",
+      "tags": [
+        "celebration",
+        "confetti",
+        "congratulations",
+        "festive",
+        "fun"
+      ],
+      "aliases": [],
+      "componentSet": "723:356514",
+      "source": {
+        "regular": "723:356521",
+        "filled": "723:356547"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/party-popper.svg",
+        "filled": "icons/filled/party-popper.svg"
+      },
+      "sha256": {
+        "regular": "25bb3c6b19b9c005dda8ed9cb48eefbbc0c45c45af2853051b2cef221fc574cd",
+        "filled": "4f37e2e9c0b607c72dd8a5c4f7d01640b722a6a14b58bc8b12aa2ae4835c0ccb"
+      },
+      "sizes": {
+        "16": {
+          "regular": "c8e572a78bebb6d49a602719036471b90236e5880eaf659bb08d4661449ca294",
+          "filled": "3bff4c7d56a1a7e41266f3fe3d30e93b99da38d4f15605691b10fbde28bc9578"
+        },
+        "32": {
+          "regular": "a95c663cceabf3b6cd0560328892b04cece2626d480e349edfc0f9aac6799cc9",
+          "filled": "b22a56fc2f457b8820af95e4561ceda8c89267e2634691cf8c9bae6574e82c86"
+        },
+        "48": {
+          "regular": "ea14e05d14799855b83546cd057d0af41d940fad2d8ebc4f643359ce04934173",
+          "filled": "b049389b37f4dca568cf7123cae334d649ff2d6184d824ce5ccf439782721810"
+        },
+        "64": {
+          "regular": "59997be874f23a6bad0149d6beea7fe982aab941bdcd2adb92c0bf0c0280547f",
+          "filled": "b4f86522bbc0cb3d7135121a3fac2f3d669b9b3ebc96df1a76ef4cbad813cbe7"
         }
       }
     },
@@ -101582,6 +104332,56 @@
       }
     },
     {
+      "name": "perfume-bottle",
+      "category": "Health & medical",
+      "tags": [
+        "fragrance",
+        "scent",
+        "cologne",
+        "cosmetics",
+        "spray"
+      ],
+      "aliases": [],
+      "componentSet": "723:356750",
+      "source": {
+        "regular": "723:356757",
+        "filled": "723:356783"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/perfume-bottle.svg",
+        "filled": "icons/filled/perfume-bottle.svg"
+      },
+      "sha256": {
+        "regular": "43cb51e9f617202774b98cc677613ed89d591b4d6726a805952eb0888df23495",
+        "filled": "de4be33400e096c84986b4afe6527b0af0c01cbfe3d3594b0367d17339e37a22"
+      },
+      "sizes": {
+        "16": {
+          "regular": "79cad5c9de534e4e021caec11a72e3f9ce41aa4fa591f9d0c5df9fb739d6946e",
+          "filled": "6a1457446ec22f9c0c4b2377406c3513634b9c10cca9d9ac2265a8935b6b77ac"
+        },
+        "32": {
+          "regular": "da0265fbbf16577ac8301ed20b6892135c577c10ff94c9b2fee9bdc84c06b8d9",
+          "filled": "71b4135e4fbfe7421a5613e7254ada34b13c2f39f2da4d940ad8f8e7fef62596"
+        },
+        "48": {
+          "regular": "be36dad7c211e8bf2d3509a98635b86cf2140436f6aa47de847df2bc2f494e8c",
+          "filled": "78bf4727aacb7e72d90c195854b8d9686b0e1b8c08d8c7e76d6bc21a6fedc952"
+        },
+        "64": {
+          "regular": "25286a4012763d64f8382b685b0c5283db80e8b97666a983cab05a29c17d6e4a",
+          "filled": "edaca734d9cf756028692cf5afe80eec2e642ca41f43bc76d53fe4c18bb62b4f"
+        }
+      }
+    },
+    {
       "name": "person-boxing",
       "category": "Sports & fitness",
       "tags": [
@@ -101789,6 +104589,56 @@
       }
     },
     {
+      "name": "person-ellipse",
+      "category": "Sports & fitness",
+      "tags": [
+        "user",
+        "avatar",
+        "profile",
+        "member",
+        "silhouette"
+      ],
+      "aliases": [],
+      "componentSet": "723:356971",
+      "source": {
+        "regular": "723:356978",
+        "filled": "723:357004"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/person-ellipse.svg",
+        "filled": "icons/filled/person-ellipse.svg"
+      },
+      "sha256": {
+        "regular": "e657a5de7de473911ef2065c8ea6fdf20d2e3b64e764b054f359867d4b627937",
+        "filled": "bf114bc85f063d99a14e2624aadf76a2d56c904242d4ee6f4be5fe6f2d66a981"
+      },
+      "sizes": {
+        "16": {
+          "regular": "e32bd73015413bb26b9ffa74eb8468a0603dc07d3f671ed3ad3bbb6474e703de",
+          "filled": "9519833f7c8ad30b7013f3eaa089e36cbb0ea550b9d932894206ee262a5ea49a"
+        },
+        "32": {
+          "regular": "d61158439ebde23791af0290b80debf49ee5fb3faefe7d869bbb54e193df9ada",
+          "filled": "d0819d2cff8b7238a3e77f26775cd7528ccbb2447d20fbae59ef19012a1d8e5a"
+        },
+        "48": {
+          "regular": "ecea5cde8c97f3d84df689ae19fe8f296600b15b7ba50a7f7d1d438d71f2478d",
+          "filled": "24adac42a71fc77550e02d9948e9031a7bf6c20c32e2a020b15364b7786978b0"
+        },
+        "64": {
+          "regular": "2da6c8d058c33f0e05be1819e8770dc6bf953233c6e96b49804e01a95394ac91",
+          "filled": "17fd4ddc8502dd61b225a9fe2f2d29c1b137767ac18a9618d681909618dd1caf"
+        }
+      }
+    },
+    {
       "name": "person-engineer",
       "category": "Professions",
       "tags": [
@@ -101888,6 +104738,56 @@
         "64": {
           "regular": "7af188fe2b53f284ec6edfc4d1d79048a1b838e877ee872bec40845aa5cac9a9",
           "filled": "6aac4ef9c1679dba7bf5a5fa15fa4946367b9d8ceb41742c2d35500530bfc526"
+        }
+      }
+    },
+    {
+      "name": "person-height",
+      "category": "Sports & fitness",
+      "tags": [
+        "tallness",
+        "measure",
+        "stature",
+        "growth",
+        "tall"
+      ],
+      "aliases": [],
+      "componentSet": "723:357222",
+      "source": {
+        "regular": "723:357229",
+        "filled": "723:357255"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/person-height.svg",
+        "filled": "icons/filled/person-height.svg"
+      },
+      "sha256": {
+        "regular": "34659cabea6d4868a7750593f65b1d07746ccbfdf91eb4d04fd66f0c7f5e9171",
+        "filled": "4db69a5ab3bd7920ae194f7b03e912d2d847fe3b6257d75b82c4ba598d9525c2"
+      },
+      "sizes": {
+        "16": {
+          "regular": "fd5f6d982fcb1fb6eaa959e1f72cbbbe7bf37744fbcc3bf485b5642c19cd8fdb",
+          "filled": "020f7734b1c593bcab063f1b835eeab76606bf166482241c2512ffaeea211e20"
+        },
+        "32": {
+          "regular": "c8d0d3457b86b82a6c0abc5ed80e82f0efd459b71a51bf172b694e7f5d3c66b5",
+          "filled": "cc660cd276ad47c5063890d3c6995a19c98fbc7ddd0f550a46c0ce2029ed09e9"
+        },
+        "48": {
+          "regular": "c7f7a43c3f2206ba8d2457b0980a7c8a1bc03a8a872fa838d9ea27c9159062c3",
+          "filled": "a2b8fc65d2091a87f994005fac2227b7e225329c7af4b17a07eb60af72676887"
+        },
+        "64": {
+          "regular": "ef23cbb3805c339ac219099ab62ead8485b9855e573d2451f047447c61bd26b6",
+          "filled": "be4a444eccfc7956eb77b3046b1da7c32f5ac012df4eb389a41f27724db19c75"
         }
       }
     },
@@ -102307,6 +105207,56 @@
       }
     },
     {
+      "name": "person-sitting",
+      "category": "Sports & fitness",
+      "tags": [
+        "seated",
+        "chair",
+        "rest",
+        "sit",
+        "pose"
+      ],
+      "aliases": [],
+      "componentSet": "723:357408",
+      "source": {
+        "regular": "723:357415",
+        "filled": "723:357441"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/person-sitting.svg",
+        "filled": "icons/filled/person-sitting.svg"
+      },
+      "sha256": {
+        "regular": "48bfda321d59345f178358d22dc8a44e2870b03a976e4a71c283978336ff8b05",
+        "filled": "d84124e0985425be8676e3d060534e361c54eae3cfe489decda35556626fa6bb"
+      },
+      "sizes": {
+        "16": {
+          "regular": "914331cd1367903abce7e89d14d4a47e7973d1156114c0711dc86203f438cd88",
+          "filled": "4d072da0149e255cafa5f62da22a21be44dc1f8f00de305f3676703dc3bda681"
+        },
+        "32": {
+          "regular": "59d5f78c2953d379702580014a7479f2c6b8c325ded3e5087c5acfff82cddc3b",
+          "filled": "e5c35fb55c566f74bd9f75baa674e5feb5efc558b21c66ad3f26d535cbe5d745"
+        },
+        "48": {
+          "regular": "e353dbd44c13207a44436281e3620d381e58d7e88f5ace81ad50f4f8b0fcaad9",
+          "filled": "95537a4e04c4a7cfd8eda64c66fb8752b89071e9e4f06495db07d39af24a59fe"
+        },
+        "64": {
+          "regular": "a44f5a5a01ce23d93976d01ab15ffcc62efbb0d2227487315841f8738b67d53d",
+          "filled": "fe9614ab0fdfad9b9200b502487273506408b37c921071b96fba7c497e792b07"
+        }
+      }
+    },
+    {
       "name": "person-skating",
       "category": "Sports & fitness",
       "tags": [
@@ -102459,6 +105409,56 @@
         "64": {
           "regular": "6ded989f4977a7b20db3b3c59d4bf1e385bdc6f84ad6e37d3400f793b0173919",
           "filled": "24aee3ac0b799323c5b9e646a09daeeac51e684d74d9f354f38e2702eb64d745"
+        }
+      }
+    },
+    {
+      "name": "person-walking-cane",
+      "category": "Sports & fitness",
+      "tags": [
+        "elderly",
+        "senior",
+        "accessibility",
+        "walking stick",
+        "mobility"
+      ],
+      "aliases": [],
+      "componentSet": "723:357594",
+      "source": {
+        "regular": "723:357601",
+        "filled": "723:357627"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/person-walking-cane.svg",
+        "filled": "icons/filled/person-walking-cane.svg"
+      },
+      "sha256": {
+        "regular": "5db30eafe2d6acbea56050eca0b916e6b262e7bfec27194aa007f2b18fc19f64",
+        "filled": "d71a0051efc0b06ac337a56ef1d99738596d8d1015df0ba474c3b2851a4c6c2f"
+      },
+      "sizes": {
+        "16": {
+          "regular": "4090267e58aad036578e7a676576a1daf8b5b95b685359b69e1783c45f78bda6",
+          "filled": "cc1989a5bb9b9bb70d482421b92b962b4d58f90d16e9798a7ece0baa49f7ebbe"
+        },
+        "32": {
+          "regular": "087dd56e1052bd77422ded616c845d29e7c46be13ae78630e3e129588892e6be",
+          "filled": "cf0936d0fe3dada57fe2cc229923a032943bc305b6a6a40783b2b9f9bcc90cc5"
+        },
+        "48": {
+          "regular": "b95c23a6099c83d4a0c30811820f6911659ecbf5e6af11d97c0aa0cffe1cccee",
+          "filled": "e5fb2ad57aae9e24646d9d73f186a3dd3b235b5682b124e9ad7478d218617fe8"
+        },
+        "64": {
+          "regular": "dc36a10504b7f90f0167d43b958e17841c2188bbb7c0a976f86764defec4ae3b",
+          "filled": "0107010a18dce97805deb065845686f73ffa2e250abf467f175ab4b335965b9f"
         }
       }
     },
@@ -103839,6 +106839,56 @@
       }
     },
     {
+      "name": "pill-bottle",
+      "category": "Health & medical",
+      "tags": [
+        "medication",
+        "prescription",
+        "pharmacy",
+        "pills",
+        "container"
+      ],
+      "aliases": [],
+      "componentSet": "723:357775",
+      "source": {
+        "regular": "723:357782",
+        "filled": "723:357808"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/pill-bottle.svg",
+        "filled": "icons/filled/pill-bottle.svg"
+      },
+      "sha256": {
+        "regular": "09d58aa76fa2436e333fbf36401672aa0b72b9d51b773cba371964cb6a27577c",
+        "filled": "eaf19284caf20384ed42fd1bf277f0f9907e6cc7f32da55ce62ef95dd899fbef"
+      },
+      "sizes": {
+        "16": {
+          "regular": "9432f35e56d9cab0151d01223e5a5aa6d0d1b96f3070fb7004baa5f14254f0c0",
+          "filled": "9e8c3ab592af7ebea8e5c8fba609afaf9ef7fa4e23d3289d2b14b6df31aa4532"
+        },
+        "32": {
+          "regular": "d200b437e96ba832af3e4d9bfe0ed5a0cbd1d5144d0d641617dea971c2089f41",
+          "filled": "88d35e3dd9f19d0466f9564740f4a0121e6d64c30484315399ef46a26bbfd77d"
+        },
+        "48": {
+          "regular": "613a2fc8a1d55211b270368758ff952d6f57be69d58c5c81205355c3e97779d8",
+          "filled": "8094b54560f0dddc5822e9b96adda4105af5b4ae1e47feb7487bc098f01127cc"
+        },
+        "64": {
+          "regular": "47679e4b5246bb2fef37b53e42278cda40160d95d9f3864f7ad1e0cbfd8f1c8f",
+          "filled": "8d9ad0dfd943a33603906fe80b248ef24c138e2779fc87c24fd8587033417138"
+        }
+      }
+    },
+    {
       "name": "pin",
       "category": "Transport & Buildings",
       "tags": [
@@ -104238,6 +107288,56 @@
         "64": {
           "regular": "d423cba347261e0733a71e36da33275f6b3936f726bd679e4d50423a48a3c708",
           "filled": "96baeb18f05bab17c561f905959976232fc664e8a9450240ff90db265d04823e"
+        }
+      }
+    },
+    {
+      "name": "plant-pot",
+      "category": "Nature & animals",
+      "tags": [
+        "houseplant",
+        "planter",
+        "garden",
+        "grow",
+        "leaves"
+      ],
+      "aliases": [],
+      "componentSet": "723:357996",
+      "source": {
+        "regular": "723:358003",
+        "filled": "723:358029"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/plant-pot.svg",
+        "filled": "icons/filled/plant-pot.svg"
+      },
+      "sha256": {
+        "regular": "b0ec8cb998421b58efbc3462d6a77b58f50134c46722ed516d8dfe2aea33b9fa",
+        "filled": "c514cc37daab5c0e57648a3f060500730124431c33db4b2e68c9161b9980bef9"
+      },
+      "sizes": {
+        "16": {
+          "regular": "62103501dd839a6ab6fe993945c35e8c0c9822fb0e9af5a584c7e7a539561342",
+          "filled": "4a0ff0ed2fa3d12937ac91ccc71a03ee7dbbd82efa920355fc44f9088c5b6f7c"
+        },
+        "32": {
+          "regular": "499cf9463ace9db3bb5206bdd413e8239ead339c53b0297888c4dff5ed01237b",
+          "filled": "746102c2665585c21f42c7159491689fd58a46dc999bd49f45dadf191ce5f27b"
+        },
+        "48": {
+          "regular": "faf402722246fe49b99c40a6c8cebb349336c68b426355d4336d51e747098cf9",
+          "filled": "aecf9c3dfa610fbb7a2302007431a3e721ac26937645e55c0fd722a30b32b12c"
+        },
+        "64": {
+          "regular": "fd4182fd9ec1a6a06a0486898130ffda7e6059f299837a62a84bacd173239655",
+          "filled": "cd80478bd9aef0726111ccece41a40c7117ddb44009df271f07fd3aafd14bd27"
         }
       }
     },
@@ -107037,6 +110137,106 @@
         "64": {
           "regular": "6e5b451cfb9b995af0950460e2e524336a565bd1e820ec7cb79b4031195abd0f",
           "filled": "66e11233b8b73367a0cce217168ce8294e6e332429bce04796c25bbb08ca9d19"
+        }
+      }
+    },
+    {
+      "name": "rainbow",
+      "category": "Weather",
+      "tags": [
+        "arc",
+        "colors",
+        "spectrum",
+        "pride",
+        "sky"
+      ],
+      "aliases": [],
+      "componentSet": "723:358232",
+      "source": {
+        "regular": "723:358239",
+        "filled": "723:358265"
+      },
+      "keyline": {
+        "key": "Horizontal",
+        "width": 20,
+        "height": 16,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/rainbow.svg",
+        "filled": "icons/filled/rainbow.svg"
+      },
+      "sha256": {
+        "regular": "a92fc55980e28ccac7946e0e84b6c6048d1020e123455bf235cdac7b77848b87",
+        "filled": "d78f155c1516ca5674054d61ee09de8beb9bc78488c95f6d1fbe272c52bce582"
+      },
+      "sizes": {
+        "16": {
+          "regular": "43f309289575033041936f0cb4d2a6fa1ac1447673472b19d9b8355dea71f581",
+          "filled": "399e3846b07f4038547b558721166b7e02107853274cbe3a341063419b175fe9"
+        },
+        "32": {
+          "regular": "139d785552c901174306086d5d3c4a17dbf10714c4ea5f1f960a097832aba8c6",
+          "filled": "39a9d942a0e29b996fffeab432964f19506acd19a3a51ebfa78e09e4f30a91ea"
+        },
+        "48": {
+          "regular": "427ef5c8aec3a50a8f0bf35c758c238faa21230ff180ee31662fa55343ca8d7e",
+          "filled": "f20408586ef2daa2a2f1d946e33abd0d060dabb8e4ed7c88128bb39588215093"
+        },
+        "64": {
+          "regular": "51b52a3b31a99daf1203f4f40073c045bdf6cfcaa4f9d3d14181730f7ccafdb6",
+          "filled": "74129f83460bb29f0b160ed8605d6b3118ca69f14cdd5e9a1cf1588d3ba8cbec"
+        }
+      }
+    },
+    {
+      "name": "rat",
+      "category": "Nature & animals",
+      "tags": [
+        "rodent",
+        "mouse",
+        "pest",
+        "animal",
+        "vermin"
+      ],
+      "aliases": [],
+      "componentSet": "723:358448",
+      "source": {
+        "regular": "723:358455",
+        "filled": "723:358481"
+      },
+      "keyline": {
+        "key": "Horizontal",
+        "width": 20,
+        "height": 16,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/rat.svg",
+        "filled": "icons/filled/rat.svg"
+      },
+      "sha256": {
+        "regular": "28edd3170b93bdb4c6d46b7610901eba6d2d5fe3046c35529394e610195e02b7",
+        "filled": "62e6acccc56ac18440c8c4babd599c437c543ad20b104af66787ac6571fda7e0"
+      },
+      "sizes": {
+        "16": {
+          "regular": "bf1528cb5a971cd5dfcd21705af294a71e4e4a167761f25c5058ba99ea054f38",
+          "filled": "40ca63c644c3b8cd0a139b95b5e389c50b0657691b9d926fb713d686026fde6c"
+        },
+        "32": {
+          "regular": "d780d94e87101cdbca52bb24093a968352b8c716f68024ba31fc1ef234bb925f",
+          "filled": "4ea6b1a127c24f95bccd1fbb3e7fd8e78332ab902f084ebdb05d9a45fd9d381d"
+        },
+        "48": {
+          "regular": "60ea477c159dde5a9b53b7668d8cdd969ebd8b12ee6e6fde8b703104c4f8e6b4",
+          "filled": "0ff5f7a1d7b6bd64b4b3bb57fa5e3e1bae3a66eebf63480521ed83d75ca5b1de"
+        },
+        "64": {
+          "regular": "0c788ea6b32480ccee94fbac9825a916da65ace7106fd1ac3422794e37b315f9",
+          "filled": "a2ede6f8b7eb00f2d8fe1499b5e4d543da15d65cee247e242e14922d7bc3c645"
         }
       }
     },
@@ -115426,6 +118626,56 @@
       }
     },
     {
+      "name": "shield-arrow-right-enter",
+      "category": "Security",
+      "tags": [
+        "sign in",
+        "secure login",
+        "access",
+        "log in",
+        "protected"
+      ],
+      "aliases": [],
+      "componentSet": "723:358704",
+      "source": {
+        "regular": "723:358711",
+        "filled": "723:358737"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/shield-arrow-right-enter.svg",
+        "filled": "icons/filled/shield-arrow-right-enter.svg"
+      },
+      "sha256": {
+        "regular": "e07bd1c8be4a075ae5057ac22abe53efd6a91ad752a94c18ca436b741aa10d6b",
+        "filled": "c7c5c4f949ce61ac83c19e36c18dc38d88e5a5a808037c501729af57613cc5ab"
+      },
+      "sizes": {
+        "16": {
+          "regular": "56c471230e3264b886b7cc6beae3d9435636d634ec91583ca0ad9891bf568627",
+          "filled": "0885c234ecc32e61ed197efa11c0f1bc07ec2e8fc6a9c58997f2afaa64f8dfa0"
+        },
+        "32": {
+          "regular": "55bb4d6d083b1ecc546f5434907ffdd87281a00c61e7032ca839bf79d8180832",
+          "filled": "a8941277214d61788ed137c0cd15d10bfbbe67e1de74eb8e3e8ed558d5da6f13"
+        },
+        "48": {
+          "regular": "b768fec2d10546ad749269b87893954b065d0751b8f40270153af11caed41b31",
+          "filled": "a9fa29c9c3aacdc3978001ce125b09e7d8ecd90f01538c7a2641b27d500eec55"
+        },
+        "64": {
+          "regular": "b7d92cd6bc95631c1460575b11968f8d15895119713b1742cd7829271672fc36",
+          "filled": "76f50e0a2239f621e8de6967a737047a16e9ac474666aa6221ffe8ffd61c7780"
+        }
+      }
+    },
+    {
       "name": "shield-block",
       "category": "Security",
       "tags": [
@@ -115574,6 +118824,56 @@
         "64": {
           "regular": "3157733f1322db473a4a69a2618a43e3b99fa45e1329d6b7813ceab0cf40c484",
           "filled": "a4cd3598ad862bb2fac50de58cab421a5c2c28fecbdd31c0e4e178cd689e231c"
+        }
+      }
+    },
+    {
+      "name": "shield-half",
+      "category": "Security",
+      "tags": [
+        "guard",
+        "defense",
+        "protection",
+        "partial",
+        "badge"
+      ],
+      "aliases": [],
+      "componentSet": "723:358925",
+      "source": {
+        "regular": "723:358932",
+        "filled": "723:358958"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/shield-half.svg",
+        "filled": "icons/filled/shield-half.svg"
+      },
+      "sha256": {
+        "regular": "91241d621a70feae37faf1d6a2f192c38d4494d759a3caf01c50986203f47d4c",
+        "filled": "c861b8be2236c5c4d59a4cc9bebe48a163679d7edf3672912b2347a7c700fb30"
+      },
+      "sizes": {
+        "16": {
+          "regular": "1cc08b023dd3c3ee8d2cdb6e3f35bb9c020b6a1f5c6636919149f5d8f52123fc",
+          "filled": "6490bf22fca63acbdeadaff4e54e0b57de50767d7efdc46e487757db2525c792"
+        },
+        "32": {
+          "regular": "d74a7e7b25be8fd263b6e387c7ba57b2688ce736bb26e6145c104b3ac1b6b9e2",
+          "filled": "fb4357e23d546e9fa4d2e7dbc0859542968de9aa0b5286270a00c94c9362c860"
+        },
+        "48": {
+          "regular": "7ef1a0c548a0b4295ada475986235445cff2f2595bf49f638d15216a760a5e9a",
+          "filled": "eac4bee2716c3fb30267b59533c355377b6e0c4a2497c252f4c8ffea2c30885c"
+        },
+        "64": {
+          "regular": "1428bdc8514f17cf71d49b75b48056b7e2fefcac7e85f2e30d10de8d65b918bc",
+          "filled": "89870ac56289264fa94f2f018488a941413ae3e8b4aa3e392929826d058d72ee"
         }
       }
     },
@@ -116648,6 +119948,56 @@
         "64": {
           "regular": "cf862c841acce5a77afde067534a47909eda0730bb676755489b94f6b1726af6",
           "filled": "2f40edfd6fd16cdaa294a9e18cf3b05af784565f61e22c992d46ccb3ee2fc1ea"
+        }
+      }
+    },
+    {
+      "name": "shrub",
+      "category": "Nature & animals",
+      "tags": [
+        "bush",
+        "plant",
+        "garden",
+        "hedge",
+        "green"
+      ],
+      "aliases": [],
+      "componentSet": "723:359131",
+      "source": {
+        "regular": "723:359138",
+        "filled": "723:359164"
+      },
+      "keyline": {
+        "key": "Horizontal",
+        "width": 20,
+        "height": 16,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/shrub.svg",
+        "filled": "icons/filled/shrub.svg"
+      },
+      "sha256": {
+        "regular": "cf3fb546cda5a1a71b283b8ff80f6b99dd212e9ac230a2f5342d11f2c9925c32",
+        "filled": "f597ef1db8c3e47e9f5970d2b201d68360be6d32aff61c69cd8a484ac4754667"
+      },
+      "sizes": {
+        "16": {
+          "regular": "a418c4d767a87804c9f213abe007cc1b19abf1e1d1628037e155d138e19c8bf7",
+          "filled": "3f8b646b8901aa35ed7a830460a1be10ef0680a805fff34c1abee60f8c8a82a4"
+        },
+        "32": {
+          "regular": "4087dc5f7af9697c6c3e3d224cbf03483adba1d8e390ff911c806c921bdd466d",
+          "filled": "2aced6eaec3148affe386ba530b2e8de2843f019a8ca93991c3684c39cf2b641"
+        },
+        "48": {
+          "regular": "66c805d8cff7a3d0c569c71e561ba661d1dae41df316d0d148e4ec35794b4e2c",
+          "filled": "3738c184c21af3bc9484358f2fb9a82d276721254631dcfdf142a6e83f63d1fa"
+        },
+        "64": {
+          "regular": "bb5cd0ce56fb4d01933a6c50a0f24d6383f3e206d6a38c054b62753538d6f2e7",
+          "filled": "44e6ec0bc91aff56e6a13fb7086fa297adf79c666f0c2289c60c223f0d67b8cb"
         }
       }
     },
@@ -118561,6 +121911,56 @@
       }
     },
     {
+      "name": "snail",
+      "category": "Nature & animals",
+      "tags": [
+        "slow",
+        "shell",
+        "mollusk",
+        "garden",
+        "animal"
+      ],
+      "aliases": [],
+      "componentSet": "723:359352",
+      "source": {
+        "regular": "723:359359",
+        "filled": "723:359385"
+      },
+      "keyline": {
+        "key": "Horizontal",
+        "width": 20,
+        "height": 16,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/snail.svg",
+        "filled": "icons/filled/snail.svg"
+      },
+      "sha256": {
+        "regular": "fa14bfcf3bb26208c7d7adbda1d3033d6354dd4b1ed3af85543838c20fcef9cd",
+        "filled": "fdef5bb30bb785a89116e732367f4b2159a4eb68e0b98c31d662c6551df697e9"
+      },
+      "sizes": {
+        "16": {
+          "regular": "c1ee53da6c3edd566873f247a49254db1074f5ccfa538b8c8e78b70b4f4e8950",
+          "filled": "7a895c544e796af92136da0d6e3c716229717e266b50c9a44d5a0a602a0c986d"
+        },
+        "32": {
+          "regular": "494fe1f4a4e9f7ea1675df4f507f58ee14bce2be63acf402c041cd1a91ab0c00",
+          "filled": "3caeabfdc50f8f5e7a91a5681e1cc997b76820b4dd0a50f7b544b8d40c90529f"
+        },
+        "48": {
+          "regular": "84fcfd3a319e9c49094f2feb7a01d3b70b9d89dfbde3489f95ef753377019c1f",
+          "filled": "682528351ff8827e88ecc6c8a6244516a9f1fe6d8a57bd94ebc9be38012182ce"
+        },
+        "64": {
+          "regular": "01d255cf7794c0cb919effc14be06ad57ae8f413cb86cad9db95d6b5dfb6c704",
+          "filled": "4c90215ae1fa62f6f1274f5132ebde10cb69a8f2917d14132ad1800c5ff5f333"
+        }
+      }
+    },
+    {
       "name": "snowboard",
       "category": "Sports & fitness",
       "tags": [
@@ -118659,6 +122059,56 @@
         "64": {
           "regular": "a40e5aacf0b2c77e336a70dc304a3fab79173f8829c8a716f4bdc56e09baf136",
           "filled": "19030494bbad3dc71bba4abcb1097951481806fbbd1acfa8ee8fa32c0ba2984b"
+        }
+      }
+    },
+    {
+      "name": "soap-dispenser-droplet",
+      "category": "Health & medical",
+      "tags": [
+        "hand wash",
+        "hygiene",
+        "liquid soap",
+        "sanitizer",
+        "pump"
+      ],
+      "aliases": [],
+      "componentSet": "723:359608",
+      "source": {
+        "regular": "723:359615",
+        "filled": "723:359641"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/soap-dispenser-droplet.svg",
+        "filled": "icons/filled/soap-dispenser-droplet.svg"
+      },
+      "sha256": {
+        "regular": "36124cbf7588c2cf931036ff661b9f486754f01965a2c2cc1bd84b0e2691467f",
+        "filled": "dd4c2055cffa21827e606d7343f68e4a0d6c56738b5292e781ceaeb1ff81590a"
+      },
+      "sizes": {
+        "16": {
+          "regular": "72d67405a41515625e15e4ecf7ad7d119a0c9a55e5d7928b0a0a32dae3cfb2a9",
+          "filled": "1c32e6334bfbceeae083230cde0dbcff6a7c530edcc9183d6ac4ef9e9c9101ea"
+        },
+        "32": {
+          "regular": "1d6b37c055c22ba0675939ca9e7497bf8c4bd78683e50f7b417e14deb4fe3f9a",
+          "filled": "43ea432c705228845e4469a4a365ef41f16b561c40b2d326e07c899bf52e409e"
+        },
+        "48": {
+          "regular": "9e9a17e48a18a3f58652269c15df6e4ddf6b43d02519e94fdd6d16670a883cca",
+          "filled": "ff7bf190a4d64981b786aa75f5e6e95f795b8ed671518defd4d87fde7d80722f"
+        },
+        "64": {
+          "regular": "e8aa730b068d4808b4e958fcd7132995129a8994a4335def2fa55f8a164fac52",
+          "filled": "74b72f54fffb06235466cae5ec0062449f7bc1be78d73707baa7fbca91fc8681"
         }
       }
     },
@@ -119617,6 +123067,56 @@
         "64": {
           "regular": "25a73da8bbdcd41f758646b37ee2ece97ae4c80d14b769b8724316acead11fe8",
           "filled": "19784ab511a903fdfe529f9078deb6e26f9394e0be740ac97fcc48751b91be94"
+        }
+      }
+    },
+    {
+      "name": "spade",
+      "category": "Sports & fitness",
+      "tags": [
+        "card suit",
+        "cards",
+        "poker",
+        "game",
+        "ace"
+      ],
+      "aliases": [],
+      "componentSet": "723:359829",
+      "source": {
+        "regular": "723:359836",
+        "filled": "723:359862"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/spade.svg",
+        "filled": "icons/filled/spade.svg"
+      },
+      "sha256": {
+        "regular": "f697a61f87b1e68d0c335dc8afc45f597c4739bf24b1f442d4f93042e42030d5",
+        "filled": "cebf5790a098bcd5109a4601e6b2c1b52a91066d5dd9e8c723111e795445ce77"
+      },
+      "sizes": {
+        "16": {
+          "regular": "d79673eac633c20f18abb4c46cdf4e543baa2ea6bc3e2be0391403c2cc4c970d",
+          "filled": "4768ffa0c1c69eb97c7c9398cf0be8d1e1370debe6395e44ac65da35826f9393"
+        },
+        "32": {
+          "regular": "d400726fcb539f452e814f09fb900e71010fb33578cb4630232bb72715ac723f",
+          "filled": "8ce5f1ebc1cfa196f3df3aa24fa0d9207a9cef46053094c659766d9a9a95f11e"
+        },
+        "48": {
+          "regular": "736b7b68bf5cf2067f242242fd33a037cadc5f824d3cd7994890ea812ba079a9",
+          "filled": "181c055f395cc9337f1f83410600825cf4d467f97b72c80f886c4c96bc8f3693"
+        },
+        "64": {
+          "regular": "b9a01a42842341909b80d8835519d3594ec1881864f256566d6a8ce53a046e70",
+          "filled": "20bb9a969dc3b2a077c5f4ecd3083b6501ea2f3e1b7b43eb911b947617cdfe1b"
         }
       }
     },
@@ -121841,6 +125341,56 @@
       }
     },
     {
+      "name": "squirrel",
+      "category": "Nature & animals",
+      "tags": [
+        "rodent",
+        "nut",
+        "forest",
+        "animal",
+        "tail"
+      ],
+      "aliases": [],
+      "componentSet": "723:360015",
+      "source": {
+        "regular": "723:360022",
+        "filled": "723:360048"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/squirrel.svg",
+        "filled": "icons/filled/squirrel.svg"
+      },
+      "sha256": {
+        "regular": "6d45b5b8a61ae1870cdd665c3afad0bb179356f6637140ce5e319ae00c7967fc",
+        "filled": "e23931bf0b6225e34b62e6df38d02b05f8371b407b2aad7fbec3eb4908484450"
+      },
+      "sizes": {
+        "16": {
+          "regular": "3887647644830b37be72cf8c20229041cce20ef318d22775bfc80bf9e523bfb3",
+          "filled": "c5a3e5bac42bd7a4d7c13aa41f2e609efc2f1e7249bb8cba92ae06914f2fcf5c"
+        },
+        "32": {
+          "regular": "e7a626c9a4b4d883edc2df4f7710f57b1c4f552795017e8f3bfb3016a0047ce4",
+          "filled": "9db805c734d1a6ebc4db267bf01f6fff33bf1a2e99d99a610cae53d555e28c58"
+        },
+        "48": {
+          "regular": "b0eac0a4234853d219f3cb3af4b356692c5d46bc7b302e522155f7f855fe4c44",
+          "filled": "2940d297eb26996831c359642f936aab087180f4742b7c6b6ac27069cb900ca5"
+        },
+        "64": {
+          "regular": "426edad72ab575e6a0efda6fb45030ea3ad0b9e765999df5b56afee16775f712",
+          "filled": "e514e58a8aa913898e33d04cc18c4f6e597ea7aa5bce5bb4fe988942009243e5"
+        }
+      }
+    },
+    {
       "name": "stack-add",
       "category": "Interfaces",
       "tags": [
@@ -123018,6 +126568,56 @@
       }
     },
     {
+      "name": "stone",
+      "category": "Nature & animals",
+      "tags": [
+        "rock",
+        "pebble",
+        "mineral",
+        "geology",
+        "boulder"
+      ],
+      "aliases": [],
+      "componentSet": "723:360236",
+      "source": {
+        "regular": "723:360243",
+        "filled": "723:360269"
+      },
+      "keyline": {
+        "key": "Horizontal",
+        "width": 20,
+        "height": 16,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/stone.svg",
+        "filled": "icons/filled/stone.svg"
+      },
+      "sha256": {
+        "regular": "b6e9f5cbbcdb04a474f13ee4572ff66302141d53efb1f6c2b59976e3c1543a7f",
+        "filled": "feda636d86aa1a4a7fb66d0a064365fe8990a1a62ef418ed6fa209e5af0aaf17"
+      },
+      "sizes": {
+        "16": {
+          "regular": "c827b497a5fdeb3dda37ae43e73859227811a4a75fda12f605c666ea67097e39",
+          "filled": "7af4e4c34bf641e989b92957de9046eeff709f35a41a703855e4bb5e652c6538"
+        },
+        "32": {
+          "regular": "cfa90690ea4fa1af7ddea231aeafd377c60731daca8d81409dce855d36c681ab",
+          "filled": "0fda005175ad798de6a3e09ba7f2ba9e1517d652b9a5a67a9d4874ab3cb8e0e9"
+        },
+        "48": {
+          "regular": "f255b2fa3a81c7475a0758e347d82ad7373e29ab6f54387afe1b052bca4b3250",
+          "filled": "1189053a6189f8022a091d07147b0bb96a11ba99c203f8889e4e81ed3697e1db"
+        },
+        "64": {
+          "regular": "82594b0982d8af6bc6bafa11c4dcd70a5f8aed96091fa153ed392dc2f4cdadb4",
+          "filled": "22870e722129823cced60326c47a172ed0c8c1da2893bda324758642a951c7a9"
+        }
+      }
+    },
+    {
       "name": "stop",
       "category": "Media & devices",
       "tags": [
@@ -123981,6 +127581,56 @@
       }
     },
     {
+      "name": "sun-moon",
+      "category": "Weather",
+      "tags": [
+        "day night",
+        "theme",
+        "dark mode",
+        "light mode",
+        "toggle"
+      ],
+      "aliases": [],
+      "componentSet": "723:360442",
+      "source": {
+        "regular": "723:360449",
+        "filled": "723:360475"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/sun-moon.svg",
+        "filled": "icons/filled/sun-moon.svg"
+      },
+      "sha256": {
+        "regular": "c7305ff10d7d34c93ab6a83f7a153e459c7bddfb74826bb12a9c6522b94fa12e",
+        "filled": "c17806f68fffe99eb82a4ff26e0205ba75e4efafe8ac1c20096cb9c24aaa6134"
+      },
+      "sizes": {
+        "16": {
+          "regular": "4d10c259656faf5171eb811520fe737a14e4070aa2d424649256863d0b22d439",
+          "filled": "d4e0f8b5809937ed9509aac09357ca08a823cb8832a16b30721064c162035ae5"
+        },
+        "32": {
+          "regular": "32cec676c3d91cb2b09ce6d744256dd06590297ca15cbfe4ecb59e70a2a39707",
+          "filled": "e3bc014376d9bc819c907699a4319fcbeeb7b16de5fd82d1c20798ad39285555"
+        },
+        "48": {
+          "regular": "4029e2f18e8df420e8953f26de6ad64780e3b1a13b5ab0379de8265bb08e8161",
+          "filled": "35eb3b47f93f9f02921ab696f1a1aa2e5e9be45224278baec768ddbba4a42b87"
+        },
+        "64": {
+          "regular": "6484413b6ce47b5dd72a17e21c55516706f9636b479ab5de0befe586e2ba493c",
+          "filled": "c77c6707a224e042461a28a0c85d78e5a60cd7256ea8cb076a2d0f8ec45544bc"
+        }
+      }
+    },
+    {
       "name": "sunrise",
       "category": "Weather",
       "tags": [
@@ -124439,6 +128089,106 @@
         "64": {
           "regular": "db3f6d84b8e32c2277a4c4db177facb35edbd8983159bfa099a7e7243abb0b18",
           "filled": "074a894c1e0b710ef51119b9a60602911e3c580c333b2d1cbef9f17e9f315221"
+        }
+      }
+    },
+    {
+      "name": "sword",
+      "category": "Sports & fitness",
+      "tags": [
+        "blade",
+        "weapon",
+        "fencing",
+        "medieval",
+        "knight"
+      ],
+      "aliases": [],
+      "componentSet": "723:360663",
+      "source": {
+        "regular": "723:360670",
+        "filled": "723:360696"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/sword.svg",
+        "filled": "icons/filled/sword.svg"
+      },
+      "sha256": {
+        "regular": "e59cecc13f78b5696dc85ad49dc89750c6ac430368c6a7abb10bee5b72a9d13e",
+        "filled": "996396b8361f3ba5da596f37ad9b968e255f9f9622e0fe69283a75ff03ae50ca"
+      },
+      "sizes": {
+        "16": {
+          "regular": "7308b2a8e03103c2fef633b195fae4e64ba9cba4ef6736be2ca98878de2d6695",
+          "filled": "6a30e076533405531a902e389b4dc4c900b4fee585a860ecbb91d637ec7a3c77"
+        },
+        "32": {
+          "regular": "99cd5cd6e63079b3905187aad04a766e4d250724f681335073a67a26f5becfb3",
+          "filled": "fd0491b1e793e84b20bb4279b4e1f355a22efd575b175456546a7bc6b33fb4db"
+        },
+        "48": {
+          "regular": "3c494eacd998dbb86de57880ef22a8b4a3408f09f90c6d4edf423328273b468a",
+          "filled": "a22fe2303eae9073b14cfb506b55edf7cdffce656a1ddaef8f7d9b6b2d697f2e"
+        },
+        "64": {
+          "regular": "1164c4dc0e757976c5821d13e4c1004bcc5962514c184ffc1fbaf0344163f49e",
+          "filled": "a792dd2d78a05915dcc19036b77aa2bb86fea9078b87b756ec1dbdd6d539fd0c"
+        }
+      }
+    },
+    {
+      "name": "swords",
+      "category": "Sports & fitness",
+      "tags": [
+        "battle",
+        "fight",
+        "combat",
+        "duel",
+        "crossed"
+      ],
+      "aliases": [],
+      "componentSet": "723:360914",
+      "source": {
+        "regular": "723:360921",
+        "filled": "723:360947"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/swords.svg",
+        "filled": "icons/filled/swords.svg"
+      },
+      "sha256": {
+        "regular": "73f2506e7d8259e682526d93f2d1f98ea62676854d70836629876970a9574a96",
+        "filled": "43a5da436c15a57fdaaa258394d4f2962d5eacd0b30afe467a31cfa5871a5d18"
+      },
+      "sizes": {
+        "16": {
+          "regular": "aa6908584ea49c779a7a6273bb6b1cccaab97b2ef0fc4ca191d3c661a6525563",
+          "filled": "5913b8b55fc652619908a1678b42e2bf145876da84380824e39cd15be1b66649"
+        },
+        "32": {
+          "regular": "4673e17d985aecd9ae044b505f9acb71c81249367c75998ee2491507350f030b",
+          "filled": "5b2fd7aef421eb0dc209ed6c32dc45c3131702865001cf848efb2b75fce1a491"
+        },
+        "48": {
+          "regular": "4e0d0ec0fe7dc3a056c7cf187e22a61ce8f39c68bd1b26cee69731a516bb1120",
+          "filled": "00a54e33cdbf12e70b2bb7e0700e23b52580a1d15819dd5a7f1626404f8277cb"
+        },
+        "64": {
+          "regular": "ed7d8eef46f2b707cfa2cd4c3991bba81772a84e83970afde1c1832b2bb43455",
+          "filled": "0655b064103154b590b0f90d20ed9d2ac4a40ac67d590c4d9b469cebd2c654bd"
         }
       }
     },
@@ -125811,6 +129561,56 @@
         "64": {
           "regular": "10cd7905f78f8d93debfc4c2a17a1b9b7566de30aecbeaf923bac614a12f4c0f",
           "filled": "bb1107c9902bc81f128ef673aca6496da11626b41e2fc2e1ad63e97e41e66f4d"
+        }
+      }
+    },
+    {
+      "name": "tablets",
+      "category": "Health & medical",
+      "tags": [
+        "pills",
+        "medicine",
+        "dose",
+        "pharmacy",
+        "capsules"
+      ],
+      "aliases": [],
+      "componentSet": "723:361210",
+      "source": {
+        "regular": "723:361217",
+        "filled": "723:361243"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/tablets.svg",
+        "filled": "icons/filled/tablets.svg"
+      },
+      "sha256": {
+        "regular": "89c2a79533228dd9d8077075f34dadccdb68cb6102acdccd7430d78b021e4a12",
+        "filled": "6beb37ce63b1f2f4d03ef024d962eb2b1defb777a0106a40fe2aed7988f7da3b"
+      },
+      "sizes": {
+        "16": {
+          "regular": "749c67d8785a3309c9d3077c49faa347a13f987385e1eb7b2d023a6856655c2a",
+          "filled": "7bc9b42a4d3076072ddd0fc03f702621ca3211451399e937c3fd92897d59f59b"
+        },
+        "32": {
+          "regular": "5f725c5cec91bc415513a9cc7055bc51ad73087a3a776ff3146bf9b8c3fb9ab4",
+          "filled": "c0948ba7d8cb3f3f4497a28613f8b683d6eba9a35ef5a95dcaa08e76ac6367b8"
+        },
+        "48": {
+          "regular": "1a062cde99d03f5a50d1093b476edb3a5bbf6eabb26282d0ce96d9cdbed2d9d7",
+          "filled": "2e1794f24e14bc0bee9c1fc0c838f5643cced5f4e7547a7999697bf48db61fb6"
+        },
+        "64": {
+          "regular": "191e85e840a9513c6cf15cfe5883af94ae3dfbf7139f44183bf851befb515250",
+          "filled": "d0af64d39b13125ca3d6fead4343cd6af62b8298bdec92bd29975a057b1bf4aa"
         }
       }
     },
@@ -128410,6 +132210,56 @@
       }
     },
     {
+      "name": "tic-tac-toe",
+      "category": "Sports & fitness",
+      "tags": [
+        "noughts and crosses",
+        "game",
+        "grid",
+        "x o",
+        "play"
+      ],
+      "aliases": [],
+      "componentSet": "723:361446",
+      "source": {
+        "regular": "723:361453",
+        "filled": "723:361479"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/tic-tac-toe.svg",
+        "filled": "icons/filled/tic-tac-toe.svg"
+      },
+      "sha256": {
+        "regular": "ec2e8f2253203337f9a3341c53e099ba5ef3157f417ce25c52c082160f1beed2",
+        "filled": "7282007f12b34a3ed0d6c95e77e3c60728430df7ae98d9764d034b66e79e77b3"
+      },
+      "sizes": {
+        "16": {
+          "regular": "c09f7167ffd45fc8f9c3c0f8e337eb49e56b2779cba4924c8229cc48655b5baf",
+          "filled": "3550a3458515791ab9c5dd1cf1523e653eb13a35a3ddebd0f4fbd5a6dddeaf8f"
+        },
+        "32": {
+          "regular": "a5b5d173498a0473d90f192ef2183ed7af19c9b1e64428d510a1df29182e7e50",
+          "filled": "fefda9cd62ab9e5b9c5e4c6dd12c3b66ba98cf251b8f739dd26b9a2d4cf544f0"
+        },
+        "48": {
+          "regular": "2ae3aea62a324c2a5324656aa8fb7e0d01d8e7148a54e42e4bb03338d20a419f",
+          "filled": "c06eb4145b5da9a01f68ecd8c31c3b51d9ef0b6103cf7b5e131b55a3990ade02"
+        },
+        "64": {
+          "regular": "d4f8f7d8ca37889f015329cd344d2ed35ba45e1dc93b89108187b4209fcf5ecb",
+          "filled": "2a59afa970701fa5c6eb52161ef69b2b224a7c07c1efcaa1e7a7b2da4b093def"
+        }
+      }
+    },
+    {
       "name": "ticket",
       "category": "Transport & Buildings",
       "tags": [
@@ -128711,6 +132561,56 @@
         "64": {
           "regular": "9a80309aed5a229124c25c5df0351aeaf4ffcf8bc3ca18830d54a30c002eee2b",
           "filled": "1e39e9330e70d3f57fcbb9c723397bf72fde7eb2d16f52e297f74fbe19c1b044"
+        }
+      }
+    },
+    {
+      "name": "timer-reset",
+      "category": "Time & calendar",
+      "tags": [
+        "restart",
+        "countdown",
+        "stopwatch",
+        "redo",
+        "clock"
+      ],
+      "aliases": [],
+      "componentSet": "723:361727",
+      "source": {
+        "regular": "723:361734",
+        "filled": "723:361760"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/timer-reset.svg",
+        "filled": "icons/filled/timer-reset.svg"
+      },
+      "sha256": {
+        "regular": "4ba63e17f1c58936d52a06b934d11b557e74a57704deb9035b025c740d3ba706",
+        "filled": "652e4ad08e04013ecf05396fbb2b1cc9b6398566ff58b10415b4b5d4a646a7fe"
+      },
+      "sizes": {
+        "16": {
+          "regular": "7f1d316b2105dc155e0ada8696cbfe209d485559b21c46971045abd3a9945bc2",
+          "filled": "cb3228bd2bb8e298ec69c3dba8d95696b1b5132129d28937126b6aeb02538dc6"
+        },
+        "32": {
+          "regular": "855a1e0f0d821d14ef0ebb871233b946ba8aecafc7dc9096491b8fbbb7fedc3e",
+          "filled": "3684f32414556ed6a367b559958d19bcf1e6402839417e84f55e37daa0f5f789"
+        },
+        "48": {
+          "regular": "5d4e4f5dd8fcf75ba15bb9694c162da6cdc4acbd67be5e40ddb543df3ab5f69e",
+          "filled": "5f79ca5f2be1333b1066f2643a613383088fbdefb4c71b46cfc64222b6e3f8dc"
+        },
+        "64": {
+          "regular": "2427fdcaaecc7e8c8ee4d4e3c2ed7f2cd567252e91fecfe27193ed7365efdaf3",
+          "filled": "a5025d57d435404ef6dcadbf73fce2eabd12cc1b80666f3890f72a110e119911"
         }
       }
     },
@@ -129123,6 +133023,106 @@
       }
     },
     {
+      "name": "toothbrush",
+      "category": "Health & medical",
+      "tags": [
+        "dental",
+        "teeth",
+        "hygiene",
+        "brush",
+        "oral care"
+      ],
+      "aliases": [],
+      "componentSet": "723:361963",
+      "source": {
+        "regular": "723:361970",
+        "filled": "723:361996"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/toothbrush.svg",
+        "filled": "icons/filled/toothbrush.svg"
+      },
+      "sha256": {
+        "regular": "a6e443f7c2dc2520f292758619b22af67bfa5f88f5c46f77b9e895c08a514f35",
+        "filled": "0be8078bedc44974194f9fa894e870e78a35dc6ef86440c58127130d097358e7"
+      },
+      "sizes": {
+        "16": {
+          "regular": "866d0cd836070e20ca22db0f5f8b1783c3e857f528b481bcfea54e893cf90c54",
+          "filled": "19e3533cd88cda956d57560ce1b260dccfd17566280f508f454848d23db61caa"
+        },
+        "32": {
+          "regular": "2f14ca54b84df3c903a25014d945c786225612fd4285561c668cd6eeb8ee17b6",
+          "filled": "b52f2eed3fcd5bf540a4e3095b5eb7285f77a26eb4a1483b4896f746fd1e85c8"
+        },
+        "48": {
+          "regular": "6f868563fdf8959365610456716a9492288056e06d91f2e4f11b61a74cc661b5",
+          "filled": "d7b0f5df79b006fc12e99372c2aa5cca120a616ec703f2cdeb0c7d21331ffcb3"
+        },
+        "64": {
+          "regular": "d55a210152c65a0dbe1f9f539dcb1393658d4a92b0b067744ccf0c357b3cc35e",
+          "filled": "61c95436ecb5f959158782ec539562625ca4d97a52b3d7c1613e0a7cf87e5095"
+        }
+      }
+    },
+    {
+      "name": "toothbrush-sparkles",
+      "category": "Health & medical",
+      "tags": [
+        "clean teeth",
+        "dental",
+        "hygiene",
+        "fresh",
+        "oral care"
+      ],
+      "aliases": [],
+      "componentSet": "723:362184",
+      "source": {
+        "regular": "723:362191",
+        "filled": "723:362217"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/toothbrush-sparkles.svg",
+        "filled": "icons/filled/toothbrush-sparkles.svg"
+      },
+      "sha256": {
+        "regular": "55b48a8fb5d88f9ec9b6f4d22da70a762572833a28698c6ab651cd494a5fa05d",
+        "filled": "026a5413922394475f90169d50b8f28218c9068438dd86c174d248aa11b057ff"
+      },
+      "sizes": {
+        "16": {
+          "regular": "0102b42cb05b40ff817fb5b25947a375fde8167fef75caf70b64854edf4286bf",
+          "filled": "e2e57e13d4522c8fc668eb87b765c4e3c79046e891eb2975cca7b73fbfe900b4"
+        },
+        "32": {
+          "regular": "b380b49686dc0657ae4ada195508b180c6e3aee754d6bd5974879c6df24a1165",
+          "filled": "68a742082f39ff023d030aed54a31421b509c96ecd990864302e20cd00246c92"
+        },
+        "48": {
+          "regular": "a3b5b3b8252241352a4b310a1d1bc56ca9daa98b5db2bb3aaa6248fa92ed9ae6",
+          "filled": "69bc5d4936180a085e34a87dbc7f2470907c76822e01cd5dc47baab151ecd301"
+        },
+        "64": {
+          "regular": "a9060f659999392c90393a412fe2c72412f070826e9316253a273c7d08b71867",
+          "filled": "2243ceaef58fcaa10b64cf485fac51533c7d10376d6b1b0df95a22347db6a22d"
+        }
+      }
+    },
+    {
       "name": "torii-gate",
       "category": "Religion & spirituality",
       "tags": [
@@ -129472,6 +133472,56 @@
         "64": {
           "regular": "762dae8b4450cba19b023f410edccb5e51d26830f4210c379c7af836463911ea",
           "filled": "7cd2c07b115bdfb45e63d97904dab684262830074e78e7f405a27738304ebd30"
+        }
+      }
+    },
+    {
+      "name": "toy-brick",
+      "category": "Sports & fitness",
+      "tags": [
+        "lego",
+        "building block",
+        "kids",
+        "play",
+        "construction"
+      ],
+      "aliases": [],
+      "componentSet": "723:362435",
+      "source": {
+        "regular": "723:362442",
+        "filled": "723:362468"
+      },
+      "keyline": {
+        "key": "Horizontal",
+        "width": 20,
+        "height": 16,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/toy-brick.svg",
+        "filled": "icons/filled/toy-brick.svg"
+      },
+      "sha256": {
+        "regular": "8b7645526d7aa078ca4bbf030af1b748804603fe4b646e9e75b63554a73fc470",
+        "filled": "bba9789f61e6ff12a1a73444bfec8f033c10771dcd612d6068d6c84ac556b73b"
+      },
+      "sizes": {
+        "16": {
+          "regular": "f8010e7f09b1039318097a3056196f11aa7ba8a84c4da3c4f374afe16c158904",
+          "filled": "1e1957806bbee0623f7355c62cfc95bf88d6bdabcbb68127d585a3f55932d602"
+        },
+        "32": {
+          "regular": "482d8c87e4a5fbf750d66334991fafc43c989a9f1295d1208db1dfb10be53c73",
+          "filled": "725774380f8f84b0ab45716ed766380798bd88c6acf845921033929e178ba011"
+        },
+        "48": {
+          "regular": "22a6728004816fc15ba6dc857363dbbed7e5bdcce677ecfdeaab72a07f782bea",
+          "filled": "7feae37f6317f7802b7793eaf7ad84051c842d5d4c24e61c9a9cb6b7a2856622"
+        },
+        "64": {
+          "regular": "54d7f5daf87ab62b72bb9d0d42bf088be6635d604de65e2ed5c2e080c13c7838",
+          "filled": "23c21eab491b21c663a84d35e617a3cc3b11911386ea489420e091fa6b11f344"
         }
       }
     },
@@ -131564,6 +135614,56 @@
         "64": {
           "regular": "e57d4f68ac791dc7a489cc1102f800f0a9a78e431aa8d31fd34fce91148d680b",
           "filled": "4fd612b680a86310781e5d9af172248ea3e274437d56af49e62d2598316b1732"
+        }
+      }
+    },
+    {
+      "name": "tube-lotion",
+      "category": "Health & medical",
+      "tags": [
+        "cream",
+        "cosmetics",
+        "skincare",
+        "sunscreen",
+        "moisturizer"
+      ],
+      "aliases": [],
+      "componentSet": "723:362641",
+      "source": {
+        "regular": "723:362648",
+        "filled": "723:362674"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/tube-lotion.svg",
+        "filled": "icons/filled/tube-lotion.svg"
+      },
+      "sha256": {
+        "regular": "ee5893245b07ed96e4e45bd9f298f7e910cc604edb4b373a477bb1481582cd41",
+        "filled": "733181df83ef087b34a0894c48d98724acd59335296c3803ec9380c349edb111"
+      },
+      "sizes": {
+        "16": {
+          "regular": "3955ad64d5559254e73b72fe6efca167d00ed47252346ff4f597723ead80e56b",
+          "filled": "86af44828e096cf2ddab8efd2cb693b3af39380f8c8f7d1924166c3b3d6bc754"
+        },
+        "32": {
+          "regular": "53a442aef1532dde0719339be4e52bc0ad1f6d3037ec6d93f4631b51cf982b9a",
+          "filled": "e6f583dae6cab663e65005319dd749ddcad4508236727d9f29ad907409a0fb9d"
+        },
+        "48": {
+          "regular": "5ac5b385cb4346653aad371a28f50baa6d244b8f2407881a1bc8427c7416f65c",
+          "filled": "fa29a96235f92980235080a3bf694c39c05cae1f8026deaa759d1ebe0fa308a5"
+        },
+        "64": {
+          "regular": "c63ab6c1667ff5d610977329ed1406027a8ac950ecfab6f369080ebc0861bebb",
+          "filled": "ab84c9b299463f669e1503ef0fe7fb8364a8fc5a597bd0685abdb1bcfd765fde"
         }
       }
     },
@@ -136121,6 +140221,56 @@
       }
     },
     {
+      "name": "volcano",
+      "category": "Nature & animals",
+      "tags": [
+        "eruption",
+        "lava",
+        "mountain",
+        "magma",
+        "disaster"
+      ],
+      "aliases": [],
+      "componentSet": "723:362847",
+      "source": {
+        "regular": "723:362854",
+        "filled": "723:362880"
+      },
+      "keyline": {
+        "key": "Horizontal",
+        "width": 20,
+        "height": 16,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/volcano.svg",
+        "filled": "icons/filled/volcano.svg"
+      },
+      "sha256": {
+        "regular": "084aa690bf53be2d72b36ff0a8c1af7430c7e89bae992b710eb71059a46617de",
+        "filled": "e46f44bf8b4a76740dc08e716f3c539c0a3f6ef4fde254a3d6cd650f51c97083"
+      },
+      "sizes": {
+        "16": {
+          "regular": "6726bb3847f574cf849137465dc7a46c38e1f01403297225a0774e9958a0d66d",
+          "filled": "22a75bcfaee8284531ba8bf972ff8a27f82fbb1064cc00cdd00ac80efacb89d3"
+        },
+        "32": {
+          "regular": "e48681d3f74a9e5ed2d2f65c5576ca966e158d5724bc968575d1691d0c502341",
+          "filled": "21518338658ee4398cab597467afec7812c84d924be943c6da6a51627fccd123"
+        },
+        "48": {
+          "regular": "591eb284db11c0e8e8899b0c0e723e32a122e0e215e923d70319c3f113061cab",
+          "filled": "4ce5eb2b5849645dd33dc4c6081e3aa9920011821ab50d912825aecb7343d721"
+        },
+        "64": {
+          "regular": "335c0ebfd2c51a87aa1d250a37b48c2d8555eb1963460d2f40d9a4c3da66932d",
+          "filled": "d82adac6f34981da80b7f1abf336b7fbcb995550f9136f30e31cc331b35fa001"
+        }
+      }
+    },
+    {
       "name": "volume-max",
       "category": "Media & devices",
       "tags": [
@@ -138234,6 +142384,56 @@
         "64": {
           "regular": "733850f3b72e5f0265d242948e1635c60d79fc83f4c039e12ed080f89d05b57a",
           "filled": "f4393722cdf10b8e58c7601f4f84a968c36481e4fd9980c138301997129406b4"
+        }
+      }
+    },
+    {
+      "name": "worm",
+      "category": "Nature & animals",
+      "tags": [
+        "earthworm",
+        "garden",
+        "soil",
+        "bait",
+        "animal"
+      ],
+      "aliases": [],
+      "componentSet": "723:363068",
+      "source": {
+        "regular": "723:363075",
+        "filled": "723:363101"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/worm.svg",
+        "filled": "icons/filled/worm.svg"
+      },
+      "sha256": {
+        "regular": "ac459726c9434556d878257f55c62e0467eb1c85e97db9b3a569243d48384684",
+        "filled": "a2bf364208aaec709932e49ce7edbae7a70d3ef4eae4e2a88d45aa3414976716"
+      },
+      "sizes": {
+        "16": {
+          "regular": "82104a9f9d8ec76e7e4976cf03886d3cdd6414486b32a64475d0718fae67a139",
+          "filled": "f30deff6a191f09733f1860d9899b01802a3b8a5a84cf9606496b881ee9320eb"
+        },
+        "32": {
+          "regular": "b921a1d5f4f46a91f53f81158e531706ca116da235d4bf54d4784c98d5a5ad90",
+          "filled": "9dc313ff22f986675faeea87e5e4a38bbdab41b66c1d9045d33a85075df1a49a"
+        },
+        "48": {
+          "regular": "e5dc2042c2db190b37e931f370b3b7bfc30020887638d2d8ccf977c879fb7643",
+          "filled": "3d89ed02f83142f9adbdff622592d91a2982f2a93759514f185751d27d4823bd"
+        },
+        "64": {
+          "regular": "25b78062c9d9519490b1a0c2e37ea3422b241cb91f973d7d89524a45a5ca1bc7",
+          "filled": "dbb60570182bdbf21789e3c180e30749ffa3ee85dda7ddcf84cca20888695e5f"
         }
       }
     },
