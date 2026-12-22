@@ -9,11 +9,11 @@
   "counts": {
     "exact": 569,
     "alias": 2,
-    "curated": 369,
+    "curated": 372,
     "normalized": 47,
     "reordered": 100,
     "suggested": 161,
-    "unmapped": 1281
+    "unmapped": 1278
   },
   "map": {
     "a-arrow-down": {
@@ -1076,6 +1076,11 @@
       "to": "calendar-remove",
       "match": "curated"
     },
+    "camcorder": {
+      "component": "Camcorder",
+      "to": "video-recorder",
+      "match": "curated"
+    },
     "camera": {
       "component": "Camera",
       "to": "camera",
@@ -1119,6 +1124,11 @@
     "car-taxi-front": {
       "component": "CarTaxiFront",
       "to": "taxi",
+      "match": "curated"
+    },
+    "card-sim": {
+      "component": "CardSim",
+      "to": "simcard",
       "match": "curated"
     },
     "carrot": {
@@ -3260,6 +3270,11 @@
       "component": "Keyboard",
       "to": "keyboard",
       "match": "exact"
+    },
+    "keyboard-music": {
+      "component": "KeyboardMusic",
+      "to": "piano",
+      "match": "curated"
     },
     "lambda": {
       "component": "Lambda",
@@ -6441,7 +6456,6 @@
     "calendar-rss",
     "calendar-search",
     "calendars",
-    "camcorder",
     "camcorder-off",
     "can",
     "can-soda",
@@ -6452,7 +6466,6 @@
     "cannabis-off",
     "car-battery",
     "caravan",
-    "card-sim",
     "carets-from-axis-dashed-horizontal",
     "carets-from-axis-dashed-vertical",
     "carets-from-axis-horizontal",
@@ -6855,7 +6868,6 @@
     "kanban-square-dashed",
     "kayak",
     "kazakh-tenge",
-    "keyboard-music",
     "keyboard-off",
     "lamp",
     "lamp-ceiling",

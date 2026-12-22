@@ -87,6 +87,7 @@ const CURATED = {
     'person-running': 'runner', 'person-swimming': 'swimming', 'person-wheelchair': 'wheelchair',
     'person-standing': 'accessibility', 'circle-person-arms-spread': 'accessibility-circle',
     'person-walking-stick': 'person-hiking', 'speech': 'user-voice', 'user-round-group': 'team',
+    'camcorder': 'video-recorder', 'card-sim': 'simcard', 'keyboard-music': 'piano',
     'alarm-clock': 'alarm', 'battery': 'battery-empty', 'landmark': 'building-bank', 'lock-keyhole': 'lock',
     'lock-keyhole-open': 'unlock', 'map-pin-plus': 'marker-pin-add', 'messages-circle': 'messages',
     'messages-square': 'messages', 'mouse-pointer-click': 'cursor-click', 'rewind': 'fast-backward',
