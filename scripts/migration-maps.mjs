@@ -83,6 +83,7 @@ const CURATED = {
     'align-start-vertical': 'align-left', 'align-end-vertical': 'align-right', 'align-start-horizontal': 'align-top',
     'align-end-horizontal': 'align-bottom', 'align-center-horizontal': 'align-middle-horizontal',
     'shield-ban': 'shield-block', 'mouse-pointer-ban': 'cursor-block',
+    'bowl-chopsticks': 'noodles',
     'alarm-clock': 'alarm', 'battery': 'battery-empty', 'landmark': 'building-bank', 'lock-keyhole': 'lock',
     'lock-keyhole-open': 'unlock', 'map-pin-plus': 'marker-pin-add', 'messages-circle': 'messages',
     'messages-square': 'messages', 'mouse-pointer-click': 'cursor-click', 'rewind': 'fast-backward',

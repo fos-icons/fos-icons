@@ -9,11 +9,11 @@
   "counts": {
     "exact": 569,
     "alias": 2,
-    "curated": 360,
+    "curated": 361,
     "normalized": 47,
     "reordered": 100,
     "suggested": 161,
-    "unmapped": 1290
+    "unmapped": 1289
   },
   "map": {
     "a-arrow-down": {
@@ -865,6 +865,11 @@
       "component": "Bot",
       "to": "bot",
       "match": "exact"
+    },
+    "bowl-chopsticks": {
+      "component": "BowlChopsticks",
+      "to": "noodles",
+      "match": "curated"
     },
     "bowling": {
       "component": "Bowling",
@@ -6364,7 +6369,6 @@
     "bot-x",
     "bottle-wine",
     "bow-arrow",
-    "bowl-chopsticks",
     "box-dashed",
     "boxes-linked",
     "braces-sigma",
