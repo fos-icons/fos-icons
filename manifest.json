@@ -8,7 +8,7 @@
     "regular",
     "filled"
   ],
-  "iconCount": 2126,
+  "iconCount": 2235,
   "source": {
     "type": "figma",
     "fileKey": "5zcUV9E4Bu8FSssDfhyOWw",
@@ -2603,6 +2603,106 @@
         "64": {
           "regular": "b4b5b89e329a83e96baa3a06280cb7931fd08bbdefdaceb7e7d0951e387a49b9",
           "filled": "bb4c6d02ad1f198fb330b6c04b9e64c4b58e4e9519f81911919065c775f981bb"
+        }
+      }
+    },
+    {
+      "name": "ampersand",
+      "category": "Characters",
+      "tags": [
+        "and",
+        "conjunction",
+        "sign",
+        "typography",
+        "punctuation"
+      ],
+      "aliases": [],
+      "componentSet": "721:155047",
+      "source": {
+        "regular": "721:155054",
+        "filled": "721:155080"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/ampersand.svg",
+        "filled": "icons/filled/ampersand.svg"
+      },
+      "sha256": {
+        "regular": "a214dcf69660864b2f16e9a8e6414eae4ba4cd5086366ed22401964fa9971bfd",
+        "filled": "6de44c278a5ab652bc08f1b9392995fd82cb48cc9bb4130343e649c69db21765"
+      },
+      "sizes": {
+        "16": {
+          "regular": "45513cd9902a93c2baa554b891757ff1cf5663bcbbbeb9c6039e2d1463c03f04",
+          "filled": "796f71555a5937f6a1a242add769170da19915f2fb1f8d9b7ed420206e607d1e"
+        },
+        "32": {
+          "regular": "c3304c2b2f2fcecc13fcc1fd2ecc268301a56bfb49a7ebeb91c101bb994a8f00",
+          "filled": "771e1c19e572f6c5c9db13451b45017f218f7b58981e9321dec9270f4fc85e73"
+        },
+        "48": {
+          "regular": "1b7cff4d3cc364ca4482c65a7dc261cb7352ff2e92432f6c8658ef4d067c9b83",
+          "filled": "68ebd50fe08994c15ca0e302920daddf54d0725468ed1108c81cd3424dde3f24"
+        },
+        "64": {
+          "regular": "48dac6fa530f88799024785a06852b86afc623850ac683656dae6cdc23fca451",
+          "filled": "f012d636a03088a5640a9de23d122b6ffb40ebae861e95380a60139b54976ebc"
+        }
+      }
+    },
+    {
+      "name": "ampersands",
+      "category": "Characters",
+      "tags": [
+        "and",
+        "logical",
+        "operator",
+        "conjunction",
+        "code"
+      ],
+      "aliases": [],
+      "componentSet": "721:155248",
+      "source": {
+        "regular": "721:155255",
+        "filled": "721:155281"
+      },
+      "keyline": {
+        "key": "Horizontal",
+        "width": 20,
+        "height": 16,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/ampersands.svg",
+        "filled": "icons/filled/ampersands.svg"
+      },
+      "sha256": {
+        "regular": "e44d923b9cab16bb3cfb4ad8e643db8930719fb5aa316ff2c2b24bfbca525c4c",
+        "filled": "5fa01065423db84a7ea056cc32baa5cbd4b3898c51d73be0e46617218409cd91"
+      },
+      "sizes": {
+        "16": {
+          "regular": "9f2be2cbfbb0f0c59becea06d35f361f356f43edebb4abee133d897feb67e121",
+          "filled": "1c596928e98be4ce458472305f3a5d2c557968e7eb2ad13dbaca1b8aa733846f"
+        },
+        "32": {
+          "regular": "14703d05eb76405122fa078ed5a2a75258584bef44d399c3bc69dd067bb76cf9",
+          "filled": "8b7d83bb3a9ecc452ef499cd3c5e584e435dd3608fcde589866312deb8f2f71d"
+        },
+        "48": {
+          "regular": "2866cfe30991e15b6076082753836b2a05f3cdc6871ded17de8d6e6340594e9e",
+          "filled": "66ee2ac6db11bfcb646b20757c9ebd657d218e6612fbafd0cf5ace4941ccba0f"
+        },
+        "64": {
+          "regular": "5e5d5671fb7f6294d48997c6bf8effd504f3defbb4007a3c6be1744fe4704f0b",
+          "filled": "a9acd5f0a27fa11728159c1eeb0c113252246606fdc035bb9dc91d114bf19d5d"
         }
       }
     },
@@ -13448,6 +13548,56 @@
       }
     },
     {
+      "name": "asterism",
+      "category": "Characters",
+      "tags": [
+        "dinkus",
+        "section break",
+        "stars",
+        "typography",
+        "divider"
+      ],
+      "aliases": [],
+      "componentSet": "721:155449",
+      "source": {
+        "regular": "721:155456",
+        "filled": "721:155482"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/asterism.svg",
+        "filled": "icons/filled/asterism.svg"
+      },
+      "sha256": {
+        "regular": "53933f9778e9501fa3d260ade791a9283857c1681effa8ab9b9998b30e62f597",
+        "filled": "fb0520204b77429991367bd766edd430bc8088a0a781b6f7adfe5466e80e6062"
+      },
+      "sizes": {
+        "16": {
+          "regular": "044cd99951bcb5d2bb0f04ab681359c9daaadb1546cc9429e47bff524c563f43",
+          "filled": "bf00e03e88334f2afe75331359609a86cd6fe03de3b9af0b0468aca3004ab2ab"
+        },
+        "32": {
+          "regular": "e8e77b5c9103feab3442acb294fa4a080fdd2736414fa5b4587ab4e874ccbb7d",
+          "filled": "9ac438164646674796d056f4f1fe5f5bcde2138a2ff33d3c40273f26780691df"
+        },
+        "48": {
+          "regular": "bb7a4151c9f8c74a06cc6b753f42cf41b59217352fdeaad54ffe08a618ce9ca9",
+          "filled": "b448c4244ded428c4442c48e7fc5f19e117102a3eed77ff90606e6e52d3f3044"
+        },
+        "64": {
+          "regular": "b1534670b09d2bca2765dcc30483ea76a54e19bba80c2eb8e4535b05a52ab044",
+          "filled": "d30f85a654efc13fbce6fa445b49722e74fef043293bee5d9bb7aa32b8413cf2"
+        }
+      }
+    },
+    {
       "name": "at-sign",
       "category": "Communication",
       "tags": [
@@ -18672,6 +18822,56 @@
       }
     },
     {
+      "name": "braces-sigma",
+      "category": "Characters",
+      "tags": [
+        "formula",
+        "sum",
+        "math",
+        "code",
+        "function"
+      ],
+      "aliases": [],
+      "componentSet": "721:155665",
+      "source": {
+        "regular": "721:155672",
+        "filled": "721:155698"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/braces-sigma.svg",
+        "filled": "icons/filled/braces-sigma.svg"
+      },
+      "sha256": {
+        "regular": "21b363aab6bdf7cc74ac4c672f3c965910ba01bcf170dc5db92691f9f5afbc0a",
+        "filled": "e332998434adf6f126c18ef10d46ae0c10d9e2986761a97d76361c0d65df0eeb"
+      },
+      "sizes": {
+        "16": {
+          "regular": "f09355162bba03f8c1add376445aa870881856c9c58eab75cc321647a5ca9edb",
+          "filled": "109fd0830d6ae8907cc54c02a75ba1e82415c6a15531fd065e0ae4eb0872b439"
+        },
+        "32": {
+          "regular": "0e1752d34b9f4f3a0c6e86acb064a05fc45fae3a58e2b0eb8beff2138e43bad2",
+          "filled": "6f3d6ea2c3886640c9255b0f4d7dfc55f2a4e195da38fa19c724c68869c6b1b6"
+        },
+        "48": {
+          "regular": "e7536d41205d4504f4404530d7df11e557f3c85906ca694922e3f3116d139622",
+          "filled": "5c266542eaf9c56e4f6b5a882ba5fc8437e99de245f4ed9902b5c541a4e00632"
+        },
+        "64": {
+          "regular": "e25869533fe51d96d420d93eb277fc086c6392e33914574ce57772665427f0ab",
+          "filled": "1665858528cbc1cfedd05accd3d06da64df884433b65b20d1411756123c65926"
+        }
+      }
+    },
+    {
       "name": "brackets",
       "category": "Interfaces",
       "tags": [
@@ -23746,6 +23946,56 @@
       }
     },
     {
+      "name": "case-lower",
+      "category": "Characters",
+      "tags": [
+        "lowercase",
+        "text",
+        "typography",
+        "small letters",
+        "transform"
+      ],
+      "aliases": [],
+      "componentSet": "721:155886",
+      "source": {
+        "regular": "721:155893",
+        "filled": "721:155919"
+      },
+      "keyline": {
+        "key": "Horizontal",
+        "width": 20,
+        "height": 16,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/case-lower.svg",
+        "filled": "icons/filled/case-lower.svg"
+      },
+      "sha256": {
+        "regular": "1c436d9ded546a6d42a3ca75b9b3106c4c55053c19607e161531a81d17b36c5a",
+        "filled": "43d341b83358477d8c28029d0964d6d025680ed676117d9e5a4478a9297323f1"
+      },
+      "sizes": {
+        "16": {
+          "regular": "0da535b0fee9e323e83198e6b7d07944be31829030912083f18271477d04a4f9",
+          "filled": "d22b64453548cc1f676bfe5cc56ff37f3c16ea5a527ce03d2951c1ab54166a03"
+        },
+        "32": {
+          "regular": "9f5b470054eefda3cccbf8eafbbbd623694e967d121a98b1f0b6aa2b72efef9e",
+          "filled": "949d1e9814a8d7a36a90610af8562019f92c9345167429304c194685fc26252c"
+        },
+        "48": {
+          "regular": "6c55e32dc2024a5cfc30b3a9bed2127f850c38334427a52069ad9d87181b987c",
+          "filled": "507ab4fc39e7a12e8be7e357f3498fd2e40cb00d2c909046aef975f71e37b95d"
+        },
+        "64": {
+          "regular": "717ea5a5a9ff9fbc37ea144e38bce7c5d02fbfad9d95aa87b53a9fc40753ca96",
+          "filled": "2464819e3d785e9bc6b904b2b490f5b4e79469a4175e58806c09e440ebf4527b"
+        }
+      }
+    },
+    {
       "name": "case-sensitive",
       "category": "Workspace",
       "tags": [
@@ -23793,6 +24043,56 @@
         "64": {
           "regular": "79a422156252d54ccf3b3ebb11735b0218fffe21d1d387ee2a75547289828978",
           "filled": "2e837d96237ebd380889a2a3ca993c06fae4ae3f3734468de830707df7e75cd7"
+        }
+      }
+    },
+    {
+      "name": "case-upper",
+      "category": "Characters",
+      "tags": [
+        "uppercase",
+        "capitals",
+        "text",
+        "typography",
+        "transform"
+      ],
+      "aliases": [],
+      "componentSet": "721:156117",
+      "source": {
+        "regular": "721:156124",
+        "filled": "721:156150"
+      },
+      "keyline": {
+        "key": "Horizontal",
+        "width": 20,
+        "height": 16,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/case-upper.svg",
+        "filled": "icons/filled/case-upper.svg"
+      },
+      "sha256": {
+        "regular": "61896f417a6f969936c31462dc614657de40ff8dccf2d60c743a2a7591eb00f6",
+        "filled": "495dfc4811d0d2cb0c051ce7c9b2b1ee918d8e28927d26a309c90fb9dca94b2f"
+      },
+      "sizes": {
+        "16": {
+          "regular": "32161e4c87b4110d84d62d7816de5a9a57376280ba4229dcfcd5b52bdeaf28ac",
+          "filled": "05cd8f125d675c073bbb3755e64e6994041352b64b3f747fe445404ab35461e6"
+        },
+        "32": {
+          "regular": "bb4557415da97a68406c1e4bd09617889285bc72f529777e04a89ef2b6afc666",
+          "filled": "9dead5149b4967a16d743d76ffa4d588a0cfa64a5776b377a2b49fd6cb91a2ee"
+        },
+        "48": {
+          "regular": "09c9157669376254733d70ce28c6d48254ad9b6441991b3e6f4a9781ff4ed981",
+          "filled": "8d0fb4420bbe194cf730356767dd98911a9cd58423d09b938ffc4a9f929b7f87"
+        },
+        "64": {
+          "regular": "40873c96aa677fb5a1fee544903d4564c8ac7832140f4704f8a16984c2eec21f",
+          "filled": "a5c846e16c9c54f3cfa48db411aa5ba6688dadf01c2fc594b444ce6c7aa9c26c"
         }
       }
     },
@@ -33677,6 +33977,56 @@
       }
     },
     {
+      "name": "copyleft",
+      "category": "Characters",
+      "tags": [
+        "license",
+        "open source",
+        "rights",
+        "reverse copyright",
+        "legal"
+      ],
+      "aliases": [],
+      "componentSet": "721:156318",
+      "source": {
+        "regular": "721:156325",
+        "filled": "721:156351"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/copyleft.svg",
+        "filled": "icons/filled/copyleft.svg"
+      },
+      "sha256": {
+        "regular": "1691ef17a6728370d30dea9f9c8a58303ecc2b8e7acf30fdb15032851eb98098",
+        "filled": "afc3fea9209eea8b1e30662b4efba75b735f969ab1165db5792304a70a9e668c"
+      },
+      "sizes": {
+        "16": {
+          "regular": "b534b6cfefc5047dcdaeae579b563fd7a1dd47c7a392e1c0e6f99e8f119cd78c",
+          "filled": "6a96e95896a5f6209580530466e2d766f749861af7f8b1f9aadb0a35907a3679"
+        },
+        "32": {
+          "regular": "2692cc5afe2074727af459aed022d635825d0164377af004b1cfbb9a0a16a9ba",
+          "filled": "5788369d27bede1058589a18d8b9b9e9599063c9998c856036fa7fbaf9bd2236"
+        },
+        "48": {
+          "regular": "4e7ef11615f62279051a76da19c1f7ee4023addf5cadd2e4354fbadbcd25a627",
+          "filled": "1b2deea8e2fac292f42940f2cbff07d759bb20c211be9bc718c2db0087f0bc87"
+        },
+        "64": {
+          "regular": "9eb5614051ea145af5d9d1f8d24fa2b51b3152f0507f1d22133ec558ec015ecb",
+          "filled": "c10d3642e28a415833f53e629d3873a2f26847a9fd565ab7ffe46968cad20d30"
+        }
+      }
+    },
+    {
       "name": "copyright",
       "category": "Professions",
       "tags": [
@@ -33880,6 +34230,56 @@
         "64": {
           "regular": "b66c597d8721eb11f3063b3e1ba5e5595a5f3ee2bdedc4475f60f261333e7c9c",
           "filled": "1fdf3af6d4361e2bdd6df95ac08684713fd6fad967e49d975f846b05b63a0f47"
+        }
+      }
+    },
+    {
+      "name": "creative-commons",
+      "category": "Characters",
+      "tags": [
+        "license",
+        "cc",
+        "attribution",
+        "open content",
+        "legal"
+      ],
+      "aliases": [],
+      "componentSet": "721:156524",
+      "source": {
+        "regular": "721:156531",
+        "filled": "721:156557"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/creative-commons.svg",
+        "filled": "icons/filled/creative-commons.svg"
+      },
+      "sha256": {
+        "regular": "a6bd935a0ead4d3aa40ab17f7b6605624136c2488395bd329485c1b2651328cc",
+        "filled": "9927e77cdd8107fe415f03f7def48426971f47048f216b5bfff538d5a7da60ae"
+      },
+      "sizes": {
+        "16": {
+          "regular": "6d35ca748ce2eeff405e6645865be008c9073072b4c34853548cfe71488cf588",
+          "filled": "4521a14cb5adc5351df4614b555222125fca790178f52f002890203758cce867"
+        },
+        "32": {
+          "regular": "e0c6ddc8ba3d30f942b1de54aef6c7ba58cce1a2b022a8b9e1853a45aefcdf27",
+          "filled": "5b334a0391f2de9b611a33b5a9fe77c51d0b9676885696041b53d3890ff9e468"
+        },
+        "48": {
+          "regular": "02fc17133cb9b3d1b2978c9012a4af0c029e8d957ee3fd1ffc3e93eac2015bfc",
+          "filled": "3d13bf8e8457f9aadac289e4b25c5a82a147345bd4dff6fa5285f8d05648cff8"
+        },
+        "64": {
+          "regular": "2f25453cb7ef657d8ddb91c3c589ceb5e2f5197ffbd2c37dee0afa8a87b92880",
+          "filled": "f152d59ebeecd922d25c91e93439df101b47a8d28f8a8bbbd92bf6288acab396"
         }
       }
     },
@@ -39102,6 +39502,106 @@
       }
     },
     {
+      "name": "divide-circle",
+      "category": "Characters",
+      "tags": [
+        "division",
+        "math",
+        "operator",
+        "calculate",
+        "quotient"
+      ],
+      "aliases": [],
+      "componentSet": "721:156745",
+      "source": {
+        "regular": "721:156752",
+        "filled": "721:156778"
+      },
+      "keyline": {
+        "key": "Circle",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/divide-circle.svg",
+        "filled": "icons/filled/divide-circle.svg"
+      },
+      "sha256": {
+        "regular": "6fa3063452cdb2a9df79056cb7612ce830619afd903e531dd02671ae78bf99b2",
+        "filled": "254b22f8b2adc7c195c6e506e2716816ce0bd93b0b336cdb7649e71cb5a43fa8"
+      },
+      "sizes": {
+        "16": {
+          "regular": "98a250e6cd6f8a48cb9c632f180dd7496d74c5019116b5d0bc54d9253de081ff",
+          "filled": "8e631f45d7425acdbc4a19a7c7a43ce7c0bc3c2f94deda3c8fb67c997aeadf42"
+        },
+        "32": {
+          "regular": "3a1c3e95176baab8ea9a561b7339ee8775e34e21f4bbf3e2e25bc9caaa172116",
+          "filled": "493763e3fe29d64f5fe76e83dfffa4f7227b1b14a66b5f9d18e213f9aba0272a"
+        },
+        "48": {
+          "regular": "80f98e191ed98ce8896ddc9f39ea77902365c6d74bf418a1cc7d1226909e050c",
+          "filled": "e5aa1e5c7f29019b4d1aca79e0d2f7254ac6964a2984023f67a0f29706429e1a"
+        },
+        "64": {
+          "regular": "c54de65867a5f1fbefbc94ef18c56a6ba15166cb23880f827f8f7da0d5536c81",
+          "filled": "175c965ceda80c1bebe43461dff1c238a400fe97d3589c38993127fe620c2614"
+        }
+      }
+    },
+    {
+      "name": "divide-square",
+      "category": "Characters",
+      "tags": [
+        "division",
+        "math",
+        "operator",
+        "calculate",
+        "quotient"
+      ],
+      "aliases": [],
+      "componentSet": "721:156951",
+      "source": {
+        "regular": "721:156958",
+        "filled": "721:156984"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/divide-square.svg",
+        "filled": "icons/filled/divide-square.svg"
+      },
+      "sha256": {
+        "regular": "a0e0a55783db6f3ffae3a0fbf0d20317334f28cdb9b38f1554cab6ec8050b36d",
+        "filled": "ff85d954416473d25251aec39d5fb4c10f83892ea8ba9bde42831ec288e2f026"
+      },
+      "sizes": {
+        "16": {
+          "regular": "312ca1eb2c572f748d3981a1b1c0c41a62a75604ee8c8dfd919ebd68f6b896d8",
+          "filled": "cda74e4566cb7536f4969cdbe5d7ffcc532b9bc59faef6479c31e203d69882b3"
+        },
+        "32": {
+          "regular": "9da213da2cdb15903639059cb7765bf469a75ac3c602c4bcbd67c74a5787e9e3",
+          "filled": "90ee42db7a2e9a4fca540d9003c116f5c1c7e28720533b55d03f906aaa0586c6"
+        },
+        "48": {
+          "regular": "c1d3bfcfd40991da0a9e7ec0854fdb70b4c574117dce836d5943054439e00cad",
+          "filled": "870c1dfe9b590a38186ba9191b9ac9d2bb9dac1e6d27e44d08f565e2137d8e87"
+        },
+        "64": {
+          "regular": "9bde9d8aef1b84c03a43b57a8eb2041d2feab1a2140727ddc55cd3bf7ef78aeb",
+          "filled": "acf0e2e8870dca2c14eebbb9dadc659013d7f928770eeb8f0cfc2c568ed7108e"
+        }
+      }
+    },
+    {
       "name": "divider",
       "category": "Interfaces",
       "tags": [
@@ -39405,6 +39905,56 @@
         "64": {
           "regular": "7f4318b47839a1cc0fcaa678f087ac16837bb4d9271870029f7e792bacb175a1",
           "filled": "a27bc95e7cfabade84cc52d461dab3c5d23f59488a62bac0aba3f8a6f1c40381"
+        }
+      }
+    },
+    {
+      "name": "dot-square",
+      "category": "Characters",
+      "tags": [
+        "point",
+        "bullet",
+        "center",
+        "marker",
+        "period"
+      ],
+      "aliases": [],
+      "componentSet": "721:157157",
+      "source": {
+        "regular": "721:157164",
+        "filled": "721:157190"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/dot-square.svg",
+        "filled": "icons/filled/dot-square.svg"
+      },
+      "sha256": {
+        "regular": "dcfa1ca8ef2d94df96003040fe113a66dc13cd44e45aa1cef5fc490594565422",
+        "filled": "668d2b574a1233cdd9447805e2442638de824aa25c6c89bd7c37b42e8b01e627"
+      },
+      "sizes": {
+        "16": {
+          "regular": "0aafbc9d25b1e14acc6b3049ae3a014b949b10639835b9d139ac8f5e8cb6ee4e",
+          "filled": "31e2d114d1d833189cba0456a976324e341c81a9b6a914f48efb0d6ffa3b7c3a"
+        },
+        "32": {
+          "regular": "526cbc42eba49cd0d589f866647dda161a53fd80963d493ad60e1bb0dcb4b25e",
+          "filled": "7953dcc42a44c28635a7614e337adb9792e61921e27cde0f85293331d8d0f017"
+        },
+        "48": {
+          "regular": "0028417883ee2b880bbeb88048f8b18e3c0b151a9f200dda7dd5cddeb69d2a0e",
+          "filled": "7d39451fb8cdaa6373d77991baa854700fded68c4b50d615c2f5e77cc0ff01bc"
+        },
+        "64": {
+          "regular": "2ce6e7d70ab480ef40733d5b189848565be27bee41c513c4b0270fd8446de5a2",
+          "filled": "a97f7b2c5645230c518e53c67e01a4c08a2e0abfb99d7efc1bea5c79eb35689e"
         }
       }
     },
@@ -41388,6 +41938,106 @@
       }
     },
     {
+      "name": "equal-approximately",
+      "category": "Characters",
+      "tags": [
+        "about",
+        "roughly",
+        "math",
+        "estimate",
+        "almost"
+      ],
+      "aliases": [],
+      "componentSet": "721:157363",
+      "source": {
+        "regular": "721:157370",
+        "filled": "721:157396"
+      },
+      "keyline": {
+        "key": "Horizontal",
+        "width": 20,
+        "height": 16,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/equal-approximately.svg",
+        "filled": "icons/filled/equal-approximately.svg"
+      },
+      "sha256": {
+        "regular": "910c6baefa0f8aac3e3f26498133be1fa3f8a6a8198508a2cd7650a65ae23d0e",
+        "filled": "e2e30c604b5640c4f39858cd3650c74619000021953503d6835a8301fbd1b142"
+      },
+      "sizes": {
+        "16": {
+          "regular": "8ef04d9d3cbdac70ba69c73bf42cb408642143d5e7c97d0ab860a28fec23d102",
+          "filled": "5a26f9d947129ceb6cd2472604a898df72415f7efd3bc67a89b4782e19a3e780"
+        },
+        "32": {
+          "regular": "885cb625a1566db88e22b0df82b576d02e5158573266eaa6dd4fba83cc1353e8",
+          "filled": "c91cd16e1c88ff4865815f58b5bcd879af5a7226a13255567ca29a9d5d1e243e"
+        },
+        "48": {
+          "regular": "145f9e27ca9775c76dc848a1a31e8c6e3a2ab2614ef05dac149fc836f02bc9ec",
+          "filled": "05d42215d1c1a75500d1a870fc2f8f6917401843ebc8007cb2e019fcab894186"
+        },
+        "64": {
+          "regular": "7043d9d1512fd872e3bedb99c753f22649e79e1c17f50d18b140ab7f0e02c18c",
+          "filled": "2daaf2bdcf11c7835e8548d876898f6558e0aaa9a84d6831cd8f29a1521b68f5"
+        }
+      }
+    },
+    {
+      "name": "equal-approximately-not",
+      "category": "Characters",
+      "tags": [
+        "math",
+        "unequal",
+        "estimate",
+        "operator",
+        "differs"
+      ],
+      "aliases": [],
+      "componentSet": "721:157564",
+      "source": {
+        "regular": "721:157571",
+        "filled": "721:157597"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/equal-approximately-not.svg",
+        "filled": "icons/filled/equal-approximately-not.svg"
+      },
+      "sha256": {
+        "regular": "32f4af18cfe1c4c7102e3c689e43793b53e80e89994e82e10c7684a6a60190f5",
+        "filled": "ff70f98fb1dd693e443152948684ca3a9af74db8f83653ca6d55ddb69bc08e39"
+      },
+      "sizes": {
+        "16": {
+          "regular": "2acb036f9e8c75a02143d374098211ddbd6e6424798b65e2a54db4d9fab37d21",
+          "filled": "b3d9cbe8db80ad6e23b76e15d2312f4a0db6e74fe0de9410390aea15048c4afb"
+        },
+        "32": {
+          "regular": "f8d61ebd4232d4a87add9c682347d6bc1be10dc8e1a0cbf600822bc6c450f422",
+          "filled": "ea6f0f437b44e4e7f62b63e69f5d053a092de6fadd668dea1950a3664038319b"
+        },
+        "48": {
+          "regular": "983e80a2b569c2ece2c88829556cb0d9b324636c9fe1593ec9ca59a8c64e5f80",
+          "filled": "00ede573d18705713168b5d7e85c01bd291f69205c7e0f46c259b9a8ca57021d"
+        },
+        "64": {
+          "regular": "c502b21bb271af699445c4dbb2a71fb3317e59145333c74f409bb89438a563f0",
+          "filled": "5f05585c25d6fc5b9bab94b64604727fbb4d07f3b7dc83212c2dde4d8f49b958"
+        }
+      }
+    },
+    {
       "name": "equal-circle",
       "category": "Characters",
       "tags": [
@@ -41486,6 +42136,56 @@
         "64": {
           "regular": "b5b221948ab18a29df7de46e7280a10599008cf1da419de2933462edf36bb5a0",
           "filled": "b9df2d9502499b9b21b449ff724c1dc00175c907a5d670373dd3639bbe0a29e2"
+        }
+      }
+    },
+    {
+      "name": "equal-square",
+      "category": "Characters",
+      "tags": [
+        "math",
+        "same",
+        "operator",
+        "calculate",
+        "result"
+      ],
+      "aliases": [],
+      "componentSet": "721:157785",
+      "source": {
+        "regular": "721:157792",
+        "filled": "721:157818"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/equal-square.svg",
+        "filled": "icons/filled/equal-square.svg"
+      },
+      "sha256": {
+        "regular": "b27cbf1bbcef491ab90977fda1af722e177f46809ae2cd8c9093ab545eaa2c12",
+        "filled": "87a7b98e3ad7f08ffc709e0b9eb81f34c3bfaed41e1af7bd1cc4aade09f2fa91"
+      },
+      "sizes": {
+        "16": {
+          "regular": "6595959ff706bbb20d0d61b2bf09fd7d56e89ccf200f6be6043061112ec82580",
+          "filled": "2349cb2e8b1760cdcda68c643d721b36400f58983c67bcc61dfcf0bdff09da5c"
+        },
+        "32": {
+          "regular": "d53badf27fdf9a1c021989d975b62e5cad7b26caeb1ca16118c7247dbb9df5b2",
+          "filled": "b45c3863a8d152102d366053b5c391802caec6b8d05db1e100325a1d00bbf210"
+        },
+        "48": {
+          "regular": "0d0545a840e04e05b7f88ab4e70fee337bfd2a21cda5fff08ec023a8234abe4f",
+          "filled": "c8247cc79f3df2085a7b0b1ed0ec8229d4bbec13a9c3f806c74358b82737a10d"
+        },
+        "64": {
+          "regular": "778a8efd911045f1652a4900eda5a4da101a957e10a3025801f3651f4fb9d070",
+          "filled": "59172329276628ff8f770b2995f6069d509f84c3b9cb53af5ac258235d4883b3"
         }
       }
     },
@@ -41589,6 +42289,56 @@
         "64": {
           "regular": "679a2dc935e3e7a938b0edd30751b94c66d87701520b1cc636ec2ab57d8b6a7e",
           "filled": "937214a038fb0919a46aa0745be6b73cd3c1c3813d6c728302c0fb6ec810d1a6"
+        }
+      }
+    },
+    {
+      "name": "exclamation-mark",
+      "category": "Characters",
+      "tags": [
+        "alert",
+        "important",
+        "attention",
+        "warning",
+        "punctuation"
+      ],
+      "aliases": [],
+      "componentSet": "721:158006",
+      "source": {
+        "regular": "721:158013",
+        "filled": "721:158039"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/exclamation-mark.svg",
+        "filled": "icons/filled/exclamation-mark.svg"
+      },
+      "sha256": {
+        "regular": "c3498bdf1195d6aa50cd04028b6d54f269b0992896061504881842085562cf2b",
+        "filled": "2f058da5875d599bbb97b86d08c3d082641b694c6d57d5ac7310acc743e31e10"
+      },
+      "sizes": {
+        "16": {
+          "regular": "3674a05e4b6fc4ebd3197127ec7b2884ea6eb54f2aef8c7f258bfb6259dc5de1",
+          "filled": "610b317aa20cfe8c22cb49e0a8a4b683aa227699ffd4f21c531e89ae867e7ea1"
+        },
+        "32": {
+          "regular": "67a4eb2ce2f67218812defa1953b6ce9b51d603b8bb33ed592ff857883666cfe",
+          "filled": "bf7865de3cedbefbf4e059d5dfdac1305c8f3dcacf243e0b2d89c6a953fdc813"
+        },
+        "48": {
+          "regular": "e7fa8f34f3382702a04a785af472b8ebc3892a73f378e6a5ecce4ded7f144055",
+          "filled": "ebeedb1a952e50ecc20772a0c073fe8595ee79b0e55627cf542b80e1180dc9af"
+        },
+        "64": {
+          "regular": "eef7caf257a6579dfaa72f86d2be98335cb38bff77a17b4dee1f8bc18f970a36",
+          "filled": "a68aab2eaed6b127bead0bf89b56cca5aff68734a69efb858843c116dc8db6d3"
         }
       }
     },
@@ -49592,6 +50342,56 @@
         "64": {
           "regular": "b270db0d1e13125df9d252dd73ed402da4d5b037400380e73ffa6a09a2250ead",
           "filled": "1a35a9584a91e3499470100f7c6279efc188b1bad9069ed1b1ddaef12c48ba9e"
+        }
+      }
+    },
+    {
+      "name": "function-square",
+      "category": "Characters",
+      "tags": [
+        "formula",
+        "math",
+        "fx",
+        "spreadsheet",
+        "calculate"
+      ],
+      "aliases": [],
+      "componentSet": "721:158207",
+      "source": {
+        "regular": "721:158214",
+        "filled": "721:158240"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/function-square.svg",
+        "filled": "icons/filled/function-square.svg"
+      },
+      "sha256": {
+        "regular": "65315531b57d43171cbe271eff3191a80c9e51677c7c09a425a175c2e80d75a4",
+        "filled": "e38efdacd38de57f450ee78460fbca3d76fa243369e580ca8fd0aa8498bda2dd"
+      },
+      "sizes": {
+        "16": {
+          "regular": "96b895bd3b23cb95928ae2ac251d5219692dda90043bde08056e29cfefd61dd9",
+          "filled": "2a0127ea1f2b1f978d666ec4392e58d3adf2bdf94b7b4414db0f329e8336c913"
+        },
+        "32": {
+          "regular": "3754605a2844b82609e449bc7d7014287ef6bad2d63293e31638de938bc1760b",
+          "filled": "d06bea7c60307cf24537b0471e65256a5b028cf1cdb4a99837c90fe8eca5012d"
+        },
+        "48": {
+          "regular": "71e4827e51dafebd31fd1e95444b004ef50c6c3e85fbe936b2e1189b575a7970",
+          "filled": "903d5e2e6086b7011e57752ae1bd9a3418a36c307b35cff9057ceda65cabc69f"
+        },
+        "64": {
+          "regular": "08c95ae007584b87a0516b43f4f639a7bce3cc9897e83f735d4f8342449e6ace",
+          "filled": "4f3ec316768822e511ca2ab186650a779589292144f8f9b7f62da1069c65253b"
         }
       }
     },
@@ -65695,6 +66495,2856 @@
       }
     },
     {
+      "name": "letter-a",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "typography",
+        "monogram"
+      ],
+      "aliases": [],
+      "componentSet": "721:158443",
+      "source": {
+        "regular": "721:158450",
+        "filled": "721:158476"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-a.svg",
+        "filled": "icons/filled/letter-a.svg"
+      },
+      "sha256": {
+        "regular": "7be4276aeec2aae0d9c2cb05ac7d9bcbb07dcfc90c1e142b6270b053e3b31e91",
+        "filled": "82908ebfd1ccbc5169db5396d8d1e571f63dbfb94343ee6e4dc629ea042409b5"
+      },
+      "sizes": {
+        "16": {
+          "regular": "aca59f76f4f16751381731d5ca39b172bed6cf92ec97eebefaf8ea5a8a21b3e3",
+          "filled": "dfc3e0351990ec640dfb2d53cd6d0cb7a0f1a440d108266b32227e8ecd3bed2e"
+        },
+        "32": {
+          "regular": "f518540fcbf3aea22980a845581341c0d943c755f02b419d5a4edaf2f3423761",
+          "filled": "a5b6c12e2f28511d7474dbf8aa87fe98e885d826b893dddb422452445546b49c"
+        },
+        "48": {
+          "regular": "6a221b9d64b3df3055be703062fef35a1992368029da6a41d9f183b825cd72ff",
+          "filled": "eccb7a94e1711ae19fd3b41aecf8aea33828b5ac2af44eded0c99ad17d82fac1"
+        },
+        "64": {
+          "regular": "71417f3e52b012889260a9f305e3e3c13007990f72d03e615d52b177146466d7",
+          "filled": "f2becefa28ae3db9773e6e190d93e2e95de95b2c5277983a01fc42ba17b93ac3"
+        }
+      }
+    },
+    {
+      "name": "letter-a-circle",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "round badge",
+        "avatar"
+      ],
+      "aliases": [],
+      "componentSet": "721:158629",
+      "source": {
+        "regular": "721:158636",
+        "filled": "721:158662"
+      },
+      "keyline": {
+        "key": "Circle",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-a-circle.svg",
+        "filled": "icons/filled/letter-a-circle.svg"
+      },
+      "sha256": {
+        "regular": "6a3c894841092e77d99f81e79f60967d6630056fc922ad2813b97a8aef00427a",
+        "filled": "8d50f828b79eba55dd2cec97fb2fed3dd5b078f52c7fe96d1c3d7ea6fee8839d"
+      },
+      "sizes": {
+        "16": {
+          "regular": "7cdca54297da8b7e84c9696f2821fb50313e6ba6d2c3e4a0f475715bd710a931",
+          "filled": "e4f94a4c2fad5da078a8469984d38969e9fa7d0cf6a194beb671be366435d5fd"
+        },
+        "32": {
+          "regular": "d3b3aa0c1087ba795a196cdde97b579665d66e782a79c2d20112d9a04bbdf9fc",
+          "filled": "ebb96320acc04564a9e1da12fb2b6581b8315840a63a8aeedfbc0f23ba891339"
+        },
+        "48": {
+          "regular": "2aaa5539b29ac4041223fe5a18597e58dd5fd396bca0796437221b56b38552e8",
+          "filled": "81524c8232c79f81193ff7e0ac050926b0856f252a000796f089a01cdb8b9cac"
+        },
+        "64": {
+          "regular": "330b53becfb51d66e88fd074e811d054dcb2a237721f612cc04222b8b70c3a1d",
+          "filled": "16a664c6e780e236c5d8eeed82e87779d87f613192c5a3ed7e743097807366d2"
+        }
+      }
+    },
+    {
+      "name": "letter-a-square",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "tile",
+        "key cap"
+      ],
+      "aliases": [],
+      "componentSet": "721:158835",
+      "source": {
+        "regular": "721:158842",
+        "filled": "721:158868"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-a-square.svg",
+        "filled": "icons/filled/letter-a-square.svg"
+      },
+      "sha256": {
+        "regular": "20dab8e97cf338a87cb125dad2a1fb0807f0bfb358fb5b28f3ca2696e1b7723d",
+        "filled": "d4535bb4efe1fa18bcf77011522b392b39268d8ed5fbcb1559f10062e8893c26"
+      },
+      "sizes": {
+        "16": {
+          "regular": "484db706a3d6e846c7c6ad260770d8951cbca72a1cf44cb713f1d289c9b397c9",
+          "filled": "642203b3049ad06e73e0241b08fb14a50beb2edd54011888f049e96bcf9bae1d"
+        },
+        "32": {
+          "regular": "c664840c7cb6230d50098c8fa1ee6f7eb71d052b3473f5deb054a3fb613e23cb",
+          "filled": "5b11bfdd86c373248c0f8c69b07aa150f145efcc385dd006bef9206704a136f6"
+        },
+        "48": {
+          "regular": "6f6d083b99cd612ee61c1e1da3762b693cef69c86d6cdb67d5451c3155bb8cad",
+          "filled": "2c69331681bb49ea4903d5578289009dd4a0aa04d951107b6f7875fb4283cb0d"
+        },
+        "64": {
+          "regular": "137fe6ede025ca5091ac8efd8278c696c3900edbd802af365e7f82946e36c4a1",
+          "filled": "74503fb7544ca338eda55405037d1b7ce3b2fb83e7175a4505d2a4c4489c0bd4"
+        }
+      }
+    },
+    {
+      "name": "letter-b",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "typography",
+        "monogram"
+      ],
+      "aliases": [],
+      "componentSet": "721:159041",
+      "source": {
+        "regular": "721:159048",
+        "filled": "721:159074"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-b.svg",
+        "filled": "icons/filled/letter-b.svg"
+      },
+      "sha256": {
+        "regular": "73f498d01fd703c84e44c1199a7224f477cd5925712344532dc1f17affdff22e",
+        "filled": "f39cdfcc81d0ec0f441ca9da9a7d8ea869d46d987ac3b4d4de441dded40505e3"
+      },
+      "sizes": {
+        "16": {
+          "regular": "14ebdea3b9bc8a09b91f21661d1b33fe0f1c01948707b9a2328b40fa1b4ad739",
+          "filled": "66ad09a077b6277c8d75fb2bb0dc6b2dedd0a38a72a523a45da575801bde4112"
+        },
+        "32": {
+          "regular": "3428600d325242435dceda625ffe40031adf514192693d7a6ca276c8e7cf60b3",
+          "filled": "ad5e8a11d3d019c9342bdfc40b2334f4846b2c303bbec7dcd8994e932c3fedca"
+        },
+        "48": {
+          "regular": "4046ecc9bb829a68d56621ad8cf90eeff20e07109b0d2303411ae92093094f6d",
+          "filled": "cd1c971c46047b791f06ab1774d9c8927c56839ce9c8329fe57e03fe60aa662a"
+        },
+        "64": {
+          "regular": "3ac56b506ac26a18bce528136193cc3c59e7fe40d439826d334f1a92f79588ea",
+          "filled": "c8f7069be1ff8fb08af9e1060c29fe76ac185c270feb0a479889c11a2813e42d"
+        }
+      }
+    },
+    {
+      "name": "letter-b-circle",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "round badge",
+        "avatar"
+      ],
+      "aliases": [],
+      "componentSet": "721:159227",
+      "source": {
+        "regular": "721:159234",
+        "filled": "721:159260"
+      },
+      "keyline": {
+        "key": "Circle",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-b-circle.svg",
+        "filled": "icons/filled/letter-b-circle.svg"
+      },
+      "sha256": {
+        "regular": "7c4522e1469316ec0bbd5346ebcd2f0b224eb133dcf6ad624c0cdbee57fa5260",
+        "filled": "4a26186133fa126bff83e108891788caa241266ff168a8db5eb51de0d621e10d"
+      },
+      "sizes": {
+        "16": {
+          "regular": "d485cc9baf2d0810d28ad8678288cf2d21a04a60838dfe99fe5d8eb9373319e4",
+          "filled": "720c24112300d896de92a630b922570ed49a14cf326f1cd15d9dd2d457c7dcdb"
+        },
+        "32": {
+          "regular": "12feb3bd8e1782b30b0d147d59ef247c17de8f8eb0b89305db38be3ef2d10060",
+          "filled": "5f4cd9b605b98c19dfcc4784d018ba4af9ff041b2daf2f0a14e8138d7f54589d"
+        },
+        "48": {
+          "regular": "e844d4fb89c424403b590864c357faf0f908b31c987329435349414ff32e2b30",
+          "filled": "bdd13fb063ecf6c80afed28d3bf11cdb002d454cc356b65bc385b5cf62ec3052"
+        },
+        "64": {
+          "regular": "96c3e85c1ec8f89eb4032d27a22124960911de26cef9a017635c3f00fd698066",
+          "filled": "8573650d76435e7f6368fb34a76cd89f24aa63d1d40d2f09a47bbcc03f5d17d4"
+        }
+      }
+    },
+    {
+      "name": "letter-b-square",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "tile",
+        "key cap"
+      ],
+      "aliases": [],
+      "componentSet": "721:159433",
+      "source": {
+        "regular": "721:159440",
+        "filled": "721:159466"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-b-square.svg",
+        "filled": "icons/filled/letter-b-square.svg"
+      },
+      "sha256": {
+        "regular": "cd6b31fc5d645b7f094ccb72c3a94002a17044a46b7668599129d1030fadbee1",
+        "filled": "7a2843d5de51a464bf2a9d5ac31dd9316b3ccecbf53d27ab29bde03e2712514c"
+      },
+      "sizes": {
+        "16": {
+          "regular": "bf1399b6a1d48fcf267396e4aeb82b83f9aed1a3c56464de8a404f62f6baba7b",
+          "filled": "a9f4a5a476f0ff55349333655b9093537b1fee19d1cd78920f2c1b46f5c2d7b8"
+        },
+        "32": {
+          "regular": "ef0d3ed1b88a452a4c1641f0e74ac9c8088f01b1c2d980f131cae0cdc41f5c1d",
+          "filled": "7213dfa47051130127ba00d0d275de529e2b917e557c443801ffe61160478c5e"
+        },
+        "48": {
+          "regular": "6b1c0b7898651f30284e46c6bb48c2d2c41ba52148096263be57229e3563abe6",
+          "filled": "701832305b86f98921d942f8e8f870aecf30b5c1ab1876e8769ae9c6edbd322b"
+        },
+        "64": {
+          "regular": "b3d07348f8f1644c7f0e1e6dbed452250fbe756a01372d9c2b292d1904c54274",
+          "filled": "06fa5a3fcc7e7cc6234ba943fb0f9e019571a9b2fdd6a82ff50a6bfc40051a17"
+        }
+      }
+    },
+    {
+      "name": "letter-c",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "typography",
+        "monogram"
+      ],
+      "aliases": [],
+      "componentSet": "721:159639",
+      "source": {
+        "regular": "721:159646",
+        "filled": "721:159672"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-c.svg",
+        "filled": "icons/filled/letter-c.svg"
+      },
+      "sha256": {
+        "regular": "0c0422c23db429e18056971884d8fcc36cdfd5e6b4acdbfcd190061758b11ac9",
+        "filled": "bfbc51cd8e897a7e5b8052759a1c20200450ff63989e46e59952fce1e188e554"
+      },
+      "sizes": {
+        "16": {
+          "regular": "3ef25755f7cb16287e7702a073a3ab73917aaccab769fa91303991512c259762",
+          "filled": "7aaef2af7f976a656bdbed476be9888a7ad4c52b4bf6495f948a6626362cf479"
+        },
+        "32": {
+          "regular": "702e2b48286c0387ae46da3f21ffc371b18ffcac005c36e9f15d2423d77980c0",
+          "filled": "5358d30d9a3777dad5ba660b9ae33f5b4afd62690df53fd0eeb3e881d048890b"
+        },
+        "48": {
+          "regular": "9178fa136eb562bca90133b7b5783c58769b226ce3448327d2e920f2b7207472",
+          "filled": "370482d777590d1922ad9c5bcb449caef77e4f9139519e8cec9627abf0fab4cd"
+        },
+        "64": {
+          "regular": "945598b0f74f9e8c29a3a597d30830b896804f13180ef67e74a45b2496c28d79",
+          "filled": "2b3194e3256e2275b9e5806d0f66cc4837e1d8a48ccb347f12482bfc94d7aa1f"
+        }
+      }
+    },
+    {
+      "name": "letter-c-circle",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "round badge",
+        "avatar"
+      ],
+      "aliases": [],
+      "componentSet": "721:159825",
+      "source": {
+        "regular": "721:159832",
+        "filled": "721:159858"
+      },
+      "keyline": {
+        "key": "Circle",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-c-circle.svg",
+        "filled": "icons/filled/letter-c-circle.svg"
+      },
+      "sha256": {
+        "regular": "f80874f68bc4d99cf5dddae9014a12bfff6147d111d8cc168ebab1ed7042564d",
+        "filled": "877a677036307e45eb766b25dd767f08b3f43235d4324ff1887c650e00485aaf"
+      },
+      "sizes": {
+        "16": {
+          "regular": "8b06ae8f00be0b6fd14eaf4ac773381a9115463cdee9aacc38b78b9c26f97b6b",
+          "filled": "d63843e519ed83d0a869e5bace5ad39b8176774b64cf04559e48ca6f7ae89898"
+        },
+        "32": {
+          "regular": "3520f0b7383c5edd0bd25e4190f885f664433c528a5f7703f57ca333f14acd1d",
+          "filled": "e0c2d303efc89c35607b3655c02e302816a30cc6fa92532f7528923fb3e0457d"
+        },
+        "48": {
+          "regular": "aa7dd7c444ba3f78dda2d19bc37a868ef947dcf086bde8128a5c9ddecb64637b",
+          "filled": "80d2d251777eba33b09495c80490ce2db841e18fe4f82454c7df4a9e6cf73378"
+        },
+        "64": {
+          "regular": "dcc2a2c9ecf810979751104fd7d9708b7036519e977ad2057c15e92915c49b1b",
+          "filled": "66662ece101a4d1449df6211e0c34664a17d4083fe8736bc5ae9987ec276d7a2"
+        }
+      }
+    },
+    {
+      "name": "letter-c-square",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "tile",
+        "key cap"
+      ],
+      "aliases": [],
+      "componentSet": "721:160031",
+      "source": {
+        "regular": "721:160038",
+        "filled": "721:160064"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-c-square.svg",
+        "filled": "icons/filled/letter-c-square.svg"
+      },
+      "sha256": {
+        "regular": "b54c9a0ff932aafe5efd7ad7f44911fe7973a57c3108e36998830988b2668e48",
+        "filled": "ec07ac0ec09190ab5b3ba7ad24109723755c445bcb67d088a2fe4a4f8d9f7531"
+      },
+      "sizes": {
+        "16": {
+          "regular": "06d19ef0eb1ca742a2e84b30ba3dec3d3aa40701e4e2f2399a7ece200bba7bf6",
+          "filled": "80fb2db3a229693be5e0009e36689c85fbbf64c804fd1559f18c28b61ce32da6"
+        },
+        "32": {
+          "regular": "e6f25142db02e8dc313ecf9c95a6f631ca80126a7d8a13eb99a02c0c4741e2de",
+          "filled": "6dee3a141a4afa8879f48add2f9ff65cf1c21e6863cde357e79e90b07885b3d4"
+        },
+        "48": {
+          "regular": "374ce8064b3cfb7b21e95376155ec7ece7576a93e944f9f5ddd75b46fe80d703",
+          "filled": "704924822639002e6da4e38dc1186c334318effadedefaa36c8dfbd9dd300781"
+        },
+        "64": {
+          "regular": "89635ed6b0a044243a35c4ad40e0e23355d52e2802608d4cf7182942ae4b9c32",
+          "filled": "f1f013909c5a9e88a1267e69faa9c5ef0f8842f53ee81cc358de0cafd7a32c32"
+        }
+      }
+    },
+    {
+      "name": "letter-d",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "typography",
+        "monogram"
+      ],
+      "aliases": [],
+      "componentSet": "721:160237",
+      "source": {
+        "regular": "721:160244",
+        "filled": "721:160270"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-d.svg",
+        "filled": "icons/filled/letter-d.svg"
+      },
+      "sha256": {
+        "regular": "687bd678c357dcbf6b327f274b2753fcb696406f92eaa0db7fb054d24be4739a",
+        "filled": "0e7edc0a3d103a85bb160d8598d9e7a62071f886d5fb84527484f5efa8e4546b"
+      },
+      "sizes": {
+        "16": {
+          "regular": "0b9b7e0f37df6c5dfcc9953dac318ac608b312f2eb2e49f3ea89046e41d6bbd6",
+          "filled": "310a17ec95ed4544559cd21650b23003c63b813cba58420c4c68634c794b2354"
+        },
+        "32": {
+          "regular": "8c1479e40395f9cc2a90fb824972d052317f2846bd1ec38420a76dbb74347050",
+          "filled": "c4eb951d53c9dd0392683398cfced128daa751e9eabe033685812e00c961145b"
+        },
+        "48": {
+          "regular": "20a46314c6037903775ee4f13bd4f2bc8305f4332c2132aad5748194a320cb0d",
+          "filled": "9f9587bf0858c12aa27db636cf176755829c74d1909e7143e246018f10fe79c4"
+        },
+        "64": {
+          "regular": "d5a99e14d9872fe60bb82149d3736082e3d114ee294fbf86166787c446fb5bf9",
+          "filled": "b137cf4bcf069bc581273b6b9b4a81177c7cc57ad8122025bbd1a20534ed4aae"
+        }
+      }
+    },
+    {
+      "name": "letter-d-circle",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "round badge",
+        "avatar"
+      ],
+      "aliases": [],
+      "componentSet": "721:160423",
+      "source": {
+        "regular": "721:160430",
+        "filled": "721:160456"
+      },
+      "keyline": {
+        "key": "Circle",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-d-circle.svg",
+        "filled": "icons/filled/letter-d-circle.svg"
+      },
+      "sha256": {
+        "regular": "448febb9a5e2443ff013820bec7cc4df92d59dff2fe3a36819c8be60a7fe8391",
+        "filled": "a94e72db4789b344b05ed8834a666d08003ac0c8737aef1ef84728750a8675f8"
+      },
+      "sizes": {
+        "16": {
+          "regular": "8a3792ca428ce72af514a02a15f0fa3af8741eb6bbb8e6becbccd2ee39b51d96",
+          "filled": "878848474edf0e519136dfa550740529f2d6cf4f9211d13814016ac7a1b8705a"
+        },
+        "32": {
+          "regular": "467e6ed02604dfaf30820566a56cc68ec1f59624ec819337fdb7a1326bf807ef",
+          "filled": "565c005ac1cab122b67be23b87e87791c1aa16a5f038ecf19e38e4957335f96b"
+        },
+        "48": {
+          "regular": "8c576544fcc3ccc1efd9f6c8e64041438efb6a2c5e37a7b3ce6910ffe9735567",
+          "filled": "786441c91dfe5f61d074049305b9ed26839164b90c1ef1863a0cbefaafbb4769"
+        },
+        "64": {
+          "regular": "e18718ddcd03bbfa8ef12fa1aed2ec954580185b4f250028d3063f47c6af9eae",
+          "filled": "05a636efe022255289d44158bb48ad0e97dff86a9809e42f843f765ade430a39"
+        }
+      }
+    },
+    {
+      "name": "letter-d-square",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "tile",
+        "key cap"
+      ],
+      "aliases": [],
+      "componentSet": "721:160629",
+      "source": {
+        "regular": "721:160636",
+        "filled": "721:160662"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-d-square.svg",
+        "filled": "icons/filled/letter-d-square.svg"
+      },
+      "sha256": {
+        "regular": "c4c5b6d61ed8b19a971de8ea5c31626a4f1da40ce6c65f12baf7444fcfc0e015",
+        "filled": "1e3a7f709f61145ff7da7ffc9f0292b4c9894fffff94ec801538cccc9fd9a9ca"
+      },
+      "sizes": {
+        "16": {
+          "regular": "87a811628c7672c7352349ba560dd710863649e8d80a6321f304fa827501146a",
+          "filled": "f0b3fe3bc5d7ef4a47c4d8c36a36b42b52d66bc5994cab692632e62bed4ed08a"
+        },
+        "32": {
+          "regular": "51080eb2c1399efd669b8a0db910b5713a5504df3916312190adfbe0ee0195d6",
+          "filled": "0b71985990ff8282d8aaf8a7d3cc77e5a8784a87e2808a3bf0c01151ea4250f2"
+        },
+        "48": {
+          "regular": "9bd2e85a90bfbd62ea256a3ec8d216a4c5bcbe0d939d4765d627baef6d2d3a48",
+          "filled": "f7c8635a865acb0502fb87ee63e44d8cd983e612f3d5c9b2fa5efbe3a3775cbf"
+        },
+        "64": {
+          "regular": "073bcd514950828f61602a81de71081d9670526ac1a2b636f260ef6febbdef03",
+          "filled": "2aa16aa103ec4f1a36ae9683972e761e36607d992ce8bb5f8d1f020159ed958b"
+        }
+      }
+    },
+    {
+      "name": "letter-e",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "typography",
+        "monogram"
+      ],
+      "aliases": [],
+      "componentSet": "721:160835",
+      "source": {
+        "regular": "721:160842",
+        "filled": "721:160868"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-e.svg",
+        "filled": "icons/filled/letter-e.svg"
+      },
+      "sha256": {
+        "regular": "d7a39f46fd780832203ac93d46f0e5cae531195970a6e295365f7735e78b158f",
+        "filled": "eff46d2887e68c98bf7a93f82f19c8a4a907e86ef89e63ec430db0f0ba8467f2"
+      },
+      "sizes": {
+        "16": {
+          "regular": "4ac1125096ccf070e9bbd435d9763e7177de3b9f86093027f7566ab1cb6f7cc0",
+          "filled": "7b9951d26a0e2ab222a6da346484f4e1ca1fa4a341455cd32cbd8a36f6693025"
+        },
+        "32": {
+          "regular": "a90a11a255e2d2939aaa22bb3862c9353a98643cca0c3dfeccb4461c9a1353d0",
+          "filled": "8931564891474f30d7ece54640d6a6c030827d5eb1d4631653c1e8e1aef910b7"
+        },
+        "48": {
+          "regular": "caf0fd3d6aae3868a3aa0ce838e7c5a5efe03da43d76c919f8889212811c0f1d",
+          "filled": "4c0258a07d8f90d3dc197d135e9894ac0ca019698b99e4d97f8e8cc860952bea"
+        },
+        "64": {
+          "regular": "6920121da60fdbd47cbf9bc16b1f5c9b561e625ed60e4628ec13de26afc96018",
+          "filled": "a0a19d09ba8742aa5ef62afe95b458f8ebfdbc92c6f744c087d77c7b83d009b8"
+        }
+      }
+    },
+    {
+      "name": "letter-e-circle",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "round badge",
+        "avatar"
+      ],
+      "aliases": [],
+      "componentSet": "721:161021",
+      "source": {
+        "regular": "721:161028",
+        "filled": "721:161054"
+      },
+      "keyline": {
+        "key": "Circle",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-e-circle.svg",
+        "filled": "icons/filled/letter-e-circle.svg"
+      },
+      "sha256": {
+        "regular": "c46970fc8d2bd93d4b89057f735f8246198c031f584d54bdd2fe01bb5cd956b2",
+        "filled": "580f4fa85d4012c66ef243f8019ef72010b8defa24815d45880c17b07cc77030"
+      },
+      "sizes": {
+        "16": {
+          "regular": "92fe83779d6fc3242d64b19d2e37e447bd469b3f708ccb4849c3ec7d0fd803b1",
+          "filled": "c8360f05cc770f3a03d6b10634a24600c0b3f2ef59c32a9fe760664aa286ef7d"
+        },
+        "32": {
+          "regular": "128894ebca1ec2159a28841e3ad789f7f716da497c62083db9837e3fde9d0262",
+          "filled": "cd1393b2450eab7d04a06a9fa3505c1e3e00aeed974282c294033fbb8b838563"
+        },
+        "48": {
+          "regular": "02fbf54f9e5809ad12bde5469bb0771849b1a8efbbcdb7ed7d455703b885045b",
+          "filled": "985b672cb6029f713c5ff3ab040331f0dd62031ec6ee35800ace1d9fef0c3e57"
+        },
+        "64": {
+          "regular": "80853f5b662b77d40fdff6d9439d3be4ca11c608ce9f7f96a7b2d0916d17d7f7",
+          "filled": "8e3f86f67a335b8bbb278290140cdb475b3b5c41006599519d17edc7ca341af5"
+        }
+      }
+    },
+    {
+      "name": "letter-e-square",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "tile",
+        "key cap"
+      ],
+      "aliases": [],
+      "componentSet": "721:161227",
+      "source": {
+        "regular": "721:161234",
+        "filled": "721:161260"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-e-square.svg",
+        "filled": "icons/filled/letter-e-square.svg"
+      },
+      "sha256": {
+        "regular": "d85f273924face32a05f4c9690c82b4e23a97cc976f8463f48590781e5ba0b1c",
+        "filled": "51a83f7adc9098d61d7c3b10a3850ba3513c5136844fca028647a6ca39558102"
+      },
+      "sizes": {
+        "16": {
+          "regular": "41b61a20d6547bbb7d07fcc3597a27e78f351b724306d22101f5c4688e43f21a",
+          "filled": "086386a1db50bef13dd0b5fb55db4f907ec61faced5506dd6781390cac6ab8ee"
+        },
+        "32": {
+          "regular": "7caaf72df6e932c6b5daeaaa4284ed4b7276ddd53623aa3a88078ba1c8ff9643",
+          "filled": "8d37f30b354692fe9a24a69afcd5111dcf5a2b1b5175b9e1e0972f07a7495eb6"
+        },
+        "48": {
+          "regular": "efcfcc11a1aa132c50c9ff7674bf520cd4439568bc2bf9eb661281b7af16231a",
+          "filled": "a77802d8ce2dad0bf76ad735aeb8b322760897a1044ef9851ce10055d122a28a"
+        },
+        "64": {
+          "regular": "0969f38cb07e0289cffdd489dff71f93bb3baad65351d50a95436cccb358af8c",
+          "filled": "fb5ed288be372c997f0a718ef130945833934c40de51256ac69f940e1ad68dda"
+        }
+      }
+    },
+    {
+      "name": "letter-f",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "typography",
+        "monogram"
+      ],
+      "aliases": [],
+      "componentSet": "721:161433",
+      "source": {
+        "regular": "721:161440",
+        "filled": "721:161466"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-f.svg",
+        "filled": "icons/filled/letter-f.svg"
+      },
+      "sha256": {
+        "regular": "1a58ce81be7ef8adf2fdf75189b14670a55a577e23772b7948cb34c4b2745261",
+        "filled": "021223f1ed3e68517c4b47a4ce4207fe69a291115654e766465ebf8d00600ba8"
+      },
+      "sizes": {
+        "16": {
+          "regular": "fe37ebef2dd73ccc1b0b8b965bc0f6b9cd1c12c721f8e9c2386e4e6df286bb3b",
+          "filled": "bd23e56173edb615242717b544adee79293300f31fd3d11d706ccd034ddd572d"
+        },
+        "32": {
+          "regular": "bbad1a96dfb996d61bcf45c04f48dd78417d8dd2ab091e547af74cfaf267c736",
+          "filled": "58373d31d75c3350eb9169607d040d4e5fcfa20e569809949f5550ad977c4fa7"
+        },
+        "48": {
+          "regular": "bacacec7928dc0a2b697341772fcf9eed234bf565e905b65a716e3488b5be11f",
+          "filled": "1a95afd8e201a79bda95a8cdcc833d9b16efc7bcf93b6832a826e33ac70474ab"
+        },
+        "64": {
+          "regular": "7010483b6eebd673afbadfde86d5674f5798195626896d44d83904dd72618859",
+          "filled": "4a54f4f9f1c5c3af0e3efd045cb5ca53b64d81e504491d99ca71309e3ecd321f"
+        }
+      }
+    },
+    {
+      "name": "letter-f-circle",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "round badge",
+        "avatar"
+      ],
+      "aliases": [],
+      "componentSet": "721:161619",
+      "source": {
+        "regular": "721:161626",
+        "filled": "721:161652"
+      },
+      "keyline": {
+        "key": "Circle",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-f-circle.svg",
+        "filled": "icons/filled/letter-f-circle.svg"
+      },
+      "sha256": {
+        "regular": "10ba9dd1730f892dcb9931b2c2499c8ea0948d4ffcacbe6a7dd35346f3bb7ef4",
+        "filled": "5b9eff53bca4bf1725320fcb767700a3b43b56c6a71c886c8b71cefe22f485f9"
+      },
+      "sizes": {
+        "16": {
+          "regular": "a2c672a6d30cbdb95c5502761776ab7e971d9f803d8f409c8b46b6c4f428dcb3",
+          "filled": "70f52e4c83bcbf5cd6a45321c311b6cf3564b83490dd273f16f7357c7558667c"
+        },
+        "32": {
+          "regular": "ca50256fb2b53cb57648c730476c9204cf1bfbf1b0127ec74eec164d05392aee",
+          "filled": "b1b4ed21926ab96406f9d83aec7e01d5fe1303ec2b48d38e56a30ed177718fc0"
+        },
+        "48": {
+          "regular": "033897a3865395e41f585728f24f242a93b10f066bd87e9e9cab34a880ccb602",
+          "filled": "a630dd96fd0126ae892fce1ea13a034033c273f4863773e2e6865a4c17ab4944"
+        },
+        "64": {
+          "regular": "fdac9f2229f59d1b3700f5525a416b42deb7d298ae085ebf6a74392c896bc9f1",
+          "filled": "034ba7c5a5a907fab7eb50f11364f05d05f0f94ad3d442ee379151ea5eb344d0"
+        }
+      }
+    },
+    {
+      "name": "letter-f-square",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "tile",
+        "key cap"
+      ],
+      "aliases": [],
+      "componentSet": "721:161825",
+      "source": {
+        "regular": "721:161832",
+        "filled": "721:161858"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-f-square.svg",
+        "filled": "icons/filled/letter-f-square.svg"
+      },
+      "sha256": {
+        "regular": "93e7d12b2a59d9c20417907b851822c0826436ef2b202019904620c418ff3197",
+        "filled": "f9dea288dd36ec376cea42c0368d93c92a90f357adacab7a12e934844bda4cc3"
+      },
+      "sizes": {
+        "16": {
+          "regular": "746716d55afcea6d1236e11a462fcf18995eb493a0a2ba628e816626cab5d88f",
+          "filled": "18c6f8904223cd1cabb6a50ca9c3770a95595d51529283f043a1c4d4235f05fa"
+        },
+        "32": {
+          "regular": "09ee49220088f369fb585a3923fd15fef80919bf4e55ece869fbb53293440366",
+          "filled": "ee7739788c5c00d3cb1865c645d0797acb74e82cb9a4014f835d5d007574a59d"
+        },
+        "48": {
+          "regular": "e9560591fcdd6dfdfcd218c45b25add24aa34601c7e2bfa513f6fc62de32e67c",
+          "filled": "19180c9496ff28c005ae3d537e7eb98898cc33c83ae5b1ddd742300d95cef2b8"
+        },
+        "64": {
+          "regular": "ad557adf957728ebab52bde7f4ea6eba5f49cd729b78330ed0c01b1e9a7d4fc6",
+          "filled": "5940902709a2d128e67d94aa993266112c8ac62805c21d3f9670e1397bd6ca73"
+        }
+      }
+    },
+    {
+      "name": "letter-g",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "typography",
+        "monogram"
+      ],
+      "aliases": [],
+      "componentSet": "721:162031",
+      "source": {
+        "regular": "721:162038",
+        "filled": "721:162064"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-g.svg",
+        "filled": "icons/filled/letter-g.svg"
+      },
+      "sha256": {
+        "regular": "cbbbfabd8836cd4a99e3376d1cc9ae22c07ba6a8ba756d82e57d8cee9003fb6b",
+        "filled": "b0a71a56dfed4bcdeb29f59ff0f6a7e76ddadff7cdfe9663230fdbae37bf1b4d"
+      },
+      "sizes": {
+        "16": {
+          "regular": "23e1ddcb1256e698edaee45f79b69b1e91511fc22b4a064d75dd0b199976d7c1",
+          "filled": "53aaea35a6b9acec6499ef6ddd779152abd60e9c02b80e46f13bf0512ce1b368"
+        },
+        "32": {
+          "regular": "ca33f910531fa4c683fb9099cb57e31706cd08fd6dfb5da1450d082f421343da",
+          "filled": "8cc339a36cb626266c7465c6b139c92dce874dbbcca8c9a175bc955803e879bf"
+        },
+        "48": {
+          "regular": "40a445b9d08c64e273bfe9f4d710b5c45708d4a32a780ec241be6863068b4f73",
+          "filled": "7c6dd31191ea745066b41aaae78e93ba600f99ae944a0ace6b9685b498d3647c"
+        },
+        "64": {
+          "regular": "e49843335c9d09aaaf96f4e730e785fef05c50ec2209b5548c7cdb7d1e6893fe",
+          "filled": "2be1a07214e8abc62c3e55558a9d0f2fc8981bbf46f5b6519020e5d7e561af28"
+        }
+      }
+    },
+    {
+      "name": "letter-g-circle",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "round badge",
+        "avatar"
+      ],
+      "aliases": [],
+      "componentSet": "721:162217",
+      "source": {
+        "regular": "721:162224",
+        "filled": "721:162250"
+      },
+      "keyline": {
+        "key": "Circle",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-g-circle.svg",
+        "filled": "icons/filled/letter-g-circle.svg"
+      },
+      "sha256": {
+        "regular": "894ea8db1913f555eb509ffd237ba367751799cd7d6c864c827c2abd743083a1",
+        "filled": "808ee6c49aa34d309bac4d77a9a20445033fa846d1fb0443a00b32aca5a4276f"
+      },
+      "sizes": {
+        "16": {
+          "regular": "28032c96f3b96581c31d0254c0f12db8636d9768e104342c055354850881ba10",
+          "filled": "07ac87db9d90d520925e7c1790fef31fdaabc7e37a3efb124fdfdbc1547fec93"
+        },
+        "32": {
+          "regular": "cd3c26b5f66d78960e6700abb9819e3764e9c891b5010694faf8088ef571bd3f",
+          "filled": "1a80f889be6e72aef2b602a1f66984fb97e097aeee3980cfc5ac72045126d53c"
+        },
+        "48": {
+          "regular": "a220a081b51cbb1366e80f8f9bbc9c361c646fcaa3941abb9ee4e5d4e46e4721",
+          "filled": "aea097a370dc5c6d225046cc9b7a8590a00fbe35688ecc65b37f48340bff5572"
+        },
+        "64": {
+          "regular": "b612c758bb031184a39c31d5139a4d11b0f94dcb661b1c0b22f04443befa0094",
+          "filled": "d1c10b76c331dda83ed2d001e468e75d56e7a4d7ca7ae24f8b623b4a6452bc4d"
+        }
+      }
+    },
+    {
+      "name": "letter-g-square",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "tile",
+        "key cap"
+      ],
+      "aliases": [],
+      "componentSet": "721:162423",
+      "source": {
+        "regular": "721:162430",
+        "filled": "721:162456"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-g-square.svg",
+        "filled": "icons/filled/letter-g-square.svg"
+      },
+      "sha256": {
+        "regular": "db02f5940a6373e7a6add11f0dbd1d41de9fad00f6542921967f2b5868308bd8",
+        "filled": "399687af5bcb0cf4bf47dadfae16d7801255cb8b261cc7532097fe468a8f67a4"
+      },
+      "sizes": {
+        "16": {
+          "regular": "975c897314fb035dffbcde7c3d2b5701a65321df402e8cb659447cc17e15ff18",
+          "filled": "31fe6923fc422ec150110582a37836183dbe5807d504b71a0b48fa3fe5f2a771"
+        },
+        "32": {
+          "regular": "eeb2296a2c8f1157990e15e13782c0d502655a1e1672f902068e79fe41340bfd",
+          "filled": "1e1d08537b4db0ed0114d80f1288f40292b62618079cf4051a87c2a0b05475d3"
+        },
+        "48": {
+          "regular": "9552950f4cdc22850e7ae6cde4d8568033da91d43d7348e93365230f4fba43bc",
+          "filled": "733e1bc260551fb8c3c89a460550270a9d9a9c15d1567aefd5098cc158f225e8"
+        },
+        "64": {
+          "regular": "2595fe48cb14397ed6680c0dc3cd39a0ad6efcc20a591167a58810a2f3ae8007",
+          "filled": "ed66040cd7489df53d266897077bb77fdf83be0aeb57f9a8558be03a697de0e2"
+        }
+      }
+    },
+    {
+      "name": "letter-h",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "typography",
+        "monogram"
+      ],
+      "aliases": [],
+      "componentSet": "721:162629",
+      "source": {
+        "regular": "721:162636",
+        "filled": "721:162662"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-h.svg",
+        "filled": "icons/filled/letter-h.svg"
+      },
+      "sha256": {
+        "regular": "953315e3073a3195b527f8bf69e39ef7cc003f234a0dde6364e734f6cf6499c2",
+        "filled": "ab63fb8c1c5813ac427a28e5451fde61f57b94312df00cfffe4af7aebf5dfb08"
+      },
+      "sizes": {
+        "16": {
+          "regular": "f16d5fe93275bb10e02ef71ab8798af129c8f5b6b01a3913b33c63ae742af0b1",
+          "filled": "e63b389421348379f9369debb2765999f1f6e06e8700ece5e77e2179989b9bb3"
+        },
+        "32": {
+          "regular": "1298b1379c05fc76d334bd31c55dab40e62c5a40455bd2ed84305ba716221153",
+          "filled": "87f5abd420b30e955a0d8207b39d7a158d22756feba973af98a023b10622e93d"
+        },
+        "48": {
+          "regular": "578c5610c18c2a0f08581c839fc415452aea87dbd914d3f74eb09c929aeb0249",
+          "filled": "1838cd32191b70753500c4b4f0af69d1c1d0864c47d4bbe3d87f682a8be050f9"
+        },
+        "64": {
+          "regular": "26cc0f1a55d5db06547caeed77da2677ade56455baaa3afcd8d78bbc873b94b9",
+          "filled": "c886cdbb39e319f6ab3f9e0a0ec59e17b4cb5c138c91215ad8477cbeb53927e4"
+        }
+      }
+    },
+    {
+      "name": "letter-h-circle",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "round badge",
+        "avatar"
+      ],
+      "aliases": [],
+      "componentSet": "721:162815",
+      "source": {
+        "regular": "721:162822",
+        "filled": "721:162848"
+      },
+      "keyline": {
+        "key": "Circle",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-h-circle.svg",
+        "filled": "icons/filled/letter-h-circle.svg"
+      },
+      "sha256": {
+        "regular": "b4b14e4ea6c5769e836a8b3c2a4b3d8e07a01dd42f4df0b25ee548934bcdc669",
+        "filled": "20e28bcbb4e95150f4916695a80e89e92065355ea3a996e3b2ff5851fe15a6f0"
+      },
+      "sizes": {
+        "16": {
+          "regular": "769530b7f4de7417083a1261548935ea38921d151aa43160a0514360d80de75e",
+          "filled": "8732aed1fce8a088922bc45aa87753bfc429d86b7d200a0e38013fd86f2644f6"
+        },
+        "32": {
+          "regular": "6ca70632ed77abb93dd6a3f914af73be815a640e7aed38708a046515df482557",
+          "filled": "b1daba26ff339a07b1ae114feb7191ea356b3f7fcc460f9b01be889506923639"
+        },
+        "48": {
+          "regular": "0e33abbb7544e770e7163aaa598f77ae4145de66acf73137810133a9d72e4d21",
+          "filled": "f241b43490a17f2c64ad996efc4118b62c4e49c02f2d885e805336e65817de91"
+        },
+        "64": {
+          "regular": "03c9b3546c78b5df998910f3b3e7617cdb6df9e2dee5e964be194dcf666ff67e",
+          "filled": "acb40580ef8336c48dc9db18b6066ce88dd423d2326c7f2d1429c83809db4883"
+        }
+      }
+    },
+    {
+      "name": "letter-h-square",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "tile",
+        "key cap"
+      ],
+      "aliases": [],
+      "componentSet": "721:163021",
+      "source": {
+        "regular": "721:163028",
+        "filled": "721:163054"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-h-square.svg",
+        "filled": "icons/filled/letter-h-square.svg"
+      },
+      "sha256": {
+        "regular": "bbc833046f040931ad28caa6303af164b0c354aabb19da48505f3742726c117c",
+        "filled": "2b5609d3a2d9822aaa80e1af6e097675bb18afb191574ebc48d0b4c0462e9190"
+      },
+      "sizes": {
+        "16": {
+          "regular": "ace3381051230eed3432ff20978bde87aba988a53ca4582fb6a1891dabbc3ef0",
+          "filled": "35ef9b6d39026f6f5e347ec9943f0cd3c19ab4454d4115e580f86b8c8363f6b0"
+        },
+        "32": {
+          "regular": "8e7962a02407d7fa8c7dc7eb604d5cf96aa503b4f6f8b5931a46e0d2e7d030be",
+          "filled": "698edce4e6d775ffd786c4b5cd74c828b3061f13acb9385890673ae3ba8b147b"
+        },
+        "48": {
+          "regular": "1e23a159ff5c7b95a30ab8a1ff94adab0c1e7c1ef145ac33778b130c51cb381d",
+          "filled": "631fcde89721c713246c4a9bb3ddd604b76846654ce7570f675303cf079fa232"
+        },
+        "64": {
+          "regular": "163db69440dee0c301a17bdc3cce0f066cf5c5ad9128588ca957ddd841be2f23",
+          "filled": "c81c8c3c37d96d94ee2da885c8918d9d1b476470b6746ab49ea6ffe5e1d3530d"
+        }
+      }
+    },
+    {
+      "name": "letter-i",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "typography",
+        "monogram"
+      ],
+      "aliases": [],
+      "componentSet": "721:163227",
+      "source": {
+        "regular": "721:163234",
+        "filled": "721:163260"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-i.svg",
+        "filled": "icons/filled/letter-i.svg"
+      },
+      "sha256": {
+        "regular": "32135db659f55074f205f565c54e71346b7e9bc34137771e919db7a159f7496f",
+        "filled": "91735a29d3bdb2dd6d9b16a27c72b64d4cd31ea6975a9370b8c387bb14e37c4a"
+      },
+      "sizes": {
+        "16": {
+          "regular": "fee1ce897ca5f6334e54455b5fc5b44af4893b8bf3a417e3d06d90ff2b2d1ded",
+          "filled": "80ebd6ff570002be3cbf17c5f0a295ef96545b93eaa5ef8e630e74ac33a145b9"
+        },
+        "32": {
+          "regular": "33d6a2e2843be7924fa176a54ff913a75fb340ede363b501f4e1e1d0d4c32192",
+          "filled": "20b695d5b8a5c27ca4bb9d7bf1fddc5fc11923b256bbedb0a6aa199a6f18cd2b"
+        },
+        "48": {
+          "regular": "c0abcf8e8911960efa7f7024b32ce6b227a94fd9b23219c471af5e8b51f9868d",
+          "filled": "e7168c53d750d96ae922ff7934a2f6db1bf62caa0f203722eca2fbe7f769fb8d"
+        },
+        "64": {
+          "regular": "b4335b7f8353928d7d29353413a03ab7bbe80ba4c534d02ea7d5d3306a8f610c",
+          "filled": "2c8ad208888280efbae142f8d5bfb3a423c8947b699b10b58b02e20cc18751b3"
+        }
+      }
+    },
+    {
+      "name": "letter-i-circle",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "round badge",
+        "avatar"
+      ],
+      "aliases": [],
+      "componentSet": "721:163413",
+      "source": {
+        "regular": "721:163420",
+        "filled": "721:163446"
+      },
+      "keyline": {
+        "key": "Circle",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-i-circle.svg",
+        "filled": "icons/filled/letter-i-circle.svg"
+      },
+      "sha256": {
+        "regular": "1de6fa2ac382e6b213949f0be5ac54415be04e2d27914de6efa2d695fb267034",
+        "filled": "271422bc9a64ac470581b8b7ce7a579a09bbc5dc47c8dcd7f8f24b25f8dd06a9"
+      },
+      "sizes": {
+        "16": {
+          "regular": "7be155acd0b7b3758bfdd57c2808880bdc28bf974e6b453ce8b0436b04f7271e",
+          "filled": "6a390ac23b029d8cc43c0758d1364acfc6fb54007463535da2067185fd9f93cb"
+        },
+        "32": {
+          "regular": "32cc8a0371f6198db154ad27c49c52761dfd05df195a52ee104cc929fc1e0a0c",
+          "filled": "a3f1ba20f72fc1f29b23aa42e4997acec4c7c741620e25b553c371914873261e"
+        },
+        "48": {
+          "regular": "eac02a8ee8fb3b5d6969bb003f354f00c4840136b91ddf28e157376a83dbd3db",
+          "filled": "dde9e750ef344761573e76427ba1d5aa69e2a0055334a0d628bf7cde497990dd"
+        },
+        "64": {
+          "regular": "300ba7871a1032f9eae2a8edd96032672693928992a7e898994b021baeba8e6e",
+          "filled": "a36658ae2fb5238393d17c894e3832dd3769362150cbe94cdd2354789138e28c"
+        }
+      }
+    },
+    {
+      "name": "letter-i-square",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "tile",
+        "key cap"
+      ],
+      "aliases": [],
+      "componentSet": "721:163619",
+      "source": {
+        "regular": "721:163626",
+        "filled": "721:163652"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-i-square.svg",
+        "filled": "icons/filled/letter-i-square.svg"
+      },
+      "sha256": {
+        "regular": "a2d3c75f3c8b008accb6ede22ef6c2e311e6c767c54c60e54b516e0ebcdcebe9",
+        "filled": "6e4e5dbba3204d393920e61a9f426cf6d82e24156cf7a641f546cc5510f7caf7"
+      },
+      "sizes": {
+        "16": {
+          "regular": "ac8ecb87d2a9b832920d39c36f22e9d82f62461d08e14aaac5add214889b012b",
+          "filled": "7b8fba5926e663ca3e5497070eb547bbe7dcb3f6286753c5cb4b2762492b8b72"
+        },
+        "32": {
+          "regular": "8193f130fea6fb849ca7691a996aacbb23e66aa7966358b5131693cf36f3517a",
+          "filled": "e6ed978ef85dcefe1867c4c41f27490d7ca5bf17ac35e12de07062d007fe64b8"
+        },
+        "48": {
+          "regular": "3b0ee654b5fba02a76fc86a74429794b073a5ec7de3a1736eb324c49677fca26",
+          "filled": "9c2cab63720298606903c3b0c56b6522fe3dc9e6415dd490b2d9ff0bff68ccd1"
+        },
+        "64": {
+          "regular": "7e9d241ed2542709912f6d0ef2f3a8c6bb42673f57f9d1657d0ff3640f1d7f17",
+          "filled": "97f0fb42cdc421b01f2fa970b0c30a37dc821fe252673cd322f626732cef8f64"
+        }
+      }
+    },
+    {
+      "name": "letter-j",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "typography",
+        "monogram"
+      ],
+      "aliases": [],
+      "componentSet": "721:163825",
+      "source": {
+        "regular": "721:163832",
+        "filled": "721:163858"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-j.svg",
+        "filled": "icons/filled/letter-j.svg"
+      },
+      "sha256": {
+        "regular": "bd2746421094397b8c7341f1c31c96e65ab316f03a383d0a65acbd0374fe4e16",
+        "filled": "f0831efbdb4b1693b37d17b23dfde00403830492330a266c907afdad8e85fb98"
+      },
+      "sizes": {
+        "16": {
+          "regular": "cd55e68de81588d1c85c870a07027c0fec37fd075c16ec63e507f6af49023628",
+          "filled": "312ee039417bcaf9151f634d82f9d69e34234a17a339e0539ee1bc68be2aac43"
+        },
+        "32": {
+          "regular": "ddb37ec5652965190f398eaea8cc0701e1df79db38557d00b4d44dacccdaa298",
+          "filled": "2d43f05bd72742488f2ba63d4c45d3168114afef52ba6b414565dfc15e44b91c"
+        },
+        "48": {
+          "regular": "eca09906273ae09c6216ad808cd641220a1992bff9cc6f98c99521031a5d4099",
+          "filled": "b0445b8fdc5b11d683d7a2a617deeb62f3deb7355b3a24afe302e4d95b1fb86b"
+        },
+        "64": {
+          "regular": "dd975ddbddf59a8dd135eb47c1e98d08ca93f2abee01ee48a87818c26639d9e6",
+          "filled": "0e972e605a661aba3002eb189f6aad34a68bee6b5d1ed8f3877b24ea1fcbaab4"
+        }
+      }
+    },
+    {
+      "name": "letter-j-circle",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "round badge",
+        "avatar"
+      ],
+      "aliases": [],
+      "componentSet": "721:164011",
+      "source": {
+        "regular": "721:164018",
+        "filled": "721:164044"
+      },
+      "keyline": {
+        "key": "Circle",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-j-circle.svg",
+        "filled": "icons/filled/letter-j-circle.svg"
+      },
+      "sha256": {
+        "regular": "76c7b8e015d6ec08acf25c11e4e3adcfdadb75e18b8b1cad90f072db5cfa0db2",
+        "filled": "6cdfa83b2ba0f70bfea1cf43a2d98280a6044a8bf8dd7cb38461777c2afb4efa"
+      },
+      "sizes": {
+        "16": {
+          "regular": "d6e2ebb25063e4f51a76680ab2edd0ab09c72caa9d601d70eb92670b54f1ed4b",
+          "filled": "deaca5e3119502f3eca71608dd945afcd797df8adfa5824e709b17b57ba9d660"
+        },
+        "32": {
+          "regular": "6cbee8968ab0e618ec9500fe1aaba00658e307f71ddda41872ace2fc95c204ec",
+          "filled": "c3456462f0aa3c2429f98c8dbe4bbfd2b2a6917bd51e45b7556270f16acfc466"
+        },
+        "48": {
+          "regular": "059584bc737fbe7751a10ffc9a2e24ff730a4def5a0f45ad9542f57bfdc777e0",
+          "filled": "b37039742e42c26471a0294a9db6a233092f1fd84814304dda6790975ddadf84"
+        },
+        "64": {
+          "regular": "f26848f1b06eb1605d11d0c29787cad9cd2709d2d4b4e71fc63d0d9184d7fcb5",
+          "filled": "351c453fd9b907e1153d0da08f052038067ffa95c79c8c2784da5210e0e07768"
+        }
+      }
+    },
+    {
+      "name": "letter-j-square",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "tile",
+        "key cap"
+      ],
+      "aliases": [],
+      "componentSet": "721:164217",
+      "source": {
+        "regular": "721:164224",
+        "filled": "721:164250"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-j-square.svg",
+        "filled": "icons/filled/letter-j-square.svg"
+      },
+      "sha256": {
+        "regular": "207cd4214f48e8a92670eb92921068e8440758f454ed64ecda981394b18478da",
+        "filled": "c678b1cd80b6c7e08248e8b098d9ae0e9032a3d3de0dff0c1e402e327e9c3500"
+      },
+      "sizes": {
+        "16": {
+          "regular": "19fedc732cab77f64824017458dc7abaf20f3796f739de034eab60cdf3bc0997",
+          "filled": "21f3d9f39bd90171505e6981b55c4ab4213fc3fa6b7a25be5e135250e4774a19"
+        },
+        "32": {
+          "regular": "c53d189e7fc7cf5949003e719cfbc757e616ef846e268ae76e02559173b5d336",
+          "filled": "d5fedf9cefd61e4167750e960f5b53351a8da0fa3e80c00ffcdd4e1a35054a2b"
+        },
+        "48": {
+          "regular": "d2d65b8d15ca3c6d39232e65ff131cf20fa196865c4108d229f428327c7dc6cb",
+          "filled": "ef198bb154c893278009abd1e41e8b4b05b634769477d61a6f747aafa1f7de0b"
+        },
+        "64": {
+          "regular": "f89fb6a0dc38ee623853a72f061f7f5364e0c921c93aaf19ea66768cf8808224",
+          "filled": "9a3ce69a90f6ba8479ed4bb06422067d9665616cd9fbb13b27acea4c27adf77f"
+        }
+      }
+    },
+    {
+      "name": "letter-k",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "typography",
+        "monogram"
+      ],
+      "aliases": [],
+      "componentSet": "721:164423",
+      "source": {
+        "regular": "721:164430",
+        "filled": "721:164456"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-k.svg",
+        "filled": "icons/filled/letter-k.svg"
+      },
+      "sha256": {
+        "regular": "157de722c338d722b5728e29321f96faac840ce53f349fafc8dadf637dc7d772",
+        "filled": "bd897aa5a134be808f051086ebbf7cde29739673ec7b93e60bd69c2b63b941d7"
+      },
+      "sizes": {
+        "16": {
+          "regular": "498e59f1669ab789775fb0ea0bc58e4aa389ab22ac5a68654064529f09196635",
+          "filled": "7a7985e84fd24a8ddbb6d8088d10bcd0cc54f2544644ae65d85b88d95d065a7e"
+        },
+        "32": {
+          "regular": "78a1f458d32e5bfa4111cb5036b51d2ae1d260662a86aa5335db242861d36523",
+          "filled": "ded89f96d508fdb62a6c7ebc560d4f0648318291c88745128cd480e529b072b7"
+        },
+        "48": {
+          "regular": "1fbddcdc6e01cb31473830e6036de9315b6269a0bf8a2fdf2a280210f362dd20",
+          "filled": "940286fb2a01fe739bc48cf9d9bc01f6c4c64f30cbc598c32c1acc8584568d56"
+        },
+        "64": {
+          "regular": "5cac66c55738107069b811962cd72fcb6b98f22fd4ef71287f9e769ace4662e4",
+          "filled": "f305247a568e75f9efcc72e53110f05da7fb02a988e22b1dc8d93c955f74f3b9"
+        }
+      }
+    },
+    {
+      "name": "letter-k-circle",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "round badge",
+        "avatar"
+      ],
+      "aliases": [],
+      "componentSet": "721:164609",
+      "source": {
+        "regular": "721:164616",
+        "filled": "721:164642"
+      },
+      "keyline": {
+        "key": "Circle",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-k-circle.svg",
+        "filled": "icons/filled/letter-k-circle.svg"
+      },
+      "sha256": {
+        "regular": "5e24b513fe26a2c2a6987aa38fceb7d25043524224454a9577c0e2f031264c97",
+        "filled": "fffa0ccff45f02bf283c415d72d18ed667a676246499a50654e6972b34d49583"
+      },
+      "sizes": {
+        "16": {
+          "regular": "a0ccbb5533968f31e9c9fbee191d9ff837e80204cc40e566327b8652c77695a7",
+          "filled": "fcaf87d7cf381e0916309105eaeb323b7a19d770baa25784d4fdc3679f43d330"
+        },
+        "32": {
+          "regular": "2a4aab615937852ab2194595300274c87bc2eeb1c7c3852943d225e0a3432d03",
+          "filled": "d3d2105c2317c02b4455a7bbed0d3d229f0176f94cd0b24b2f39279b279d3b4a"
+        },
+        "48": {
+          "regular": "c246dba63e8ff747b752bcd482e1f0a8296459a633e3aaa9d4c40dd9b7c83c68",
+          "filled": "97786a1173fec279fbb8d595fb699c883a52d5f9fb50c5dc4bea412f3f7f06c6"
+        },
+        "64": {
+          "regular": "709aaec22d1f0c5b2e95868013d26d01c8a94c26b0bad225fc24577093165b1b",
+          "filled": "2650137c65ba98a6cda22a134b4849489bb7208915776cbea6156f751d1b4a5d"
+        }
+      }
+    },
+    {
+      "name": "letter-k-square",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "tile",
+        "key cap"
+      ],
+      "aliases": [],
+      "componentSet": "721:164815",
+      "source": {
+        "regular": "721:164822",
+        "filled": "721:164848"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-k-square.svg",
+        "filled": "icons/filled/letter-k-square.svg"
+      },
+      "sha256": {
+        "regular": "e9f7b7881e173fd4d8373997f6ec1e022f4a07b018f64cb0022fcf1d8c9971fd",
+        "filled": "32e3e2a42a2285366a0f0493bb8285bcde01eb7c6fd8d2004900d852b25f780f"
+      },
+      "sizes": {
+        "16": {
+          "regular": "5a611e84e98e8efe4265b6990efe998de64d766976395f6923127211a222d1a3",
+          "filled": "2e358d4e040bd346989d39547c9d36eb366ffa882d622680fa0d0449c59509ca"
+        },
+        "32": {
+          "regular": "50b0505efb6c56af3c1f20dda4e391bf2f1d250b3aaab7ab44e45b09c5110deb",
+          "filled": "15571205484d764381cea8aec9de63b5148a06017655a5e8a71a50db16baee64"
+        },
+        "48": {
+          "regular": "b3d63710509b0f3556f270e41af5cc5c43dbd4a19bdd67504e5136546bbcd28e",
+          "filled": "de7a770b076c5d0f8dd22f439ceb1711c62d80a67a280503968d527672146c62"
+        },
+        "64": {
+          "regular": "1e238dfa8145c28b6b1aef8b94ace35fd36371ab320a6185370ba06cf9f106a1",
+          "filled": "62d8be7a88bf821f3f4e408d50976c8cb3b22428167569c9835e0b485c78f1ae"
+        }
+      }
+    },
+    {
+      "name": "letter-l",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "typography",
+        "monogram"
+      ],
+      "aliases": [],
+      "componentSet": "721:165021",
+      "source": {
+        "regular": "721:165028",
+        "filled": "721:165054"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-l.svg",
+        "filled": "icons/filled/letter-l.svg"
+      },
+      "sha256": {
+        "regular": "54e2c0d129147be79f8a461b08c94ae1925b704ebfea4e9fc1d5a257d58d5897",
+        "filled": "0bd0f71e4a519d3a6b58f9dcaef3fab9ca1da35a9433434564d9e938e9170129"
+      },
+      "sizes": {
+        "16": {
+          "regular": "634e4ba67c7308200d05593cf4c8d89469e47e50315949f6104a41d9b78ab89a",
+          "filled": "524ad6532615f5e806d97b9ae16481722c4ca361a49d82080c6c77e33f32f402"
+        },
+        "32": {
+          "regular": "bac0abb3a4103c56de843339b9ba6e272bce288a8d37b2321f9ab2d5ec5739fc",
+          "filled": "ec001ee058ee715a1b845aa02171a58d4031a255544ff3a2830b0545b51007c9"
+        },
+        "48": {
+          "regular": "ef49d5612962ef3145df67dd2e6bae693788d3929a06e3e28325f65eaec37d2e",
+          "filled": "c9f0405b67c10118a445da50fba1c9dc95b718baf6d396efe50742c185c24f3d"
+        },
+        "64": {
+          "regular": "3b9c1f006909986ec099c21ed5cddc108001c6f1f0c01aaf9ea3f7956ed485d8",
+          "filled": "25f266c0229293bb7fd19b1d749e061939e198f9094cf75ac914a6606bcab5cf"
+        }
+      }
+    },
+    {
+      "name": "letter-l-circle",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "round badge",
+        "avatar"
+      ],
+      "aliases": [],
+      "componentSet": "721:165207",
+      "source": {
+        "regular": "721:165214",
+        "filled": "721:165240"
+      },
+      "keyline": {
+        "key": "Circle",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-l-circle.svg",
+        "filled": "icons/filled/letter-l-circle.svg"
+      },
+      "sha256": {
+        "regular": "35537ba62f638dac8ca9649e2094e12f98464b8bed17a04a281557366a5401f2",
+        "filled": "f73cd162ed7b561594638b5e9323f4f94ace637866217e0ce10661c265f26518"
+      },
+      "sizes": {
+        "16": {
+          "regular": "56e3da631461c5dbb376c212993368d68e150bd91073f1612bc3e0698af405f0",
+          "filled": "afc804109d8175ae6e18ee5c34b5e6cb9f8b6b67cd17aba3498c4460711b3c01"
+        },
+        "32": {
+          "regular": "c79c71bfa6419abac06d74f3f909a7a9225df15cea8336e2421138164def450e",
+          "filled": "32582e01659ea1811f5d080b8211d7481b5c25668eaa608d928442c1432458c7"
+        },
+        "48": {
+          "regular": "ea424b0eefe0b157ad5f0c21eaebab97dbc22a7bb0e0481c860b78ccf522119c",
+          "filled": "7d88fa5532c1b9877be4f1685742689711cc60d56dc0a1a235d6b4b5123f7f09"
+        },
+        "64": {
+          "regular": "df19dfd086636ba54803ac5022e83730d2ccc24dff389b9a0696838b0de8b06a",
+          "filled": "475131a459b189036f8aaedf958f9c26b4d3786fcb76d6b52e252433e0b0e933"
+        }
+      }
+    },
+    {
+      "name": "letter-l-square",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "tile",
+        "key cap"
+      ],
+      "aliases": [],
+      "componentSet": "721:165413",
+      "source": {
+        "regular": "721:165420",
+        "filled": "721:165446"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-l-square.svg",
+        "filled": "icons/filled/letter-l-square.svg"
+      },
+      "sha256": {
+        "regular": "cb11ada170c3d69e2c24dbd20be7e3a2126680098396fe24fda662158fecfb9a",
+        "filled": "b000fd811645ac68f8a1001e4991bcc0f90413493ec252d84abd078815e45271"
+      },
+      "sizes": {
+        "16": {
+          "regular": "565435e37e320489b34f4219940e572fa03a31d8687d679938e999e359ae3621",
+          "filled": "4a4e8e9a33a19f1a65ccd527e685bf48eaad881d80afbecb24274c4a672e25b7"
+        },
+        "32": {
+          "regular": "6cb4a987ff32d79bef5de93ce6a357a88cbe5cbdb57b8faceee0ec276a09c205",
+          "filled": "a96dbd80eaebd98e1903d8208577429e223fa6064d85a51e1f7cfbb867691a45"
+        },
+        "48": {
+          "regular": "0c4502b37afd519400393a4a5cc4a925e828590a7db1ccf3ca7e03ca552dd1b4",
+          "filled": "316ea4e4bf499a373bcad10af52447de7d37623533df01a25b18e7bab4f40935"
+        },
+        "64": {
+          "regular": "633808a440c06bc0d57e0918615e01dbab52fe4b185d910c9824f7bfb40db497",
+          "filled": "e4b835b8cf3755fd0b64d5057cf83dae4b1abf6447cc1f84053873ef021871a7"
+        }
+      }
+    },
+    {
+      "name": "letter-m",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "typography",
+        "monogram"
+      ],
+      "aliases": [],
+      "componentSet": "721:165619",
+      "source": {
+        "regular": "721:165626",
+        "filled": "721:165652"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-m.svg",
+        "filled": "icons/filled/letter-m.svg"
+      },
+      "sha256": {
+        "regular": "bcc3181ea2021ef5ea003898d95b54c5b4231d9ffe7d7832a3c6c2349044de9e",
+        "filled": "52fcec08c0054034d6d71268bd8371949b95866c588f53eaa48038112853aa83"
+      },
+      "sizes": {
+        "16": {
+          "regular": "fc4527ebaadd4e4b0f24aa070cd01d1c2492d129a7392616578d1ee38cb028a4",
+          "filled": "33d9dc7282efe7d1fb624dc2e2b192705af040485c68c6d0279344b4713e7c1a"
+        },
+        "32": {
+          "regular": "8c6e5bc35d28442d30d8dd23af4e0fc772a3028a485a8975d6c99d8fabbd238c",
+          "filled": "188c9680c2c11bbf75df922a781ed0e1c15822e7308fc99c0d94854fd101d1e4"
+        },
+        "48": {
+          "regular": "2ca220cae7275bd2f512116f7bd7973da36d22a44b679f3cb3631b14ffc28360",
+          "filled": "ca09c1f1f429f89283f8c9eab1f49d4881733c6e5ffd79ac4c836285655a77cc"
+        },
+        "64": {
+          "regular": "dbf20cdea8d3a5e5680996989f62d0371d3a055b23f320bd6001354c71c3c1b5",
+          "filled": "3a37f6181abf1f42485d7b9bb157ca12fef7636f120a6f54aa3f8fe07604a2d5"
+        }
+      }
+    },
+    {
+      "name": "letter-m-circle",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "round badge",
+        "avatar"
+      ],
+      "aliases": [],
+      "componentSet": "721:165805",
+      "source": {
+        "regular": "721:165812",
+        "filled": "721:165838"
+      },
+      "keyline": {
+        "key": "Circle",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-m-circle.svg",
+        "filled": "icons/filled/letter-m-circle.svg"
+      },
+      "sha256": {
+        "regular": "fd1ab835639d8ce622b3a83f29297faa4ec77398af2ed6841bf008fe29ed59ef",
+        "filled": "720153d59ed9eb67660d315690556297ecc1333a06d11310bfc19d1b47108132"
+      },
+      "sizes": {
+        "16": {
+          "regular": "9c842efb9633906cefb94c736137cb66250cdf734f841fef48bcf21bfbe0ca5c",
+          "filled": "6ae9e4bcbe8894f1bc5d167d14d1fce8628e4f62888e10d5d24818d59f1ac4fe"
+        },
+        "32": {
+          "regular": "b5bcdd2c7db6d15473b71af5c176f04cd0b09360711180d7989f3f6a81678f68",
+          "filled": "798df9494c7b492c188aad99bc7728ddfbb0bec0a8d5c6a92afaed966fc64a2e"
+        },
+        "48": {
+          "regular": "204982411479abcf79af35a165e779b364d5664be18f509723dfe3eb0af2b51a",
+          "filled": "68c53581b49daf229604023746411fa443de68cc85be8071e188b45061f256a4"
+        },
+        "64": {
+          "regular": "70b1d09d589cc20cf4a1600a7be40712fabee35831d319a5066b1683258a4be0",
+          "filled": "94210bab0a59ac1c036745fb6e9dd58162313559efa88f67ab1bad81fcdf93f0"
+        }
+      }
+    },
+    {
+      "name": "letter-m-square",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "tile",
+        "key cap"
+      ],
+      "aliases": [],
+      "componentSet": "721:166011",
+      "source": {
+        "regular": "721:166018",
+        "filled": "721:166044"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-m-square.svg",
+        "filled": "icons/filled/letter-m-square.svg"
+      },
+      "sha256": {
+        "regular": "e1b791c0a25b0b61ace8271e3188d5cce9ebca1f77e0140b46eadac20f33b6b3",
+        "filled": "7fb3689082cd6700b65949d3d8773486e883dd85205837d628ab7c9f82ccbbdc"
+      },
+      "sizes": {
+        "16": {
+          "regular": "36b4cf9c3fd9c9f80b56057f77e5668e9acd774880dcbd85b5efc471b15f475d",
+          "filled": "4b746ee2f23327dec5fc02c87df3333e7878b0d2c982e0b7cc80321979ad9a97"
+        },
+        "32": {
+          "regular": "eb819ac87a013acf7fca5f1deb015102216b1d497c3b6fc5f08d62ef106f5def",
+          "filled": "f7c63009bdcc9da4c688abe85960b3494b06e13cb8b157ed39725e36234704b9"
+        },
+        "48": {
+          "regular": "c5577a7c9e453be8bfab2d9d2f860ef858dd5ddeccde517d83ed31d49304d29f",
+          "filled": "e4ae169f9ba65362a8ed328710eba962b5d28aec7196a2eb3e543ccaa6cd4fda"
+        },
+        "64": {
+          "regular": "05021bfd0c2a511281c6539191eafb2037a18add4741d2ccf02b23a11b9f4f27",
+          "filled": "318371834ceb99eda311683004d52e5ff30fbb314cf5299200f5227c18beca7e"
+        }
+      }
+    },
+    {
+      "name": "letter-n",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "typography",
+        "monogram"
+      ],
+      "aliases": [],
+      "componentSet": "721:166217",
+      "source": {
+        "regular": "721:166224",
+        "filled": "721:166250"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-n.svg",
+        "filled": "icons/filled/letter-n.svg"
+      },
+      "sha256": {
+        "regular": "a226ebbc64a26afb4ca9ec04883314b2bb9fefc95e184ceb6463cc1fefd25819",
+        "filled": "b78a6807db5d67391b73871d34bdcd660f06d29df123dcb61594d2c50dacacc6"
+      },
+      "sizes": {
+        "16": {
+          "regular": "95093c4d28b591e444e54c12a5dbdbccf29612ce586f33aed1074a75356abbb6",
+          "filled": "9b912ea7d69738af7d1af0cb937234c2f771f6c9cd62fc6e36bd6a99b98a3a46"
+        },
+        "32": {
+          "regular": "894488e09f61b1cc4de506b135d29321ed00b2e0bd512db9d4f6377cb0229da6",
+          "filled": "e8f9dead688f39874b11637a62ded910a531d72ffe1eb16f3bb7e839c6b29377"
+        },
+        "48": {
+          "regular": "84720c6cfc558ed62cc516b9fdb7e715441c6e47b0d584b17b4f8a615b45b9db",
+          "filled": "d884828669518cfe7278c803783ac7a45e5695ce2669b444533edefb4f64bd0c"
+        },
+        "64": {
+          "regular": "4ed252d513358bb6b8622add894993e7afd48a362afbfd386406b124c148ed1f",
+          "filled": "3c88fdf523e21c25917ea77896dc2146a781f911a5ee22bdedfa794e0cbf17d7"
+        }
+      }
+    },
+    {
+      "name": "letter-n-circle",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "round badge",
+        "avatar"
+      ],
+      "aliases": [],
+      "componentSet": "721:166403",
+      "source": {
+        "regular": "721:166410",
+        "filled": "721:166436"
+      },
+      "keyline": {
+        "key": "Circle",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-n-circle.svg",
+        "filled": "icons/filled/letter-n-circle.svg"
+      },
+      "sha256": {
+        "regular": "1a04ba7838eb8bbebe74650c6db5c5fde1c5cae7d3b87c341486c644a13f8d3d",
+        "filled": "2f269019a2d351337c5d5de9456066a215a30ba46330486142e60ba44ea86a82"
+      },
+      "sizes": {
+        "16": {
+          "regular": "1ae7f326eecba3f1b42f21f3e2a43545a82d161dd966dbb0af21ff9887ca1793",
+          "filled": "8f762d981f4afb25537fa69782bd38accda6a3e42ab66fed7f443b634fe8aa30"
+        },
+        "32": {
+          "regular": "942cccd3d78ade681b116809cd24de34784d63455d8a0a543ca5d981e8d167f3",
+          "filled": "e45e456bf4f54f98eeabec6f547a319f8d0646322cfa6af55369803590178837"
+        },
+        "48": {
+          "regular": "15a73443d4ea84e1e4199c00cff1351772a206daefee7ac68768866efd1b4919",
+          "filled": "ff72ed64d57563544f11a9747c6788a1ce3be5075156e70e68ef45f8520da2bb"
+        },
+        "64": {
+          "regular": "6edfecc21b4925210795fc0228a6cea018f239a2334d0fa2faaa7349795c5301",
+          "filled": "988a0bf4e50434927d13a7e9a56812660b03c6895ec9779fc2097e20857734bb"
+        }
+      }
+    },
+    {
+      "name": "letter-n-square",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "tile",
+        "key cap"
+      ],
+      "aliases": [],
+      "componentSet": "721:166609",
+      "source": {
+        "regular": "721:166616",
+        "filled": "721:166642"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-n-square.svg",
+        "filled": "icons/filled/letter-n-square.svg"
+      },
+      "sha256": {
+        "regular": "7e920cf0d93a1ccd72c5208433a336a1dd8cad3ea16d05af74e25411106ec487",
+        "filled": "f6309e692a68c3e583f3e33e67147d7bceaab4023f72a2b759652f6584013530"
+      },
+      "sizes": {
+        "16": {
+          "regular": "1f92ab7c2b12f7ca0a557c49ad11bc90e1118aafc24162f909ff4d2960fc35f9",
+          "filled": "1b6c9c2bb84a24a225e39f23b0f913e11f7351efba80673df74fb9d6c5ef7c21"
+        },
+        "32": {
+          "regular": "b1ee2021d98f5075a92730c451cac230e0e0575c878dade33f04acacdffeebf2",
+          "filled": "f9d948c51f3dfb71de57eef4643104ee92a9f8842e0980fa3dfb4c2318a9054d"
+        },
+        "48": {
+          "regular": "b4e2482dc18972320222cc360b2ee42d5f57724e810416e19be4ff41d93341be",
+          "filled": "fab3601e59a3f0ecd14dcadf1672520059528ea23ddb9f8416350bf72cc792b6"
+        },
+        "64": {
+          "regular": "d59473e8a86dfa51e7154093e52a6f88107e2c08b0c50940aa6c5433367ee146",
+          "filled": "1e0e1bb1c9bb5aa2dc69f49c5cf27113860bbf9096b96fb8c5340f0588492c7c"
+        }
+      }
+    },
+    {
+      "name": "letter-o",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "typography",
+        "monogram"
+      ],
+      "aliases": [],
+      "componentSet": "721:166815",
+      "source": {
+        "regular": "721:166822",
+        "filled": "721:166848"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-o.svg",
+        "filled": "icons/filled/letter-o.svg"
+      },
+      "sha256": {
+        "regular": "94d6eab47894fce91f6abdf93bd356e741583f0533ec24b60bb328b03de74433",
+        "filled": "e6e593e28720bf8fb43a9787525bbdc36828b90c19a9478a23ee5d7a6ecaddc1"
+      },
+      "sizes": {
+        "16": {
+          "regular": "ea6dc4f991fab5fa89f2f4ce9d1ebd1faaaca82d83551e43220adb0181efb1e9",
+          "filled": "23e09b4a4fd9466c71e64ca042a49bdba7533f85b59c8b4a2a34017f497dd755"
+        },
+        "32": {
+          "regular": "1783be6d5f1ae4f0a8981d4d4f2a80c0ebd46f33e0d69e0368e8a1c7df20426f",
+          "filled": "b0db97a84f4f68b05d3a035f91c5ee8ab93920a9866752a39f5806c51a30405b"
+        },
+        "48": {
+          "regular": "111fe10cf68339115624e5fd5adbd18451560d0a5fb6f5e65d375368b932ae71",
+          "filled": "ce09b3f644b9e152c1b39c3a2c41a9b173ddcbdbad0b4ce0a5b61b35b0cf9286"
+        },
+        "64": {
+          "regular": "d1e7502db7649cc726e644d52e7485fb43873703af66068f3d0361180304a449",
+          "filled": "29f6e2681c010ef47788bb4193bde7279a1afd8c479a3000eef2924afc89377b"
+        }
+      }
+    },
+    {
+      "name": "letter-o-circle",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "round badge",
+        "avatar"
+      ],
+      "aliases": [],
+      "componentSet": "721:167001",
+      "source": {
+        "regular": "721:167008",
+        "filled": "721:167034"
+      },
+      "keyline": {
+        "key": "Circle",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-o-circle.svg",
+        "filled": "icons/filled/letter-o-circle.svg"
+      },
+      "sha256": {
+        "regular": "ea897a7dd7324e08b2509f1a004094073c21b87486ecb840ea495a9d778f491a",
+        "filled": "e343d1dc89703bf5a045dea8477eef6137343589df653ba1866c56a0e5432e23"
+      },
+      "sizes": {
+        "16": {
+          "regular": "5bfcb3e89c1077a8520235e622b92594444762023d606808be275bd1242095d9",
+          "filled": "3fbf492479feebfea0c98f78bb97ef44099fd74ad3ba60040711ebddda4e1b20"
+        },
+        "32": {
+          "regular": "bc693c1eda505eb80db231a048ff67f0edd312325d622d5bd13490c95da57143",
+          "filled": "34a81a157cbdb9d43c9921e2db12bc8185efd6f2051d5fc10aa6bfa4e9884dd6"
+        },
+        "48": {
+          "regular": "84faefc0763b1f01059086d965086b2b7f965703164d6d09ab1646bc35697398",
+          "filled": "190576ca796e330d0264868ee71890e9332a8d4f323576ed1cb8b52f2f0d2c40"
+        },
+        "64": {
+          "regular": "8de0b824e587b1419b638a2c80cd0a305893d877de2c12211da87be459600401",
+          "filled": "4ab99fa59b32e39167abefadd0a83a2fdc5f98c0f46c87cec93695a94e6dad61"
+        }
+      }
+    },
+    {
+      "name": "letter-o-square",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "tile",
+        "key cap"
+      ],
+      "aliases": [],
+      "componentSet": "721:167207",
+      "source": {
+        "regular": "721:167214",
+        "filled": "721:167240"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-o-square.svg",
+        "filled": "icons/filled/letter-o-square.svg"
+      },
+      "sha256": {
+        "regular": "570fcf55a54bbedc5e74df03870f17282a6b9f7ce6f9c34dd10ea6e9e944c11b",
+        "filled": "0dfbfa908dffbf095f5d514f75483f9d7db43caf17e1b92e010ade5a35e0aa54"
+      },
+      "sizes": {
+        "16": {
+          "regular": "f6df45135d14b4b06a972027047ec894f8aa5af0050ddb8d1987bbc5b32f0084",
+          "filled": "5ff596c80e365f8771005eaf079053f30c158102811fe9bbfb1de51ecfcb92e1"
+        },
+        "32": {
+          "regular": "ae8786d318451de45b3d79ff61fa0d55362643361eaf4894a6ee377e94193ded",
+          "filled": "d09934a801ff90db9ddf4808ca81c6293ec0c1e2af47abd23e8d6212d2a97128"
+        },
+        "48": {
+          "regular": "7e812531aeb382e18f8d5c4ac0dda45e855242d000fafdb6632966bceed1d089",
+          "filled": "f8865af007e2ba3ac1276d349daf8e91b5c2510a57785f0ccbdb4633f87394e4"
+        },
+        "64": {
+          "regular": "d92148f60a0f0242e7fcd98b82b48a6ce4c623cd19d5ab754cef5f83943e3642",
+          "filled": "a5fac5843662314ea56a54d11c751927cd701e48e4b465e7fb904108d3d95213"
+        }
+      }
+    },
+    {
+      "name": "letter-p",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "typography",
+        "monogram"
+      ],
+      "aliases": [],
+      "componentSet": "721:167413",
+      "source": {
+        "regular": "721:167420",
+        "filled": "721:167446"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-p.svg",
+        "filled": "icons/filled/letter-p.svg"
+      },
+      "sha256": {
+        "regular": "877d5619cced650d1b5032be9f7916ad517ff1121de50ae86fa89396b6369624",
+        "filled": "a97641130b0d341bf1b33c82392e21fa36625749f68faab2889dfb6a141968ba"
+      },
+      "sizes": {
+        "16": {
+          "regular": "5c4ed0ac462545fd8383d74cfe3e0d8b70f7f6f40a7bda5f5156e3a6548ff5b7",
+          "filled": "175608d8f840c5ef2fac9b54bd4a9fbc61fcba686eacc9f15cc2660183567022"
+        },
+        "32": {
+          "regular": "d8b64e5e8e0746843fb22b0a6511d299b9f0095d6b0054acbc00e47a1d475b1b",
+          "filled": "696ba5b7c87b4cf229569d780f05089e4a3d38fdefa29e86954edc94916db4c8"
+        },
+        "48": {
+          "regular": "b1d8965691cb052fe65610c687ef5458566c8de3e44c58867764858352eabef8",
+          "filled": "d45efd4ed349fabdc41e7bfdb798d5ae96234feab2b62925f9254e34549d3cee"
+        },
+        "64": {
+          "regular": "695917325a0cb95df47e50426b46451afbf7027cf5803ef7504dad7d59f0bd11",
+          "filled": "864eb11826cb9deb46c719ebfb8cb4126089075fd7068e1d9704053ab6ddaa24"
+        }
+      }
+    },
+    {
+      "name": "letter-p-circle",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "round badge",
+        "avatar"
+      ],
+      "aliases": [],
+      "componentSet": "721:167599",
+      "source": {
+        "regular": "721:167606",
+        "filled": "721:167632"
+      },
+      "keyline": {
+        "key": "Circle",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-p-circle.svg",
+        "filled": "icons/filled/letter-p-circle.svg"
+      },
+      "sha256": {
+        "regular": "745a32bc33928f2f5abfc5676a4092d7f989f7ba97830a36806b8d189e666207",
+        "filled": "b9f8ae80d8cbcd8028d548669db6123b6c43d8110c4bcc2e50469e2b4797b47f"
+      },
+      "sizes": {
+        "16": {
+          "regular": "1be878f0636c6f7011915cae730bdd03d1942dac2263cd8a977632f5f7f1c075",
+          "filled": "e57085a9252b52a7394245aa23315d2eba35d0e4764d976e148215c434e9027d"
+        },
+        "32": {
+          "regular": "2c47471d4f3bdfca544deba5c8b91621f8b0ff2c250b4323f29060012b0f20b9",
+          "filled": "bc6fc42b0aeec688780cba9fca2f8dc80b0570848f9a7a3b7055f21d1fca8373"
+        },
+        "48": {
+          "regular": "0c657bc7b6232be1089f42b43fd00fe61db4de47c15448a9e26645ad191cf1db",
+          "filled": "757c4672c627dd2896bec2b642de8c19df03bdf430459244d550769ffa087e75"
+        },
+        "64": {
+          "regular": "a66a14583aabda9183ff99833bb809b22ebc690862b21e6948cd3396162638d0",
+          "filled": "f882ec6bdf96a68c96c793c81b3be27f446a1309402ff435764a8d759f666ac8"
+        }
+      }
+    },
+    {
+      "name": "letter-p-square",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "tile",
+        "key cap"
+      ],
+      "aliases": [],
+      "componentSet": "721:167805",
+      "source": {
+        "regular": "721:167812",
+        "filled": "721:167838"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-p-square.svg",
+        "filled": "icons/filled/letter-p-square.svg"
+      },
+      "sha256": {
+        "regular": "3418763fafbfe2585d0f0608236d48886be0dc463f8d9b3037b69bdfd4cabed7",
+        "filled": "724be748fdd24bce3902d6faabf50f9ae4d7d23745f34760f2601a9f073d691c"
+      },
+      "sizes": {
+        "16": {
+          "regular": "9eade4b589ed5eb55218163709819c4cf1999da48c94afd548ca263e860876f2",
+          "filled": "9b6581bccdbc16c56b367dbb2bc0104d6600653318f857f470772cc8f3123688"
+        },
+        "32": {
+          "regular": "84ddbdff830f270acecb57d0362f251e3ab56a14cef707a27ae4c63ac21cfce0",
+          "filled": "aa6890592bdef89be018ab87c411cc1268d4a62c67d40f2f5d9d5901cd68be3e"
+        },
+        "48": {
+          "regular": "617c0562b47ad217fec2cd3a093d852104eb63c27ac4682325388216253b1d9e",
+          "filled": "dc5079b5ba15f4a639687f30a7232ad89314ea9bdfa3f6f9671bc8e78c8e6992"
+        },
+        "64": {
+          "regular": "d5d6a65a056763a1de4c4f29cfb1df9284c6ce07abf182d2339322064dc02d1b",
+          "filled": "b96243b2fa5ebdf4bee47a60d8426d74c21852ecbf821a157b495be6a01a14c9"
+        }
+      }
+    },
+    {
+      "name": "letter-q",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "typography",
+        "monogram"
+      ],
+      "aliases": [],
+      "componentSet": "721:168011",
+      "source": {
+        "regular": "721:168018",
+        "filled": "721:168044"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-q.svg",
+        "filled": "icons/filled/letter-q.svg"
+      },
+      "sha256": {
+        "regular": "1ce199b68174171312ab9920712b6d2334848a875aec8dffd67c2f82aca9a128",
+        "filled": "c0bb6ed92af0795cf9c5a5b544870a66597f6e62d8b195e76db650ca51dd6803"
+      },
+      "sizes": {
+        "16": {
+          "regular": "b680c90b769da8153dbb3d94d3ae4bdd8bdfa5427e63bfae079192f466c07f0f",
+          "filled": "2dabdfb99ea4ff654519c4f213825ef903d4764a6c5cdc0a55f0117fc9c0da1d"
+        },
+        "32": {
+          "regular": "8a96869b123d4a5917534d06a1fdd06ccbf84d6619d3789d46c55432d2df3468",
+          "filled": "af903ab3ce9093d634b34f1e586492765f6d10f9a6263a8eff826d0a96406e31"
+        },
+        "48": {
+          "regular": "c2b893861053748ff1fceee0c0daf83a1a07d78e6e19fed85677f919d99c7a62",
+          "filled": "119ae079173a721ad8ee75d350d7ccca88386b914e72e78b03836abbdff1779c"
+        },
+        "64": {
+          "regular": "f88d9281ea42ecfec61a99b5c9018734ccf2158d826294714bf49bfe930c526c",
+          "filled": "be1a999a7fb270208da60c37d653c4bd9a1f01944433bc40f456fec2d74db3c9"
+        }
+      }
+    },
+    {
+      "name": "letter-q-circle",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "round badge",
+        "avatar"
+      ],
+      "aliases": [],
+      "componentSet": "721:168197",
+      "source": {
+        "regular": "721:168204",
+        "filled": "721:168230"
+      },
+      "keyline": {
+        "key": "Circle",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-q-circle.svg",
+        "filled": "icons/filled/letter-q-circle.svg"
+      },
+      "sha256": {
+        "regular": "93ed6fdf1b3a65887589d85bc659a49613628dab7d546e68afb329243fa08863",
+        "filled": "a8724e602a7ac36172c8a84d87b24b0f774dede9783f720a7d6fd645bdb59a90"
+      },
+      "sizes": {
+        "16": {
+          "regular": "7fadc8d691039c1d7b9c69985ff699420ec3f104682329deef8414bcfa46020b",
+          "filled": "d742cd8796fad8892a9e951fd5d5021d6a2bed4f8c0cf2c66782085b567c8ce2"
+        },
+        "32": {
+          "regular": "d85c21afa7e24b03014dca4a5061df4e0b8e9e0c85cce8703bc396f257eb8303",
+          "filled": "6e5c600d81fd0a2dc065a8b00129ebe0ea4fa0a002113e672da76b1dd5ca65bd"
+        },
+        "48": {
+          "regular": "7aa30935d4383adc51c19076effd34e7eae0116b7dc946ab095f85fcbe772598",
+          "filled": "2e15214e2109f0fcdee97e01b387debde09b1f02c2edbfe20b73e9c4c4e4a929"
+        },
+        "64": {
+          "regular": "181ca8c8b2d41d803fda8744edb8796f4b37e7eb1c21824c9df7edcb8009743e",
+          "filled": "2fa0693d84e291b67e89b4a18572f6010c2b754deced7d98348f58e21174bc82"
+        }
+      }
+    },
+    {
+      "name": "letter-q-square",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "tile",
+        "key cap"
+      ],
+      "aliases": [],
+      "componentSet": "721:168403",
+      "source": {
+        "regular": "721:168410",
+        "filled": "721:168436"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-q-square.svg",
+        "filled": "icons/filled/letter-q-square.svg"
+      },
+      "sha256": {
+        "regular": "a82375a2953b6482ba73a2c9720a61fc75a47bc951be549d41bf34c136ebc824",
+        "filled": "343f61072531a57fea58c17038057aa7f67e28c6f36bee6147a947351efad7df"
+      },
+      "sizes": {
+        "16": {
+          "regular": "405228250b00d95a494d730756998702562317a400adf3e527ae3cf1b0577014",
+          "filled": "c031d4e2fce088eb61222124d8249b36f10d2e12df5d83607f7ac876e0057a98"
+        },
+        "32": {
+          "regular": "2d0f48689f053108f86fdb415497687baf8c0a51a747bb7e9ea1a99a72c8981b",
+          "filled": "3e5ac3959db109ac110ac206413af25c8f79091af43ca1733babcd6301803628"
+        },
+        "48": {
+          "regular": "ea7b36b55939fb2e98ac19000d7e2bfeb09b852039282b80dc0238a7a8839123",
+          "filled": "b6e2d66e7e5f21718fa4c6b11a387aa62378b3817a18720eaeffe0e1b2951f36"
+        },
+        "64": {
+          "regular": "31ef3433bf642b82f38501f52f3297c024801924caf9fa88ae19c74fad5409a0",
+          "filled": "64cc71d033bbbae845bd8f8dbf706f2c7e4574bb5026df5306023b5c6120814d"
+        }
+      }
+    },
+    {
+      "name": "letter-r",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "typography",
+        "monogram"
+      ],
+      "aliases": [],
+      "componentSet": "721:168609",
+      "source": {
+        "regular": "721:168616",
+        "filled": "721:168642"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-r.svg",
+        "filled": "icons/filled/letter-r.svg"
+      },
+      "sha256": {
+        "regular": "7d6eb1e4156d369223b0d87a7bb64184bb20e417bca48e24be53bf2924afd943",
+        "filled": "022d7cec45266abeb4a2b31992cb9c9a2030c5793f6c27b50b867ed787e6f192"
+      },
+      "sizes": {
+        "16": {
+          "regular": "2d4910095235d335f02c44693f972eef802f6b03589487a0ab9f8a7a0c3062ff",
+          "filled": "87c6dfd83c8468f6cb9a62856ac1bcf68f05a14ffc064870500ea9ba7ae61fe5"
+        },
+        "32": {
+          "regular": "2b3a098f2cebe37d552fc6337d7b4e61da34a99907a8be4b242bbd94d27f49e9",
+          "filled": "aff5fe0ff185ca8ca37eca7e5d53ebcaef89a230c833e04e1decf9b36e7e9e70"
+        },
+        "48": {
+          "regular": "e0449ce4ce487f395bf233c352e4a81351a8cfb537b6882d392eb34bfaa78d9e",
+          "filled": "d42d42d2e93fead67e836b282c660a56d87494dcb6b5501dab2af4dc66b5be08"
+        },
+        "64": {
+          "regular": "cd69a35c18a0706c02a75b66fc0ec9310436bc7a1f69b4a75fc35dc17217ac93",
+          "filled": "b9e1abb02b4f7d4b6a8e873d13abb58e85f1d0be086480e07da3fea28db1637e"
+        }
+      }
+    },
+    {
+      "name": "letter-r-circle",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "round badge",
+        "avatar"
+      ],
+      "aliases": [],
+      "componentSet": "721:168795",
+      "source": {
+        "regular": "721:168802",
+        "filled": "721:168828"
+      },
+      "keyline": {
+        "key": "Circle",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-r-circle.svg",
+        "filled": "icons/filled/letter-r-circle.svg"
+      },
+      "sha256": {
+        "regular": "b63252401cc2fa7664d1dd1b57010762a7f9122d057c59dbde100461c53fdc71",
+        "filled": "6fc059a5f2295fa008c466c56b3ddcc97f1b7f89b5063fec57f45811d1ac0865"
+      },
+      "sizes": {
+        "16": {
+          "regular": "f9d8d8e6f17fde6c4d1db00c34335d380a919565a9b96cae49533151a02e12cb",
+          "filled": "fcca86693cc12b319da66ae2650e1527dba745a3f265fc9138bbc8c831877098"
+        },
+        "32": {
+          "regular": "4f1daddf410310305c39e45a4c8fa1d1f68a323fe74ca4a10371384197e67bfa",
+          "filled": "403d35bf87ece50ceae36e0f5e337246025465776fa1bd49c6744cbed4a642f9"
+        },
+        "48": {
+          "regular": "a045bbef3ea38eac5a56f49a0b751e439f08b2aa80db6d500c4ca5070fff0dbd",
+          "filled": "c59da125dcd4be279f54c2e75a3e5945001ae5cddd8a596b1e6de313f2e46113"
+        },
+        "64": {
+          "regular": "f5680a321cbbcea6935b9e0a3a4f2141947bbf41bd6ca372fb3b854e8218796d",
+          "filled": "ff3f575d260bc3da6a99ee7ed92b046b13b7fbc7955cd2883bb180fefa0b80c8"
+        }
+      }
+    },
+    {
+      "name": "letter-r-square",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "tile",
+        "key cap"
+      ],
+      "aliases": [],
+      "componentSet": "721:169001",
+      "source": {
+        "regular": "721:169008",
+        "filled": "721:169034"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-r-square.svg",
+        "filled": "icons/filled/letter-r-square.svg"
+      },
+      "sha256": {
+        "regular": "a7d72cef4084ca3e1069816d5f2a4c6c32d270ede85cd8debc8d4ecce6879680",
+        "filled": "a268f25b57a7320d9676c2329604ce621fefc63c70a9130954a56b3c3c07402b"
+      },
+      "sizes": {
+        "16": {
+          "regular": "f7ef366cdeb0aefc17953824b0e9c1b0b967ffe772f63df49030eea86bca4ae0",
+          "filled": "fff46701e8537901b7e2430d92a92212ae6667cb9442677f4ecbcd367ba8f73b"
+        },
+        "32": {
+          "regular": "05649ae01893246d72212da115f6e0b972fc25fdbcd1e688d2e1df9ddee18cc0",
+          "filled": "756c01ab6529569f9369f185ac356ebd0d33321070684bf097dd3e729a3f0eb4"
+        },
+        "48": {
+          "regular": "87e02ad61f74e65d0189814ade876432442bc37e728b1a5562eeeb741a305dbc",
+          "filled": "ce9e3c3e5b961e152405132f70e06ed91bbf89c105bd55b6458eedb79e0f4b82"
+        },
+        "64": {
+          "regular": "9e1d952a0dcc32fc3621c58898be28f78159d114f6b0e707c68177aa224e355c",
+          "filled": "14590bbabc537205f56c386ad1c4a9a2ccb11dad7ad7ddc34c8f61d7a911fde4"
+        }
+      }
+    },
+    {
+      "name": "letter-s",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "typography",
+        "monogram"
+      ],
+      "aliases": [],
+      "componentSet": "721:169207",
+      "source": {
+        "regular": "721:169214",
+        "filled": "721:169240"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-s.svg",
+        "filled": "icons/filled/letter-s.svg"
+      },
+      "sha256": {
+        "regular": "7323452e28450c6bf6758d8bf1511d50279503088843cee5404692265395a16c",
+        "filled": "9ccc5115b3f1aa10bc284ee8c06394e51cf7629e2906816e69a97995247d88a2"
+      },
+      "sizes": {
+        "16": {
+          "regular": "23b3ccd7558e0a6310b779bf6798be1383316021fe19534f9f809d18669ed492",
+          "filled": "2ed35f274753d2cd476ff34a5b0f5b12e3b4ae1385fda1721aab2464eed8ce77"
+        },
+        "32": {
+          "regular": "409fc36ec4d2f4d2e88b8ad319b2b7a2885b00b71825014c911f60cd3fe3641e",
+          "filled": "c259a7e2c3758ae561ce62eca7f230bcdebbb43c22f1b758c683dd6c1000a0c3"
+        },
+        "48": {
+          "regular": "309bf25acde741f5eacdb66e41c2ccb392cb26e5e17c7a8a4658aa16066364d1",
+          "filled": "d3651b2b018474c4bb89ea6169d6b0b1f0141f478aedb82fc4d3d11fb0a4d932"
+        },
+        "64": {
+          "regular": "3663cb3f61e378e7a1ede2f4297b22d52de82b78e9f87eac84cfc65022b1dfd1",
+          "filled": "5cd2503a8d92c610a06d6bf95c5b6ed7bf986de1f16dbd4306b25ce808a8fd91"
+        }
+      }
+    },
+    {
+      "name": "letter-s-circle",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "round badge",
+        "avatar"
+      ],
+      "aliases": [],
+      "componentSet": "721:169393",
+      "source": {
+        "regular": "721:169400",
+        "filled": "721:169426"
+      },
+      "keyline": {
+        "key": "Circle",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-s-circle.svg",
+        "filled": "icons/filled/letter-s-circle.svg"
+      },
+      "sha256": {
+        "regular": "52db7390fc5b9318cec8d3611b3e6448345f1ee316dae28c1dc776854b735baa",
+        "filled": "d2b293e3098d6ecc456e283d785f3feb5319060f964cc354b4da73b954e86f4d"
+      },
+      "sizes": {
+        "16": {
+          "regular": "2de3c08973be1dd4d685ccf24a41316e35a23ef71fad77561ec6cf23ca7e272d",
+          "filled": "5b262f9a52f66c6651488cdca778c688ed91f965d2d9a699e954c91921a2495b"
+        },
+        "32": {
+          "regular": "1afcb65e761cf778f83a3a4b52002c38307322e9b581d5bdbc95f92debd24878",
+          "filled": "f9110cf1c2cb3da8d32871fa0b259d8df20d2aba10a2b6d203dae26e82e73a32"
+        },
+        "48": {
+          "regular": "b635e43082ea08cedb32706a3b6f59e2fdd2c39d0a4202268efa8e54ab7d9a71",
+          "filled": "eec21508a6f1c14d5ce468b1fd992fc38d047437decb22b6dd7ef67ad547d62f"
+        },
+        "64": {
+          "regular": "f509bc5ae6dcadd8678b7efbf0007eaa4fb165dc9c7b3eb6c6cc37b139ca1d1a",
+          "filled": "c17ad8acd2db31bdd66ab8a3b6cfc8160f9dae4229af97a8a64e694538fa3bc1"
+        }
+      }
+    },
+    {
+      "name": "letter-s-square",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "tile",
+        "key cap"
+      ],
+      "aliases": [],
+      "componentSet": "721:169599",
+      "source": {
+        "regular": "721:169606",
+        "filled": "721:169632"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-s-square.svg",
+        "filled": "icons/filled/letter-s-square.svg"
+      },
+      "sha256": {
+        "regular": "aadca0025b654b151b757ab53529d837e37cc59a00bb8e8d8b9c2b3b602cb660",
+        "filled": "a423a69f87b49bfd4700d2aefdc91e95d535a42ac21f7948b7e2c326f62d2342"
+      },
+      "sizes": {
+        "16": {
+          "regular": "0c72bbe25898bbc7dad31496ec9bc8adf3f1f6880096ce7776a72d9ac9dacb90",
+          "filled": "ad63ad14f7935df9fdd0cdd9baffafaa8b03a794bc657866258175b7dbb74493"
+        },
+        "32": {
+          "regular": "1483fcd5847e593a3f335af68e5feb462174585e5d9c8b93baae38e387763b9f",
+          "filled": "2de8666d2954c85d9b15ca4536090d10160c8999945df8db743a417fd35b898a"
+        },
+        "48": {
+          "regular": "0cb2b779ee28856a72a0088ff29c86e853b33196db41d99bd2d43480e682a563",
+          "filled": "ef25865bbcdb2d0481213a3e3550543f17da9ff819c80de638dbf864f58559f4"
+        },
+        "64": {
+          "regular": "0675cee3b393c9b61ff28da85f9971cbc1a4e187695b4a5098d0ff2cab36aad3",
+          "filled": "47b6c2032177a490e01afc6899fd6a9e5e00160ae2940741d8401ce4238fa17b"
+        }
+      }
+    },
+    {
       "name": "letter-spacing",
       "category": "Workspace",
       "tags": [
@@ -65743,6 +69393,1056 @@
         "64": {
           "regular": "5b2f8d265892594b37c1f2e8e683e0c7f0954a7808290b2e1d1e6846e7367e03",
           "filled": "aae20ef0bdac0582086fdfeac0c68a3a4e165293782b36b05d2988b8be90fb32"
+        }
+      }
+    },
+    {
+      "name": "letter-t",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "typography",
+        "monogram"
+      ],
+      "aliases": [],
+      "componentSet": "721:169805",
+      "source": {
+        "regular": "721:169812",
+        "filled": "721:169838"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-t.svg",
+        "filled": "icons/filled/letter-t.svg"
+      },
+      "sha256": {
+        "regular": "0ec37cd034a5f2a04e8164f93909917b8d95df6a3124338d24c8145dc60e5daa",
+        "filled": "2b484f060f05f37e97ce0e6eb1df78af8ec1d32ea209ad7ab5a2c91c25ddf7c8"
+      },
+      "sizes": {
+        "16": {
+          "regular": "847b0ada06288581d28b27389d79049a13df9786969217fba84b37309a1baaa1",
+          "filled": "b1045522cbbc9ac42d49fc10b154a37347032f2c37dd6681680b32f0e950475d"
+        },
+        "32": {
+          "regular": "21fa79697ff7025bfcebbc2af5830f99b72c81f42cde9f19125afcb8ebd9eddb",
+          "filled": "ff753bb3238f5de9ea40c9d3dfc0432fcaf6b2676f74fc84718dc85c442b7507"
+        },
+        "48": {
+          "regular": "e2406ca4caa637f6f798159ae72a2b0a29e176b2f08301a460682792e362555a",
+          "filled": "a1067236fe1241b5c9eeb955a6cae69f8e6ccce0da9a76ea00d44f5e607a8137"
+        },
+        "64": {
+          "regular": "56200fe57eaf22dd7fdd9395d1cb406415f37f75168323e71833d3c09aeee92f",
+          "filled": "0919b34a8fc31053bcf9eab1226f1be25307ceb15b7e263532a631ee220440d6"
+        }
+      }
+    },
+    {
+      "name": "letter-t-circle",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "round badge",
+        "avatar"
+      ],
+      "aliases": [],
+      "componentSet": "721:169991",
+      "source": {
+        "regular": "721:169998",
+        "filled": "721:170024"
+      },
+      "keyline": {
+        "key": "Circle",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-t-circle.svg",
+        "filled": "icons/filled/letter-t-circle.svg"
+      },
+      "sha256": {
+        "regular": "bdc3156b6b693fc34b85f4099647cacf9f928e836dc13bc3c5cb2957281b94c4",
+        "filled": "88245dd4e29d83eff00f2c95a604d9b55108901344ff27d2403449fd740b4482"
+      },
+      "sizes": {
+        "16": {
+          "regular": "bc07b82436314bece0c34376d8ae8e192110c77950ae2b18229aa58ac127c52a",
+          "filled": "079179b91d25effc3b005d432d63ca86c4daa0a2b22365abef255bd696442f73"
+        },
+        "32": {
+          "regular": "8991fe998224fd052309c9627d6d3bbc11579abf8a92e95d5a396d311be489d4",
+          "filled": "7f30c4716237c018e7841a5d5f0037e874886dba8e742db7767fd9f16d8f8529"
+        },
+        "48": {
+          "regular": "f59ee527b6d456b58514f83054356b86e576aa901b03ecdf501af35d22bcbbe1",
+          "filled": "3d011270bb587118b113aff876d075406daf22a9912dd24890949b3095e55c88"
+        },
+        "64": {
+          "regular": "721a61c2194ede5ffc96cbfec6ad52d88f2cc5adfd1b5ee1fb2a4910d89c0f75",
+          "filled": "e50db24aa8caf37a2d243e93a05732ce2889f634dcbd83d06e82c0b25b98fb3e"
+        }
+      }
+    },
+    {
+      "name": "letter-t-square",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "tile",
+        "key cap"
+      ],
+      "aliases": [],
+      "componentSet": "721:170197",
+      "source": {
+        "regular": "721:170204",
+        "filled": "721:170230"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-t-square.svg",
+        "filled": "icons/filled/letter-t-square.svg"
+      },
+      "sha256": {
+        "regular": "1a36d7fc443840b494fa1e9f0b445959ea1f4afe8b2682aaf6d4dc7c44e85084",
+        "filled": "90caf275e99cc8a9d27c6ac3e0c0eab2164f5540a94b503bab1f072ff6c64cce"
+      },
+      "sizes": {
+        "16": {
+          "regular": "8135bb35026f8dd8b6d3d212eefe65557955e6b35e6e13d8b8b219dd50993a53",
+          "filled": "2e394ada5b636b6ec63d5c65d2e959d433855b74b7ee701558b8b49e4bf78b39"
+        },
+        "32": {
+          "regular": "bad7d8e97b27aeb7ba8d553bba237cb3bcd68942f22fe882aa3e6d8a201ec062",
+          "filled": "8cfa0c321af66f2cc101c23e0d7d7ec30946cdbf3747fc03ea6c17447829b146"
+        },
+        "48": {
+          "regular": "9d23874b2e5404e3208f9d88c7825eef76e9c309b8c1b64b2f3fad1e20b423fe",
+          "filled": "1469d59e009e9483bf7a55e9fbbef37a85195373ff9cbfef55437487fea242b9"
+        },
+        "64": {
+          "regular": "071dd110e5bed9c2f67b61f246c0472b2112708d15cd88bd54a7efd31ee701cf",
+          "filled": "33b1bef42b2b6116ce0b373bc4d14e89f78258242dd7d2c2e1ebd5fdfd9211da"
+        }
+      }
+    },
+    {
+      "name": "letter-u",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "typography",
+        "monogram"
+      ],
+      "aliases": [],
+      "componentSet": "721:170403",
+      "source": {
+        "regular": "721:170410",
+        "filled": "721:170436"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-u.svg",
+        "filled": "icons/filled/letter-u.svg"
+      },
+      "sha256": {
+        "regular": "8edfe4a5f3233d96399e5ea70ebe1386e6a5b1531e0ec0b7431e856690908e7e",
+        "filled": "09edeedc8b7157b08ce0b7d6f1e1ffad394ed4a3716eeff106b76110976e0b62"
+      },
+      "sizes": {
+        "16": {
+          "regular": "dde933b0cdf8e9e70849573785f2ba7953e1def1d70de58250a8b3baee74b107",
+          "filled": "9939096059a69a51f59bbd744f9d9b1ca415af318155ae589c7fb4bd39cd7e1c"
+        },
+        "32": {
+          "regular": "e16ceb743e592fa91ebf2b1eaa6834b63071527fb9af11522ff606e3433da5fe",
+          "filled": "afa1a4a79e0e18bbb4ff6b545f7aa18fed36db60843dd1079a05f09a937d4158"
+        },
+        "48": {
+          "regular": "d2749b8dcd64845e10bd1df16373d699c62b9db386ba6d418d371ff073e0be48",
+          "filled": "46a08f81339f2831a17487d512873a9f293b9e7817a9a6e0d2cf994e955a9d78"
+        },
+        "64": {
+          "regular": "1835e61b5651748313f182c2029e46c58a9aba7754ede3eda22d3852bf101259",
+          "filled": "777ef12137b78aac3bddbee7d58d5851f5af27957903e6800fa4337dbaab1343"
+        }
+      }
+    },
+    {
+      "name": "letter-u-circle",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "round badge",
+        "avatar"
+      ],
+      "aliases": [],
+      "componentSet": "721:170589",
+      "source": {
+        "regular": "721:170596",
+        "filled": "721:170622"
+      },
+      "keyline": {
+        "key": "Circle",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-u-circle.svg",
+        "filled": "icons/filled/letter-u-circle.svg"
+      },
+      "sha256": {
+        "regular": "91d7a9a3fe67c435636811dff8884e5e64e2215945b60562a4d980aca64fd71d",
+        "filled": "cd306db41f18e76a03d448e037ea1214ebbba2c16554dd5db20d131cad59a931"
+      },
+      "sizes": {
+        "16": {
+          "regular": "bf0e0a89768984a82de0efd7321ffc5a760948d7d5df0f5de89fe750fe1f4af7",
+          "filled": "d922b3c85d18f6bd198f09cc5d656df09dfc82590996d2dd452833f7a88c1d33"
+        },
+        "32": {
+          "regular": "101f99a073c3e69d5c13960fdb717775b0a6d7d18c92ce3a233e7304697d6264",
+          "filled": "2e7903a12d5b6210f3146a25e8eb7460486dbc4371a86e01cd1530bbd3364abc"
+        },
+        "48": {
+          "regular": "e4c21b69ef018db6aeca4eabbb46036ee25d1e263aa3c740915284b51c98b9ce",
+          "filled": "81e4c9c5c4f5b9d4be52e3d965d56d8a95201b3d5786b2537f94592ebbaa33b6"
+        },
+        "64": {
+          "regular": "937ccaff11fde93265b99e65354589034dc556a8b578507b08aa581be132613f",
+          "filled": "fa5f15396a402adea2d4829af7445149e7ae0b41309aa3b66279d1faa2ec9ca9"
+        }
+      }
+    },
+    {
+      "name": "letter-u-square",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "tile",
+        "key cap"
+      ],
+      "aliases": [],
+      "componentSet": "721:170795",
+      "source": {
+        "regular": "721:170802",
+        "filled": "721:170828"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-u-square.svg",
+        "filled": "icons/filled/letter-u-square.svg"
+      },
+      "sha256": {
+        "regular": "6defe08a1f7b05e96fce5dcb93bec740363fd129c3432be2e5980c6fb80e0d6d",
+        "filled": "cda0ad251fa19b1bc251dcd2a1bcaa2b50443057b0a9ea68cc8f0a782e67799e"
+      },
+      "sizes": {
+        "16": {
+          "regular": "045299b0ed9a1fcc01aab85d07c98d7568997fc86da72b507e70c185121e51c5",
+          "filled": "07d8555641cb2df2332ffc5fac7c533fa4031d02f5e4ba7a91069f5afb89723e"
+        },
+        "32": {
+          "regular": "0bd291c8d9bec1e16cafd3e621ed1713b21812865f310e0eead1986b59140d90",
+          "filled": "43b04ebe49e507003114adc731d0e82aebf52f401564e537d6f3c0aa0150a784"
+        },
+        "48": {
+          "regular": "197d64477e66bf6fb15ed6a47383a4583bd70355bd6cf348357b3ffcbacc6af9",
+          "filled": "47289933cb1641f0065dcaaf17fc94c4a47293f7bac342c8506fb38efbbcc624"
+        },
+        "64": {
+          "regular": "5b36092e1089c9bcdda86583b7b4992c695dec87b329ac27d61606f8c86e7efd",
+          "filled": "5bddd2e0c498dbbb372814b122f75eba1ad81bfe10c883d62784953a289ed292"
+        }
+      }
+    },
+    {
+      "name": "letter-v",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "typography",
+        "monogram"
+      ],
+      "aliases": [],
+      "componentSet": "721:171001",
+      "source": {
+        "regular": "721:171008",
+        "filled": "721:171034"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-v.svg",
+        "filled": "icons/filled/letter-v.svg"
+      },
+      "sha256": {
+        "regular": "58f9033126a9cc6912545a3dd80e4d09b72a6d84ccaffcdfc6b003a0db68d81d",
+        "filled": "06192cdd22e36fff64a2c74cf695fa49dad33ad4df3e72bc396e0778b28861ec"
+      },
+      "sizes": {
+        "16": {
+          "regular": "dcb941a1544382923d96cf5b7577a7f5178f0f1b97492016e99e97003e9dc9a5",
+          "filled": "fab447307c0d53d008eedb3c0bc8d559206dfe1a1233d0fbfba8e50668f8134f"
+        },
+        "32": {
+          "regular": "4bb4667d9477a9163d68298cf4a88a58072bec56c928c82ca89c4d320178513a",
+          "filled": "99505c79361b7b97bdd3d06746f049812d7ace0007eba8527bee7977101fd60b"
+        },
+        "48": {
+          "regular": "9cb8ab1e2c088fb584810ac6c4c886e37c47e8815db5b926470fceb7920f59ef",
+          "filled": "0ed36fb8c7fc6ab1ddcd239112ac2965c844a41eca5d2d8658df121a320cad6b"
+        },
+        "64": {
+          "regular": "654c0ae54ef2f96281aabe99890b15423a322ac0e9277c582ef54b2738639f9b",
+          "filled": "e2f2340a21ff98512f21a386c7d5657e24e2feb6da3e34c7cc594e73e8a4cd39"
+        }
+      }
+    },
+    {
+      "name": "letter-v-circle",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "round badge",
+        "avatar"
+      ],
+      "aliases": [],
+      "componentSet": "721:171187",
+      "source": {
+        "regular": "721:171194",
+        "filled": "721:171220"
+      },
+      "keyline": {
+        "key": "Circle",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-v-circle.svg",
+        "filled": "icons/filled/letter-v-circle.svg"
+      },
+      "sha256": {
+        "regular": "5fbd4895d3714fceb423c3c9d6704908218f54266775432529950309b017574a",
+        "filled": "7b206bdd954d814c6f6be3fb20776874b93e92427af2a97727a1e1193c30f66c"
+      },
+      "sizes": {
+        "16": {
+          "regular": "3ca2f64da17e562b66f039288f2ca709ff0a8e982b7fee601a8d5ca89ed62692",
+          "filled": "e1cc01423be610b02967d78ed441edfa30f6f9bdedbf53dedca98d55eb0e7fc8"
+        },
+        "32": {
+          "regular": "63d46aefda6ce09aafb13774e091215b4f61503280c5ac2a637116a1aece7259",
+          "filled": "95f898b45dd4df550c222f09adcfd04fd484c244a1ec7d8496b0963bbb093474"
+        },
+        "48": {
+          "regular": "dba8017cdd27fc66b0fff0dbf4ccefa3d89e7972ae53acb5037f059ad1907ae8",
+          "filled": "1b31b00aa0dcbf8bfa8b25da41587806f7b61147bf2fbf33e382913057895a82"
+        },
+        "64": {
+          "regular": "3c3eb8b94e45414533cf8eae5b8481abcf2f5ee3a595627cb53d6a270d82722f",
+          "filled": "6d38d5ae73b3c9017c88aebfbe8cdb4a3f29014de6a06f38977792a2cb6487fa"
+        }
+      }
+    },
+    {
+      "name": "letter-v-square",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "tile",
+        "key cap"
+      ],
+      "aliases": [],
+      "componentSet": "721:171393",
+      "source": {
+        "regular": "721:171400",
+        "filled": "721:171426"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-v-square.svg",
+        "filled": "icons/filled/letter-v-square.svg"
+      },
+      "sha256": {
+        "regular": "ded349625464c450fc2d4cefe96d522a381cbd75af70bf6bcfc6a41bae78cb7d",
+        "filled": "469b9845270ca1b3fdeef890dbcdf9c26336df0c92c1946ca28fc2f93c2c025e"
+      },
+      "sizes": {
+        "16": {
+          "regular": "5ceae55da7708e2b7d0d24d9dfac39a31a4dd2fb1036aaae263cba9cbb3144eb",
+          "filled": "469e86e2902daec2bb0dee35eb1320268eae5b44da870ca9dff6e7ef49cb63f7"
+        },
+        "32": {
+          "regular": "1edaebe79db0e5c796af6de551c71040693375e43140a128c76de50d356c49cd",
+          "filled": "1a6b99987dd3e69d7be5c1da9f2953f6e9dc8f3d6a31c37a9501fc919c6c77f3"
+        },
+        "48": {
+          "regular": "d906fda367cd21a66086b93b73d0db73c812f11d6ff073e3307b6de27c268ae3",
+          "filled": "440ad3ad033539da30aaf689b52137e51480d41566cb68acd7a8df2f40f7466a"
+        },
+        "64": {
+          "regular": "7399ab3c103464aa9c67737e26ea87fd380d0ac77706a724b0697034a0e4683c",
+          "filled": "88e3d6a861cf0bc6695f87e8bb038c79682e715daaaa62a34a8d180905c91e92"
+        }
+      }
+    },
+    {
+      "name": "letter-w",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "typography",
+        "monogram"
+      ],
+      "aliases": [],
+      "componentSet": "721:171599",
+      "source": {
+        "regular": "721:171606",
+        "filled": "721:171632"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-w.svg",
+        "filled": "icons/filled/letter-w.svg"
+      },
+      "sha256": {
+        "regular": "4bbf253ceae5aed0b103f49c8b3d4241aa98229f21e88f358b61dc8267a4259c",
+        "filled": "3326d9a3b0198b6b1c4bb6654188b1a7023abf841d7667d79451d5db64c159f9"
+      },
+      "sizes": {
+        "16": {
+          "regular": "aa975452989cb7a3abe2a7ad5a14eec6ea0580b70b21fdccdb9b594933730f08",
+          "filled": "b89b877f17a0c6b533b06ef3c0017c6a98922a32eda53f32693f1cef8c581f38"
+        },
+        "32": {
+          "regular": "b78b79e79c6c9f66f06805108d4f88d409b7468e046429f8163a67bb726204e1",
+          "filled": "231419f5b3fcbac175feeb830a737188a0389564755f91b3cb3a9cc3b2e061f0"
+        },
+        "48": {
+          "regular": "7779604f1401ac5baa18286ebad96f1df33db626b00dc92f5c62aa03b7b73010",
+          "filled": "be08822ddb016ea51c5d8b082279547dbc508b1f4133e34d39452edb84cc72ce"
+        },
+        "64": {
+          "regular": "ce2d173077ab397ce68b3d8f6b4951603f7ef41bf2d2f4d6d87bb92d3ce08fde",
+          "filled": "ed36bb0068e23eb5fa8a0d80e45923f08c1dac690224a5dac39577fb656a7e07"
+        }
+      }
+    },
+    {
+      "name": "letter-w-circle",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "round badge",
+        "avatar"
+      ],
+      "aliases": [],
+      "componentSet": "721:171785",
+      "source": {
+        "regular": "721:171792",
+        "filled": "721:171818"
+      },
+      "keyline": {
+        "key": "Circle",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-w-circle.svg",
+        "filled": "icons/filled/letter-w-circle.svg"
+      },
+      "sha256": {
+        "regular": "9ceba6ec28a5ecfaef148082c400093f277212f7334734092550f5552f376bf8",
+        "filled": "42bf5387e0ec7f19b9858ac9ad53e51f79b0fee2a54d32dab1512d4aac43caeb"
+      },
+      "sizes": {
+        "16": {
+          "regular": "4ed40c7dc88feec2d7865a3f566c2b73dc8bbc2283d512d3680e5bcc36270310",
+          "filled": "2dd2f03536755bfdca074f51bae28da18f9405d5397fdd9f98849e403d9c0d69"
+        },
+        "32": {
+          "regular": "2c00f06eba316821920769d8eeb0128f51bdec46b94c0b914c42d7db0249efb2",
+          "filled": "d42fcfc98fc48d681345492eb2de7d60edf7188b234885096abd22755b3fda6a"
+        },
+        "48": {
+          "regular": "c423afc9f43479464f681116e3508585c4154aefe397903c24384f7458772bf1",
+          "filled": "88100f8861b6c95edcad89d5da3970ec0890338cf5efd4335006e59faa39ef3a"
+        },
+        "64": {
+          "regular": "a608304cc6f2a3b811f0bed2f70b5c1b082570707324fc8596937dc6135eabab",
+          "filled": "1007db8cec913edeb50b9f56d1e22bcde64df94111eb303862750f7532e0f758"
+        }
+      }
+    },
+    {
+      "name": "letter-w-square",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "tile",
+        "key cap"
+      ],
+      "aliases": [],
+      "componentSet": "721:171991",
+      "source": {
+        "regular": "721:171998",
+        "filled": "721:172024"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-w-square.svg",
+        "filled": "icons/filled/letter-w-square.svg"
+      },
+      "sha256": {
+        "regular": "7c7346f3d93402afeb965f54fccd8d6284597d3b5076b7dd13f9e5ecfc982749",
+        "filled": "41aed867db302c6305ef583ee014c35c6f43b4a737cb900387995c5f762bf857"
+      },
+      "sizes": {
+        "16": {
+          "regular": "54e066c122b774a608e037e3e32a6b1ed068ca076515144b4da8aa87faac325f",
+          "filled": "3bfbcd31f4d015f8054c55c69b1303ddab1b8b41267ad759be2a50c634dd5b08"
+        },
+        "32": {
+          "regular": "acf99c142e942f9a0bdcecd93e5edf17a36cf860164b25b179327b3ade9b7687",
+          "filled": "8b38a5e054b5a42e274df904114319bac652186ca3f5f957a9ea17a4381cf30c"
+        },
+        "48": {
+          "regular": "4031d330af3f3e292dcd2c977c370d8bd70745c51a8bf4a77a56169caa401116",
+          "filled": "4f12f20236842fb98b7a73893dea00b612fb02f1fe3aad53c2b6a2183ecace36"
+        },
+        "64": {
+          "regular": "ee56aeeea92c89ac9d4369944647bb233049bb84f86212d21fbc25611425e6ff",
+          "filled": "701a89e9cb68d6856159368ce34a03a4239f4d2899e9a065ce761850036c3fde"
+        }
+      }
+    },
+    {
+      "name": "letter-x",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "typography",
+        "monogram"
+      ],
+      "aliases": [],
+      "componentSet": "721:172197",
+      "source": {
+        "regular": "721:172204",
+        "filled": "721:172230"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-x.svg",
+        "filled": "icons/filled/letter-x.svg"
+      },
+      "sha256": {
+        "regular": "256fdfdcab95a470076e9aa44418a8252cef4d6a14d5da0c74ca92e12aa615b7",
+        "filled": "42cde89a2f0fc74e50c9b11bd7ed3d6cd7d49f04a77b39d5571ae9be257bd58f"
+      },
+      "sizes": {
+        "16": {
+          "regular": "8d4e84c05e928baa7b367e982dfb52a1cdb1bd868280e247ea582a833aeb8911",
+          "filled": "81cfbf10437f7e0591c16b0cdcbf4c8d42235208483b2d9138b701b296b07fa5"
+        },
+        "32": {
+          "regular": "fd9c0ac71b78d3daef937b3c33f3381da946ab4411efa5dc5b132f0b2c257e1c",
+          "filled": "da0bb8463f6ebe7c10b1dda219a2acd1df1434debf35584074f18072126802b2"
+        },
+        "48": {
+          "regular": "ee5e4efb22eb657890dae6aeeaec22f077d3d79cfb3bdec0979ce14b183dcde4",
+          "filled": "4f28ba781db7721ecb0751dca2e8573ab5b2aaa3d633db4954329d87bd217b3f"
+        },
+        "64": {
+          "regular": "dbb6637e455c09f65d473b3bc26a30cf016d4a10b2233c6127078a895f6ff5f8",
+          "filled": "64b0c6bcce9f0ea4b1b74021b1180a3f7abe97792ca12e8e790f6e68ea18b931"
+        }
+      }
+    },
+    {
+      "name": "letter-x-circle",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "round badge",
+        "avatar"
+      ],
+      "aliases": [],
+      "componentSet": "721:172383",
+      "source": {
+        "regular": "721:172390",
+        "filled": "721:172416"
+      },
+      "keyline": {
+        "key": "Circle",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-x-circle.svg",
+        "filled": "icons/filled/letter-x-circle.svg"
+      },
+      "sha256": {
+        "regular": "59251b757cace668cb4192ab1fa1ebd78e6cd297c29f3d9895d9b0f51bf4d7c3",
+        "filled": "56aa2b1b2e18cf3047fbd24e9babbdcb9698dbf113983d907d850f77a292d8f3"
+      },
+      "sizes": {
+        "16": {
+          "regular": "1117ec4c57139ce8860ff12b2010c768c0fa2cbdae390fd1983f91cf6088f315",
+          "filled": "8a247cf96f9c52a8a1a84171f36f33aca45cc8d513a5cab9ea8e2d7d3e448402"
+        },
+        "32": {
+          "regular": "c695495b1dea997aa26a6b88035c1dc8108bf76269105d3a2e28146639e5f2cf",
+          "filled": "bf060d630310e7ae07fd91b001b1af20a4b2b34d2462c5f17662f2ff77d8beb5"
+        },
+        "48": {
+          "regular": "daba3b9712774a7c8e6cab6d81976c32f445db87c028a194711bfd3b123b55ac",
+          "filled": "f370db3986df57c276bc71941f7bfcd2a89b67f02d20561c20a2e85286057bf3"
+        },
+        "64": {
+          "regular": "d96f8b3b4898e36bb25ab3f71cfd808244ca1c3e01d2212e007eafd214ef646e",
+          "filled": "fe955f54508224c4570e3557781237005220d5f9abd0829bbb428bf5d51cb951"
+        }
+      }
+    },
+    {
+      "name": "letter-x-square",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "tile",
+        "key cap"
+      ],
+      "aliases": [],
+      "componentSet": "721:172589",
+      "source": {
+        "regular": "721:172596",
+        "filled": "721:172622"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-x-square.svg",
+        "filled": "icons/filled/letter-x-square.svg"
+      },
+      "sha256": {
+        "regular": "51627d56065b96ba9d62c63b6bf93fdf6cd951a09b994f16c8afccd7ed5630d1",
+        "filled": "28ec73b46b05ecdd61dd418b63d9c9cb2f16e59a8f780737fa70e22c2e65442c"
+      },
+      "sizes": {
+        "16": {
+          "regular": "5bf95d8f11c7ff45299272cb8c8c3e41c3cc4b885512c44007318dc224ff27a3",
+          "filled": "f202c84934da46ed9e0a0e4dc80327e839fbf5a311f78721fbfb9a8de1b44dde"
+        },
+        "32": {
+          "regular": "fef382900ccad17dda93aa47f79846dc040779664a91ed843a0ff43d258fc08c",
+          "filled": "dddc046c18edbafac689f2c34ec162ba9a71cc94192e8d091f592d3a2fdd92fc"
+        },
+        "48": {
+          "regular": "c460eaec6c0f4dcf5f40a47c77d6638c422c2a6e439f361e7f44a8cd0081a3eb",
+          "filled": "c7ef1bed832866faf742fe12659c4a78a17b9fcd0b2156ecce1e42f9fe5cad72"
+        },
+        "64": {
+          "regular": "0812bf6e73bf731763f04f9ef607d82be02347751d36f06b0205a5d20aecd363",
+          "filled": "9e91a51a1085bb7e2d1f32d9eee148641f7b46df7862fbfa5841fcaddfdb4478"
+        }
+      }
+    },
+    {
+      "name": "letter-y",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "typography",
+        "monogram"
+      ],
+      "aliases": [],
+      "componentSet": "721:172795",
+      "source": {
+        "regular": "721:172802",
+        "filled": "721:172828"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-y.svg",
+        "filled": "icons/filled/letter-y.svg"
+      },
+      "sha256": {
+        "regular": "465800b4ad2adf2ca373357a1d8766036138e4fa5eb80bad1a306a702db63c96",
+        "filled": "a45cf2aaf8c699e8c96342373aae62654fbba1c220e1e61fcde7f4028b503a26"
+      },
+      "sizes": {
+        "16": {
+          "regular": "a1d3e02f071dc396a3290557bf4c8370b312ef76442aa012eb71929ec64b774c",
+          "filled": "8f6b2a8dc972329423afd8c54cc0961a1d869cc9c6a697a698c572a3fcc49b07"
+        },
+        "32": {
+          "regular": "18b8eef5d9203b2a97318c1cc2c03d04047230dde3ca0e9817935e9679df67a8",
+          "filled": "71d90a8b856ddec63761627b85a8cc69831d90dd2ad690f6a02e5254ca20cec3"
+        },
+        "48": {
+          "regular": "8798758d6777de1e17674cb1b0888f923a4ac6730105d3f20f13c3e57fb8a374",
+          "filled": "ec9c8731e8b48b3aca5077e8f4284225ccfffdcf9d6c4d298db60293618c6ea4"
+        },
+        "64": {
+          "regular": "f545a883d4718942763a4fee39398a320d6935e8a9dbdd20b9a13aa71d5ac39b",
+          "filled": "eada98e82b83e4eda4d44bbbef677e3d0e3837bff4bfdb2065d60ebaa384b2b6"
+        }
+      }
+    },
+    {
+      "name": "letter-y-circle",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "round badge",
+        "avatar"
+      ],
+      "aliases": [],
+      "componentSet": "721:172981",
+      "source": {
+        "regular": "721:172988",
+        "filled": "721:173014"
+      },
+      "keyline": {
+        "key": "Circle",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-y-circle.svg",
+        "filled": "icons/filled/letter-y-circle.svg"
+      },
+      "sha256": {
+        "regular": "ec006b8e84e897fb9741d505a1e4af278641aaaa76a18c823112ca7e840cfd8c",
+        "filled": "bab02e3c1c9cc1ccdbecebb848f61cf4be4b798f4434a2507bea0a1c422080f8"
+      },
+      "sizes": {
+        "16": {
+          "regular": "04c45f55aa49136a30c9c2a13ddd37e037c0da3c8a862d6b6c114d5d5454c09b",
+          "filled": "bb682c0022e3bb4b094f0b2414302a3fc3b1a3fc5766aea568f71af1b1ad5371"
+        },
+        "32": {
+          "regular": "636e3ae766e1391869f70b8e0f2870e572ab9c331e6523391a2cd01c1949f820",
+          "filled": "472ea3f3ef4379a7d729128a01254f80c54e056203223a91a675df436a2764ee"
+        },
+        "48": {
+          "regular": "748ff8a5d5c4510e15f006b4bd6fbe1521759944b1c4bad2baf3d1d154f9e266",
+          "filled": "05f0dd5bc516fabbca0993bd4ced2309721df5569a5081c3a9c526744a409cf5"
+        },
+        "64": {
+          "regular": "7163c3cfe54427d16aedf4214ab9315f79ddf15aac20043f035728299e45d18d",
+          "filled": "e79168dbd114718ba9a78f6d95b4ec4fc8a1a3dd92751147d96ad57fba2cc89a"
+        }
+      }
+    },
+    {
+      "name": "letter-y-square",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "tile",
+        "key cap"
+      ],
+      "aliases": [],
+      "componentSet": "721:173187",
+      "source": {
+        "regular": "721:173194",
+        "filled": "721:173220"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-y-square.svg",
+        "filled": "icons/filled/letter-y-square.svg"
+      },
+      "sha256": {
+        "regular": "dc49d8c11498940af3e20d5a20f17100938dfa8a45d6425fc7090fc6f0016411",
+        "filled": "90d7a30c8cf581b58d85c4297066e36ec75eea37dd184211c055f14b7956e0ec"
+      },
+      "sizes": {
+        "16": {
+          "regular": "fa1da8148857b8222cc6bb996bd16124d1bd7a996c8b7e7899fa817a598cf930",
+          "filled": "f8383f7f037f9a2d0f5a52c8357131285fedb9db5d13f5c468674654a3c54e04"
+        },
+        "32": {
+          "regular": "eee4eed8a21d3eb764ed3bacc0bcb1dce74b6fb11e00c899265ad171537b3249",
+          "filled": "341d5861f155e86d5b83151ac6568db6e4121bd2aa9098ce87d228cecf0354ad"
+        },
+        "48": {
+          "regular": "780ce67e2d2bca638a9abfcc66e31ab13c4fe4523e3821d0e595b4f37b4d263f",
+          "filled": "a3b5874966c9fa226a1fd25c7012b70ea067eb083bf0243443ce5f6ee6e9c9b1"
+        },
+        "64": {
+          "regular": "656060ccdd99f7bb6267fcbf8c572782c482b9c57d83ceaca703f3af600718ca",
+          "filled": "15433e0231eec059add5501e4b92b4f6cd40842f03a2c46423232be50e05bee8"
+        }
+      }
+    },
+    {
+      "name": "letter-z",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "typography",
+        "monogram"
+      ],
+      "aliases": [],
+      "componentSet": "721:173393",
+      "source": {
+        "regular": "721:173400",
+        "filled": "721:173426"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-z.svg",
+        "filled": "icons/filled/letter-z.svg"
+      },
+      "sha256": {
+        "regular": "5bef7a19e17798b9d7f070c63f45747ca93ccb104f2b2c91b6945d0e79cdc19c",
+        "filled": "384fa2598de2a5098ad6d532af40247702acbd7a07c41a3d482ddb92e4ff3c53"
+      },
+      "sizes": {
+        "16": {
+          "regular": "94441696a05a9ed90b29117d70d84f3702072a774c84bc0c6f783876056d4776",
+          "filled": "81353423cece09441a4586b47c094b8d9ec3866771b454ddbf888800b7503bd9"
+        },
+        "32": {
+          "regular": "36fc2d547077da9aea8e29be8de309dd655dad414bb774e9bf971eea4463fb99",
+          "filled": "f44e59fe3a6c08159583741a079d036b3a8ce568beb7382122072b742d3354da"
+        },
+        "48": {
+          "regular": "cd439dfca0034186711a6c5b3654457c0c2556034e215ea05fed488d8d0c7573",
+          "filled": "b0cf009c1a3148e44e15910826a9a4e52bd69ae0219b28d2cf31d3073f63f0a3"
+        },
+        "64": {
+          "regular": "304648ebaeb3ea4ced9254a7b8912ced606fa2e805a742ef139ed62940e73333",
+          "filled": "56468dbb31f03c48456504fa60387a39e5561ef4c3d980e905313c5190ebbfe9"
+        }
+      }
+    },
+    {
+      "name": "letter-z-circle",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "round badge",
+        "avatar"
+      ],
+      "aliases": [],
+      "componentSet": "721:173579",
+      "source": {
+        "regular": "721:173586",
+        "filled": "721:173612"
+      },
+      "keyline": {
+        "key": "Circle",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-z-circle.svg",
+        "filled": "icons/filled/letter-z-circle.svg"
+      },
+      "sha256": {
+        "regular": "9027af6c220c66fd80f32326bffa3ef7bb724af619cc051b2215d7d3d7bbffaf",
+        "filled": "3c2e58ed567862196ef3dfa20330c88f3b6b773bd9bdf68febdcb82e9c536617"
+      },
+      "sizes": {
+        "16": {
+          "regular": "7909c1b53758710e2325df06d783892067b1dcfb6c8f0f8d3fe674348e272c48",
+          "filled": "712de4d022057495a09abe345a61ed30e4c65e48c588cc4f69ce826c9db69594"
+        },
+        "32": {
+          "regular": "19d02574470f7cc6ca6491603b2231e2f7d4c03d6cb23f652fd791c054ccae06",
+          "filled": "301371e39d6340c4a7f2b16add86b70c27c1818ef657d9f85bff93f59835dc86"
+        },
+        "48": {
+          "regular": "4c84d274555eacc1aed1c774ad2881240e167d1c6bbff794c1c47dba2b1a8f6c",
+          "filled": "b9a9ae2a970df49891b93f585881b645e5b172a282b40a9b1ca36938b33080f4"
+        },
+        "64": {
+          "regular": "3dc4212454c2305c903a641742787b086c2e5917d87a06101bfdfa977a3cd9f4",
+          "filled": "e45af1ca563bae073f957241876c61dbcf3b7e3e665c2f0a731997477f7e34e5"
+        }
+      }
+    },
+    {
+      "name": "letter-z-square",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "tile",
+        "key cap"
+      ],
+      "aliases": [],
+      "componentSet": "721:173785",
+      "source": {
+        "regular": "721:173792",
+        "filled": "721:173818"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/letter-z-square.svg",
+        "filled": "icons/filled/letter-z-square.svg"
+      },
+      "sha256": {
+        "regular": "91c7cdd80dfc301d865da11ef5e113f5e22306ca313145671c5ce0f62bdbb7bd",
+        "filled": "c155edf59143e8ef1af8a15d8ee0960d9e50083ff88e14c401a6bfdfd0ce0720"
+      },
+      "sizes": {
+        "16": {
+          "regular": "42944a4a7a8555055e31aaffd41cd73d26ef738b215e767f32a5cf652c48132d",
+          "filled": "d1a5ee974c838de0e2bb7660aa5fb1c03c7d14b31df5a46698f5ac39581070fc"
+        },
+        "32": {
+          "regular": "3b768a43e006ccdcccf5a0b52d2c1e0daefd38b8b154c98e5c174ea176f61570",
+          "filled": "2947a8ff4a53fcc5688ea530d6229c1d536f18f184fac80b9eb6342ef3370c0e"
+        },
+        "48": {
+          "regular": "8de1669d8139f53dea13e204e18ae155cab096241cfa28d2422518463b68c3dc",
+          "filled": "49b741ec0dae9e5f342ba8991852562939a3a5c24de398cc7ce4ba2f92a9a0a8"
+        },
+        "64": {
+          "regular": "8677cf7e0f3ad55fe13731e4b72c9f592f1295c6b94cbcf5eb555aeb0ccc0fbe",
+          "filled": "cf94de2a09f91c7dfd228c16fac114025a5e53fd636b3c0d8d6f5c298b1bab51"
         }
       }
     },
@@ -66815,6 +71515,56 @@
         "64": {
           "regular": "9600766f47dfd8f2d376c39e05c3515833e4a55b3e443b1e548bd8a74ac0d85c",
           "filled": "8d8a0f47ee891973210b6c12638a9e85fd32f062c0cdc998561206a403b9e765"
+        }
+      }
+    },
+    {
+      "name": "ligature",
+      "category": "Characters",
+      "tags": [
+        "typography",
+        "font",
+        "glyph",
+        "joined letters",
+        "fi"
+      ],
+      "aliases": [],
+      "componentSet": "721:173991",
+      "source": {
+        "regular": "721:173998",
+        "filled": "721:174024"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/ligature.svg",
+        "filled": "icons/filled/ligature.svg"
+      },
+      "sha256": {
+        "regular": "7d6a628b6f605a0816cbfc38dfb8532be24a226337220efe99d938111d282485",
+        "filled": "eac1056fe1d5745d259ce1bd15068d2ebf66098e8d6c2640bdc6bd51cf9dfd6a"
+      },
+      "sizes": {
+        "16": {
+          "regular": "5a41e51bd28ae48c9d0c2fea852577c91d02c6b87a12b677a21d9557fd9aacba",
+          "filled": "c88c66cdcb0d822184899e4c3d9ceaf568efcc7cf0ecc46387154f5753930685"
+        },
+        "32": {
+          "regular": "9ca25e32dfce37c128dbd2d25f9177625e22d4c996e6334b10e5e23a970491ce",
+          "filled": "7921e24a59192ea7d584f88ea59f01b8d58d5653fc8073446a38b97573f96b60"
+        },
+        "48": {
+          "regular": "ddb217362f8f1ac669d905bc231cdd4083f72c5eb92f2d4954e2cad8080b6eda",
+          "filled": "69524d2d8b043dd89a7444384335c9e576b9041f089d76bb42176fc523797a3e"
+        },
+        "64": {
+          "regular": "87d9a4b84b33d000608b0545450e7894d2bde583f46a41f55758fd0cbe2e5081",
+          "filled": "d6a8de33216fdd50d2db79e917ec7e495dc25994f50cd8087fde8bd7ad09ec61"
         }
       }
     },
@@ -76897,6 +81647,56 @@
       }
     },
     {
+      "name": "numbers",
+      "category": "Characters",
+      "tags": [
+        "digits",
+        "123",
+        "count",
+        "numeric",
+        "figures"
+      ],
+      "aliases": [],
+      "componentSet": "721:174237",
+      "source": {
+        "regular": "721:174244",
+        "filled": "721:174270"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/numbers.svg",
+        "filled": "icons/filled/numbers.svg"
+      },
+      "sha256": {
+        "regular": "f007ab20b1fdc3a4a51467fc3c11192e8e4b0de5339b1039348673fcc3edc907",
+        "filled": "83c07346e14b3754afc7071738bdf94ead54d72f307cc88616913d0367de1e96"
+      },
+      "sizes": {
+        "16": {
+          "regular": "6f32e09baf3996d94be8ace62335cf392c0b6f26f7d2975aeec5eb4e54957376",
+          "filled": "82a065d32f8269bb7895f7fee085f1907fc53b3d8425878b04fe4f8722f4df25"
+        },
+        "32": {
+          "regular": "a77c1b166a1e2966c6460a7b079bbd871a5d47030ad0327f920236e92f120093",
+          "filled": "372e87adcd2fa52a60815cad15e5d0f26c3957d147f1ef7ca31d612cde38637e"
+        },
+        "48": {
+          "regular": "6f49bbc7bbcc48e5f41d16170700b7482b20326f996d38493baff20bf79a982f",
+          "filled": "0b7f6d1137cfb41db8c1919c0a66651e33cdfbf2b70fd8bd4f50f93f2ee26a8b"
+        },
+        "64": {
+          "regular": "02288421d5c27426ca5e5a68f9c257313aa26849531141bf211ae0dce192ce1e",
+          "filled": "cca1dc9fb82cce7c813005adc3ece7b8b57279d246fd05155a1fccdbcec23d8e"
+        }
+      }
+    },
+    {
       "name": "octagon",
       "category": "Shapes",
       "tags": [
@@ -77099,6 +81899,56 @@
         "64": {
           "regular": "d5f3a9b21053e67e1c46553cad3231609cb26c4f5a031790bbfe87b52fbdeb19",
           "filled": "8db535225f63dc728c876f48900793c3b86966d9c8b078249eeb2360c0e79b3a"
+        }
+      }
+    },
+    {
+      "name": "option",
+      "category": "Characters",
+      "tags": [
+        "alt",
+        "modifier key",
+        "keyboard",
+        "mac",
+        "shortcut"
+      ],
+      "aliases": [],
+      "componentSet": "721:174453",
+      "source": {
+        "regular": "721:174460",
+        "filled": "721:174486"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/option.svg",
+        "filled": "icons/filled/option.svg"
+      },
+      "sha256": {
+        "regular": "d1ba43d28452473a3e64013dabe41baf5532a5fe48de0aae105193f842cb4dd3",
+        "filled": "6c38282903b19b2aa95772ccc9c0709f2165891c6ae84b9194201b4ea9ad9b7b"
+      },
+      "sizes": {
+        "16": {
+          "regular": "aeb6fb12f290e5dae2e1786e8fb8f4af3ae5b7610f32ce0f504daed3c52285d1",
+          "filled": "7aac258251c9a148976ee11adfc5cc3f151cde461c3a8aa7238b9b0304398e1b"
+        },
+        "32": {
+          "regular": "e83668d1d22ab94de90733f39d21a9756e883c1be3e16d3790c8f8628ca4cd10",
+          "filled": "03b8ea759a9d7d80eadeffd91d3280ecb03ccb61a194e79cde70af698db96ff2"
+        },
+        "48": {
+          "regular": "d49e8912391bcc7f2a9b9fe56ba68e918ae0c83a6b431cbf722233d65b5e2c93",
+          "filled": "45d40b039a35964aeb9bd4c0657f47b5732347813d3e99e100623415f35f0f6e"
+        },
+        "64": {
+          "regular": "b874d2e98ba52e84eb67aa6565828ed91ffb9e3ffd9a799e8260a13cd884385e",
+          "filled": "dbcdefa5dc9e0aaec51dd025c0816388b4a3ada5f83497eba2a21eba01a5ba32"
         }
       }
     },
@@ -78255,6 +83105,56 @@
         "64": {
           "regular": "5803bfe3f9e1c199988342939c1780d57d6d8260929e2c85133790872a8ed1ce",
           "filled": "c9063d704c82cbeb790361482ade1aaeaec0aae5009f7f0c6959dd06c71032ca"
+        }
+      }
+    },
+    {
+      "name": "parentheses",
+      "category": "Characters",
+      "tags": [
+        "brackets",
+        "group",
+        "math",
+        "code",
+        "round brackets"
+      ],
+      "aliases": [],
+      "componentSet": "721:174654",
+      "source": {
+        "regular": "721:174661",
+        "filled": "721:174687"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/parentheses.svg",
+        "filled": "icons/filled/parentheses.svg"
+      },
+      "sha256": {
+        "regular": "8ddf27f67d77ccebe80a2c70920480d18f3bbc664529ce81f652ee6833734899",
+        "filled": "f0dc03dd77775ff88c0def391f3b178fe111a610d0854b310b94475de563fa06"
+      },
+      "sizes": {
+        "16": {
+          "regular": "a4652a32c480e9e5fded3a5e9678d365d30a668c00fa59221fe7cc15dbe92530",
+          "filled": "25c54791a496bcf4d8058d328de21854261dea1b5ad668fd77ff3557fc0dc9ed"
+        },
+        "32": {
+          "regular": "22b55ac4b0e61ef66d9237efa058dae8333e4ce77f4baaedcb5a026f59fb1eaa",
+          "filled": "bcd5c68719cc38f6ede673616d2f1e7f903ad3315b10b76dbf82b6cc76b72a6b"
+        },
+        "48": {
+          "regular": "49c31c761e070697ee3e77194c46a9583fd6bdc59ede30622036a357efd0d562",
+          "filled": "e746be38ec84c04c39cccff01b41d7a3c47d1ba425fa7b64dff5f39e4061b024"
+        },
+        "64": {
+          "regular": "47abcc603e46d01313a21ba84e9d96d2b7e1fc6d03fcf16e174bcf864cf6a8d7",
+          "filled": "c50bdb2b2cba17d7ee5f2a2410e701a21c45668999e5f11b3efe8f7366960a63"
         }
       }
     },
@@ -84189,6 +89089,56 @@
       }
     },
     {
+      "name": "radical",
+      "category": "Characters",
+      "tags": [
+        "square root",
+        "math",
+        "root",
+        "formula",
+        "operator"
+      ],
+      "aliases": [],
+      "componentSet": "721:174855",
+      "source": {
+        "regular": "721:174862",
+        "filled": "721:174888"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/radical.svg",
+        "filled": "icons/filled/radical.svg"
+      },
+      "sha256": {
+        "regular": "fd9a951b53adb9414c4473a6b278895a58709d15191b44276692355810a1e272",
+        "filled": "ecc552fd2b762c34889cfd9756445c7206511b6bccf8fd1822edf9912810b2b7"
+      },
+      "sizes": {
+        "16": {
+          "regular": "0f8682c9e486a1a81d6f41681e1d9f672e8c7020f58f7c54dd5ccfda69d2eb15",
+          "filled": "8deac6e50f8979add12d9c4d33fd503b628361ef0d2985dfd2e62aaf9e81031b"
+        },
+        "32": {
+          "regular": "77fad78458899b6395638830a65893738f31b78c73f7a09165037f64c148a5f9",
+          "filled": "df063e793da56ca34ee29de3c6356621ab4c2f00a7e18217442b39658dd331c2"
+        },
+        "48": {
+          "regular": "112a662cb6de0db8642591f44ebe066549338caa441130efd3ada0f579b35a82",
+          "filled": "36181ffc18d8573c6d34d74ce7c5cef6c1748eebddc32394ee40df27bf11e33e"
+        },
+        "64": {
+          "regular": "523faae200f47c4fa472d06f5a4c7f1048fdece095a0fa574623cb39c06fd0c4",
+          "filled": "a6dc576126fdac8ed77971948d1de520554f336afefce1a1a0a1ba2ad5f49e82"
+        }
+      }
+    },
+    {
       "name": "radio-button",
       "category": "Interfaces",
       "tags": [
@@ -85210,6 +90160,56 @@
         "64": {
           "regular": "251eca0df5cf83648218ff0ef3a8e3ace73b18606f28386d877e068afb5919e0",
           "filled": "e777df58a78bd4de8416aefc4c8a89d107547fa499f881f56cf346bfcf2cf304"
+        }
+      }
+    },
+    {
+      "name": "regex",
+      "category": "Characters",
+      "tags": [
+        "pattern",
+        "search",
+        "code",
+        "match",
+        "expression"
+      ],
+      "aliases": [],
+      "componentSet": "721:175041",
+      "source": {
+        "regular": "721:175048",
+        "filled": "721:175074"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/regex.svg",
+        "filled": "icons/filled/regex.svg"
+      },
+      "sha256": {
+        "regular": "d58e0ef19207adf9248d87f4e9d7be5c1505b92f44e63870be3735b044eb2f9f",
+        "filled": "49ccac6ed0f78ec8bb98bfe1ecf9b43c4f0a4dac296d4057275fffed9635c613"
+      },
+      "sizes": {
+        "16": {
+          "regular": "9ae1133123f5ec940a0936a4089ebef4b09974d994cdc041663e3293a2492fda",
+          "filled": "b13cd01a10fa09c0987f95bdc7b5fc0b4e4adc7cbd5e281b5ee7c323336d2d09"
+        },
+        "32": {
+          "regular": "9688b045c98bb76e3bfd2c0036a64722a977fc0e853e40e9e02a263803d1c2d1",
+          "filled": "8b6f21d19a1e4537652d67dc78019b5b9b52181a7d82f960146a756cf883be57"
+        },
+        "48": {
+          "regular": "9771b780b49fa7741dcaa88efb11b73e1abb2ec627d20a52dfb769adfe21a8aa",
+          "filled": "b61e21549d798e9c4eed7394064a5923504450ad9e925083c9ebf3a82df8c061"
+        },
+        "64": {
+          "regular": "6b14e06e3ddfb933a523b51339f656bc3ec6c884e7be8f2f4a3fb0ca366c2d45",
+          "filled": "4a48e1363e41aedefa500c970909d827ab99bbaf7c5d6b33b9f38220cc753363"
         }
       }
     },
@@ -88615,6 +93615,56 @@
         "modifier": "search",
         "position": "bottom-right",
         "fit": null
+      }
+    },
+    {
+      "name": "section",
+      "category": "Characters",
+      "tags": [
+        "legal",
+        "paragraph",
+        "law",
+        "clause",
+        "sign"
+      ],
+      "aliases": [],
+      "componentSet": "721:175272",
+      "source": {
+        "regular": "721:175279",
+        "filled": "721:175305"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/section.svg",
+        "filled": "icons/filled/section.svg"
+      },
+      "sha256": {
+        "regular": "661afd05cf33a16c470e16c8f21ffdbb6915b2b8efdaa1eac78d96bf53ff1fd1",
+        "filled": "decd255cf5a4c8e68628bad7bc72f038bcdd4d86e3804d71380c0e77eb9d5aaf"
+      },
+      "sizes": {
+        "16": {
+          "regular": "7b217c4213a7bab88fd94eca1810c6de2be67bafbae5ccd6585730a906c9b7f5",
+          "filled": "09709285db9e319b5fbcd08732d8aad3da1f346e5763b5167f41dc3ef015b3a9"
+        },
+        "32": {
+          "regular": "d48e9f3ebe1dc5f131b18c8b057d2db38e146a862d96324588d65acb02586e05",
+          "filled": "d7104e6e5a79c9c61a558d41e3d3a06764805e80b9d17612e34fdcffae602deb"
+        },
+        "48": {
+          "regular": "517e14b93ee686f5b1a5617d0665ca6f153b17da38127f6710a628903d90cd57",
+          "filled": "fe5e08038f6ddb80fb4c8e17bcb96365e77dbd494dd32328ac0118129cb3f510"
+        },
+        "64": {
+          "regular": "da4d2a47a46996d59e9ddc92b06c563cad8a32befe2a2d5053f80a28a40037c9",
+          "filled": "f6eed3f0db66318173eca7f8bc2e235c4bf5baa76828e5582542af7a00e1295f"
+        }
       }
     },
     {
@@ -95788,6 +100838,56 @@
       }
     },
     {
+      "name": "square-radical",
+      "category": "Characters",
+      "tags": [
+        "square root",
+        "math",
+        "formula",
+        "root",
+        "operator"
+      ],
+      "aliases": [],
+      "componentSet": "721:175473",
+      "source": {
+        "regular": "721:175480",
+        "filled": "721:175506"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/square-radical.svg",
+        "filled": "icons/filled/square-radical.svg"
+      },
+      "sha256": {
+        "regular": "b028252d5cd2cbbadf60cf5b3007bd949710a7a4dc58154e6120716b8761172c",
+        "filled": "cd19da4a3a5da9de6ab4061b5b486034c3ddc488f551eb278565018448c3b45e"
+      },
+      "sizes": {
+        "16": {
+          "regular": "b57512e5e1e6bb064fa85b16c52e7da5df05a3c44bc0586dd6a0996055d2d25c",
+          "filled": "742ca4eeba6e2860db2a679f691b21c63ccc9d0092ebee859a5f215379aa2cdf"
+        },
+        "32": {
+          "regular": "8108645be29065e9550d8ce481aa27230306def2c9c9dab3470227d9974c7ceb",
+          "filled": "897272817adb75d95aa4ca176c746f27543a2d15a094c35df19cdd8a981f5344"
+        },
+        "48": {
+          "regular": "dddcce9d5eabf5068ce06a8fc26a4da13b1d1fcae2d90d35acb1157f070d94aa",
+          "filled": "89bf34a1499cd1c26818232b754e2fac7829bdb7ead05479e611e063c5553220"
+        },
+        "64": {
+          "regular": "b26ddad640f1c54741e423bf9fe6943955b187a608250251673b9873116f913e",
+          "filled": "40432354e085bd3a116a48f6a68219df32f1881e78931e178728f60dad7e25db"
+        }
+      }
+    },
+    {
       "name": "square-round-corner",
       "category": "Shapes",
       "tags": [
@@ -99867,6 +104967,256 @@
         "64": {
           "regular": "2b3c106c2e58b3bc2e4d6e5390bbb2f5e4c1f25a11321a829fabe5f7d29f303b",
           "filled": "f337753736100a955a7b39e081624dd699a10fb2ea44363c4160c4cd4e3df0bf"
+        }
+      }
+    },
+    {
+      "name": "tally-1",
+      "category": "Characters",
+      "tags": [
+        "count",
+        "mark",
+        "score",
+        "one",
+        "tally marks"
+      ],
+      "aliases": [],
+      "componentSet": "721:175679",
+      "source": {
+        "regular": "721:175686",
+        "filled": "721:175712"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/tally-1.svg",
+        "filled": "icons/filled/tally-1.svg"
+      },
+      "sha256": {
+        "regular": "778cbcb1954d4d59a12f8b9debdd0f649ec0c40e0ca551b2844cdba30d4f6982",
+        "filled": "23dce5ac039e9dc4d8c8b2b1380aed6cfdf88becffaca24b879f05e1cef00e7e"
+      },
+      "sizes": {
+        "16": {
+          "regular": "142b1911e2f4109f7ee66a84cd009f81b47d35f97c23fd2a2ebad496ac05a24a",
+          "filled": "667afdda006294064754be29a40a789598c0f91edc161259ee2eae89193b0724"
+        },
+        "32": {
+          "regular": "78ce4034f8e040247a4ddeb129a7c6ce09ede765173ea087f9fa75552a633237",
+          "filled": "ab0e37da2bba2d439c42fdd53e357025e800ba570b85ab0b33dfe21b681828c2"
+        },
+        "48": {
+          "regular": "18e52efd37cbe4b815beadd8c556437aa048bcb4e04fde3664e54ab5269df707",
+          "filled": "2285ccf412defd0d3e42c8ea8f06983cafbf26e457b083c3bc9f1c8f275e9a9a"
+        },
+        "64": {
+          "regular": "98f5328ec59ebed5a9bf5953a87f45905dcf7656840c8f04879e971252332744",
+          "filled": "11c2e34284901ba35e05ecd536153446a44df984cc5b4d343cec301893348b39"
+        }
+      }
+    },
+    {
+      "name": "tally-2",
+      "category": "Characters",
+      "tags": [
+        "count",
+        "mark",
+        "score",
+        "two",
+        "tally marks"
+      ],
+      "aliases": [],
+      "componentSet": "721:175865",
+      "source": {
+        "regular": "721:175872",
+        "filled": "721:175898"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/tally-2.svg",
+        "filled": "icons/filled/tally-2.svg"
+      },
+      "sha256": {
+        "regular": "69ff9c60d0e9c6189fd1652040a4fc2ccbb5d46287043a31364d701c4cc7b802",
+        "filled": "667a1a452bd20368a2e5848cd3b273fa6ed4b4f7c066e38d7ef061ab47ff2b1a"
+      },
+      "sizes": {
+        "16": {
+          "regular": "3e6943ca8972168507b87a8b7c49022a70942c2bf705125065d4958499e8ce21",
+          "filled": "bcdf1ce327ee2ac5fca002141aeb5ca34807d5f40d003596e6c7d949d14122ff"
+        },
+        "32": {
+          "regular": "67b15e6b05f2a72bdbb1d9d6ad8f58f7337d694025d3a1fb9f569826d2705f54",
+          "filled": "2bc05c60dc997d03d9b3a73c14658fe1d43c70e70c8614a17ac1d2f9fb4569d8"
+        },
+        "48": {
+          "regular": "38ba53c1f2cfa8974857b9abaaf734265d9ea703e677f02d9364bcfac19e3d2c",
+          "filled": "2cc4fe60fb6751a2ef6bc0935ebccd48e39442a537d11d7b0355fe7559c785de"
+        },
+        "64": {
+          "regular": "80ee76b62b5e175f983c309e671a47f6db5cf0da1fa526bc7f2c52ff743545d0",
+          "filled": "db5ea92c92e47bace279084050e6bfbd7f665205f656fda15fc5bc839cfc01ec"
+        }
+      }
+    },
+    {
+      "name": "tally-3",
+      "category": "Characters",
+      "tags": [
+        "count",
+        "mark",
+        "score",
+        "three",
+        "tally marks"
+      ],
+      "aliases": [],
+      "componentSet": "721:176051",
+      "source": {
+        "regular": "721:176058",
+        "filled": "721:176084"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/tally-3.svg",
+        "filled": "icons/filled/tally-3.svg"
+      },
+      "sha256": {
+        "regular": "3b8cdebd1ce5f7f3fa0def10a10e7898db224c566a544553aa84fef74750b713",
+        "filled": "a5ce11aca0f62619c3c49e4085402ac848bc96a461fee3f2c3f691daf9505511"
+      },
+      "sizes": {
+        "16": {
+          "regular": "647a502ae2ba2c0a14ce609a7435973da4804fbceada7c66532e442c1853123a",
+          "filled": "72a7b43f4b172d4e9322381d4a1c1b5d6d8766a6ffb5bfa20880e55fd5bd3d84"
+        },
+        "32": {
+          "regular": "ca75bdcb9b717ffc44ca2a9ad21602ebe08ab9852e9664139ba97832999d9c24",
+          "filled": "1ec62dda90e35b8eee3455db072c40f98b4790e91ca0fe031b390a81e619a248"
+        },
+        "48": {
+          "regular": "c2fc05f5fdef8f1bbc1df3f749c79ed2c862e3749b303e291e3c1eadf5617bec",
+          "filled": "1f5bd47e41e1a9d89eeae5842f8adc81f1d47ec11c59ffd9f44ffdd6364975ce"
+        },
+        "64": {
+          "regular": "da3a1669e6abaccb8c8f2e038b613fd709f111ef6d21dc8605055246a83f4bdc",
+          "filled": "3f84724934131eed53bee2bae353a187bd0ccb5ccf08f3c594c091b4060faa8a"
+        }
+      }
+    },
+    {
+      "name": "tally-4",
+      "category": "Characters",
+      "tags": [
+        "count",
+        "mark",
+        "score",
+        "four",
+        "tally marks"
+      ],
+      "aliases": [],
+      "componentSet": "721:176237",
+      "source": {
+        "regular": "721:176244",
+        "filled": "721:176270"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/tally-4.svg",
+        "filled": "icons/filled/tally-4.svg"
+      },
+      "sha256": {
+        "regular": "264800f6e31d6f04753497753e59a998b1b63762a4f0c624e3a820ab4c9dcdeb",
+        "filled": "514a209fd7c262805beb957ff0831077724042125818ae83e3b15d1fb9607836"
+      },
+      "sizes": {
+        "16": {
+          "regular": "39aaae70a5f29e5b0d0826788b5e817c3e11a017b393d71812aee231ee1f901f",
+          "filled": "bb33f53108fb61f3cc444de7c4543fd1c70765ac01acb5fb5a8985d14246953b"
+        },
+        "32": {
+          "regular": "ccdc5c2bd80dfaa741b4b2051ce61d71357a80f2d4cbf948d3f9fb1ce2a3f3a1",
+          "filled": "f5e1563f890672f4d9eb85eeb644ddbd8fb0834f3c7f0ed06480a8b8073c20c4"
+        },
+        "48": {
+          "regular": "e63f65e43cfb2f40f62ad77d313cb7c5be8b0bf91d1d25a86605016782cbf582",
+          "filled": "5ab21f2c0a79d6df9b0de30b4aef624f3483773bfd19a0fadd2fbacd5bf48604"
+        },
+        "64": {
+          "regular": "b7d259f75c7bc04f67b955e68416345b7b665c4d7d5c148e3bdf354f69bb3ee4",
+          "filled": "2a26a55fe702bc77a3e79b3db3786e9f01149af96653b4dffaf9d3627912e16a"
+        }
+      }
+    },
+    {
+      "name": "tally-5",
+      "category": "Characters",
+      "tags": [
+        "count",
+        "mark",
+        "score",
+        "five",
+        "tally marks"
+      ],
+      "aliases": [],
+      "componentSet": "721:176423",
+      "source": {
+        "regular": "721:176430",
+        "filled": "721:176456"
+      },
+      "keyline": {
+        "key": "Horizontal",
+        "width": 20,
+        "height": 16,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/tally-5.svg",
+        "filled": "icons/filled/tally-5.svg"
+      },
+      "sha256": {
+        "regular": "59ed0889b9a7c3f3a4a0d31b119b8895cf3f6f4ac183212a43ef862710b2f26c",
+        "filled": "1fa5d55676e431495b6ee3f8a07fa0fab4acc45fb86c98565db7c4a246a29a19"
+      },
+      "sizes": {
+        "16": {
+          "regular": "377cd3eb2b3991727cb1a12402a6863b54f69cfef4ab39622233adbe1e51eebb",
+          "filled": "7e3f4c9b1add8553f49c1df89484d2c1cd9b74341ab9373cf56f3a098f6449d4"
+        },
+        "32": {
+          "regular": "2190053395b76178452eba2041507c485290d4c3b9869cac0fce5b8ea42b9593",
+          "filled": "de3270c94c500b5b6e719b7d723a8580b368aa3462238eb14d66fb7aebb7b603"
+        },
+        "48": {
+          "regular": "a62ac98e116c261a65475d0e44888c56666beff6c7c3a8813848e4a19f187fb4",
+          "filled": "b01fa116a0f3a64d73157013f72a3889c381c4a6399d29a39b5b5de6f9834a10"
+        },
+        "64": {
+          "regular": "f2219a2549caa95ab51aedbf5279486a49e13e31bb06724afbc542751b057c26",
+          "filled": "5f6faa069a67c98adcec517d22b917eaa458cafc6ba4e55650cbd0b1cc4c27af"
         }
       }
     },
@@ -108871,6 +114221,56 @@
       }
     },
     {
+      "name": "whole-word",
+      "category": "Characters",
+      "tags": [
+        "match",
+        "search",
+        "find",
+        "text",
+        "exact"
+      ],
+      "aliases": [],
+      "componentSet": "721:176609",
+      "source": {
+        "regular": "721:176616",
+        "filled": "721:176642"
+      },
+      "keyline": {
+        "key": "Horizontal",
+        "width": 20,
+        "height": 16,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/whole-word.svg",
+        "filled": "icons/filled/whole-word.svg"
+      },
+      "sha256": {
+        "regular": "04a925ea273bc9e4baf5194211f98b5432d7951714092d3ec4dccdeea004ff28",
+        "filled": "6ce60e1954fd9a243995e91710a26f8c6bd1e6f4a0ce9a0695d2eb9040181da9"
+      },
+      "sizes": {
+        "16": {
+          "regular": "51ee5963afc0de137cad649c76e1320aaa57c647459acc237e7a87a7fe241ac8",
+          "filled": "a5b60749a40c0d708b3b4db0e69d6d357e4c3854348b7acd36caa0ac91afc8cd"
+        },
+        "32": {
+          "regular": "ad3916c5fd1233e27a3a0e196252baa1f97cb3ba0a8b45ba551496e3fac45123",
+          "filled": "b5eef11d2a8f41752f845a1adaa26fe7f1f6819f1229454533526b756c9d01e3"
+        },
+        "48": {
+          "regular": "37261496c87df66aae3439c4fa864bf7bd5577f30f2e621af38d37539a75b074",
+          "filled": "c13b6154c1d031f9a2ec42366701beb60adbf156f72d24b3a1203642093955b1"
+        },
+        "64": {
+          "regular": "e7926f3b49a97cde97f7f47d38e639cf3115d227f33bdd322011e06274c31e8e",
+          "filled": "021e1984e031b65800da275088d5319cbbd09d1e9ac3c0ea117bf3e6f49bdcd8"
+        }
+      }
+    },
+    {
       "name": "wifi",
       "category": "Media & devices",
       "tags": [
@@ -109340,6 +114740,56 @@
         "64": {
           "regular": "26459007782bc040e6459a9e95745f31bb13439f4880a2d1c98665eb5b4ffd20",
           "filled": "241306a2b4dec3596864b82f80169c780745930551286d6dc2ccbcf7acdd54f0"
+        }
+      }
+    },
+    {
+      "name": "x-line-top",
+      "category": "Characters",
+      "tags": [
+        "math",
+        "mean",
+        "average",
+        "statistics",
+        "x bar"
+      ],
+      "aliases": [],
+      "componentSet": "721:176860",
+      "source": {
+        "regular": "721:176867",
+        "filled": "721:176893"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/x-line-top.svg",
+        "filled": "icons/filled/x-line-top.svg"
+      },
+      "sha256": {
+        "regular": "cbc7eea1688c01624017607fd8c5f713b692742e6a904e837c751e6aa4fa5845",
+        "filled": "2dbb7f1c1ff9b05f455fa739d91c3f8969e6cd2d727eaadefc607f143c42b190"
+      },
+      "sizes": {
+        "16": {
+          "regular": "ea2583db38d4c94b02bdc1345e06976fdb1b6d43e7ea73f57fba25788c6e894e",
+          "filled": "9fa058bf6e6cbacbe282c1aaffda4809e4fd1af735d56a84c4c3a717678d1099"
+        },
+        "32": {
+          "regular": "33a64766770749345d3f583605065423dabf1a6ea1acb21b9336ce07d537d4b7",
+          "filled": "ac3a20fe1577f855202dba40a8e343f1b51cee51ea156dd2de8cca75ef90764a"
+        },
+        "48": {
+          "regular": "f9ef2663ffd73160cfc058a589584cac22f140b64e87638a1ad2e4dc74413bf9",
+          "filled": "1e242fc008ab0e459d771fa4ea1d04a7ac06338b5976e7503a8ac87870469419"
+        },
+        "64": {
+          "regular": "36210ecf30ae5411e648dbf6ffb634e323ea3547fa2c7e431975035a56bd5e2f",
+          "filled": "23c0eee060e3e20ad71c674eabc9cf11ebb40c114fe68db3c8a1402e7b70f729"
         }
       }
     },

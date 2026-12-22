@@ -12,15 +12,22 @@ const letters = {
 const filledGreek = new Set(['beta', 'phi', 'psi', 'xi', 'zeta']);
 const reversedGreek = { mu: [0] };
 const timing = 'cubic-bezier(.28,.55,.5,1)';
+const writtenGlyphs = new Set([
+  'ampersand', 'ampersands', 'asterism', 'braces-sigma', 'case-lower', 'case-upper', 'copyleft', 'creative-commons',
+  'divide-circle', 'divide-square', 'dot-square', 'equal-approximately', 'equal-approximately-not', 'equal-square',
+  'exclamation-mark', 'function-square', 'ligature', 'numbers', 'option', 'parentheses', 'radical', 'regex', 'section',
+  'square-radical', 'tally-1', 'tally-2', 'tally-3', 'tally-4', 'tally-5', 'whole-word', 'x-line-top',
+]);
+const framedGlyphs = new Set(['copyleft', 'creative-commons', 'dot-square', 'function-square', 'square-radical']);
 
 function writeInk(parts, { span = 64, reverse = [], dur = 2.15 } = {}) {
   const at = (i) => `${Number((span * i / parts.length).toFixed(3))}%`;
   return parts.map((part, i) => {
-    const direction = reverse.includes(part) ? -1 : 1;
+    const direction = reverse.includes([part].flat()[0]) ? -1 : 1;
     // Give the stroke a head start while hidden so its first visible mark is not a round cap.
     const dash = (offset, opacity) => `stroke-dasharray:1 2;stroke-dashoffset:${direction * offset};opacity:${opacity}`;
     return {
-      type: 'keyframes', parts: [part], dur, ease: timing,
+      type: 'keyframes', parts: [part].flat(), dur, ease: timing,
       frames: {
         [i ? `0%,${at(i)}` : '0%']: dash(1.08, 0),
         [at(i + .19)]: dash(.82, 0),
@@ -68,6 +75,13 @@ export function characterMotion(name, svg) {
       .map((group, i) => fade(group, 4 + 9 * i, 10 + 9 * i, 40 + 9 * i, 2));
   } else if (/^percent-(?:burst|square)$/.test(name)) {
     motions = [...writeInk([1], { span: 51 }), fade([2], 8, 16, 44), fade([3], 24, 32, 65)];
+  } else if (/^letter-[a-z](?:-circle|-square)?$/.test(name) || writtenGlyphs.has(name)) {
+    // Lucide gap (2026-12-23): the frame holds while the glyph writes in, stroke by stroke.
+    const start = shape || framedGlyphs.has(name) ? 1 : 0;
+    const ink = range(start, parts.length);
+    const groups = Array.from({ length: Math.min(8, ink.length) }, (_, g, n = Math.min(8, ink.length)) =>
+      ink.slice(Math.floor(g * ink.length / n), Math.floor((g + 1) * ink.length / n)));
+    motions = writeInk(groups, { span: Math.min(69, 30 + 9 * groups.length) });
   } else {
     throw new Error(`${name}: missing Characters motion`);
   }
