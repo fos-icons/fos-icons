@@ -5,7 +5,7 @@ description: Add or change icons in UI code with Fos Icons (React, Vue, Svelte, 
 
 # Fos Icons
 
-Fos Icons is an MIT icon library: <!-- fact:icons-about -->about 2,500<!-- /fact --> icons in Regular and Filled,
+Fos Icons is an MIT icon library: <!-- fact:icons-about -->about 2,600<!-- /fact --> icons in Regular and Filled,
 drawn on a 24px grid with 1.25px strokes. Duocolor and Duotone are Pro styles:
 they are not in the open-source packages, so don't import them.
 

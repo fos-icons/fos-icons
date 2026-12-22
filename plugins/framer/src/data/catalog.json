@@ -1258,6 +1258,18 @@
       "aliases": []
     },
     {
+      "name": "armchair",
+      "category": "Transport & Buildings",
+      "tags": [
+        "sofa",
+        "seat",
+        "furniture",
+        "lounge",
+        "living room"
+      ],
+      "aliases": []
+    },
+    {
       "name": "armored-vehicle",
       "category": "Transport & Buildings",
       "tags": [
@@ -3886,6 +3898,30 @@
       "aliases": []
     },
     {
+      "name": "baggage-claim",
+      "category": "Transport & Buildings",
+      "tags": [
+        "luggage",
+        "airport",
+        "carousel",
+        "suitcase",
+        "arrivals"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "balcony",
+      "category": "Transport & Buildings",
+      "tags": [
+        "terrace",
+        "apartment",
+        "railing",
+        "veranda",
+        "outdoor"
+      ],
+      "aliases": []
+    },
+    {
       "name": "ball-american-football",
       "category": "Sports & fitness",
       "tags": [
@@ -4301,6 +4337,18 @@
         "hit",
         "swing",
         "wicket"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "bath",
+      "category": "Transport & Buildings",
+      "tags": [
+        "bathtub",
+        "bathroom",
+        "wash",
+        "soak",
+        "spa"
       ],
       "aliases": []
     },
@@ -4753,6 +4801,18 @@
       "aliases": []
     },
     {
+      "name": "birdhouse",
+      "category": "Transport & Buildings",
+      "tags": [
+        "nest box",
+        "bird",
+        "garden",
+        "feeder",
+        "shelter"
+      ],
+      "aliases": []
+    },
+    {
       "name": "blend",
       "category": "Interfaces",
       "tags": [
@@ -4761,6 +4821,18 @@
         "merge",
         "opacity",
         "layer"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "blinds",
+      "category": "Transport & Buildings",
+      "tags": [
+        "window",
+        "shade",
+        "curtain",
+        "privacy",
+        "shutter"
       ],
       "aliases": []
     },
@@ -5577,6 +5649,18 @@
       ]
     },
     {
+      "name": "briefcase-conveyor-belt",
+      "category": "Transport & Buildings",
+      "tags": [
+        "luggage",
+        "airport",
+        "baggage",
+        "carousel",
+        "arrivals"
+      ],
+      "aliases": []
+    },
+    {
       "name": "briefcase-dollar",
       "category": "Workspace",
       "tags": [
@@ -5800,6 +5884,18 @@
       "aliases": []
     },
     {
+      "name": "building-complex-plus",
+      "category": "Transport & Buildings",
+      "tags": [
+        "add property",
+        "estate",
+        "campus",
+        "offices",
+        "new"
+      ],
+      "aliases": []
+    },
+    {
       "name": "building-government",
       "category": "Transport & Buildings",
       "tags": [
@@ -5899,6 +5995,18 @@
         "connector",
         "wire",
         "adapter"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "cable-car",
+      "category": "Transport & Buildings",
+      "tags": [
+        "gondola",
+        "ropeway",
+        "ski lift",
+        "mountain",
+        "aerial tram"
       ],
       "aliases": []
     },
@@ -6580,6 +6688,18 @@
       "aliases": []
     },
     {
+      "name": "car-battery",
+      "category": "Transport & Buildings",
+      "tags": [
+        "vehicle",
+        "power",
+        "charge",
+        "automotive",
+        "jump start"
+      ],
+      "aliases": []
+    },
+    {
       "name": "car-electric",
       "category": "Transport & Buildings",
       "tags": [
@@ -6602,6 +6722,18 @@
         "hover",
         "evtol",
         "sci fi"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "caravan",
+      "category": "Transport & Buildings",
+      "tags": [
+        "camper",
+        "rv",
+        "trailer",
+        "camping",
+        "holiday"
       ],
       "aliases": []
     },
@@ -8167,6 +8299,18 @@
       "aliases": []
     },
     {
+      "name": "cinema",
+      "category": "Transport & Buildings",
+      "tags": [
+        "movie theater",
+        "film",
+        "screen",
+        "entertainment",
+        "venue"
+      ],
+      "aliases": []
+    },
+    {
       "name": "circle",
       "category": "Shapes",
       "tags": [
@@ -8438,6 +8582,18 @@
       ]
     },
     {
+      "name": "clipboard-clock",
+      "category": "Files",
+      "tags": [
+        "schedule",
+        "pending",
+        "timesheet",
+        "history",
+        "deadline"
+      ],
+      "aliases": []
+    },
+    {
       "name": "clipboard-copy",
       "category": "Files",
       "tags": [
@@ -8509,6 +8665,18 @@
       "aliases": [
         "interface/clipboard-remove"
       ]
+    },
+    {
+      "name": "clipboard-type",
+      "category": "Files",
+      "tags": [
+        "text",
+        "form",
+        "notes",
+        "typography",
+        "paste"
+      ],
+      "aliases": []
     },
     {
       "name": "clock",
@@ -10653,6 +10821,18 @@
       "aliases": []
     },
     {
+      "name": "dam",
+      "category": "Transport & Buildings",
+      "tags": [
+        "reservoir",
+        "hydro",
+        "water",
+        "barrier",
+        "power"
+      ],
+      "aliases": []
+    },
+    {
       "name": "data",
       "category": "Data & commerce",
       "tags": [
@@ -11145,6 +11325,18 @@
       "aliases": []
     },
     {
+      "name": "doghouse",
+      "category": "Transport & Buildings",
+      "tags": [
+        "kennel",
+        "pet",
+        "dog",
+        "shelter",
+        "yard"
+      ],
+      "aliases": []
+    },
+    {
       "name": "dolphin",
       "category": "Nature & animals",
       "tags": [
@@ -11154,6 +11346,18 @@
         "sea animal",
         "mammal",
         "aquatic"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "dome",
+      "category": "Transport & Buildings",
+      "tags": [
+        "observatory",
+        "arena",
+        "stadium",
+        "rotunda",
+        "landmark"
       ],
       "aliases": []
     },
@@ -11172,6 +11376,42 @@
       "aliases": [
         "interface/door"
       ]
+    },
+    {
+      "name": "door-closed-package",
+      "category": "Transport & Buildings",
+      "tags": [
+        "delivery",
+        "parcel",
+        "doorstep",
+        "shipment",
+        "arrived"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "door-open",
+      "category": "Transport & Buildings",
+      "tags": [
+        "entrance",
+        "exit",
+        "enter",
+        "access",
+        "welcome"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "door-stairwell",
+      "category": "Transport & Buildings",
+      "tags": [
+        "stairs",
+        "exit",
+        "fire escape",
+        "steps",
+        "floor"
+      ],
+      "aliases": []
     },
     {
       "name": "dot-square",
@@ -11701,6 +11941,18 @@
       "aliases": []
     },
     {
+      "name": "engine",
+      "category": "Transport & Buildings",
+      "tags": [
+        "motor",
+        "mechanic",
+        "automotive",
+        "vehicle",
+        "machine"
+      ],
+      "aliases": []
+    },
+    {
       "name": "equal",
       "category": "Characters",
       "tags": [
@@ -11799,6 +12051,18 @@
         "connector",
         "socket",
         "wired"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "ev-charger",
+      "category": "Transport & Buildings",
+      "tags": [
+        "electric vehicle",
+        "charging station",
+        "plug",
+        "power",
+        "fuel"
       ],
       "aliases": []
     },
@@ -12084,6 +12348,18 @@
       "aliases": []
     },
     {
+      "name": "faucet",
+      "category": "Transport & Buildings",
+      "tags": [
+        "tap",
+        "water",
+        "sink",
+        "kitchen",
+        "plumbing"
+      ],
+      "aliases": []
+    },
+    {
       "name": "fax",
       "category": "Communication",
       "tags": [
@@ -12222,6 +12498,18 @@
       "aliases": []
     },
     {
+      "name": "file-alert",
+      "category": "Files",
+      "tags": [
+        "warning",
+        "error",
+        "document",
+        "problem",
+        "attention"
+      ],
+      "aliases": []
+    },
+    {
       "name": "file-attachment",
       "category": "Files",
       "tags": [
@@ -12231,6 +12519,30 @@
         "clip",
         "page",
         "enclosure"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "file-axis-3d",
+      "category": "Files",
+      "tags": [
+        "model",
+        "three dimensional",
+        "cad",
+        "mesh",
+        "document"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "file-bar-chart-2",
+      "category": "Files",
+      "tags": [
+        "report",
+        "analytics",
+        "document",
+        "statistics",
+        "graph"
       ],
       "aliases": []
     },
@@ -12248,6 +12560,18 @@
       "aliases": [
         "interface/file-bookmark"
       ]
+    },
+    {
+      "name": "file-box",
+      "category": "Files",
+      "tags": [
+        "archive",
+        "package",
+        "document",
+        "zip",
+        "bundle"
+      ],
+      "aliases": []
     },
     {
       "name": "file-cancel",
@@ -12278,6 +12602,30 @@
       "aliases": []
     },
     {
+      "name": "file-chart-line",
+      "category": "Files",
+      "tags": [
+        "report",
+        "analytics",
+        "document",
+        "trend",
+        "graph"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "file-chart-pie",
+      "category": "Files",
+      "tags": [
+        "report",
+        "analytics",
+        "document",
+        "share",
+        "graph"
+      ],
+      "aliases": []
+    },
+    {
       "name": "file-check",
       "category": "Files",
       "tags": [
@@ -12293,6 +12641,18 @@
       "aliases": [
         "interface/file-check"
       ]
+    },
+    {
+      "name": "file-clock",
+      "category": "Files",
+      "tags": [
+        "recent",
+        "history",
+        "document",
+        "pending",
+        "time"
+      ],
+      "aliases": []
     },
     {
       "name": "file-code",
@@ -12333,6 +12693,30 @@
         "format",
         "document",
         "export"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "file-diff",
+      "category": "Files",
+      "tags": [
+        "compare",
+        "changes",
+        "patch",
+        "document",
+        "version"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "file-digit",
+      "category": "Files",
+      "tags": [
+        "binary",
+        "numbers",
+        "document",
+        "data",
+        "code"
       ],
       "aliases": []
     },
@@ -12454,6 +12838,18 @@
         "code",
         "format",
         "hypertext"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "file-image",
+      "category": "Files",
+      "tags": [
+        "picture",
+        "photo",
+        "document",
+        "jpg",
+        "png"
       ],
       "aliases": []
     },
@@ -12591,6 +12987,18 @@
       "aliases": []
     },
     {
+      "name": "file-play",
+      "category": "Files",
+      "tags": [
+        "video",
+        "media",
+        "document",
+        "mp4",
+        "run"
+      ],
+      "aliases": []
+    },
+    {
       "name": "file-plus-corner",
       "category": "Files",
       "tags": [
@@ -12692,6 +13100,18 @@
       ]
     },
     {
+      "name": "file-scan",
+      "category": "Files",
+      "tags": [
+        "scanner",
+        "document",
+        "ocr",
+        "capture",
+        "preview"
+      ],
+      "aliases": []
+    },
+    {
       "name": "file-search",
       "category": "Files",
       "tags": [
@@ -12732,6 +13152,30 @@
         "document",
         "safe",
         "privacy"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "file-signal",
+      "category": "Files",
+      "tags": [
+        "audio",
+        "waveform",
+        "document",
+        "sound",
+        "broadcast"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "file-sliders",
+      "category": "Files",
+      "tags": [
+        "settings",
+        "preferences",
+        "document",
+        "config",
+        "adjust"
       ],
       "aliases": []
     },
@@ -12789,6 +13233,18 @@
       "aliases": []
     },
     {
+      "name": "file-terminal",
+      "category": "Files",
+      "tags": [
+        "script",
+        "code",
+        "console",
+        "shell",
+        "document"
+      ],
+      "aliases": []
+    },
+    {
       "name": "file-text",
       "category": "Files",
       "tags": [
@@ -12827,6 +13283,42 @@
         "text document",
         "notepad",
         "format"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "file-type",
+      "category": "Files",
+      "tags": [
+        "font",
+        "typography",
+        "document",
+        "text",
+        "glyph"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "file-type-2",
+      "category": "Files",
+      "tags": [
+        "font",
+        "typography",
+        "document",
+        "text",
+        "glyph"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "file-volume",
+      "category": "Files",
+      "tags": [
+        "audio",
+        "sound",
+        "document",
+        "mp3",
+        "speaker"
       ],
       "aliases": []
     },
@@ -13484,6 +13976,30 @@
       ]
     },
     {
+      "name": "folder-bookmark",
+      "category": "Files",
+      "tags": [
+        "saved",
+        "favorite",
+        "directory",
+        "pinned",
+        "collection"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "folder-box",
+      "category": "Files",
+      "tags": [
+        "archive",
+        "package",
+        "directory",
+        "zip",
+        "bundle"
+      ],
+      "aliases": []
+    },
+    {
       "name": "folder-check",
       "category": "Files",
       "tags": [
@@ -13498,6 +14014,30 @@
       "aliases": [
         "interface/folder-check"
       ]
+    },
+    {
+      "name": "folder-clock",
+      "category": "Files",
+      "tags": [
+        "recent",
+        "history",
+        "directory",
+        "pending",
+        "time"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "folder-closed",
+      "category": "Files",
+      "tags": [
+        "directory",
+        "collection",
+        "archive",
+        "storage",
+        "shut"
+      ],
+      "aliases": []
     },
     {
       "name": "folder-code",
@@ -13539,6 +14079,30 @@
       "aliases": []
     },
     {
+      "name": "folder-git",
+      "category": "Files",
+      "tags": [
+        "repository",
+        "version control",
+        "directory",
+        "code",
+        "branch"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "folder-git-2",
+      "category": "Files",
+      "tags": [
+        "repository",
+        "version control",
+        "directory",
+        "code",
+        "branch"
+      ],
+      "aliases": []
+    },
+    {
       "name": "folder-hash",
       "category": "Files",
       "tags": [
@@ -13552,6 +14116,42 @@
       "aliases": [
         "interface/folder-hash"
       ]
+    },
+    {
+      "name": "folder-heart",
+      "category": "Files",
+      "tags": [
+        "favorite",
+        "saved",
+        "directory",
+        "love",
+        "collection"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "folder-input",
+      "category": "Files",
+      "tags": [
+        "import",
+        "move in",
+        "directory",
+        "receive",
+        "inbox"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "folder-kanban",
+      "category": "Files",
+      "tags": [
+        "project",
+        "board",
+        "directory",
+        "tasks",
+        "planning"
+      ],
+      "aliases": []
     },
     {
       "name": "folder-lock",
@@ -13581,6 +14181,18 @@
       ]
     },
     {
+      "name": "folder-network",
+      "category": "Files",
+      "tags": [
+        "shared",
+        "server",
+        "directory",
+        "drive",
+        "lan"
+      ],
+      "aliases": []
+    },
+    {
       "name": "folder-open",
       "category": "Files",
       "tags": [
@@ -13592,6 +14204,18 @@
       "aliases": [
         "interface/folder-open"
       ]
+    },
+    {
+      "name": "folder-output",
+      "category": "Files",
+      "tags": [
+        "export",
+        "move out",
+        "directory",
+        "send",
+        "outbox"
+      ],
+      "aliases": []
     },
     {
       "name": "folder-question",
@@ -13621,6 +14245,18 @@
       "aliases": [
         "interface/folder-remove"
       ]
+    },
+    {
+      "name": "folder-root",
+      "category": "Files",
+      "tags": [
+        "home directory",
+        "base",
+        "directory",
+        "top level",
+        "origin"
+      ],
+      "aliases": []
     },
     {
       "name": "folder-search",
@@ -13659,6 +14295,18 @@
         "special",
         "directory",
         "auto"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "folder-tree",
+      "category": "Files",
+      "tags": [
+        "hierarchy",
+        "structure",
+        "directory",
+        "nested",
+        "explorer"
       ],
       "aliases": []
     },
@@ -13754,6 +14402,18 @@
       "aliases": []
     },
     {
+      "name": "forklift",
+      "category": "Transport & Buildings",
+      "tags": [
+        "warehouse",
+        "lift",
+        "pallet",
+        "logistics",
+        "loading"
+      ],
+      "aliases": []
+    },
+    {
       "name": "form",
       "category": "Interfaces",
       "tags": [
@@ -13829,6 +14489,18 @@
         "fx",
         "spreadsheet",
         "calculate"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "galaxy",
+      "category": "Transport & Buildings",
+      "tags": [
+        "space",
+        "stars",
+        "universe",
+        "cosmos",
+        "milky way"
       ],
       "aliases": []
     },
@@ -14299,6 +14971,18 @@
         "planet",
         "continents",
         "america",
+        "global"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "globe-clock",
+      "category": "Transport & Buildings",
+      "tags": [
+        "timezone",
+        "world time",
+        "international",
+        "schedule",
         "global"
       ],
       "aliases": []
@@ -15551,6 +16235,18 @@
       "aliases": []
     },
     {
+      "name": "hand-truck",
+      "category": "Transport & Buildings",
+      "tags": [
+        "dolly",
+        "moving",
+        "delivery",
+        "boxes",
+        "logistics"
+      ],
+      "aliases": []
+    },
+    {
       "name": "hand-wave",
       "category": "Health & medical",
       "tags": [
@@ -16529,6 +17225,90 @@
       "aliases": []
     },
     {
+      "name": "house-arrow-left",
+      "category": "Transport & Buildings",
+      "tags": [
+        "move out",
+        "leave",
+        "home",
+        "back",
+        "exit"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "house-arrow-right",
+      "category": "Transport & Buildings",
+      "tags": [
+        "move in",
+        "go home",
+        "home",
+        "forward",
+        "enter"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "house-crack-ground",
+      "category": "Transport & Buildings",
+      "tags": [
+        "earthquake",
+        "damage",
+        "subsidence",
+        "insurance",
+        "disaster"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "house-heart",
+      "category": "Transport & Buildings",
+      "tags": [
+        "home",
+        "family",
+        "favorite",
+        "love",
+        "shelter"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "house-plug",
+      "category": "Transport & Buildings",
+      "tags": [
+        "home energy",
+        "electricity",
+        "utilities",
+        "power",
+        "smart home"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "house-plus-center",
+      "category": "Transport & Buildings",
+      "tags": [
+        "add home",
+        "new property",
+        "home",
+        "listing",
+        "build"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "houses",
+      "category": "Transport & Buildings",
+      "tags": [
+        "neighborhood",
+        "real estate",
+        "homes",
+        "community",
+        "street"
+      ],
+      "aliases": []
+    },
+    {
       "name": "humidity",
       "category": "Weather",
       "tags": [
@@ -17315,6 +18095,18 @@
       "aliases": []
     },
     {
+      "name": "kayak",
+      "category": "Transport & Buildings",
+      "tags": [
+        "canoe",
+        "paddle",
+        "boat",
+        "water sport",
+        "river"
+      ],
+      "aliases": []
+    },
+    {
       "name": "kettlebell",
       "category": "Sports & fitness",
       "tags": [
@@ -17481,6 +18273,90 @@
         "insect",
         "bug",
         "spots"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "lamp",
+      "category": "Transport & Buildings",
+      "tags": [
+        "light",
+        "lighting",
+        "furniture",
+        "bedside",
+        "shade"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "lamp-ceiling",
+      "category": "Transport & Buildings",
+      "tags": [
+        "pendant",
+        "light",
+        "lighting",
+        "overhead",
+        "fixture"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "lamp-desk",
+      "category": "Transport & Buildings",
+      "tags": [
+        "reading light",
+        "lighting",
+        "study",
+        "office",
+        "task light"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "lamp-floor",
+      "category": "Transport & Buildings",
+      "tags": [
+        "standing lamp",
+        "lighting",
+        "furniture",
+        "living room",
+        "shade"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "lamp-wall-down",
+      "category": "Transport & Buildings",
+      "tags": [
+        "sconce",
+        "lighting",
+        "fixture",
+        "downlight",
+        "interior"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "lamp-wall-up",
+      "category": "Transport & Buildings",
+      "tags": [
+        "sconce",
+        "lighting",
+        "fixture",
+        "uplight",
+        "interior"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "land-plot",
+      "category": "Transport & Buildings",
+      "tags": [
+        "property",
+        "lot",
+        "parcel",
+        "real estate",
+        "boundary"
       ],
       "aliases": []
     },
@@ -19679,6 +20555,18 @@
       "aliases": []
     },
     {
+      "name": "library-square",
+      "category": "Files",
+      "tags": [
+        "books",
+        "collection",
+        "shelf",
+        "catalog",
+        "reading"
+      ],
+      "aliases": []
+    },
+    {
       "name": "life-buoy",
       "category": "Essentials",
       "tags": [
@@ -20601,6 +21489,18 @@
       "aliases": []
     },
     {
+      "name": "map-pinned",
+      "category": "Transport & Buildings",
+      "tags": [
+        "location",
+        "atlas",
+        "marker",
+        "place",
+        "destination"
+      ],
+      "aliases": []
+    },
+    {
       "name": "maracas",
       "category": "Music & instruments",
       "tags": [
@@ -20742,6 +21642,42 @@
       "aliases": [
         "mark"
       ]
+    },
+    {
+      "name": "marker-pin-check",
+      "category": "Transport & Buildings",
+      "tags": [
+        "location confirmed",
+        "visited",
+        "place",
+        "verified",
+        "map"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "marker-pin-minus",
+      "category": "Transport & Buildings",
+      "tags": [
+        "remove location",
+        "place",
+        "map",
+        "delete",
+        "unpin"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "marker-pin-x",
+      "category": "Transport & Buildings",
+      "tags": [
+        "remove location",
+        "place",
+        "map",
+        "delete",
+        "unpin"
+      ],
+      "aliases": []
     },
     {
       "name": "maximize",
@@ -21615,6 +22551,30 @@
       ]
     },
     {
+      "name": "mirror-rectangular",
+      "category": "Transport & Buildings",
+      "tags": [
+        "reflection",
+        "bathroom",
+        "vanity",
+        "furniture",
+        "glass"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "mirror-round",
+      "category": "Transport & Buildings",
+      "tags": [
+        "reflection",
+        "bathroom",
+        "vanity",
+        "furniture",
+        "glass"
+      ],
+      "aliases": []
+    },
+    {
       "name": "missile",
       "category": "Transport & Buildings",
       "tags": [
@@ -22031,6 +22991,30 @@
         "sleep",
         "bedtime",
         "islam"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "mop",
+      "category": "Transport & Buildings",
+      "tags": [
+        "clean",
+        "floor",
+        "housekeeping",
+        "wash",
+        "janitor"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "mop-sparkles",
+      "category": "Transport & Buildings",
+      "tags": [
+        "clean",
+        "floor",
+        "housekeeping",
+        "spotless",
+        "shine"
       ],
       "aliases": []
     },
@@ -22570,6 +23554,42 @@
         "notes",
         "writing",
         "stationery"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "notebook-text",
+      "category": "Files",
+      "tags": [
+        "notes",
+        "journal",
+        "diary",
+        "writing",
+        "pages"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "notepad-text",
+      "category": "Files",
+      "tags": [
+        "notes",
+        "memo",
+        "writing",
+        "list",
+        "pad"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "notepad-text-dashed",
+      "category": "Files",
+      "tags": [
+        "draft",
+        "notes",
+        "memo",
+        "template",
+        "placeholder"
       ],
       "aliases": []
     },
@@ -23298,6 +24318,18 @@
       "aliases": []
     },
     {
+      "name": "paper-bag",
+      "category": "Data & commerce",
+      "tags": [
+        "shopping",
+        "groceries",
+        "takeaway",
+        "brown bag",
+        "purchase"
+      ],
+      "aliases": []
+    },
+    {
       "name": "paperclip",
       "category": "Files",
       "tags": [
@@ -23364,6 +24396,18 @@
       "aliases": []
     },
     {
+      "name": "park",
+      "category": "Transport & Buildings",
+      "tags": [
+        "garden",
+        "bench",
+        "trees",
+        "outdoors",
+        "recreation"
+      ],
+      "aliases": []
+    },
+    {
       "name": "parking",
       "category": "Transport & Buildings",
       "tags": [
@@ -23386,6 +24430,18 @@
         "vehicle",
         "p",
         "sign"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "parking-meter",
+      "category": "Transport & Buildings",
+      "tags": [
+        "meter fee",
+        "pay",
+        "street",
+        "car",
+        "fee"
       ],
       "aliases": []
     },
@@ -25768,6 +26824,30 @@
       "aliases": []
     },
     {
+      "name": "rocking-chair",
+      "category": "Transport & Buildings",
+      "tags": [
+        "seat",
+        "furniture",
+        "porch",
+        "relax",
+        "nursery"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "roller-coaster",
+      "category": "Transport & Buildings",
+      "tags": [
+        "theme park",
+        "amusement",
+        "ride",
+        "fun",
+        "fair"
+      ],
+      "aliases": []
+    },
+    {
       "name": "roller-skate",
       "category": "Sports & fitness",
       "tags": [
@@ -27157,6 +28237,18 @@
       "aliases": []
     },
     {
+      "name": "shelving-unit",
+      "category": "Transport & Buildings",
+      "tags": [
+        "shelves",
+        "storage",
+        "furniture",
+        "bookcase",
+        "rack"
+      ],
+      "aliases": []
+    },
+    {
       "name": "sheriff-star",
       "category": "Professions",
       "tags": [
@@ -27366,6 +28458,18 @@
       "aliases": []
     },
     {
+      "name": "ship-wheel",
+      "category": "Transport & Buildings",
+      "tags": [
+        "helm",
+        "boat",
+        "sailing",
+        "nautical",
+        "steer"
+      ],
+      "aliases": []
+    },
+    {
       "name": "shirt",
       "category": "Data & commerce",
       "tags": [
@@ -27460,6 +28564,18 @@
       "aliases": [
         "interface/shovel"
       ]
+    },
+    {
+      "name": "shower-head",
+      "category": "Transport & Buildings",
+      "tags": [
+        "rain shower",
+        "bathroom",
+        "wash",
+        "water",
+        "spray"
+      ],
+      "aliases": []
     },
     {
       "name": "shredder",
@@ -28941,6 +30057,18 @@
       "aliases": []
     },
     {
+      "name": "steering-wheel",
+      "category": "Transport & Buildings",
+      "tags": [
+        "drive",
+        "car",
+        "vehicle",
+        "control",
+        "steer"
+      ],
+      "aliases": []
+    },
+    {
       "name": "step-back",
       "category": "Workspace",
       "tags": [
@@ -29026,6 +30154,18 @@
         "peel",
         "decal",
         "badge"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "sticky-notes",
+      "category": "Files",
+      "tags": [
+        "post it",
+        "memo",
+        "reminder",
+        "stickies",
+        "board"
       ],
       "aliases": []
     },
@@ -30110,6 +31250,18 @@
       "aliases": []
     },
     {
+      "name": "tent-tree",
+      "category": "Transport & Buildings",
+      "tags": [
+        "camping",
+        "campsite",
+        "outdoors",
+        "forest",
+        "nature"
+      ],
+      "aliases": []
+    },
+    {
       "name": "terminal",
       "category": "Workspace",
       "tags": [
@@ -30396,6 +31548,42 @@
       "aliases": []
     },
     {
+      "name": "ticket-percent",
+      "category": "Transport & Buildings",
+      "tags": [
+        "discount",
+        "coupon",
+        "voucher",
+        "sale",
+        "promo"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "ticket-slash",
+      "category": "Transport & Buildings",
+      "tags": [
+        "cancelled",
+        "invalid",
+        "void",
+        "refund",
+        "admission"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "tickets-plane",
+      "category": "Transport & Buildings",
+      "tags": [
+        "flights",
+        "boarding pass",
+        "travel",
+        "booking",
+        "airline"
+      ],
+      "aliases": []
+    },
+    {
       "name": "timeline",
       "category": "Interfaces",
       "tags": [
@@ -30590,6 +31778,30 @@
       "aliases": []
     },
     {
+      "name": "towel-rack",
+      "category": "Transport & Buildings",
+      "tags": [
+        "bathroom",
+        "bath linen",
+        "rail",
+        "hanging",
+        "towels"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "tower-control",
+      "category": "Transport & Buildings",
+      "tags": [
+        "airport",
+        "air traffic",
+        "atc",
+        "aviation",
+        "flight control"
+      ],
+      "aliases": []
+    },
+    {
       "name": "traces",
       "category": "Interfaces",
       "tags": [
@@ -30643,6 +31855,18 @@
       "aliases": []
     },
     {
+      "name": "trailer",
+      "category": "Transport & Buildings",
+      "tags": [
+        "tow",
+        "haul",
+        "cargo",
+        "vehicle",
+        "hitch"
+      ],
+      "aliases": []
+    },
+    {
       "name": "train",
       "category": "Transport & Buildings",
       "tags": [
@@ -30652,6 +31876,42 @@
         "commuter",
         "journey",
         "metro"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "train-front-tunnel",
+      "category": "Transport & Buildings",
+      "tags": [
+        "subway",
+        "metro",
+        "railway",
+        "underpass",
+        "underground"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "train-high-speed",
+      "category": "Transport & Buildings",
+      "tags": [
+        "bullet train",
+        "railway",
+        "fast",
+        "rail",
+        "express"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "train-track",
+      "category": "Transport & Buildings",
+      "tags": [
+        "railway",
+        "rails",
+        "sleepers",
+        "route",
+        "line"
       ],
       "aliases": []
     },
@@ -31029,6 +32289,18 @@
         "cargo",
         "freight",
         "haulage"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "truck-electric",
+      "category": "Transport & Buildings",
+      "tags": [
+        "ev",
+        "delivery",
+        "freight",
+        "electric vehicle",
+        "lorry"
       ],
       "aliases": []
     },
@@ -31927,6 +33199,30 @@
       "aliases": []
     },
     {
+      "name": "utility-pole",
+      "category": "Transport & Buildings",
+      "tags": [
+        "power line",
+        "electricity",
+        "telephone pole",
+        "grid",
+        "wires"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "van",
+      "category": "Transport & Buildings",
+      "tags": [
+        "minivan",
+        "delivery",
+        "vehicle",
+        "courier",
+        "cargo"
+      ],
+      "aliases": []
+    },
+    {
       "name": "vapor",
       "category": "Health & medical",
       "tags": [
@@ -32268,6 +33564,18 @@
       "aliases": []
     },
     {
+      "name": "wallpaper",
+      "category": "Transport & Buildings",
+      "tags": [
+        "wall",
+        "pattern",
+        "decor",
+        "interior",
+        "roll"
+      ],
+      "aliases": []
+    },
+    {
       "name": "wand",
       "category": "AI & agents",
       "tags": [
@@ -32319,6 +33627,18 @@
       ]
     },
     {
+      "name": "wardrobe",
+      "category": "Transport & Buildings",
+      "tags": [
+        "closet",
+        "clothes",
+        "furniture",
+        "cupboard",
+        "storage"
+      ],
+      "aliases": []
+    },
+    {
       "name": "warehouse",
       "category": "Transport & Buildings",
       "tags": [
@@ -32328,6 +33648,18 @@
         "inventory",
         "garage",
         "shed"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "warehouse-waves",
+      "category": "Transport & Buildings",
+      "tags": [
+        "flood",
+        "storage",
+        "depot",
+        "water",
+        "logistics"
       ],
       "aliases": []
     },
@@ -32395,6 +33727,18 @@
         "swimming",
         "wavy",
         "river"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "waves-ladder",
+      "category": "Transport & Buildings",
+      "tags": [
+        "swimming pool",
+        "pool",
+        "swim",
+        "water",
+        "lido"
       ],
       "aliases": []
     },
@@ -33081,7 +34425,7 @@
     },
     {
       "name": "Data & commerce",
-      "count": 209
+      "count": 210
     },
     {
       "name": "Essentials",
@@ -33089,7 +34433,7 @@
     },
     {
       "name": "Files",
-      "count": 122
+      "count": 160
     },
     {
       "name": "Food & drink",
@@ -33141,7 +34485,7 @@
     },
     {
       "name": "Transport & Buildings",
-      "count": 107
+      "count": 180
     },
     {
       "name": "Weather",
