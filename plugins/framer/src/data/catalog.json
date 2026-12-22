@@ -1028,6 +1028,18 @@
       "aliases": []
     },
     {
+      "name": "anvil",
+      "category": "Professions",
+      "tags": [
+        "blacksmith",
+        "forge",
+        "metal",
+        "smith",
+        "iron"
+      ],
+      "aliases": []
+    },
+    {
       "name": "apple",
       "category": "Food & drink",
       "tags": [
@@ -3605,6 +3617,18 @@
       "aliases": []
     },
     {
+      "name": "astroid",
+      "category": "Shapes",
+      "tags": [
+        "hypocycloid",
+        "star curve",
+        "math",
+        "geometry curve",
+        "cusp"
+      ],
+      "aliases": []
+    },
+    {
       "name": "at-sign",
       "category": "Communication",
       "tags": [
@@ -3708,6 +3732,30 @@
         "prize",
         "honor",
         "recognition"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "axe",
+      "category": "Professions",
+      "tags": [
+        "chop",
+        "wood",
+        "lumber",
+        "hatchet",
+        "cut"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "axis-3d",
+      "category": "Shapes",
+      "tags": [
+        "xyz",
+        "coordinates",
+        "three dimensional",
+        "gizmo",
+        "dimensions"
       ],
       "aliases": []
     },
@@ -4096,6 +4144,18 @@
         "stable",
         "countryside",
         "ranch"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "barrel",
+      "category": "Food & drink",
+      "tags": [
+        "cask",
+        "wine",
+        "keg",
+        "storage",
+        "oak"
       ],
       "aliases": []
     },
@@ -4710,6 +4770,30 @@
       "aliases": []
     },
     {
+      "name": "book-a",
+      "category": "Workspace",
+      "tags": [
+        "dictionary",
+        "language",
+        "glossary",
+        "reading",
+        "alphabet"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "book-audio",
+      "category": "Workspace",
+      "tags": [
+        "audiobook",
+        "listen",
+        "reading",
+        "sound",
+        "narration"
+      ],
+      "aliases": []
+    },
+    {
       "name": "book-bookmark",
       "category": "Files",
       "tags": [
@@ -4736,6 +4820,54 @@
       "aliases": []
     },
     {
+      "name": "book-dashed",
+      "category": "Workspace",
+      "tags": [
+        "draft",
+        "template",
+        "placeholder",
+        "reading",
+        "unpublished"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "book-headphones",
+      "category": "Workspace",
+      "tags": [
+        "audiobook",
+        "listen",
+        "reading",
+        "narration",
+        "podcast"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "book-heart",
+      "category": "Workspace",
+      "tags": [
+        "favorite",
+        "romance",
+        "reading",
+        "love",
+        "wishlist"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "book-image",
+      "category": "Workspace",
+      "tags": [
+        "photo album",
+        "picture book",
+        "reading",
+        "gallery",
+        "illustrated"
+      ],
+      "aliases": []
+    },
+    {
       "name": "book-open",
       "category": "Workspace",
       "tags": [
@@ -4750,6 +4882,18 @@
       "aliases": []
     },
     {
+      "name": "book-open-text",
+      "category": "Workspace",
+      "tags": [
+        "reading",
+        "pages",
+        "document",
+        "manual",
+        "study"
+      ],
+      "aliases": []
+    },
+    {
       "name": "book-open-thin",
       "category": "Workspace",
       "tags": [
@@ -4759,6 +4903,30 @@
         "library",
         "ebook",
         "literature"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "book-text",
+      "category": "Workspace",
+      "tags": [
+        "reading",
+        "notes",
+        "document",
+        "manual",
+        "journal"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "book-type",
+      "category": "Workspace",
+      "tags": [
+        "typography",
+        "font",
+        "reading",
+        "writing",
+        "specimen"
       ],
       "aliases": []
     },
@@ -4908,6 +5076,18 @@
         "automation",
         "android",
         "machine"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "bot-message-square",
+      "category": "AI & agents",
+      "tags": [
+        "chatbot",
+        "assistant",
+        "reply",
+        "conversation",
+        "ai chat"
       ],
       "aliases": []
     },
@@ -10105,6 +10285,18 @@
       "aliases": []
     },
     {
+      "name": "diameter",
+      "category": "Shapes",
+      "tags": [
+        "circle",
+        "measure",
+        "width",
+        "across",
+        "dimension"
+      ],
+      "aliases": []
+    },
+    {
       "name": "diamond",
       "category": "Shapes",
       "tags": [
@@ -13320,6 +13512,18 @@
       "aliases": []
     },
     {
+      "name": "git-commit-vertical",
+      "category": "Workspace",
+      "tags": [
+        "version control",
+        "history",
+        "node",
+        "change",
+        "code"
+      ],
+      "aliases": []
+    },
+    {
       "name": "git-compare",
       "category": "Workspace",
       "tags": [
@@ -13328,6 +13532,30 @@
         "changes",
         "branches",
         "review",
+        "code"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "git-fork",
+      "category": "Workspace",
+      "tags": [
+        "version control",
+        "copy",
+        "repository",
+        "branch",
+        "code"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "git-graph",
+      "category": "Workspace",
+      "tags": [
+        "version control",
+        "history",
+        "branches",
+        "network",
         "code"
       ],
       "aliases": []
@@ -13342,6 +13570,18 @@
         "source control",
         "integrate",
         "repository"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "git-merge-conflict",
+      "category": "Workspace",
+      "tags": [
+        "version control",
+        "clash",
+        "resolve",
+        "branches",
+        "code"
       ],
       "aliases": []
     },
@@ -13368,6 +13608,30 @@
         "code review",
         "declined",
         "pr"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "git-pull-request-create",
+      "category": "Workspace",
+      "tags": [
+        "version control",
+        "review",
+        "new",
+        "propose",
+        "code"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "git-pull-request-create-arrow",
+      "category": "Workspace",
+      "tags": [
+        "version control",
+        "review",
+        "new",
+        "propose",
+        "code"
       ],
       "aliases": []
     },
@@ -13478,6 +13742,18 @@
         "swing",
         "course",
         "golfing"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "grab",
+      "category": "Workspace",
+      "tags": [
+        "hand",
+        "drag",
+        "move",
+        "pan",
+        "hold"
       ],
       "aliases": []
     },
@@ -14659,6 +14935,18 @@
         "drag",
         "scale",
         "window"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "hands-folded",
+      "category": "Religion & spirituality",
+      "tags": [
+        "prayer",
+        "pray",
+        "worship",
+        "namaste",
+        "faith"
       ],
       "aliases": []
     },
@@ -16522,6 +16810,18 @@
         "endpoint protection",
         "notebook",
         "device security"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "laser",
+      "category": "Professions",
+      "tags": [
+        "level",
+        "beam",
+        "measure",
+        "construction",
+        "align"
       ],
       "aliases": []
     },
@@ -18971,6 +19271,126 @@
       ]
     },
     {
+      "name": "list-check",
+      "category": "Workspace",
+      "tags": [
+        "tasks",
+        "done",
+        "complete",
+        "todo",
+        "checklist"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "list-checks",
+      "category": "Workspace",
+      "tags": [
+        "tasks",
+        "done",
+        "complete",
+        "todo",
+        "checklist"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "list-chevrons-down-up",
+      "category": "Workspace",
+      "tags": [
+        "collapse",
+        "fold",
+        "rows",
+        "items",
+        "hide"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "list-chevrons-up-down",
+      "category": "Workspace",
+      "tags": [
+        "expand",
+        "unfold",
+        "rows",
+        "items",
+        "show"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "list-clock",
+      "category": "Workspace",
+      "tags": [
+        "schedule",
+        "history",
+        "recent",
+        "agenda",
+        "time"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "list-collapse",
+      "category": "Workspace",
+      "tags": [
+        "fold",
+        "rows",
+        "hide",
+        "outline",
+        "items"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "list-end",
+      "category": "Workspace",
+      "tags": [
+        "last",
+        "bottom",
+        "queue",
+        "append",
+        "items"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "list-filter-plus",
+      "category": "Workspace",
+      "tags": [
+        "add filter",
+        "refine",
+        "sort",
+        "rows",
+        "items"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "list-minus",
+      "category": "Workspace",
+      "tags": [
+        "remove",
+        "delete",
+        "rows",
+        "items",
+        "subtract"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "list-music",
+      "category": "Workspace",
+      "tags": [
+        "playlist",
+        "songs",
+        "queue",
+        "tracks",
+        "audio"
+      ],
+      "aliases": []
+    },
+    {
       "name": "list-ordered",
       "category": "Workspace",
       "tags": [
@@ -18979,6 +19399,66 @@
         "sequence",
         "text",
         "outline"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "list-plus",
+      "category": "Workspace",
+      "tags": [
+        "add",
+        "new",
+        "rows",
+        "items",
+        "append"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "list-restart",
+      "category": "Workspace",
+      "tags": [
+        "repeat",
+        "reset",
+        "rows",
+        "replay",
+        "items"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "list-start",
+      "category": "Workspace",
+      "tags": [
+        "first",
+        "top",
+        "queue",
+        "prepend",
+        "items"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "list-todo",
+      "category": "Workspace",
+      "tags": [
+        "tasks",
+        "checklist",
+        "checkbox",
+        "plan",
+        "items"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "list-tree",
+      "category": "Workspace",
+      "tags": [
+        "hierarchy",
+        "outline",
+        "nested",
+        "tree view",
+        "items"
       ],
       "aliases": []
     },
@@ -18992,6 +19472,30 @@
         "outline",
         "points",
         "format"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "list-video",
+      "category": "Workspace",
+      "tags": [
+        "playlist",
+        "videos",
+        "queue",
+        "clips",
+        "media"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "list-x",
+      "category": "Workspace",
+      "tags": [
+        "clear",
+        "remove",
+        "delete",
+        "rows",
+        "items"
       ],
       "aliases": []
     },
@@ -20774,6 +21278,18 @@
       "aliases": []
     },
     {
+      "name": "mouse-pointer-square-dashed",
+      "category": "Workspace",
+      "tags": [
+        "select",
+        "cursor",
+        "marquee",
+        "selection",
+        "area"
+      ],
+      "aliases": []
+    },
+    {
       "name": "mouse-right-click",
       "category": "Media & devices",
       "tags": [
@@ -21472,6 +21988,18 @@
       "aliases": []
     },
     {
+      "name": "nut",
+      "category": "Professions",
+      "tags": [
+        "hardware",
+        "bolt",
+        "hexagon",
+        "fastener",
+        "mechanic"
+      ],
+      "aliases": []
+    },
+    {
       "name": "octagon",
       "category": "Shapes",
       "tags": [
@@ -21559,6 +22087,18 @@
         "cycle",
         "space",
         "revolve"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "origami",
+      "category": "Workspace",
+      "tags": [
+        "paper crane",
+        "fold",
+        "craft",
+        "bird",
+        "paper"
       ],
       "aliases": []
     },
@@ -21700,6 +22240,18 @@
         "undeliverable",
         "parcel",
         "box"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "paint-gun",
+      "category": "Professions",
+      "tags": [
+        "spray",
+        "sprayer",
+        "airbrush",
+        "coat",
+        "finish"
       ],
       "aliases": []
     },
@@ -22107,6 +22659,30 @@
         "bezier",
         "path",
         "nib"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "pencil-line",
+      "category": "Workspace",
+      "tags": [
+        "edit",
+        "write",
+        "draw",
+        "sketch",
+        "underline"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "pencil-ruler",
+      "category": "Workspace",
+      "tags": [
+        "design",
+        "draft",
+        "tools",
+        "measure",
+        "sketch"
       ],
       "aliases": []
     },
@@ -22752,6 +23328,30 @@
       "aliases": []
     },
     {
+      "name": "pilcrow-left",
+      "category": "Workspace",
+      "tags": [
+        "paragraph",
+        "text direction",
+        "rtl",
+        "typography",
+        "indent"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "pilcrow-right",
+      "category": "Workspace",
+      "tags": [
+        "paragraph",
+        "text direction",
+        "ltr",
+        "typography",
+        "indent"
+      ],
+      "aliases": []
+    },
+    {
       "name": "pilcrow-square",
       "category": "Workspace",
       "tags": [
@@ -23069,6 +23669,18 @@
       "aliases": []
     },
     {
+      "name": "pocket-knife",
+      "category": "Professions",
+      "tags": [
+        "multitool",
+        "swiss army",
+        "blade",
+        "camping",
+        "tool"
+      ],
+      "aliases": []
+    },
+    {
       "name": "podcast",
       "category": "Media & devices",
       "tags": [
@@ -23202,6 +23814,18 @@
       "aliases": [
         "interface/printer"
       ]
+    },
+    {
+      "name": "printer-3d",
+      "category": "Workspace",
+      "tags": [
+        "additive",
+        "fabrication",
+        "maker",
+        "prototype",
+        "model"
+      ],
+      "aliases": []
     },
     {
       "name": "prison",
@@ -23469,6 +24093,18 @@
         "form",
         "input",
         "empty"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "radius",
+      "category": "Shapes",
+      "tags": [
+        "circle",
+        "measure",
+        "center",
+        "dimension",
+        "half"
       ],
       "aliases": []
     },
@@ -23901,6 +24537,18 @@
       ]
     },
     {
+      "name": "ribbon",
+      "category": "Sports & fitness",
+      "tags": [
+        "awareness",
+        "cause",
+        "support",
+        "charity",
+        "band"
+      ],
+      "aliases": []
+    },
+    {
       "name": "right-indent",
       "category": "Workspace",
       "tags": [
@@ -23949,6 +24597,18 @@
         "closed",
         "warning",
         "barricade"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "robot-arm",
+      "category": "AI & agents",
+      "tags": [
+        "automation",
+        "industrial",
+        "manufacturing",
+        "machine",
+        "robotics"
       ],
       "aliases": []
     },
@@ -24160,6 +24820,18 @@
       ]
     },
     {
+      "name": "ruler-dimension-line",
+      "category": "Workspace",
+      "tags": [
+        "measure",
+        "width",
+        "distance",
+        "size",
+        "length"
+      ],
+      "aliases": []
+    },
+    {
       "name": "runner",
       "category": "Sports & fitness",
       "tags": [
@@ -24320,6 +24992,18 @@
       "aliases": []
     },
     {
+      "name": "scale-3d",
+      "category": "Workspace",
+      "tags": [
+        "resize",
+        "transform",
+        "three dimensional",
+        "dimensions",
+        "gizmo"
+      ],
+      "aliases": []
+    },
+    {
       "name": "scales",
       "category": "Professions",
       "tags": [
@@ -24358,6 +25042,66 @@
         "code",
         "scanner",
         "checkout"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "scan-box",
+      "category": "Workspace",
+      "tags": [
+        "3d scan",
+        "ar",
+        "capture",
+        "item",
+        "viewfinder"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "scan-heart",
+      "category": "Health & medical",
+      "tags": [
+        "health check",
+        "vitals",
+        "monitor",
+        "pulse",
+        "viewfinder"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "scan-line",
+      "category": "Workspace",
+      "tags": [
+        "scanner",
+        "barcode",
+        "capture",
+        "viewfinder",
+        "read"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "scan-square",
+      "category": "Workspace",
+      "tags": [
+        "focus",
+        "capture",
+        "viewfinder",
+        "target",
+        "frame"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "scan-text",
+      "category": "Workspace",
+      "tags": [
+        "ocr",
+        "recognize",
+        "capture",
+        "document",
+        "read"
       ],
       "aliases": []
     },
@@ -24518,6 +25262,42 @@
         "commute",
         "kick scooter",
         "charging"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "scratch-blocks",
+      "category": "Workspace",
+      "tags": [
+        "block coding",
+        "visual programming",
+        "kids",
+        "puzzle",
+        "code"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "screw",
+      "category": "Professions",
+      "tags": [
+        "fastener",
+        "bolt",
+        "hardware",
+        "thread",
+        "fix"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "screwdriver",
+      "category": "Professions",
+      "tags": [
+        "fix",
+        "repair",
+        "tool",
+        "hardware",
+        "maintenance"
       ],
       "aliases": []
     },
@@ -25530,6 +26310,18 @@
       ]
     },
     {
+      "name": "shredder",
+      "category": "Workspace",
+      "tags": [
+        "destroy",
+        "paper",
+        "delete",
+        "confidential",
+        "shred"
+      ],
+      "aliases": []
+    },
+    {
       "name": "shuffle",
       "category": "Arrows",
       "tags": [
@@ -26313,6 +27105,30 @@
         "chiropractic",
         "orthopedic",
         "bone"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "spline-pointer",
+      "category": "Workspace",
+      "tags": [
+        "curve",
+        "path",
+        "bezier",
+        "pen",
+        "cursor"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "spool",
+      "category": "Professions",
+      "tags": [
+        "thread",
+        "sewing",
+        "yarn",
+        "bobbin",
+        "cable"
       ],
       "aliases": []
     },
@@ -27752,6 +28568,18 @@
       "aliases": []
     },
     {
+      "name": "tangent",
+      "category": "Shapes",
+      "tags": [
+        "circle",
+        "line",
+        "touch",
+        "calculus",
+        "math"
+      ],
+      "aliases": []
+    },
+    {
       "name": "tank",
       "category": "Transport & Buildings",
       "tags": [
@@ -28037,6 +28865,42 @@
       "aliases": []
     },
     {
+      "name": "text-align-justify-center",
+      "category": "Workspace",
+      "tags": [
+        "paragraph",
+        "alignment",
+        "justified",
+        "typography",
+        "even"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "text-align-justify-end",
+      "category": "Workspace",
+      "tags": [
+        "paragraph",
+        "alignment",
+        "justified",
+        "typography",
+        "right"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "text-align-justify-start",
+      "category": "Workspace",
+      "tags": [
+        "paragraph",
+        "alignment",
+        "justified",
+        "typography",
+        "left"
+      ],
+      "aliases": []
+    },
+    {
       "name": "text-align-left",
       "category": "Workspace",
       "tags": [
@@ -28088,6 +28952,42 @@
         "caret",
         "edit text",
         "input field"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "text-quote",
+      "category": "Workspace",
+      "tags": [
+        "citation",
+        "blockquote",
+        "quotation",
+        "excerpt",
+        "reference"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "text-search",
+      "category": "Workspace",
+      "tags": [
+        "find",
+        "lookup",
+        "document",
+        "query",
+        "magnifier"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "text-select",
+      "category": "Workspace",
+      "tags": [
+        "highlight",
+        "selection",
+        "marquee",
+        "copy",
+        "cursor"
       ],
       "aliases": []
     },
@@ -28254,6 +29154,18 @@
       "aliases": []
     },
     {
+      "name": "tombstone",
+      "category": "Religion & spirituality",
+      "tags": [
+        "grave",
+        "cemetery",
+        "rip",
+        "memorial",
+        "death"
+      ],
+      "aliases": []
+    },
+    {
       "name": "tool",
       "category": "Workspace",
       "tags": [
@@ -28342,6 +29254,18 @@
         "mannequin",
         "human",
         "trunk"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "torus",
+      "category": "Shapes",
+      "tags": [
+        "donut",
+        "ring",
+        "three dimensional",
+        "ring torus",
+        "solid"
       ],
       "aliases": []
     },
@@ -28838,6 +29762,18 @@
         "text",
         "character",
         "serif"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "type-outline",
+      "category": "Workspace",
+      "tags": [
+        "font",
+        "typography",
+        "letter",
+        "outlined",
+        "glyph"
       ],
       "aliases": []
     },
@@ -30098,6 +31034,18 @@
       "aliases": []
     },
     {
+      "name": "webhook",
+      "category": "Workspace",
+      "tags": [
+        "integration",
+        "callback",
+        "api",
+        "automation",
+        "event"
+      ],
+      "aliases": []
+    },
+    {
       "name": "whale",
       "category": "Nature & animals",
       "tags": [
@@ -30471,6 +31419,162 @@
       "aliases": []
     },
     {
+      "name": "zodiac-aquarius",
+      "category": "Religion & spirituality",
+      "tags": [
+        "astrology",
+        "horoscope",
+        "star sign",
+        "water bearer",
+        "january"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "zodiac-aries",
+      "category": "Religion & spirituality",
+      "tags": [
+        "astrology",
+        "horoscope",
+        "star sign",
+        "ram",
+        "march"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "zodiac-cancer",
+      "category": "Religion & spirituality",
+      "tags": [
+        "astrology",
+        "horoscope",
+        "star sign",
+        "crab",
+        "june"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "zodiac-capricorn",
+      "category": "Religion & spirituality",
+      "tags": [
+        "astrology",
+        "horoscope",
+        "star sign",
+        "goat",
+        "december"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "zodiac-gemini",
+      "category": "Religion & spirituality",
+      "tags": [
+        "astrology",
+        "horoscope",
+        "star sign",
+        "twins",
+        "may"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "zodiac-leo",
+      "category": "Religion & spirituality",
+      "tags": [
+        "astrology",
+        "horoscope",
+        "star sign",
+        "lion",
+        "july"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "zodiac-libra",
+      "category": "Religion & spirituality",
+      "tags": [
+        "astrology",
+        "horoscope",
+        "star sign",
+        "scales",
+        "september"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "zodiac-ophiuchus",
+      "category": "Religion & spirituality",
+      "tags": [
+        "astrology",
+        "horoscope",
+        "star sign",
+        "serpent bearer",
+        "thirteenth sign"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "zodiac-pisces",
+      "category": "Religion & spirituality",
+      "tags": [
+        "astrology",
+        "horoscope",
+        "star sign",
+        "fish",
+        "february"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "zodiac-sagittarius",
+      "category": "Religion & spirituality",
+      "tags": [
+        "astrology",
+        "horoscope",
+        "star sign",
+        "archer",
+        "november"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "zodiac-scorpio",
+      "category": "Religion & spirituality",
+      "tags": [
+        "astrology",
+        "horoscope",
+        "star sign",
+        "scorpion",
+        "october"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "zodiac-taurus",
+      "category": "Religion & spirituality",
+      "tags": [
+        "astrology",
+        "horoscope",
+        "star sign",
+        "bull",
+        "april"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "zodiac-virgo",
+      "category": "Religion & spirituality",
+      "tags": [
+        "astrology",
+        "horoscope",
+        "star sign",
+        "maiden",
+        "august"
+      ],
+      "aliases": []
+    },
+    {
       "name": "zoom-fit",
       "category": "Essentials",
       "tags": [
@@ -30521,7 +31625,7 @@
   "categories": [
     {
       "name": "AI & agents",
-      "count": 21
+      "count": 23
     },
     {
       "name": "Arrows",
@@ -30549,11 +31653,11 @@
     },
     {
       "name": "Food & drink",
-      "count": 42
+      "count": 43
     },
     {
       "name": "Health & medical",
-      "count": 55
+      "count": 56
     },
     {
       "name": "Interfaces",
@@ -30573,11 +31677,11 @@
     },
     {
       "name": "Professions",
-      "count": 28
+      "count": 37
     },
     {
       "name": "Religion & spirituality",
-      "count": 18
+      "count": 33
     },
     {
       "name": "Security",
@@ -30585,11 +31689,11 @@
     },
     {
       "name": "Shapes",
-      "count": 87
+      "count": 93
     },
     {
       "name": "Sports & fitness",
-      "count": 84
+      "count": 85
     },
     {
       "name": "Time & calendar",
@@ -30605,7 +31709,7 @@
     },
     {
       "name": "Workspace",
-      "count": 205
+      "count": 262
     }
   ],
   "styles": [
