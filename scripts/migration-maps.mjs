@@ -91,6 +91,7 @@ const CURATED = {
     'tool-case': 'toolbox', 'bow-arrow': 'archery', 'brick-wall-fire': 'firewall', 'mound-shovel': 'shovel',
     'brush-cleaning': 'broom', 'hammer-ball-peen': 'hammer',
     'milestone': 'signpost', 'tree-deciduous': 'tree', 'mountain-snow': 'mountain',
+    'flask-conical': 'beaker', 'eighth-notes': 'music-note', 'aperture': 'camera-lens', 'sport-shoe': 'shoe', 'handbag': 'shopping-bag',
     'alarm-clock': 'alarm', 'battery': 'battery-empty', 'landmark': 'building-bank', 'lock-keyhole': 'lock',
     'lock-keyhole-open': 'unlock', 'map-pin-plus': 'marker-pin-add', 'messages-circle': 'messages',
     'messages-square': 'messages', 'mouse-pointer-click': 'cursor-click', 'rewind': 'fast-backward',
