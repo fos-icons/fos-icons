@@ -1,30 +1,30 @@
 {
   "library": "lucide",
-  "source": "lucide-static@1.94.0",
+  "source": "lucide-static@1.95.0",
   "fosIcons": {
-    "iconCount": 2018,
-    "manifestSha256": "ef4ed08a603cfac5e257b8e17c36928352d4827743a872d9654d5b316abc6954"
+    "iconCount": 2016,
+    "manifestSha256": "0d1dfb1940a1dec56da37e49077077e9d895a228289f8c8b95e60b0dc6e045c6"
   },
   "usage": "Keys are lucide names (kebab-case). `component` is the PascalCase name used by lucide-react, lucide-vue-next, lucide-svelte and lucide-angular (also with an Icon suffix or Lucide prefix), and by react-icons/lu with an Lu prefix.",
   "counts": {
-    "exact": 568,
+    "exact": 569,
     "alias": 2,
-    "curated": 39,
+    "curated": 307,
     "normalized": 47,
     "reordered": 100,
-    "suggested": 322,
-    "unmapped": 1446
+    "suggested": 180,
+    "unmapped": 1324
   },
   "map": {
     "a-arrow-down": {
       "component": "AArrowDown",
-      "to": "arrow-sort-down",
-      "match": "suggested"
+      "to": "sort-a-z-down",
+      "match": "curated"
     },
     "a-arrow-up": {
       "component": "AArrowUp",
-      "to": "arrow-sort-up",
-      "match": "suggested"
+      "to": "sort-a-z-up",
+      "match": "curated"
     },
     "accessibility": {
       "component": "Accessibility",
@@ -44,7 +44,7 @@
     "ad": {
       "component": "Ad",
       "to": "letters-ad",
-      "match": "suggested"
+      "match": "curated"
     },
     "airplay": {
       "component": "Airplay",
@@ -186,6 +186,41 @@
       "to": "window",
       "match": "alias"
     },
+    "app-window-mac": {
+      "component": "AppWindowMac",
+      "to": "window",
+      "match": "curated"
+    },
+    "app-window-mac-minus": {
+      "component": "AppWindowMacMinus",
+      "to": "minus-window",
+      "match": "curated"
+    },
+    "app-window-mac-plus": {
+      "component": "AppWindowMacPlus",
+      "to": "plus-window",
+      "match": "curated"
+    },
+    "app-window-mac-x": {
+      "component": "AppWindowMacX",
+      "to": "close-window",
+      "match": "curated"
+    },
+    "app-window-minus": {
+      "component": "AppWindowMinus",
+      "to": "minus-window",
+      "match": "curated"
+    },
+    "app-window-plus": {
+      "component": "AppWindowPlus",
+      "to": "plus-window",
+      "match": "curated"
+    },
+    "app-window-x": {
+      "component": "AppWindowX",
+      "to": "close-window",
+      "match": "curated"
+    },
     "apple": {
       "component": "Apple",
       "to": "apple",
@@ -205,6 +240,46 @@
       "component": "AreaChart",
       "to": "chart-area",
       "match": "reordered"
+    },
+    "arrow-big-down": {
+      "component": "ArrowBigDown",
+      "to": "arrow-block-down",
+      "match": "curated"
+    },
+    "arrow-big-down-dash": {
+      "component": "ArrowBigDownDash",
+      "to": "arrow-block-down-lines",
+      "match": "curated"
+    },
+    "arrow-big-left": {
+      "component": "ArrowBigLeft",
+      "to": "arrow-block-left",
+      "match": "curated"
+    },
+    "arrow-big-left-dash": {
+      "component": "ArrowBigLeftDash",
+      "to": "arrow-block-left-lines",
+      "match": "curated"
+    },
+    "arrow-big-right": {
+      "component": "ArrowBigRight",
+      "to": "arrow-block-right",
+      "match": "curated"
+    },
+    "arrow-big-right-dash": {
+      "component": "ArrowBigRightDash",
+      "to": "arrow-block-right-lines",
+      "match": "curated"
+    },
+    "arrow-big-up": {
+      "component": "ArrowBigUp",
+      "to": "arrow-block-up",
+      "match": "curated"
+    },
+    "arrow-big-up-dash": {
+      "component": "ArrowBigUpDash",
+      "to": "arrow-block-up-lines",
+      "match": "curated"
     },
     "arrow-down": {
       "component": "ArrowDown",
@@ -234,7 +309,7 @@
     "arrow-down-a-z": {
       "component": "ArrowDownAZ",
       "to": "sort-a-z-down",
-      "match": "suggested"
+      "match": "curated"
     },
     "arrow-down-circle": {
       "component": "ArrowDownCircle",
@@ -250,6 +325,11 @@
       "component": "ArrowDownLeftSquare",
       "to": "arrow-square-down-left",
       "match": "reordered"
+    },
+    "arrow-down-narrow-wide": {
+      "component": "ArrowDownNarrowWide",
+      "to": "arrow-sort-down",
+      "match": "curated"
     },
     "arrow-down-right": {
       "component": "ArrowDownRight",
@@ -271,10 +351,15 @@
       "to": "arrow-down-to-line",
       "match": "exact"
     },
+    "arrow-down-up": {
+      "component": "ArrowDownUp",
+      "to": "arrows-swap-vertical",
+      "match": "curated"
+    },
     "arrow-down-z-a": {
       "component": "ArrowDownZA",
-      "to": "sort-a-z-down",
-      "match": "suggested"
+      "to": "sort-z-a-down",
+      "match": "curated"
     },
     "arrow-left": {
       "component": "ArrowLeft",
@@ -285,6 +370,11 @@
       "component": "ArrowLeftCircle",
       "to": "arrow-circle-left",
       "match": "reordered"
+    },
+    "arrow-left-right": {
+      "component": "ArrowLeftRight",
+      "to": "arrows-swap-horizontal",
+      "match": "curated"
     },
     "arrow-left-square": {
       "component": "ArrowLeftSquare",
@@ -305,6 +395,11 @@
       "component": "ArrowRightCircle",
       "to": "arrow-right-circle",
       "match": "exact"
+    },
+    "arrow-right-left": {
+      "component": "ArrowRightLeft",
+      "to": "arrows-swap-horizontal",
+      "match": "curated"
     },
     "arrow-right-square": {
       "component": "ArrowRightSquare",
@@ -344,12 +439,17 @@
     "arrow-up-a-z": {
       "component": "ArrowUpAZ",
       "to": "sort-a-z-up",
-      "match": "suggested"
+      "match": "curated"
     },
     "arrow-up-circle": {
       "component": "ArrowUpCircle",
       "to": "arrow-up-circle",
       "match": "exact"
+    },
+    "arrow-up-down": {
+      "component": "ArrowUpDown",
+      "to": "arrows-swap-vertical",
+      "match": "curated"
     },
     "arrow-up-left": {
       "component": "ArrowUpLeft",
@@ -381,10 +481,30 @@
       "to": "arrow-up-to-line",
       "match": "exact"
     },
+    "arrow-up-wide-narrow": {
+      "component": "ArrowUpWideNarrow",
+      "to": "arrow-sort-up",
+      "match": "curated"
+    },
     "arrow-up-z-a": {
       "component": "ArrowUpZA",
-      "to": "sort-a-z-up",
-      "match": "suggested"
+      "to": "sort-z-a-up",
+      "match": "curated"
+    },
+    "arrows-from-axis-vertical": {
+      "component": "ArrowsFromAxisVertical",
+      "to": "unfold-vertical",
+      "match": "curated"
+    },
+    "arrows-to-axis-horizontal": {
+      "component": "ArrowsToAxisHorizontal",
+      "to": "fold-horizontal",
+      "match": "curated"
+    },
+    "arrows-to-axis-vertical": {
+      "component": "ArrowsToAxisVertical",
+      "to": "fold-vertical",
+      "match": "curated"
     },
     "asterisk": {
       "component": "Asterisk",
@@ -451,6 +571,11 @@
       "to": "balloon",
       "match": "exact"
     },
+    "ban": {
+      "component": "Ban",
+      "to": "slash-circle",
+      "match": "curated"
+    },
     "banana": {
       "component": "Banana",
       "to": "banana",
@@ -461,6 +586,11 @@
       "to": "bandage",
       "match": "exact"
     },
+    "banknote": {
+      "component": "Banknote",
+      "to": "money",
+      "match": "curated"
+    },
     "bar-chart": {
       "component": "BarChart",
       "to": "chart-bar",
@@ -469,17 +599,22 @@
     "bar-chart-2": {
       "component": "BarChart2",
       "to": "chart-bar",
-      "match": "suggested"
+      "match": "curated"
     },
     "bar-chart-3": {
       "component": "BarChart3",
       "to": "chart-bar",
-      "match": "suggested"
+      "match": "curated"
     },
     "bar-chart-4": {
       "component": "BarChart4",
       "to": "chart-bar",
-      "match": "suggested"
+      "match": "curated"
+    },
+    "bar-chart-big": {
+      "component": "BarChartBig",
+      "to": "chart-bar",
+      "match": "curated"
     },
     "bar-chart-horizontal": {
       "component": "BarChartHorizontal",
@@ -494,7 +629,7 @@
     "baseball": {
       "component": "Baseball",
       "to": "ball-baseball",
-      "match": "suggested"
+      "match": "curated"
     },
     "basketball": {
       "component": "Basketball",
@@ -524,7 +659,7 @@
     "battery-medium": {
       "component": "BatteryMedium",
       "to": "battery-mid",
-      "match": "suggested"
+      "match": "curated"
     },
     "battery-warning": {
       "component": "BatteryWarning",
@@ -546,10 +681,20 @@
       "to": "bed",
       "match": "exact"
     },
+    "bed-double": {
+      "component": "BedDouble",
+      "to": "bed",
+      "match": "curated"
+    },
+    "bed-single": {
+      "component": "BedSingle",
+      "to": "bed",
+      "match": "curated"
+    },
     "beer": {
       "component": "Beer",
       "to": "beer-mug",
-      "match": "suggested"
+      "match": "curated"
     },
     "bell": {
       "component": "Bell",
@@ -573,8 +718,13 @@
     },
     "bell-ring": {
       "component": "BellRing",
-      "to": "bell",
-      "match": "suggested"
+      "to": "bell-ringing",
+      "match": "curated"
+    },
+    "biceps-flexed": {
+      "component": "BicepsFlexed",
+      "to": "arm",
+      "match": "curated"
     },
     "binary": {
       "component": "Binary",
@@ -599,7 +749,7 @@
     "bitcoin": {
       "component": "Bitcoin",
       "to": "currency-bitcoin",
-      "match": "suggested"
+      "match": "curated"
     },
     "blocks": {
       "component": "Blocks",
@@ -608,13 +758,13 @@
     },
     "bluetooth": {
       "component": "Bluetooth",
-      "to": "bluetooth-connect",
-      "match": "suggested"
+      "to": "bluetooth-on",
+      "match": "curated"
     },
     "bluetooth-connected": {
       "component": "BluetoothConnected",
       "to": "bluetooth-connect",
-      "match": "suggested"
+      "match": "curated"
     },
     "bluetooth-off": {
       "component": "BluetoothOff",
@@ -624,7 +774,7 @@
     "bluetooth-searching": {
       "component": "BluetoothSearching",
       "to": "bluetooth-signal",
-      "match": "suggested"
+      "match": "curated"
     },
     "bold": {
       "component": "Bold",
@@ -648,8 +798,8 @@
     },
     "book": {
       "component": "Book",
-      "to": "address-book",
-      "match": "suggested"
+      "to": "book-closed",
+      "match": "curated"
     },
     "book-bookmark": {
       "component": "BookBookmark",
@@ -759,7 +909,7 @@
     "briefcase-business": {
       "component": "BriefcaseBusiness",
       "to": "briefcase",
-      "match": "suggested"
+      "match": "curated"
     },
     "broom": {
       "component": "Broom",
@@ -791,6 +941,11 @@
       "to": "bus",
       "match": "exact"
     },
+    "bus-front": {
+      "component": "BusFront",
+      "to": "bus",
+      "match": "curated"
+    },
     "cake": {
       "component": "Cake",
       "to": "cake",
@@ -808,8 +963,8 @@
     },
     "calendar-1": {
       "component": "Calendar1",
-      "to": "calendar",
-      "match": "suggested"
+      "to": "calendar-month-1",
+      "match": "curated"
     },
     "calendar-check": {
       "component": "CalendarCheck",
@@ -829,7 +984,7 @@
     "calendar-days": {
       "component": "CalendarDays",
       "to": "calendar-dots",
-      "match": "suggested"
+      "match": "curated"
     },
     "calendar-fold": {
       "component": "CalendarFold",
@@ -884,7 +1039,7 @@
     "captions": {
       "component": "Captions",
       "to": "closed-captions",
-      "match": "suggested"
+      "match": "curated"
     },
     "captions-off": {
       "component": "CaptionsOff",
@@ -895,6 +1050,16 @@
       "component": "Car",
       "to": "car",
       "match": "exact"
+    },
+    "car-front": {
+      "component": "CarFront",
+      "to": "car",
+      "match": "curated"
+    },
+    "car-taxi-front": {
+      "component": "CarTaxiFront",
+      "to": "taxi",
+      "match": "curated"
     },
     "carrot": {
       "component": "Carrot",
@@ -924,7 +1089,7 @@
     "cctv": {
       "component": "Cctv",
       "to": "cctv-camera",
-      "match": "suggested"
+      "match": "curated"
     },
     "certificate": {
       "component": "Certificate",
@@ -941,6 +1106,21 @@
       "to": "chart-bar",
       "match": "exact"
     },
+    "chart-bar-big": {
+      "component": "ChartBarBig",
+      "to": "chart-bar-horizontal",
+      "match": "curated"
+    },
+    "chart-bar-decreasing": {
+      "component": "ChartBarDecreasing",
+      "to": "chart-bar-horizontal",
+      "match": "curated"
+    },
+    "chart-bar-increasing": {
+      "component": "ChartBarIncreasing",
+      "to": "chart-bar-horizontal",
+      "match": "curated"
+    },
     "chart-bar-stacked": {
       "component": "ChartBarStacked",
       "to": "chart-bar-stacked",
@@ -955,6 +1135,11 @@
       "component": "ChartColumn",
       "to": "chart-bar",
       "match": "suggested"
+    },
+    "chart-column-stacked": {
+      "component": "ChartColumnStacked",
+      "to": "chart-bar-stacked",
+      "match": "curated"
     },
     "chart-gantt": {
       "component": "ChartGantt",
@@ -980,6 +1165,11 @@
       "component": "ChartScatter",
       "to": "chart-scatter",
       "match": "exact"
+    },
+    "chart-spline": {
+      "component": "ChartSpline",
+      "to": "chart-line-smooth",
+      "match": "curated"
     },
     "check": {
       "component": "Check",
@@ -1111,15 +1301,35 @@
       "to": "chevrons-down",
       "match": "exact"
     },
+    "chevrons-down-up": {
+      "component": "ChevronsDownUp",
+      "to": "chevrons-collapse-vertical",
+      "match": "curated"
+    },
     "chevrons-left": {
       "component": "ChevronsLeft",
       "to": "chevrons-left",
       "match": "exact"
     },
+    "chevrons-left-right": {
+      "component": "ChevronsLeftRight",
+      "to": "chevron-selector-horizontal",
+      "match": "curated"
+    },
     "chevrons-right": {
       "component": "ChevronsRight",
       "to": "chevrons-right",
       "match": "exact"
+    },
+    "chevrons-to-axis-horizontal": {
+      "component": "ChevronsToAxisHorizontal",
+      "to": "chevrons-collapse-horizontal",
+      "match": "curated"
+    },
+    "chevrons-to-axis-vertical": {
+      "component": "ChevronsToAxisVertical",
+      "to": "chevrons-collapse-vertical",
+      "match": "curated"
     },
     "chevrons-up": {
       "component": "ChevronsUp",
@@ -1208,13 +1418,13 @@
     },
     "circle-dashed": {
       "component": "CircleDashed",
-      "to": "circle-dot-dashed",
-      "match": "suggested"
+      "to": "shape-circle-dashed",
+      "match": "curated"
     },
     "circle-dashed-check": {
       "component": "CircleDashedCheck",
       "to": "check-circle-broken",
-      "match": "suggested"
+      "match": "curated"
     },
     "circle-dot": {
       "component": "CircleDot",
@@ -1229,7 +1439,7 @@
     "circle-ellipsis": {
       "component": "CircleEllipsis",
       "to": "more-circle",
-      "match": "suggested"
+      "match": "curated"
     },
     "circle-equal": {
       "component": "CircleEqual",
@@ -1239,7 +1449,7 @@
     "circle-euro": {
       "component": "CircleEuro",
       "to": "currency-euro-circle",
-      "match": "suggested"
+      "match": "curated"
     },
     "circle-gauge": {
       "component": "CircleGauge",
@@ -1289,7 +1499,7 @@
     "circle-pound-sterling": {
       "component": "CirclePoundSterling",
       "to": "currency-pound-circle",
-      "match": "suggested"
+      "match": "curated"
     },
     "circle-power": {
       "component": "CirclePower",
@@ -1309,7 +1519,7 @@
     "circle-slash-2": {
       "component": "CircleSlash2",
       "to": "slash-circle",
-      "match": "suggested"
+      "match": "curated"
     },
     "circle-star": {
       "component": "CircleStar",
@@ -1344,7 +1554,7 @@
     "clef-treble": {
       "component": "ClefTreble",
       "to": "music-clef-treble",
-      "match": "suggested"
+      "match": "curated"
     },
     "clipboard": {
       "component": "Clipboard",
@@ -1456,6 +1666,11 @@
       "to": "clock-plus",
       "match": "exact"
     },
+    "closed-caption": {
+      "component": "ClosedCaption",
+      "to": "closed-captions",
+      "match": "curated"
+    },
     "cloud": {
       "component": "Cloud",
       "to": "cloud",
@@ -1518,8 +1733,8 @@
     },
     "cloud-snow": {
       "component": "CloudSnow",
-      "to": "cloud-moon-snow",
-      "match": "suggested"
+      "to": "cloud-snowing",
+      "match": "curated"
     },
     "cloud-sun": {
       "component": "CloudSun",
@@ -1576,6 +1791,11 @@
       "to": "coffee",
       "match": "exact"
     },
+    "cog": {
+      "component": "Cog",
+      "to": "settings",
+      "match": "curated"
+    },
     "coins": {
       "component": "Coins",
       "to": "coins",
@@ -1593,8 +1813,8 @@
     },
     "columns-3": {
       "component": "Columns3",
-      "to": "layout-columns-header",
-      "match": "suggested"
+      "to": "layout-columns-three",
+      "match": "curated"
     },
     "columns-4": {
       "component": "Columns4",
@@ -1614,12 +1834,17 @@
     "concierge-bell": {
       "component": "ConciergeBell",
       "to": "service-bell",
-      "match": "suggested"
+      "match": "curated"
     },
     "cone": {
       "component": "Cone",
       "to": "cone",
       "match": "exact"
+    },
+    "construction": {
+      "component": "Construction",
+      "to": "road-barrier",
+      "match": "curated"
     },
     "container": {
       "component": "Container",
@@ -1653,53 +1878,53 @@
     },
     "corner-down-left": {
       "component": "CornerDownLeft",
-      "to": "arrow-down-left",
-      "match": "suggested"
+      "to": "arrow-turn-left-down",
+      "match": "curated"
     },
     "corner-down-right": {
       "component": "CornerDownRight",
-      "to": "arrow-down-right",
-      "match": "suggested"
+      "to": "arrow-turn-right-down",
+      "match": "curated"
     },
     "corner-left-down": {
       "component": "CornerLeftDown",
-      "to": "arrow-down-left",
-      "match": "suggested"
+      "to": "arrow-turn-left-down",
+      "match": "curated"
     },
     "corner-left-up": {
       "component": "CornerLeftUp",
-      "to": "arrow-up-left",
-      "match": "suggested"
+      "to": "arrow-turn-left-up",
+      "match": "curated"
     },
     "corner-right-down": {
       "component": "CornerRightDown",
-      "to": "arrow-down-right",
-      "match": "suggested"
+      "to": "arrow-turn-right-down",
+      "match": "curated"
     },
     "corner-right-up": {
       "component": "CornerRightUp",
       "to": "arrow-turn-right-up",
-      "match": "suggested"
+      "match": "curated"
     },
     "corner-up-left": {
       "component": "CornerUpLeft",
-      "to": "arrow-up-left",
-      "match": "suggested"
+      "to": "arrow-turn-up-left",
+      "match": "curated"
     },
     "corner-up-right": {
       "component": "CornerUpRight",
-      "to": "arrow-turn-right-up",
-      "match": "suggested"
+      "to": "arrow-turn-up-right",
+      "match": "curated"
     },
     "cpu": {
       "component": "Cpu",
       "to": "cpu-chip",
-      "match": "suggested"
+      "match": "curated"
     },
     "cpu-ai": {
       "component": "CpuAi",
       "to": "ai-chip",
-      "match": "suggested"
+      "match": "curated"
     },
     "credit-card": {
       "component": "CreditCard",
@@ -1738,13 +1963,13 @@
     },
     "cross": {
       "component": "Cross",
-      "to": "arrows-cross",
-      "match": "suggested"
+      "to": "medical-cross",
+      "match": "curated"
     },
     "crosshair": {
       "component": "Crosshair",
       "to": "target-crosshair",
-      "match": "suggested"
+      "match": "curated"
     },
     "crown": {
       "component": "Crown",
@@ -1786,6 +2011,11 @@
       "to": "delete",
       "match": "exact"
     },
+    "dessert": {
+      "component": "Dessert",
+      "to": "ice-cream",
+      "match": "curated"
+    },
     "diamond": {
       "component": "Diamond",
       "to": "diamond",
@@ -1824,7 +2054,7 @@
     "diff": {
       "component": "Diff",
       "to": "arrows-diff",
-      "match": "suggested"
+      "match": "curated"
     },
     "disc": {
       "component": "Disc",
@@ -1843,8 +2073,8 @@
     },
     "disc-album": {
       "component": "DiscAlbum",
-      "to": "disc",
-      "match": "suggested"
+      "to": "album",
+      "match": "curated"
     },
     "divide": {
       "component": "Divide",
@@ -1870,6 +2100,11 @@
       "component": "Donut",
       "to": "chart-donut",
       "match": "suggested"
+    },
+    "door-closed": {
+      "component": "DoorClosed",
+      "to": "door",
+      "match": "curated"
     },
     "dot": {
       "component": "Dot",
@@ -1901,6 +2136,11 @@
       "to": "drone",
       "match": "exact"
     },
+    "droplet": {
+      "component": "Droplet",
+      "to": "drop",
+      "match": "curated"
+    },
     "droplets": {
       "component": "Droplets",
       "to": "droplets",
@@ -1910,6 +2150,11 @@
       "component": "Drum",
       "to": "drum",
       "match": "exact"
+    },
+    "drumstick": {
+      "component": "Drumstick",
+      "to": "chicken-leg",
+      "match": "curated"
     },
     "dumbbell": {
       "component": "Dumbbell",
@@ -1929,7 +2174,7 @@
     "eclipse": {
       "component": "Eclipse",
       "to": "moon-eclipse",
-      "match": "suggested"
+      "match": "curated"
     },
     "edit": {
       "component": "Edit",
@@ -1953,8 +2198,8 @@
     },
     "eighth-note": {
       "component": "EighthNote",
-      "to": "music-note",
-      "match": "suggested"
+      "to": "music-note-single",
+      "match": "curated"
     },
     "eject": {
       "component": "Eject",
@@ -1969,7 +2214,7 @@
     "ellipse": {
       "component": "Ellipse",
       "to": "ellipse-horizontal",
-      "match": "suggested"
+      "match": "curated"
     },
     "ellipsis": {
       "component": "Ellipsis",
@@ -1999,7 +2244,7 @@
     "euro": {
       "component": "Euro",
       "to": "currency-euro",
-      "match": "suggested"
+      "match": "curated"
     },
     "expand": {
       "component": "Expand",
@@ -2035,6 +2280,16 @@
       "component": "FaceNeutral",
       "to": "face-neutral",
       "match": "exact"
+    },
+    "face-slightly-frowning": {
+      "component": "FaceSlightlyFrowning",
+      "to": "face-neutral",
+      "match": "curated"
+    },
+    "face-slightly-smiling": {
+      "component": "FaceSlightlySmiling",
+      "to": "face-smile",
+      "match": "curated"
     },
     "factory": {
       "component": "Factory",
@@ -2074,7 +2329,7 @@
     "file-archive": {
       "component": "FileArchive",
       "to": "file-zip",
-      "match": "suggested"
+      "match": "curated"
     },
     "file-audio": {
       "component": "FileAudio",
@@ -2154,12 +2409,12 @@
     "file-music": {
       "component": "FileMusic",
       "to": "file-mp3",
-      "match": "suggested"
+      "match": "curated"
     },
     "file-output": {
       "component": "FileOutput",
       "to": "file-export",
-      "match": "suggested"
+      "match": "curated"
     },
     "file-plus": {
       "component": "FilePlus",
@@ -2198,8 +2453,8 @@
     },
     "file-spreadsheet": {
       "component": "FileSpreadsheet",
-      "to": "file-csv",
-      "match": "suggested"
+      "to": "file-xls",
+      "match": "curated"
     },
     "file-stack": {
       "component": "FileStack",
@@ -2218,8 +2473,8 @@
     },
     "file-video-2": {
       "component": "FileVideo2",
-      "to": "file-mov",
-      "match": "suggested"
+      "to": "file-mp4",
+      "match": "curated"
     },
     "file-x": {
       "component": "FileX",
@@ -2323,8 +2578,8 @@
     },
     "folder-archive": {
       "component": "FolderArchive",
-      "to": "folder-file",
-      "match": "suggested"
+      "to": "folder-zip",
+      "match": "curated"
     },
     "folder-check": {
       "component": "FolderCheck",
@@ -2388,8 +2643,8 @@
     },
     "form-input": {
       "component": "FormInput",
-      "to": "form",
-      "match": "suggested"
+      "to": "text-input",
+      "match": "curated"
     },
     "forward": {
       "component": "Forward",
@@ -2404,7 +2659,12 @@
     "fuel": {
       "component": "Fuel",
       "to": "fuel-pump",
-      "match": "suggested"
+      "match": "curated"
+    },
+    "fullscreen": {
+      "component": "Fullscreen",
+      "to": "maximize",
+      "match": "curated"
     },
     "funnel": {
       "component": "Funnel",
@@ -2414,22 +2674,47 @@
     "funnel-plus": {
       "component": "FunnelPlus",
       "to": "filter-plus",
-      "match": "suggested"
+      "match": "curated"
     },
     "funnel-x": {
       "component": "FunnelX",
       "to": "filter-x",
       "match": "suggested"
     },
+    "gamepad": {
+      "component": "Gamepad",
+      "to": "game-controller",
+      "match": "curated"
+    },
+    "gamepad-2": {
+      "component": "Gamepad2",
+      "to": "gaming-pad",
+      "match": "curated"
+    },
     "gantt-chart": {
       "component": "GanttChart",
       "to": "chart-gantt",
       "match": "reordered"
     },
+    "gantt-chart-square": {
+      "component": "GanttChartSquare",
+      "to": "chart-gantt",
+      "match": "curated"
+    },
+    "gap-horizontal": {
+      "component": "GapHorizontal",
+      "to": "spacing-width",
+      "match": "curated"
+    },
+    "gap-vertical": {
+      "component": "GapVertical",
+      "to": "spacing-height",
+      "match": "curated"
+    },
     "gauge": {
       "component": "Gauge",
-      "to": "chart-gauge",
-      "match": "suggested"
+      "to": "gauge-square",
+      "match": "curated"
     },
     "gauge-circle": {
       "component": "GaugeCircle",
@@ -2445,6 +2730,11 @@
       "component": "Gem",
       "to": "gem",
       "match": "exact"
+    },
+    "germ": {
+      "component": "Germ",
+      "to": "virus",
+      "match": "curated"
     },
     "gift": {
       "component": "Gift",
@@ -2516,10 +2806,20 @@
       "to": "goal-soccer",
       "match": "suggested"
     },
+    "gpu": {
+      "component": "Gpu",
+      "to": "ai-chip",
+      "match": "curated"
+    },
     "graduation-cap": {
       "component": "GraduationCap",
       "to": "graduation-hat",
-      "match": "suggested"
+      "match": "curated"
+    },
+    "grape": {
+      "component": "Grape",
+      "to": "grapes",
+      "match": "curated"
     },
     "grid": {
       "component": "Grid",
@@ -2533,8 +2833,8 @@
     },
     "grip": {
       "component": "Grip",
-      "to": "grip-drag",
-      "match": "suggested"
+      "to": "dots-grid",
+      "match": "curated"
     },
     "guitar": {
       "component": "Guitar",
@@ -2549,7 +2849,12 @@
     "half-note": {
       "component": "HalfNote",
       "to": "music-note-half",
-      "match": "suggested"
+      "match": "curated"
+    },
+    "hamburger": {
+      "component": "Hamburger",
+      "to": "burger",
+      "match": "curated"
     },
     "hammer": {
       "component": "Hammer",
@@ -2591,10 +2896,15 @@
       "to": "hash",
       "match": "exact"
     },
+    "hat-glasses": {
+      "component": "HatGlasses",
+      "to": "incognito",
+      "match": "curated"
+    },
     "hd": {
       "component": "Hd",
       "to": "image-hd",
-      "match": "suggested"
+      "match": "curated"
     },
     "heading": {
       "component": "Heading",
@@ -2604,32 +2914,32 @@
     "heading-1": {
       "component": "Heading1",
       "to": "heading",
-      "match": "suggested"
+      "match": "curated"
     },
     "heading-2": {
       "component": "Heading2",
       "to": "heading",
-      "match": "suggested"
+      "match": "curated"
     },
     "heading-3": {
       "component": "Heading3",
       "to": "heading",
-      "match": "suggested"
+      "match": "curated"
     },
     "heading-4": {
       "component": "Heading4",
       "to": "heading",
-      "match": "suggested"
+      "match": "curated"
     },
     "heading-5": {
       "component": "Heading5",
       "to": "heading",
-      "match": "suggested"
+      "match": "curated"
     },
     "heading-6": {
       "component": "Heading6",
       "to": "heading",
-      "match": "suggested"
+      "match": "curated"
     },
     "headphones": {
       "component": "Headphones",
@@ -2699,7 +3009,7 @@
     "hot-air-balloon": {
       "component": "HotAirBalloon",
       "to": "air-balloon",
-      "match": "suggested"
+      "match": "curated"
     },
     "hotel": {
       "component": "Hotel",
@@ -2719,7 +3029,7 @@
     "house-wifi": {
       "component": "HouseWifi",
       "to": "home-wifi",
-      "match": "suggested"
+      "match": "curated"
     },
     "ice-cream": {
       "component": "IceCream",
@@ -2798,13 +3108,13 @@
     },
     "indent-increase": {
       "component": "IndentIncrease",
-      "to": "left-indent",
-      "match": "suggested"
+      "to": "right-indent",
+      "match": "curated"
     },
     "indian-rupee": {
       "component": "IndianRupee",
       "to": "currency-rupee",
-      "match": "suggested"
+      "match": "curated"
     },
     "infinity": {
       "component": "Infinity",
@@ -2824,7 +3134,7 @@
     "japanese-yen": {
       "component": "JapaneseYen",
       "to": "currency-yen",
-      "match": "suggested"
+      "match": "curated"
     },
     "joystick": {
       "component": "Joystick",
@@ -2841,6 +3151,16 @@
       "to": "key",
       "match": "exact"
     },
+    "key-round": {
+      "component": "KeyRound",
+      "to": "key",
+      "match": "curated"
+    },
+    "key-square": {
+      "component": "KeySquare",
+      "to": "key",
+      "match": "curated"
+    },
     "keyboard": {
       "component": "Keyboard",
       "to": "keyboard",
@@ -2848,8 +3168,13 @@
     },
     "lambda": {
       "component": "Lambda",
-      "to": "greek-lambda",
-      "match": "suggested"
+      "to": "greek-lambda-square",
+      "match": "curated"
+    },
+    "languages": {
+      "component": "Languages",
+      "to": "translate",
+      "match": "curated"
     },
     "laptop": {
       "component": "Laptop",
@@ -2864,12 +3189,17 @@
     "lasso": {
       "component": "Lasso",
       "to": "cursor-lasso",
-      "match": "suggested"
+      "match": "curated"
     },
     "lasso-select": {
       "component": "LassoSelect",
       "to": "cursor-lasso",
-      "match": "suggested"
+      "match": "curated"
+    },
+    "laugh": {
+      "component": "Laugh",
+      "to": "face-happy",
+      "match": "curated"
     },
     "layers": {
       "component": "Layers",
@@ -2904,7 +3234,7 @@
     "layout-panel-left": {
       "component": "LayoutPanelLeft",
       "to": "layout-sidebar-left",
-      "match": "suggested"
+      "match": "curated"
     },
     "layout-panel-top": {
       "component": "LayoutPanelTop",
@@ -2915,6 +3245,11 @@
       "component": "Leaf",
       "to": "leaf",
       "match": "exact"
+    },
+    "leafy-green": {
+      "component": "LeafyGreen",
+      "to": "salad",
+      "match": "curated"
     },
     "lectern": {
       "component": "Lectern",
@@ -2950,6 +3285,11 @@
       "component": "Library",
       "to": "library",
       "match": "exact"
+    },
+    "library-big": {
+      "component": "LibraryBig",
+      "to": "library",
+      "match": "curated"
     },
     "life-buoy": {
       "component": "LifeBuoy",
@@ -3024,12 +3364,12 @@
     "list-sort-ascending": {
       "component": "ListSortAscending",
       "to": "sort-lines-ascending",
-      "match": "suggested"
+      "match": "curated"
     },
     "list-sort-descending": {
       "component": "ListSortDescending",
       "to": "sort-lines-descending",
-      "match": "suggested"
+      "match": "curated"
     },
     "list-todo": {
       "component": "ListTodo",
@@ -3049,6 +3389,16 @@
     "loader-circle": {
       "component": "LoaderCircle",
       "to": "loader-spinner",
+      "match": "curated"
+    },
+    "locate": {
+      "component": "Locate",
+      "to": "target-crosshair",
+      "match": "curated"
+    },
+    "locate-fixed": {
+      "component": "LocateFixed",
+      "to": "target-crosshair",
       "match": "curated"
     },
     "lock": {
@@ -3099,7 +3449,7 @@
     "mail-send": {
       "component": "MailSend",
       "to": "send",
-      "match": "suggested"
+      "match": "curated"
     },
     "mailbox": {
       "component": "Mailbox",
@@ -3114,6 +3464,16 @@
     "map-pin": {
       "component": "MapPin",
       "to": "marker-pin",
+      "match": "curated"
+    },
+    "mars": {
+      "component": "Mars",
+      "to": "gender-male",
+      "match": "curated"
+    },
+    "martini": {
+      "component": "Martini",
+      "to": "cocktail",
       "match": "curated"
     },
     "maximize": {
@@ -3136,6 +3496,11 @@
       "to": "megaphone",
       "match": "exact"
     },
+    "memory-stick": {
+      "component": "MemoryStick",
+      "to": "memory",
+      "match": "curated"
+    },
     "menu": {
       "component": "Menu",
       "to": "menu",
@@ -3149,7 +3514,7 @@
     "merge": {
       "component": "Merge",
       "to": "arrow-merge",
-      "match": "suggested"
+      "match": "curated"
     },
     "message-circle": {
       "component": "MessageCircle",
@@ -3174,7 +3539,7 @@
     "message-circle-more": {
       "component": "MessageCircleMore",
       "to": "message-dots-circle",
-      "match": "suggested"
+      "match": "curated"
     },
     "message-circle-plus": {
       "component": "MessageCirclePlus",
@@ -3234,7 +3599,7 @@
     "message-square-more": {
       "component": "MessageSquareMore",
       "to": "message-dots-square",
-      "match": "suggested"
+      "match": "curated"
     },
     "message-square-plus": {
       "component": "MessageSquarePlus",
@@ -3263,13 +3628,18 @@
     },
     "mic-2": {
       "component": "Mic2",
-      "to": "headset-mic",
-      "match": "suggested"
+      "to": "microphone",
+      "match": "curated"
     },
     "mic-off": {
       "component": "MicOff",
       "to": "microphone-off",
       "match": "suggested"
+    },
+    "microchip": {
+      "component": "Microchip",
+      "to": "cpu-chip",
+      "match": "curated"
     },
     "microscope": {
       "component": "Microscope",
@@ -3326,6 +3696,11 @@
       "to": "moon-star",
       "match": "exact"
     },
+    "moped": {
+      "component": "Moped",
+      "to": "scooter",
+      "match": "curated"
+    },
     "more-horizontal": {
       "component": "MoreHorizontal",
       "to": "dots-horizontal",
@@ -3341,6 +3716,11 @@
       "to": "mosque",
       "match": "exact"
     },
+    "motorbike": {
+      "component": "Motorbike",
+      "to": "motorcycle",
+      "match": "curated"
+    },
     "mountain": {
       "component": "Mountain",
       "to": "mountain",
@@ -3354,12 +3734,12 @@
     "mouse-left": {
       "component": "MouseLeft",
       "to": "mouse-left-click",
-      "match": "suggested"
+      "match": "curated"
     },
     "mouse-pointer": {
       "component": "MousePointer",
-      "to": "mouse",
-      "match": "suggested"
+      "to": "cursor",
+      "match": "curated"
     },
     "mouse-pointer-2": {
       "component": "MousePointer2",
@@ -3374,7 +3754,7 @@
     "mouse-right": {
       "component": "MouseRight",
       "to": "mouse-right-click",
-      "match": "suggested"
+      "match": "curated"
     },
     "move": {
       "component": "Move",
@@ -3389,12 +3769,12 @@
     "move-left": {
       "component": "MoveLeft",
       "to": "arrow-move-left",
-      "match": "suggested"
+      "match": "curated"
     },
     "move-right": {
       "component": "MoveRight",
       "to": "arrow-move-right",
-      "match": "suggested"
+      "match": "curated"
     },
     "move-up": {
       "component": "MoveUp",
@@ -3429,7 +3809,7 @@
     "navigation-2": {
       "component": "Navigation2",
       "to": "navigation-pointer",
-      "match": "suggested"
+      "match": "curated"
     },
     "navigation-2-off": {
       "component": "Navigation2Off",
@@ -3456,6 +3836,11 @@
       "to": "notebook",
       "match": "exact"
     },
+    "notebook-tabs": {
+      "component": "NotebookTabs",
+      "to": "notebook",
+      "match": "curated"
+    },
     "octagon": {
       "component": "Octagon",
       "to": "octagon",
@@ -3468,13 +3853,18 @@
     },
     "omega": {
       "component": "Omega",
-      "to": "greek-omega",
-      "match": "suggested"
+      "to": "greek-omega-square",
+      "match": "curated"
     },
     "orbit": {
       "component": "Orbit",
       "to": "orbit",
       "match": "exact"
+    },
+    "outdent": {
+      "component": "Outdent",
+      "to": "left-indent",
+      "match": "curated"
     },
     "package": {
       "component": "Package",
@@ -3519,7 +3909,7 @@
     "paint-bucket": {
       "component": "PaintBucket",
       "to": "paint-pour",
-      "match": "suggested"
+      "match": "curated"
     },
     "paint-roller": {
       "component": "PaintRoller",
@@ -3543,13 +3933,13 @@
     },
     "panel-bottom": {
       "component": "PanelBottom",
-      "to": "layout-panel-bottom-open",
-      "match": "suggested"
+      "to": "layout-bottom",
+      "match": "curated"
     },
     "panel-bottom-open": {
       "component": "PanelBottomOpen",
       "to": "layout-panel-bottom-open",
-      "match": "suggested"
+      "match": "curated"
     },
     "panel-left": {
       "component": "PanelLeft",
@@ -3569,12 +3959,17 @@
     "panel-left-open": {
       "component": "PanelLeftOpen",
       "to": "layout-sidebar-left-open",
-      "match": "suggested"
+      "match": "curated"
+    },
+    "panel-right": {
+      "component": "PanelRight",
+      "to": "layout-sidebar-right",
+      "match": "curated"
     },
     "panel-right-close": {
       "component": "PanelRightClose",
       "to": "layout-sidebar-right-close",
-      "match": "suggested"
+      "match": "curated"
     },
     "panel-right-dashed": {
       "component": "PanelRightDashed",
@@ -3589,12 +3984,22 @@
     "panel-top-close": {
       "component": "PanelTopClose",
       "to": "layout-panel-top-close",
-      "match": "suggested"
+      "match": "curated"
     },
     "paperclip": {
       "component": "Paperclip",
       "to": "paperclip",
       "match": "exact"
+    },
+    "parallelogram": {
+      "component": "Parallelogram",
+      "to": "parallelogram",
+      "match": "exact"
+    },
+    "parasol": {
+      "component": "Parasol",
+      "to": "beach-umbrella",
+      "match": "curated"
     },
     "parking-circle": {
       "component": "ParkingCircle",
@@ -3610,6 +4015,11 @@
       "component": "PauseCircle",
       "to": "pause-circle",
       "match": "exact"
+    },
+    "paw-print": {
+      "component": "PawPrint",
+      "to": "paw",
+      "match": "curated"
     },
     "pen": {
       "component": "Pen",
@@ -3634,7 +4044,7 @@
     "pencil-sparkles": {
       "component": "PencilSparkles",
       "to": "edit-sparkles",
-      "match": "suggested"
+      "match": "curated"
     },
     "pentagon": {
       "component": "Pentagon",
@@ -3673,8 +4083,8 @@
     },
     "phi": {
       "component": "Phi",
-      "to": "greek-phi",
-      "match": "suggested"
+      "to": "greek-phi-square",
+      "match": "curated"
     },
     "phone": {
       "component": "Phone",
@@ -3708,8 +4118,8 @@
     },
     "pi": {
       "component": "Pi",
-      "to": "greek-pi",
-      "match": "suggested"
+      "to": "greek-pi-square",
+      "match": "curated"
     },
     "pi-square": {
       "component": "PiSquare",
@@ -3729,12 +4139,12 @@
     "picture-in-picture": {
       "component": "PictureInPicture",
       "to": "picture-in",
-      "match": "suggested"
+      "match": "curated"
     },
     "picture-in-picture-2": {
       "component": "PictureInPicture2",
       "to": "picture-in",
-      "match": "suggested"
+      "match": "curated"
     },
     "pie-chart": {
       "component": "PieChart",
@@ -3765,6 +4175,11 @@
       "component": "Pin",
       "to": "pin",
       "match": "exact"
+    },
+    "pipette": {
+      "component": "Pipette",
+      "to": "eyedropper",
+      "match": "curated"
     },
     "pizza": {
       "component": "Pizza",
@@ -3801,10 +4216,20 @@
       "to": "play-square",
       "match": "exact"
     },
+    "playing-card": {
+      "component": "PlayingCard",
+      "to": "playing-cards",
+      "match": "curated"
+    },
     "playing-cards": {
       "component": "PlayingCards",
       "to": "playing-cards",
       "match": "exact"
+    },
+    "playing-cards-fan": {
+      "component": "PlayingCardsFan",
+      "to": "playing-cards",
+      "match": "curated"
     },
     "plus": {
       "component": "Plus",
@@ -3849,7 +4274,7 @@
     "pound-sterling": {
       "component": "PoundSterling",
       "to": "currency-pound",
-      "match": "suggested"
+      "match": "curated"
     },
     "power": {
       "component": "Power",
@@ -3889,7 +4314,7 @@
     "puzzle": {
       "component": "Puzzle",
       "to": "puzzle-piece",
-      "match": "suggested"
+      "match": "curated"
     },
     "pyramid": {
       "component": "Pyramid",
@@ -3918,8 +4343,8 @@
     },
     "radar": {
       "component": "Radar",
-      "to": "chart-radar",
-      "match": "suggested"
+      "to": "radar-rings",
+      "match": "curated"
     },
     "radiation": {
       "component": "Radiation",
@@ -3936,6 +4361,11 @@
       "to": "radio-button-off",
       "match": "suggested"
     },
+    "radio-tower": {
+      "component": "RadioTower",
+      "to": "broadcast",
+      "match": "curated"
+    },
     "rainbow": {
       "component": "Rainbow",
       "to": "cloud-rainbow",
@@ -3948,18 +4378,18 @@
     },
     "rectangle-horizontal": {
       "component": "RectangleHorizontal",
-      "to": "capsule-horizontal",
-      "match": "suggested"
+      "to": "rectangle-landscape",
+      "match": "curated"
     },
     "rectangle-vertical": {
       "component": "RectangleVertical",
-      "to": "capsule-vertical",
-      "match": "suggested"
+      "to": "rectangle-portrait",
+      "match": "curated"
     },
     "recycle": {
       "component": "Recycle",
       "to": "trash-recycle",
-      "match": "suggested"
+      "match": "curated"
     },
     "redo": {
       "component": "Redo",
@@ -3970,6 +4400,11 @@
       "component": "Redo2",
       "to": "redo",
       "match": "normalized"
+    },
+    "refresh-ccw": {
+      "component": "RefreshCcw",
+      "to": "refresh",
+      "match": "curated"
     },
     "refresh-cw": {
       "component": "RefreshCw",
@@ -3984,7 +4419,7 @@
     "remove-formatting": {
       "component": "RemoveFormatting",
       "to": "clear-formatting",
-      "match": "suggested"
+      "match": "curated"
     },
     "repeat": {
       "component": "Repeat",
@@ -3993,8 +4428,8 @@
     },
     "repeat-1": {
       "component": "Repeat1",
-      "to": "repeat",
-      "match": "suggested"
+      "to": "repeat-one",
+      "match": "curated"
     },
     "repeat-2": {
       "component": "Repeat2",
@@ -4036,6 +4471,11 @@
       "to": "rocket",
       "match": "exact"
     },
+    "rose": {
+      "component": "Rose",
+      "to": "flower",
+      "match": "curated"
+    },
     "rotate-3d": {
       "component": "Rotate3d",
       "to": "rotate-3d",
@@ -4073,8 +4513,8 @@
     },
     "rows-2": {
       "component": "Rows2",
-      "to": "menu-rows",
-      "match": "suggested"
+      "to": "layout-rows-two",
+      "match": "curated"
     },
     "rows-3": {
       "component": "Rows3",
@@ -4104,7 +4544,12 @@
     "russian-ruble": {
       "component": "RussianRuble",
       "to": "currency-ruble",
-      "match": "suggested"
+      "match": "curated"
+    },
+    "sailboat": {
+      "component": "Sailboat",
+      "to": "boat-sail",
+      "match": "curated"
     },
     "salad": {
       "component": "Salad",
@@ -4141,6 +4586,11 @@
       "to": "scale",
       "match": "exact"
     },
+    "scaling": {
+      "component": "Scaling",
+      "to": "scale",
+      "match": "curated"
+    },
     "scan": {
       "component": "Scan",
       "to": "scan",
@@ -4154,12 +4604,12 @@
     "scan-eye": {
       "component": "ScanEye",
       "to": "iris-scan",
-      "match": "suggested"
+      "match": "curated"
     },
     "scan-face": {
       "component": "ScanFace",
       "to": "face-id",
-      "match": "suggested"
+      "match": "curated"
     },
     "scan-qr-code": {
       "component": "ScanQrCode",
@@ -4194,12 +4644,17 @@
     "scissors-line-dashed": {
       "component": "ScissorsLineDashed",
       "to": "scissors-dashed",
-      "match": "suggested"
+      "match": "curated"
     },
     "scissors-square": {
       "component": "ScissorsSquare",
       "to": "scissors-square",
       "match": "exact"
+    },
+    "scissors-square-dashed-bottom": {
+      "component": "ScissorsSquareDashedBottom",
+      "to": "scissors-square-dashed",
+      "match": "curated"
     },
     "scooter": {
       "component": "Scooter",
@@ -4208,8 +4663,8 @@
     },
     "scroll": {
       "component": "Scroll",
-      "to": "mouse-scroll",
-      "match": "suggested"
+      "to": "script",
+      "match": "curated"
     },
     "search": {
       "component": "Search",
@@ -4225,6 +4680,16 @@
       "component": "Send",
       "to": "send",
       "match": "exact"
+    },
+    "send-horizonal": {
+      "component": "SendHorizonal",
+      "to": "send-right",
+      "match": "curated"
+    },
+    "separator-horizontal": {
+      "component": "SeparatorHorizontal",
+      "to": "divider",
+      "match": "curated"
     },
     "server": {
       "component": "Server",
@@ -4255,6 +4720,11 @@
       "component": "Share2",
       "to": "share",
       "match": "normalized"
+    },
+    "shell": {
+      "component": "Shell",
+      "to": "terminal",
+      "match": "curated"
     },
     "shield": {
       "component": "Shield",
@@ -4364,7 +4834,7 @@
     "sigma-square": {
       "component": "SigmaSquare",
       "to": "greek-sigma-square",
-      "match": "suggested"
+      "match": "curated"
     },
     "signal": {
       "component": "Signal",
@@ -4380,6 +4850,11 @@
       "component": "Signpost",
       "to": "signpost",
       "match": "exact"
+    },
+    "signpost-big": {
+      "component": "SignpostBig",
+      "to": "signpost",
+      "match": "curated"
     },
     "siren": {
       "component": "Siren",
@@ -4441,6 +4916,11 @@
       "to": "sofa",
       "match": "exact"
     },
+    "soup": {
+      "component": "Soup",
+      "to": "bowl",
+      "match": "curated"
+    },
     "space": {
       "component": "Space",
       "to": "space-shuttle",
@@ -4471,10 +4951,25 @@
       "to": "spell-check",
       "match": "normalized"
     },
+    "spline": {
+      "component": "Spline",
+      "to": "bezier-curve",
+      "match": "curated"
+    },
     "split": {
       "component": "Split",
       "to": "arrow-split",
-      "match": "suggested"
+      "match": "curated"
+    },
+    "spray-can": {
+      "component": "SprayCan",
+      "to": "spray",
+      "match": "curated"
+    },
+    "sprout": {
+      "component": "Sprout",
+      "to": "seedling",
+      "match": "curated"
     },
     "square": {
       "component": "Square",
@@ -4686,6 +5181,21 @@
       "to": "x-square",
       "match": "reordered"
     },
+    "squares-exclude": {
+      "component": "SquaresExclude",
+      "to": "shape-exclude",
+      "match": "curated"
+    },
+    "squares-intersect": {
+      "component": "SquaresIntersect",
+      "to": "shape-intersect",
+      "match": "curated"
+    },
+    "squares-subtract": {
+      "component": "SquaresSubtract",
+      "to": "shape-subtract",
+      "match": "curated"
+    },
     "squircle": {
       "component": "Squircle",
       "to": "squircle",
@@ -4728,13 +5238,13 @@
     },
     "sticker": {
       "component": "Sticker",
-      "to": "sticker-circle",
-      "match": "suggested"
+      "to": "sticker-square",
+      "match": "curated"
     },
     "sticky-note": {
       "component": "StickyNote",
       "to": "note",
-      "match": "suggested"
+      "match": "curated"
     },
     "stop-circle": {
       "component": "StopCircle",
@@ -4744,17 +5254,17 @@
     "store": {
       "component": "Store",
       "to": "building-store",
-      "match": "suggested"
+      "match": "curated"
     },
     "stretch-horizontal": {
       "component": "StretchHorizontal",
       "to": "align-stretch-horizontal",
-      "match": "suggested"
+      "match": "curated"
     },
     "stretch-vertical": {
       "component": "StretchVertical",
       "to": "align-stretch-vertical",
-      "match": "suggested"
+      "match": "curated"
     },
     "strikethrough": {
       "component": "Strikethrough",
@@ -4771,10 +5281,20 @@
       "to": "sun",
       "match": "exact"
     },
+    "sun-dim": {
+      "component": "SunDim",
+      "to": "sun",
+      "match": "curated"
+    },
+    "sun-medium": {
+      "component": "SunMedium",
+      "to": "sun",
+      "match": "curated"
+    },
     "sun-snow": {
       "component": "SunSnow",
       "to": "cloud-sun-snow",
-      "match": "suggested"
+      "match": "curated"
     },
     "sunrise": {
       "component": "Sunrise",
@@ -4791,15 +5311,20 @@
       "to": "superscript",
       "match": "exact"
     },
+    "swatch-book": {
+      "component": "SwatchBook",
+      "to": "swatchbook",
+      "match": "curated"
+    },
     "swiss-franc": {
       "component": "SwissFranc",
       "to": "currency-franc",
-      "match": "suggested"
+      "match": "curated"
     },
     "switch-camera": {
       "component": "SwitchCamera",
       "to": "camera-flip",
-      "match": "suggested"
+      "match": "curated"
     },
     "syringe": {
       "component": "Syringe",
@@ -4841,6 +5366,11 @@
       "to": "tag",
       "match": "exact"
     },
+    "tags": {
+      "component": "Tags",
+      "to": "tag",
+      "match": "curated"
+    },
     "target": {
       "component": "Target",
       "to": "target",
@@ -4881,6 +5411,11 @@
       "to": "test-tube",
       "match": "normalized"
     },
+    "test-tubes": {
+      "component": "TestTubes",
+      "to": "test-tube",
+      "match": "curated"
+    },
     "text": {
       "component": "Text",
       "to": "cursor-text",
@@ -4908,8 +5443,8 @@
     },
     "text-cursor-input": {
       "component": "TextCursorInput",
-      "to": "cursor-text",
-      "match": "suggested"
+      "to": "text-input",
+      "match": "curated"
     },
     "text-pen": {
       "component": "TextPen",
@@ -4919,7 +5454,7 @@
     "text-wrap": {
       "component": "TextWrap",
       "to": "paragraph-wrap",
-      "match": "suggested"
+      "match": "curated"
     },
     "thermometer": {
       "component": "Thermometer",
@@ -4929,12 +5464,12 @@
     "thermometer-snowflake": {
       "component": "ThermometerSnowflake",
       "to": "thermometer-cold",
-      "match": "suggested"
+      "match": "curated"
     },
     "thermometer-sun": {
       "component": "ThermometerSun",
       "to": "thermometer-warm",
-      "match": "suggested"
+      "match": "curated"
     },
     "thumbs-down": {
       "component": "ThumbsDown",
@@ -4951,10 +5486,25 @@
       "to": "ticket",
       "match": "exact"
     },
+    "tickets": {
+      "component": "Tickets",
+      "to": "ticket",
+      "match": "curated"
+    },
     "timer": {
       "component": "Timer",
       "to": "timer",
       "match": "exact"
+    },
+    "toggle-left": {
+      "component": "ToggleLeft",
+      "to": "toggle-off",
+      "match": "curated"
+    },
+    "toggle-right": {
+      "component": "ToggleRight",
+      "to": "toggle-on",
+      "match": "curated"
     },
     "toilet": {
       "component": "Toilet",
@@ -4986,6 +5536,11 @@
       "to": "train",
       "match": "exact"
     },
+    "train-front": {
+      "component": "TrainFront",
+      "to": "train",
+      "match": "curated"
+    },
     "trash": {
       "component": "Trash",
       "to": "trash",
@@ -5005,6 +5560,21 @@
       "component": "TreePine",
       "to": "tree-pine",
       "match": "exact"
+    },
+    "trees": {
+      "component": "Trees",
+      "to": "tree",
+      "match": "curated"
+    },
+    "trending-down": {
+      "component": "TrendingDown",
+      "to": "trend-down",
+      "match": "curated"
+    },
+    "trending-up": {
+      "component": "TrendingUp",
+      "to": "trend-up",
+      "match": "curated"
     },
     "triangle": {
       "component": "Triangle",
@@ -5039,7 +5609,7 @@
     "turkish-lira": {
       "component": "TurkishLira",
       "to": "currency-lira",
-      "match": "suggested"
+      "match": "curated"
     },
     "turtle": {
       "component": "Turtle",
@@ -5085,6 +5655,11 @@
       "component": "UnfoldVertical",
       "to": "unfold-vertical",
       "match": "exact"
+    },
+    "unlink-2": {
+      "component": "Unlink2",
+      "to": "link-broken",
+      "match": "curated"
     },
     "unlock": {
       "component": "Unlock",
@@ -5149,7 +5724,12 @@
     "user-cog-2": {
       "component": "UserCog2",
       "to": "settings-user",
-      "match": "suggested"
+      "match": "curated"
+    },
+    "user-group": {
+      "component": "UserGroup",
+      "to": "users",
+      "match": "curated"
     },
     "user-lock": {
       "component": "UserLock",
@@ -5179,6 +5759,21 @@
     "user-round": {
       "component": "UserRound",
       "to": "user",
+      "match": "curated"
+    },
+    "user-round-key": {
+      "component": "UserRoundKey",
+      "to": "user-lock",
+      "match": "curated"
+    },
+    "user-round-pen": {
+      "component": "UserRoundPen",
+      "to": "user-edit",
+      "match": "curated"
+    },
+    "user-round-shield": {
+      "component": "UserRoundShield",
+      "to": "shield-user",
       "match": "curated"
     },
     "user-shield": {
@@ -5216,10 +5811,35 @@
       "to": "users",
       "match": "normalized"
     },
+    "utensils": {
+      "component": "Utensils",
+      "to": "cutlery",
+      "match": "curated"
+    },
+    "utensils-crossed": {
+      "component": "UtensilsCrossed",
+      "to": "cutlery",
+      "match": "curated"
+    },
     "variable": {
       "component": "Variable",
       "to": "variable",
       "match": "exact"
+    },
+    "vault": {
+      "component": "Vault",
+      "to": "safe",
+      "match": "curated"
+    },
+    "venus": {
+      "component": "Venus",
+      "to": "gender-female",
+      "match": "curated"
+    },
+    "venus-and-mars": {
+      "component": "VenusAndMars",
+      "to": "gender-female-male",
+      "match": "curated"
     },
     "verified": {
       "component": "Verified",
@@ -5249,12 +5869,12 @@
     "volleyball": {
       "component": "Volleyball",
       "to": "ball-volleyball",
-      "match": "suggested"
+      "match": "curated"
     },
     "volume": {
       "component": "Volume",
-      "to": "volume-max",
-      "match": "suggested"
+      "to": "volume-min",
+      "match": "curated"
     },
     "volume-1": {
       "component": "Volume1",
@@ -5276,6 +5896,11 @@
       "to": "volume-x",
       "match": "exact"
     },
+    "vote": {
+      "component": "Vote",
+      "to": "ballot",
+      "match": "curated"
+    },
     "wallet": {
       "component": "Wallet",
       "to": "wallet",
@@ -5289,7 +5914,7 @@
     "wallet-cards": {
       "component": "WalletCards",
       "to": "credit-cards",
-      "match": "suggested"
+      "match": "curated"
     },
     "wand": {
       "component": "Wand",
@@ -5318,13 +5943,18 @@
     },
     "watch": {
       "component": "Watch",
-      "to": "watch-circle",
-      "match": "suggested"
+      "to": "watch-square",
+      "match": "curated"
     },
     "waves": {
       "component": "Waves",
       "to": "waves",
       "match": "exact"
+    },
+    "waypoints": {
+      "component": "Waypoints",
+      "to": "route",
+      "match": "curated"
     },
     "webcam": {
       "component": "Webcam",
@@ -5359,17 +5989,22 @@
     "wine": {
       "component": "Wine",
       "to": "wine-glass",
-      "match": "suggested"
+      "match": "curated"
     },
     "workflow": {
       "component": "Workflow",
       "to": "agent-workflow",
-      "match": "suggested"
+      "match": "curated"
     },
     "wrap-text": {
       "component": "WrapText",
       "to": "paragraph-wrap",
       "match": "suggested"
+    },
+    "wrench": {
+      "component": "Wrench",
+      "to": "tool",
+      "match": "curated"
     },
     "x": {
       "component": "X",
@@ -5434,43 +6069,23 @@
     "antenna",
     "anvil",
     "aperture",
-    "app-window-mac",
-    "app-window-mac-minus",
-    "app-window-mac-plus",
-    "app-window-mac-x",
-    "app-window-minus",
-    "app-window-plus",
-    "app-window-x",
     "archive-arrow-down",
     "archive-arrow-up",
     "archive-x",
     "armchair",
     "armenian-dram",
-    "arrow-big-down",
-    "arrow-big-down-dash",
-    "arrow-big-left",
-    "arrow-big-left-dash",
-    "arrow-big-right",
-    "arrow-big-right-dash",
-    "arrow-big-up",
-    "arrow-big-up-dash",
     "arrow-down-az",
     "arrow-down-from-line",
     "arrow-down-left-from-circle",
     "arrow-down-left-from-square",
-    "arrow-down-narrow-wide",
     "arrow-down-right-from-circle",
     "arrow-down-right-from-square",
     "arrow-down-to-dot",
-    "arrow-down-up",
     "arrow-down-wide-narrow",
     "arrow-down-za",
     "arrow-left-from-line",
-    "arrow-left-right",
     "arrow-right-from-line",
-    "arrow-right-left",
     "arrow-up-az",
-    "arrow-up-down",
     "arrow-up-from-dot",
     "arrow-up-from-line",
     "arrow-up-left-from-circle",
@@ -5478,16 +6093,12 @@
     "arrow-up-narrow-wide",
     "arrow-up-right-from-circle",
     "arrow-up-right-from-square",
-    "arrow-up-wide-narrow",
     "arrow-up-za",
     "arrows-from-axis-dashed-horizontal",
     "arrows-from-axis-dashed-vertical",
     "arrows-from-axis-horizontal",
-    "arrows-from-axis-vertical",
     "arrows-to-axis-dashed-horizontal",
     "arrows-to-axis-dashed-vertical",
-    "arrows-to-axis-horizontal",
-    "arrows-to-axis-vertical",
     "arrows-up-from-line",
     "asterism",
     "astroid",
@@ -5519,14 +6130,11 @@
     "baggage-claim",
     "balcony",
     "ball-wave",
-    "ban",
     "bangladeshi-taka",
-    "banknote",
     "banknote-arrow-down",
     "banknote-arrow-up",
     "banknote-check",
     "banknote-x",
-    "bar-chart-big",
     "bar-chart-horizontal-big",
     "barrel",
     "baseline",
@@ -5535,8 +6143,6 @@
     "battery-plus",
     "bean",
     "bean-off",
-    "bed-double",
-    "bed-single",
     "beef",
     "beef-off",
     "beer-off",
@@ -5550,7 +6156,6 @@
     "between-horizontal-start",
     "between-vertical-end",
     "between-vertical-start",
-    "biceps-flexed",
     "big-wave",
     "bike",
     "birdhouse",
@@ -5615,7 +6220,6 @@
     "bug-x",
     "building-complex",
     "building-complex-plus",
-    "bus-front",
     "cable",
     "cable-car",
     "cake-slice",
@@ -5644,8 +6248,6 @@
     "cannabis",
     "cannabis-off",
     "car-battery",
-    "car-front",
-    "car-taxi-front",
     "caravan",
     "card-sim",
     "carets-from-axis-dashed-horizontal",
@@ -5662,14 +6264,10 @@
     "case-upper",
     "cassette-tape",
     "cctv-off",
-    "chart-bar-big",
-    "chart-bar-decreasing",
-    "chart-bar-increasing",
     "chart-bell-curve",
     "chart-column-big",
     "chart-column-decreasing",
     "chart-column-increasing",
-    "chart-column-stacked",
     "chart-network",
     "chart-no-axes-column",
     "chart-no-axes-column-decreasing",
@@ -5677,26 +6275,21 @@
     "chart-no-axes-combined",
     "chart-no-axes-gantt",
     "chart-quadrant",
-    "chart-spline",
     "check-line",
     "cheese",
     "cherry",
     "chevron-first",
     "chevron-last",
-    "chevrons-down-up",
     "chevrons-down-up-offset",
     "chevrons-from-axis-dashed-horizontal",
     "chevrons-from-axis-dashed-vertical",
     "chevrons-from-axis-horizontal",
     "chevrons-from-axis-vertical",
-    "chevrons-left-right",
     "chevrons-left-right-ellipsis",
     "chevrons-right-left",
     "chevrons-right-left-offset",
     "chevrons-to-axis-dashed-horizontal",
     "chevrons-to-axis-dashed-vertical",
-    "chevrons-to-axis-horizontal",
-    "chevrons-to-axis-vertical",
     "chocolate-bar",
     "cinema",
     "circle-arrow-down-left-exit",
@@ -5775,13 +6368,11 @@
     "clock-exclamation-point",
     "clock-fading",
     "clock-x",
-    "closed-caption",
     "cloud-check",
     "cloud-cog",
     "cloud-exclamation-point",
     "cloud-rain-wind",
     "cloudy",
-    "cog",
     "columns-2-plus-left",
     "columns-2-plus-right",
     "columns-3-cog",
@@ -5789,7 +6380,6 @@
     "combine",
     "component",
     "computer",
-    "construction",
     "contact",
     "contact-2",
     "contact-round",
@@ -5815,7 +6405,6 @@
     "database-zap",
     "decimals-arrow-left",
     "decimals-arrow-right",
-    "dessert",
     "diagram-flow-horizontal",
     "diagram-flow-vertical",
     "diagram-sankey",
@@ -5831,7 +6420,6 @@
     "dock",
     "doghouse",
     "dome",
-    "door-closed",
     "door-closed-cog",
     "door-closed-locked",
     "door-closed-package",
@@ -5839,9 +6427,7 @@
     "door-stairwell",
     "dot-square",
     "drama",
-    "droplet",
     "droplet-off",
-    "drumstick",
     "duck",
     "ear-off",
     "earbuds-off",
@@ -5862,8 +6448,6 @@
     "eye-closed",
     "eye-dashed",
     "face-grinning",
-    "face-slightly-frowning",
-    "face-slightly-smiling",
     "face-slightly-smiling-plus",
     "faucet",
     "file-axis-3-d",
@@ -5965,7 +6549,6 @@
     "fork-knife-crossed",
     "forklift",
     "frame",
-    "fullscreen",
     "function-square",
     "galaxy",
     "gallery-horizontal",
@@ -5973,14 +6556,8 @@
     "gallery-thumbnails",
     "gallery-vertical",
     "gallery-vertical-end",
-    "gamepad",
-    "gamepad-2",
     "gamepad-directional",
-    "gantt-chart-square",
-    "gap-horizontal",
-    "gap-vertical",
     "georgian-lari",
-    "germ",
     "germ-off",
     "ghost",
     "git-branch-minus",
@@ -6002,9 +6579,7 @@
     "globe-plus",
     "globe-x",
     "golf-ball",
-    "gpu",
     "grab",
-    "grape",
     "graph-hub",
     "graph-path",
     "graph-ring",
@@ -6030,7 +6605,6 @@
     "groceries",
     "group",
     "ham",
-    "hamburger",
     "hammer-ball-peen",
     "hand-fist",
     "hand-grab",
@@ -6043,7 +6617,6 @@
     "hands-folded",
     "hard-drive-download",
     "hard-drive-upload",
-    "hat-glasses",
     "haze",
     "hdmi-port",
     "headphone-off",
@@ -6086,8 +6659,6 @@
     "kanban-square-dashed",
     "kayak",
     "kazakh-tenge",
-    "key-round",
-    "key-square",
     "keyboard-music",
     "keyboard-off",
     "lamp",
@@ -6098,11 +6669,11 @@
     "lamp-wall-up",
     "land-plot",
     "landmark",
-    "languages",
     "laptop-minimal",
     "laptop-minimal-check",
+    "laptop-minimal-off",
+    "laptop-minimal-x",
     "laser",
-    "laugh",
     "layer-arrow-down",
     "layer-arrow-up",
     "layers-arrow-down",
@@ -6116,8 +6687,8 @@
     "layout-grid-plus",
     "layout-list",
     "layout-template",
-    "leafy-green",
     "leather",
+    "leather-off",
     "lens-concave",
     "lens-convex",
     "letter-a",
@@ -6145,7 +6716,6 @@
     "letter-x",
     "letter-y",
     "letter-z",
-    "library-big",
     "library-square",
     "ligature",
     "line-dot-bottom-vertical",
@@ -6178,8 +6748,6 @@
     "list-x",
     "list-x-corner",
     "loader-pinwheel",
-    "locate",
-    "locate-fixed",
     "locate-off",
     "location-edit",
     "lock-keyhole-open",
@@ -6224,12 +6792,9 @@
     "margin-right",
     "margin-top",
     "margin-vertical",
-    "mars",
     "mars-stroke",
-    "martini",
     "megaphone-off",
     "meh",
-    "memory-stick",
     "message-circle-code",
     "message-circle-dashed",
     "message-circle-dashed-check",
@@ -6251,7 +6816,6 @@
     "mic-audio-lines",
     "mic-signal",
     "mic-vocal",
-    "microchip",
     "midi-port",
     "milestone",
     "milk",
@@ -6274,8 +6838,6 @@
     "monitor-x",
     "mop",
     "mop-sparkles",
-    "moped",
-    "motorbike",
     "mound-shovel",
     "mountain-snow",
     "mouse-off",
@@ -6302,7 +6864,6 @@
     "non-binary",
     "notebook-dot",
     "notebook-pen",
-    "notebook-tabs",
     "notebook-text",
     "notepad-text",
     "notepad-text-dashed",
@@ -6316,7 +6877,6 @@
     "opacity",
     "option",
     "origami",
-    "outdent",
     "package-arrow-bend-up-left",
     "package-pen",
     "package-question-mark",
@@ -6329,7 +6889,6 @@
     "panel-bottom-inactive",
     "panel-left-inactive",
     "panel-left-right-dashed",
-    "panel-right",
     "panel-right-inactive",
     "panel-right-open",
     "panel-top-bottom-dashed",
@@ -6342,7 +6901,6 @@
     "panels-top-bottom",
     "panels-top-left",
     "paper-bag",
-    "parasol",
     "parentheses",
     "park",
     "parking-circle-off",
@@ -6351,7 +6909,6 @@
     "parking-square-off",
     "party-popper",
     "pause-octagon",
-    "paw-print",
     "pc-case",
     "pen-box",
     "pen-off",
@@ -6380,12 +6937,9 @@
     "pilcrow-right",
     "pill-bottle",
     "pin-off",
-    "pipette",
     "plane-off",
     "plant-pot",
     "play-off",
-    "playing-card",
-    "playing-cards-fan",
     "plug",
     "plug-2",
     "plug-zap",
@@ -6399,7 +6953,6 @@
     "proportions",
     "radical",
     "radio-receiver",
-    "radio-tower",
     "radius",
     "rat",
     "ratio",
@@ -6420,7 +6973,6 @@
     "rectangle-landscape-play",
     "rectangle-vertical-arrow-down",
     "redo-dot",
-    "refresh-ccw",
     "refresh-ccw-dot",
     "refresh-cw-off",
     "regex",
@@ -6430,7 +6982,6 @@
     "robot-vacuum",
     "rocking-chair",
     "roller-coaster",
-    "rose",
     "rotate-3-d",
     "rotate-ccw-clock",
     "rotate-ccw-key",
@@ -6442,7 +6993,6 @@
     "rows-2-plus-bottom",
     "rows-2-plus-top",
     "ruler-dimension-line",
-    "sailboat",
     "saudi-riyal",
     "save-all",
     "save-check",
@@ -6450,13 +7000,11 @@
     "save-plus",
     "scale-3-d",
     "scale-3d",
-    "scaling",
     "scan-box",
     "scan-heart",
     "scan-line",
     "scan-square",
     "scan-text",
-    "scissors-square-dashed-bottom",
     "scratch-blocks",
     "screen-share",
     "screen-share-off",
@@ -6467,13 +7015,12 @@
     "search-check",
     "search-code",
     "search-exclamation-point",
+    "search-plus",
     "search-slash",
     "search-x",
     "section",
-    "send-horizonal",
     "send-horizontal",
     "send-to-back",
-    "separator-horizontal",
     "separator-vertical",
     "server-cog",
     "server-crash",
@@ -6481,7 +7028,6 @@
     "server-off",
     "server-plus",
     "sheet",
-    "shell",
     "shelving-unit",
     "shield-arrow-right-enter",
     "shield-ban",
@@ -6509,7 +7055,6 @@
     "signal-low",
     "signal-medium",
     "signal-zero",
-    "signpost-big",
     "siren-off",
     "sixteenth-notes",
     "slash-square",
@@ -6523,18 +7068,14 @@
     "solar-panel",
     "sort-asc",
     "sort-desc",
-    "soup",
     "spade",
     "speech",
-    "spline",
     "spline-pointer",
     "split-square-horizontal",
     "split-square-vertical",
     "spool",
     "sport-shoe",
     "spotlight",
-    "spray-can",
-    "sprout",
     "square-arrow-down-enter",
     "square-arrow-down-exit",
     "square-arrow-down-left-enter",
@@ -6642,9 +7183,6 @@
     "square-text-align-top-left",
     "square-text-align-top-right",
     "square-user-round",
-    "squares-exclude",
-    "squares-intersect",
-    "squares-subtract",
     "squares-unite",
     "squircle-dashed",
     "squirrel",
@@ -6672,10 +7210,7 @@
     "stroke-width",
     "subtitles",
     "summary",
-    "sun-dim",
-    "sun-medium",
     "sun-moon",
-    "swatch-book",
     "sword",
     "swords",
     "table-columns-split",
@@ -6688,7 +7223,6 @@
     "tablets",
     "tag-plus",
     "tag-x",
-    "tags",
     "tally-1",
     "tally-2",
     "tally-3",
@@ -6697,7 +7231,6 @@
     "tangent",
     "tent-tree",
     "test-tube-diagonal",
-    "test-tubes",
     "text-align-end",
     "text-align-justify-end",
     "text-align-justify-start",
@@ -6715,13 +7248,10 @@
     "ticket-plus",
     "ticket-slash",
     "ticket-x",
-    "tickets",
     "tickets-plane",
     "timeline",
     "timer-off",
     "timer-reset",
-    "toggle-left",
-    "toggle-right",
     "tombstone",
     "tool-case",
     "toothbrush",
@@ -6733,7 +7263,6 @@
     "tower-control",
     "toy-brick",
     "trailer",
-    "train-front",
     "train-front-tunnel",
     "train-high-speed",
     "train-track",
@@ -6742,9 +7271,6 @@
     "trash-leaf",
     "trash-off",
     "tree-deciduous",
-    "trees",
-    "trending-down",
-    "trending-up",
     "trending-up-down",
     "triangle-dashed",
     "triangle-exclamation-point",
@@ -6762,11 +7288,9 @@
     "ungroup",
     "university",
     "unlink",
-    "unlink-2",
     "unplug",
     "usb-c-port",
     "user-exclamation-point",
-    "user-group",
     "user-key",
     "user-pen",
     "user-question-mark",
@@ -6776,13 +7300,10 @@
     "user-round-cog",
     "user-round-exclamation-point",
     "user-round-group",
-    "user-round-key",
     "user-round-minus",
-    "user-round-pen",
     "user-round-plus",
     "user-round-question-mark",
     "user-round-search",
-    "user-round-shield",
     "user-round-star",
     "user-round-stethoscope",
     "user-round-x",
@@ -6791,24 +7312,18 @@
     "users-collaboration",
     "users-round",
     "users-round-collaboration",
-    "utensils",
-    "utensils-crossed",
     "utility-pole",
     "van",
-    "vault",
     "vector-polygon",
     "vector-square",
     "vegan",
     "venetian-mask",
-    "venus",
-    "venus-and-mars",
     "vibrate",
     "vibrate-off",
     "videotape",
     "view",
     "virus-off",
     "volcano",
-    "vote",
     "wallet-minimal",
     "wallpaper",
     "wardrobe",
@@ -6818,7 +7333,6 @@
     "waves-horizontal",
     "waves-ladder",
     "waves-vertical",
-    "waypoints",
     "webcam-off",
     "webhook",
     "webhook-off",
@@ -6837,7 +7351,6 @@
     "wind-arrow-up",
     "wine-off",
     "worm",
-    "wrench",
     "wrench-off",
     "x-line-top",
     "x-octagon",
