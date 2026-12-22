@@ -83,6 +83,7 @@ export const weatherChoreography = {
   'cloud-moon-lightning': ['The crescent tilts while the bolt flashes twice.', [moonTilt(2), bolt(3)]],
   'cloud-moon-rain': ['The crescent tilts while staggered rain falls.', [moonTilt(2), rain([3, 4, 5])]],
   'cloud-moon-snow': ['The crescent tilts while three flakes drift down.', [moonTilt(2), ...snow([3, 6, 9])]],
+  'cloud-check': ['The checkmark badge draws beside the still cloud.', null],
   'cloud-off': ['The diagonal slash draws across the cloud.', [trace([2], { span: .63, retract: .91 })]],
   'cloud-rain': ['Reference: staggered drops fall; the cloud stays still.', null],
   'cloud-rain-lightning': ['Rain keeps falling through both flashes of the bolt.', [rain([2, 3]), bolt(4)]],

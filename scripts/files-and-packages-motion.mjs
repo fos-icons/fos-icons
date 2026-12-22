@@ -44,6 +44,7 @@ export const filesAndPackagesMotion = {
   'file-terminal': [draw([2, 3])],
   'file-type': [draw([2, 3])],
   'file-type-2': [draw([3, 4, 5])],
+  'file-badge': [pose([2], 'rotate(-8deg)', { origin: [6.25, 16.8] })],
   'file-volume': [draw([2, 3, 4])],
   'folder-bookmark': [draw([1])],
   'folder-box': [draw([1, 2, 3, 4])],
