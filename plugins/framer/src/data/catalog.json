@@ -346,6 +346,18 @@
       "aliases": []
     },
     {
+      "name": "alarm-smoke",
+      "category": "Security",
+      "tags": [
+        "smoke detector",
+        "fire alarm",
+        "safety",
+        "alert",
+        "ceiling"
+      ],
+      "aliases": []
+    },
+    {
       "name": "alarm-snooze",
       "category": "Time & calendar",
       "tags": [
@@ -4202,6 +4214,18 @@
       "aliases": []
     },
     {
+      "name": "ball-wave",
+      "category": "Sports & fitness",
+      "tags": [
+        "volleyball",
+        "beach ball",
+        "play",
+        "bounce",
+        "summer"
+      ],
+      "aliases": []
+    },
+    {
       "name": "balloon",
       "category": "Sports & fitness",
       "tags": [
@@ -4910,6 +4934,18 @@
       "aliases": []
     },
     {
+      "name": "big-wave",
+      "category": "Weather",
+      "tags": [
+        "tsunami",
+        "surf",
+        "ocean",
+        "swell",
+        "sea"
+      ],
+      "aliases": []
+    },
+    {
       "name": "bill-tag",
       "category": "Data & commerce",
       "tags": [
@@ -5201,6 +5237,18 @@
       "aliases": []
     },
     {
+      "name": "bomb",
+      "category": "Sports & fitness",
+      "tags": [
+        "explosive",
+        "danger",
+        "blast",
+        "game",
+        "detonate"
+      ],
+      "aliases": []
+    },
+    {
       "name": "bone",
       "category": "Health & medical",
       "tags": [
@@ -5210,6 +5258,18 @@
         "fracture",
         "orthopedic",
         "skull"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "bone-fracture",
+      "category": "Health & medical",
+      "tags": [
+        "broken bone",
+        "injury",
+        "x-ray",
+        "orthopedic",
+        "cast"
       ],
       "aliases": []
     },
@@ -5917,6 +5977,18 @@
       ]
     },
     {
+      "name": "briefcase-medical",
+      "category": "Health & medical",
+      "tags": [
+        "first aid kit",
+        "doctor bag",
+        "emergency",
+        "paramedic",
+        "medicine"
+      ],
+      "aliases": []
+    },
+    {
       "name": "bring-to-front",
       "category": "Interfaces",
       "tags": [
@@ -6021,6 +6093,18 @@
       "aliases": [
         "interface/brush"
       ]
+    },
+    {
+      "name": "bubbles",
+      "category": "Health & medical",
+      "tags": [
+        "soap",
+        "foam",
+        "bath",
+        "clean",
+        "wash"
+      ],
+      "aliases": []
     },
     {
       "name": "buddhist-temple",
@@ -6388,6 +6472,30 @@
       ]
     },
     {
+      "name": "calendar-chevrons-left",
+      "category": "Time & calendar",
+      "tags": [
+        "previous",
+        "earlier",
+        "date",
+        "schedule",
+        "back"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "calendar-chevrons-right",
+      "category": "Time & calendar",
+      "tags": [
+        "next",
+        "later",
+        "date",
+        "schedule",
+        "forward"
+      ],
+      "aliases": []
+    },
+    {
       "name": "calendar-clock",
       "category": "Time & calendar",
       "tags": [
@@ -6728,6 +6836,18 @@
       "aliases": []
     },
     {
+      "name": "calendar-range",
+      "category": "Time & calendar",
+      "tags": [
+        "period",
+        "date range",
+        "schedule",
+        "booking",
+        "span"
+      ],
+      "aliases": []
+    },
+    {
       "name": "calendar-record",
       "category": "Time & calendar",
       "tags": [
@@ -6763,6 +6883,18 @@
         "answer invite",
         "meeting reply",
         "invitation"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "calendar-rss",
+      "category": "Time & calendar",
+      "tags": [
+        "feed",
+        "subscribe",
+        "ical",
+        "events",
+        "sync"
       ],
       "aliases": []
     },
@@ -6946,6 +7078,18 @@
         "peppermint",
         "holiday",
         "treat"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "cannabis",
+      "category": "Health & medical",
+      "tags": [
+        "marijuana",
+        "weed",
+        "hemp",
+        "plant",
+        "leaf"
       ],
       "aliases": []
     },
@@ -8881,6 +9025,30 @@
       "aliases": []
     },
     {
+      "name": "clef-alto",
+      "category": "Music & instruments",
+      "tags": [
+        "c clef",
+        "viola",
+        "tenor",
+        "notation",
+        "staff"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "clef-bass",
+      "category": "Music & instruments",
+      "tags": [
+        "f clef",
+        "bass staff",
+        "notation",
+        "staff",
+        "low notes"
+      ],
+      "aliases": []
+    },
+    {
       "name": "clipboard",
       "category": "Files",
       "tags": [
@@ -9106,6 +9274,18 @@
       "aliases": []
     },
     {
+      "name": "clock-fading",
+      "category": "Time & calendar",
+      "tags": [
+        "history",
+        "recent",
+        "elapsed",
+        "timeout",
+        "past"
+      ],
+      "aliases": []
+    },
+    {
       "name": "clock-forward",
       "category": "Time & calendar",
       "tags": [
@@ -9118,6 +9298,138 @@
       "aliases": [
         "interface/clock-forward"
       ]
+    },
+    {
+      "name": "clock-hour-1",
+      "category": "Time & calendar",
+      "tags": [
+        "one o'clock",
+        "watch",
+        "schedule",
+        "analog",
+        "dial"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "clock-hour-10",
+      "category": "Time & calendar",
+      "tags": [
+        "ten o'clock",
+        "watch",
+        "schedule",
+        "analog",
+        "dial"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "clock-hour-11",
+      "category": "Time & calendar",
+      "tags": [
+        "eleven o'clock",
+        "watch",
+        "schedule",
+        "analog",
+        "dial"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "clock-hour-12",
+      "category": "Time & calendar",
+      "tags": [
+        "twelve o'clock",
+        "noon",
+        "midnight",
+        "watch",
+        "dial"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "clock-hour-2",
+      "category": "Time & calendar",
+      "tags": [
+        "two o'clock",
+        "watch",
+        "schedule",
+        "analog",
+        "dial"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "clock-hour-3",
+      "category": "Time & calendar",
+      "tags": [
+        "three o'clock",
+        "watch",
+        "schedule",
+        "analog",
+        "dial"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "clock-hour-5",
+      "category": "Time & calendar",
+      "tags": [
+        "five o'clock",
+        "watch",
+        "schedule",
+        "analog",
+        "dial"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "clock-hour-6",
+      "category": "Time & calendar",
+      "tags": [
+        "six o'clock",
+        "watch",
+        "schedule",
+        "analog",
+        "dial"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "clock-hour-7",
+      "category": "Time & calendar",
+      "tags": [
+        "seven o'clock",
+        "watch",
+        "schedule",
+        "analog",
+        "dial"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "clock-hour-8",
+      "category": "Time & calendar",
+      "tags": [
+        "eight o'clock",
+        "watch",
+        "schedule",
+        "analog",
+        "dial"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "clock-hour-9",
+      "category": "Time & calendar",
+      "tags": [
+        "nine o'clock",
+        "watch",
+        "schedule",
+        "analog",
+        "dial"
+      ],
+      "aliases": []
     },
     {
       "name": "clock-plus",
@@ -9358,6 +9670,18 @@
       "aliases": []
     },
     {
+      "name": "cloud-rain-wind",
+      "category": "Weather",
+      "tags": [
+        "storm",
+        "showers",
+        "windy",
+        "gusty",
+        "drizzle"
+      ],
+      "aliases": []
+    },
+    {
       "name": "cloud-rainbow",
       "category": "Weather",
       "tags": [
@@ -9449,6 +9773,18 @@
         "breeze",
         "gust",
         "blustery",
+        "forecast"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "cloudy",
+      "category": "Weather",
+      "tags": [
+        "overcast",
+        "clouds",
+        "gloomy",
+        "grey",
         "forecast"
       ],
       "aliases": []
@@ -11594,6 +11930,18 @@
       "aliases": []
     },
     {
+      "name": "dices",
+      "category": "Sports & fitness",
+      "tags": [
+        "dice",
+        "game",
+        "roll",
+        "chance",
+        "board game"
+      ],
+      "aliases": []
+    },
+    {
       "name": "disc",
       "category": "Media & devices",
       "tags": [
@@ -12157,6 +12505,18 @@
         "sticks",
         "beat",
         "band"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "duck",
+      "category": "Nature & animals",
+      "tags": [
+        "bird",
+        "pond",
+        "quack",
+        "waterfowl",
+        "animal"
       ],
       "aliases": []
     },
@@ -14128,6 +14488,18 @@
       "aliases": []
     },
     {
+      "name": "fire-extinguisher",
+      "category": "Security",
+      "tags": [
+        "fire safety",
+        "emergency",
+        "extinguish",
+        "red",
+        "safety"
+      ],
+      "aliases": []
+    },
+    {
       "name": "firewall",
       "category": "Security",
       "tags": [
@@ -14161,6 +14533,42 @@
         "pet",
         "fishing",
         "animal"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "fish-symbol",
+      "category": "Nature & animals",
+      "tags": [
+        "ichthys",
+        "jesus fish",
+        "christian",
+        "sign",
+        "seafood"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "fishing-hook",
+      "category": "Sports & fitness",
+      "tags": [
+        "angling",
+        "catch",
+        "bait",
+        "fisherman",
+        "tackle"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "fishing-rod",
+      "category": "Sports & fitness",
+      "tags": [
+        "angling",
+        "catch",
+        "reel",
+        "fisherman",
+        "tackle"
       ],
       "aliases": []
     },
@@ -14204,6 +14612,30 @@
       "aliases": []
     },
     {
+      "name": "flag-triangle-left",
+      "category": "Sports & fitness",
+      "tags": [
+        "pennant",
+        "marker",
+        "golf",
+        "banner",
+        "signal"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "flag-triangle-right",
+      "category": "Sports & fitness",
+      "tags": [
+        "pennant",
+        "marker",
+        "golf",
+        "banner",
+        "signal"
+      ],
+      "aliases": []
+    },
+    {
       "name": "flame",
       "category": "Essentials",
       "tags": [
@@ -14213,6 +14645,18 @@
         "trending",
         "hot",
         "burn"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "flame-kindling",
+      "category": "Nature & animals",
+      "tags": [
+        "campfire",
+        "firewood",
+        "bonfire",
+        "fire",
+        "camping"
       ],
       "aliases": []
     },
@@ -14265,6 +14709,18 @@
         "beam",
         "bright",
         "illuminate"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "flask-round",
+      "category": "Health & medical",
+      "tags": [
+        "chemistry",
+        "lab",
+        "potion",
+        "experiment",
+        "science"
       ],
       "aliases": []
     },
@@ -14868,6 +15324,18 @@
       "aliases": []
     },
     {
+      "name": "football-helmet",
+      "category": "Sports & fitness",
+      "tags": [
+        "american football",
+        "nfl",
+        "sport",
+        "protection",
+        "gridiron"
+      ],
+      "aliases": []
+    },
+    {
       "name": "footprints",
       "category": "Health & medical",
       "tags": [
@@ -15095,6 +15563,18 @@
       "aliases": []
     },
     {
+      "name": "gamepad-directional",
+      "category": "Sports & fitness",
+      "tags": [
+        "d-pad",
+        "controller",
+        "gaming",
+        "arrows",
+        "console"
+      ],
+      "aliases": []
+    },
+    {
       "name": "gaming-pad",
       "category": "Media & devices",
       "tags": [
@@ -15205,6 +15685,18 @@
         "mars",
         "man",
         "sex"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "ghost",
+      "category": "Sports & fitness",
+      "tags": [
+        "halloween",
+        "spooky",
+        "phantom",
+        "boo",
+        "spirit"
       ],
       "aliases": []
     },
@@ -15504,6 +15996,18 @@
         "score",
         "pitch",
         "match"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "golf-ball",
+      "category": "Sports & fitness",
+      "tags": [
+        "putt",
+        "tee",
+        "sport",
+        "dimples",
+        "course"
       ],
       "aliases": []
     },
@@ -16711,6 +17215,30 @@
       "aliases": []
     },
     {
+      "name": "hand-fist",
+      "category": "Health & medical",
+      "tags": [
+        "punch",
+        "power",
+        "strength",
+        "fight",
+        "solidarity"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "hand-helping",
+      "category": "Health & medical",
+      "tags": [
+        "assistance",
+        "support",
+        "help",
+        "charity",
+        "care"
+      ],
+      "aliases": []
+    },
+    {
       "name": "hand-lock",
       "category": "Security",
       "tags": [
@@ -16724,6 +17252,18 @@
       "aliases": [
         "interface/hand-lock"
       ]
+    },
+    {
+      "name": "hand-metal",
+      "category": "Health & medical",
+      "tags": [
+        "rock on",
+        "horns",
+        "gesture",
+        "concert",
+        "music"
+      ],
+      "aliases": []
     },
     {
       "name": "hand-off",
@@ -16747,6 +17287,18 @@
         "pinch to zoom",
         "fingers",
         "scale"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "hand-platter",
+      "category": "Health & medical",
+      "tags": [
+        "serve",
+        "waiter",
+        "dish",
+        "hospitality",
+        "restaurant"
       ],
       "aliases": []
     },
@@ -16923,6 +17475,18 @@
         "channel",
         "tag",
         "sharp"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "haze",
+      "category": "Weather",
+      "tags": [
+        "fog",
+        "mist",
+        "smog",
+        "dust",
+        "visibility"
       ],
       "aliases": []
     },
@@ -17444,6 +18008,18 @@
       "aliases": []
     },
     {
+      "name": "hole",
+      "category": "Nature & animals",
+      "tags": [
+        "pit",
+        "burrow",
+        "dig",
+        "ground",
+        "gap"
+      ],
+      "aliases": []
+    },
+    {
       "name": "home",
       "category": "Transport & Buildings",
       "tags": [
@@ -17629,6 +18205,18 @@
         "sport",
         "goal",
         "backboard"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "hop",
+      "category": "Food & drink",
+      "tags": [
+        "hops",
+        "beer",
+        "brewing",
+        "plant",
+        "craft beer"
       ],
       "aliases": []
     },
@@ -17934,6 +18522,18 @@
         "approved",
         "credentials",
         "validated"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "id-card-lanyard",
+      "category": "Security",
+      "tags": [
+        "badge",
+        "employee",
+        "access",
+        "identification",
+        "pass"
       ],
       "aliases": []
     },
@@ -18570,6 +19170,18 @@
         "repeat",
         "clockwise",
         "rotate"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "iv-bag",
+      "category": "Health & medical",
+      "tags": [
+        "drip",
+        "infusion",
+        "hospital",
+        "saline",
+        "fluid"
       ],
       "aliases": []
     },
@@ -19807,6 +20419,18 @@
       "aliases": [
         "interface/leaf-split"
       ]
+    },
+    {
+      "name": "leather",
+      "category": "Nature & animals",
+      "tags": [
+        "hide",
+        "material",
+        "texture",
+        "craft",
+        "tannery"
+      ],
+      "aliases": []
     },
     {
       "name": "lectern",
@@ -23063,6 +23687,18 @@
       "aliases": []
     },
     {
+      "name": "metronome",
+      "category": "Music & instruments",
+      "tags": [
+        "tempo",
+        "rhythm",
+        "beat",
+        "practice",
+        "bpm"
+      ],
+      "aliases": []
+    },
+    {
       "name": "mic-audio-lines",
       "category": "Media & devices",
       "tags": [
@@ -24990,6 +25626,18 @@
       "aliases": []
     },
     {
+      "name": "panda",
+      "category": "Nature & animals",
+      "tags": [
+        "bear",
+        "animal",
+        "wildlife",
+        "bamboo",
+        "china"
+      ],
+      "aliases": []
+    },
+    {
       "name": "panels-left-bottom",
       "category": "Interfaces",
       "tags": [
@@ -25163,6 +25811,18 @@
         "vehicle",
         "forbidden",
         "sign"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "party-popper",
+      "category": "Sports & fitness",
+      "tags": [
+        "celebration",
+        "confetti",
+        "congratulations",
+        "festive",
+        "fun"
       ],
       "aliases": []
     },
@@ -25482,6 +26142,18 @@
       "aliases": []
     },
     {
+      "name": "perfume-bottle",
+      "category": "Health & medical",
+      "tags": [
+        "fragrance",
+        "scent",
+        "cologne",
+        "cosmetics",
+        "spray"
+      ],
+      "aliases": []
+    },
+    {
       "name": "person-boxing",
       "category": "Sports & fitness",
       "tags": [
@@ -25537,6 +26209,18 @@
       "aliases": []
     },
     {
+      "name": "person-ellipse",
+      "category": "Sports & fitness",
+      "tags": [
+        "user",
+        "avatar",
+        "profile",
+        "member",
+        "silhouette"
+      ],
+      "aliases": []
+    },
+    {
       "name": "person-engineer",
       "category": "Professions",
       "tags": [
@@ -25560,6 +26244,18 @@
         "club",
         "sport",
         "course"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "person-height",
+      "category": "Sports & fitness",
+      "tags": [
+        "tallness",
+        "measure",
+        "stature",
+        "growth",
+        "tall"
       ],
       "aliases": []
     },
@@ -25675,6 +26371,18 @@
       "aliases": []
     },
     {
+      "name": "person-sitting",
+      "category": "Sports & fitness",
+      "tags": [
+        "seated",
+        "chair",
+        "rest",
+        "sit",
+        "pose"
+      ],
+      "aliases": []
+    },
+    {
       "name": "person-skating",
       "category": "Sports & fitness",
       "tags": [
@@ -25713,6 +26421,18 @@
         "hike",
         "commute",
         "on foot"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "person-walking-cane",
+      "category": "Sports & fitness",
+      "tags": [
+        "elderly",
+        "senior",
+        "accessibility",
+        "walking stick",
+        "mobility"
       ],
       "aliases": []
     },
@@ -26067,6 +26787,18 @@
       "aliases": []
     },
     {
+      "name": "pill-bottle",
+      "category": "Health & medical",
+      "tags": [
+        "medication",
+        "prescription",
+        "pharmacy",
+        "pills",
+        "container"
+      ],
+      "aliases": []
+    },
+    {
       "name": "pin",
       "category": "Transport & Buildings",
       "tags": [
@@ -26162,6 +26894,18 @@
         "astronomy",
         "rings",
         "orbit"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "plant-pot",
+      "category": "Nature & animals",
+      "tags": [
+        "houseplant",
+        "planter",
+        "garden",
+        "grow",
+        "leaves"
       ],
       "aliases": []
     },
@@ -26865,6 +27609,30 @@
         "center",
         "dimension",
         "half"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "rainbow",
+      "category": "Weather",
+      "tags": [
+        "arc",
+        "colors",
+        "spectrum",
+        "pride",
+        "sky"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "rat",
+      "category": "Nature & animals",
+      "tags": [
+        "rodent",
+        "mouse",
+        "pest",
+        "animal",
+        "vermin"
       ],
       "aliases": []
     },
@@ -29032,6 +29800,18 @@
       "aliases": []
     },
     {
+      "name": "shield-arrow-right-enter",
+      "category": "Security",
+      "tags": [
+        "sign in",
+        "secure login",
+        "access",
+        "log in",
+        "protected"
+      ],
+      "aliases": []
+    },
+    {
       "name": "shield-block",
       "category": "Security",
       "tags": [
@@ -29066,6 +29846,18 @@
         "processing",
         "encrypted message",
         "waiting"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "shield-half",
+      "category": "Security",
+      "tags": [
+        "guard",
+        "defense",
+        "protection",
+        "partial",
+        "badge"
       ],
       "aliases": []
     },
@@ -29342,6 +30134,18 @@
         "shellfish",
         "ocean",
         "dinner"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "shrub",
+      "category": "Nature & animals",
+      "tags": [
+        "bush",
+        "plant",
+        "garden",
+        "hedge",
+        "green"
       ],
       "aliases": []
     },
@@ -29849,6 +30653,18 @@
       "aliases": []
     },
     {
+      "name": "snail",
+      "category": "Nature & animals",
+      "tags": [
+        "slow",
+        "shell",
+        "mollusk",
+        "garden",
+        "animal"
+      ],
+      "aliases": []
+    },
+    {
       "name": "snowboard",
       "category": "Sports & fitness",
       "tags": [
@@ -29871,6 +30687,18 @@
         "frost",
         "ice",
         "cool"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "soap-dispenser-droplet",
+      "category": "Health & medical",
+      "tags": [
+        "hand wash",
+        "hygiene",
+        "liquid soap",
+        "sanitizer",
+        "pump"
       ],
       "aliases": []
     },
@@ -30107,6 +30935,18 @@
         "stretch",
         "padding",
         "letter spacing"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "spade",
+      "category": "Sports & fitness",
+      "tags": [
+        "card suit",
+        "cards",
+        "poker",
+        "game",
+        "ace"
       ],
       "aliases": []
     },
@@ -30659,6 +31499,18 @@
       "aliases": []
     },
     {
+      "name": "squirrel",
+      "category": "Nature & animals",
+      "tags": [
+        "rodent",
+        "nut",
+        "forest",
+        "animal",
+        "tail"
+      ],
+      "aliases": []
+    },
+    {
       "name": "stack-add",
       "category": "Interfaces",
       "tags": [
@@ -30962,6 +31814,18 @@
       "aliases": []
     },
     {
+      "name": "stone",
+      "category": "Nature & animals",
+      "tags": [
+        "rock",
+        "pebble",
+        "mineral",
+        "geology",
+        "boulder"
+      ],
+      "aliases": []
+    },
+    {
       "name": "stop",
       "category": "Media & devices",
       "tags": [
@@ -31203,6 +32067,18 @@
       ]
     },
     {
+      "name": "sun-moon",
+      "category": "Weather",
+      "tags": [
+        "day night",
+        "theme",
+        "dark mode",
+        "light mode",
+        "toggle"
+      ],
+      "aliases": []
+    },
+    {
       "name": "sunrise",
       "category": "Weather",
       "tags": [
@@ -31319,6 +32195,30 @@
         "athletics",
         "laps",
         "triathlon"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "sword",
+      "category": "Sports & fitness",
+      "tags": [
+        "blade",
+        "weapon",
+        "fencing",
+        "medieval",
+        "knight"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "swords",
+      "category": "Sports & fitness",
+      "tags": [
+        "battle",
+        "fight",
+        "combat",
+        "duel",
+        "crossed"
       ],
       "aliases": []
     },
@@ -31665,6 +32565,18 @@
         "mobile",
         "screens",
         "ipad"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "tablets",
+      "category": "Health & medical",
+      "tags": [
+        "pills",
+        "medicine",
+        "dose",
+        "pharmacy",
+        "capsules"
       ],
       "aliases": []
     },
@@ -32326,6 +33238,18 @@
       ]
     },
     {
+      "name": "tic-tac-toe",
+      "category": "Sports & fitness",
+      "tags": [
+        "noughts and crosses",
+        "game",
+        "grid",
+        "x o",
+        "play"
+      ],
+      "aliases": []
+    },
+    {
       "name": "ticket",
       "category": "Transport & Buildings",
       "tags": [
@@ -32401,6 +33325,18 @@
       "aliases": [
         "interface/timer"
       ]
+    },
+    {
+      "name": "timer-reset",
+      "category": "Time & calendar",
+      "tags": [
+        "restart",
+        "countdown",
+        "stopwatch",
+        "redo",
+        "clock"
+      ],
+      "aliases": []
     },
     {
       "name": "toggle-off",
@@ -32507,6 +33443,30 @@
       "aliases": []
     },
     {
+      "name": "toothbrush",
+      "category": "Health & medical",
+      "tags": [
+        "dental",
+        "teeth",
+        "hygiene",
+        "brush",
+        "oral care"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "toothbrush-sparkles",
+      "category": "Health & medical",
+      "tags": [
+        "clean teeth",
+        "dental",
+        "hygiene",
+        "fresh",
+        "oral care"
+      ],
+      "aliases": []
+    },
+    {
       "name": "torii-gate",
       "category": "Religion & spirituality",
       "tags": [
@@ -32590,6 +33550,18 @@
         "atc",
         "aviation",
         "flight control"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "toy-brick",
+      "category": "Sports & fitness",
+      "tags": [
+        "lego",
+        "building block",
+        "kids",
+        "play",
+        "construction"
       ],
       "aliases": []
     },
@@ -33118,6 +34090,18 @@
         "bugle",
         "wind instrument",
         "fanfare"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "tube-lotion",
+      "category": "Health & medical",
+      "tags": [
+        "cream",
+        "cosmetics",
+        "skincare",
+        "sunscreen",
+        "moisturizer"
       ],
       "aliases": []
     },
@@ -34305,6 +35289,18 @@
       "aliases": []
     },
     {
+      "name": "volcano",
+      "category": "Nature & animals",
+      "tags": [
+        "eruption",
+        "lava",
+        "mountain",
+        "magma",
+        "disaster"
+      ],
+      "aliases": []
+    },
+    {
       "name": "volume-max",
       "category": "Media & devices",
       "tags": [
@@ -34864,6 +35860,18 @@
       "aliases": []
     },
     {
+      "name": "worm",
+      "category": "Nature & animals",
+      "tags": [
+        "earthworm",
+        "garden",
+        "soil",
+        "bait",
+        "animal"
+      ],
+      "aliases": []
+    },
+    {
       "name": "x",
       "category": "Characters",
       "tags": [
@@ -35301,11 +36309,11 @@
     },
     {
       "name": "Food & drink",
-      "count": 75
+      "count": 76
     },
     {
       "name": "Health & medical",
-      "count": 56
+      "count": 73
     },
     {
       "name": "Interfaces",
@@ -35317,11 +36325,11 @@
     },
     {
       "name": "Music & instruments",
-      "count": 23
+      "count": 26
     },
     {
       "name": "Nature & animals",
-      "count": 29
+      "count": 43
     },
     {
       "name": "Professions",
@@ -35333,7 +36341,7 @@
     },
     {
       "name": "Security",
-      "count": 59
+      "count": 64
     },
     {
       "name": "Shapes",
@@ -35341,11 +36349,11 @@
     },
     {
       "name": "Sports & fitness",
-      "count": 85
+      "count": 106
     },
     {
       "name": "Time & calendar",
-      "count": 66
+      "count": 83
     },
     {
       "name": "Transport & Buildings",
@@ -35353,7 +36361,7 @@
     },
     {
       "name": "Weather",
-      "count": 52
+      "count": 58
     },
     {
       "name": "Workspace",
