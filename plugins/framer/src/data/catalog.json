@@ -858,6 +858,18 @@
       "aliases": []
     },
     {
+      "name": "amphora",
+      "category": "Food & drink",
+      "tags": [
+        "vase",
+        "jar",
+        "ancient",
+        "pottery",
+        "greek"
+      ],
+      "aliases": []
+    },
+    {
       "name": "anchor",
       "category": "Transport & Buildings",
       "tags": [
@@ -3756,6 +3768,18 @@
       "aliases": []
     },
     {
+      "name": "avocado",
+      "category": "Food & drink",
+      "tags": [
+        "fruit",
+        "guacamole",
+        "healthy",
+        "vegetable",
+        "green"
+      ],
+      "aliases": []
+    },
+    {
       "name": "award",
       "category": "Sports & fitness",
       "tags": [
@@ -3832,6 +3856,18 @@
       "aliases": []
     },
     {
+      "name": "baby",
+      "category": "Communication",
+      "tags": [
+        "infant",
+        "child",
+        "toddler",
+        "newborn",
+        "kid"
+      ],
+      "aliases": []
+    },
+    {
       "name": "backpack",
       "category": "Transport & Buildings",
       "tags": [
@@ -3842,6 +3878,18 @@
         "travel",
         "knapsack",
         "camping"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "bacon",
+      "category": "Food & drink",
+      "tags": [
+        "breakfast",
+        "pork",
+        "meat",
+        "strips",
+        "fried"
       ],
       "aliases": []
     },
@@ -3859,6 +3907,78 @@
       "aliases": []
     },
     {
+      "name": "badge-cent",
+      "category": "Data & commerce",
+      "tags": [
+        "price",
+        "money",
+        "seal",
+        "discount",
+        "coin"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "badge-dollar",
+      "category": "Data & commerce",
+      "tags": [
+        "price",
+        "money",
+        "seal",
+        "usd",
+        "sale"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "badge-euro",
+      "category": "Data & commerce",
+      "tags": [
+        "price",
+        "money",
+        "seal",
+        "eur",
+        "sale"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "badge-franc",
+      "category": "Data & commerce",
+      "tags": [
+        "price",
+        "money",
+        "seal",
+        "chf",
+        "sale"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "badge-info",
+      "category": "Essentials",
+      "tags": [
+        "information",
+        "about",
+        "seal",
+        "details",
+        "help"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "badge-lira",
+      "category": "Data & commerce",
+      "tags": [
+        "price",
+        "money",
+        "seal",
+        "try",
+        "sale"
+      ],
+      "aliases": []
+    },
+    {
       "name": "badge-minus",
       "category": "Essentials",
       "tags": [
@@ -3868,6 +3988,18 @@
         "subtract",
         "seal",
         "delete"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "badge-percent",
+      "category": "Data & commerce",
+      "tags": [
+        "discount",
+        "sale",
+        "seal",
+        "offer",
+        "promo"
       ],
       "aliases": []
     },
@@ -3885,6 +4017,42 @@
       "aliases": []
     },
     {
+      "name": "badge-pound",
+      "category": "Data & commerce",
+      "tags": [
+        "price",
+        "money",
+        "seal",
+        "gbp",
+        "sale"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "badge-ruble",
+      "category": "Data & commerce",
+      "tags": [
+        "price",
+        "money",
+        "seal",
+        "rub",
+        "sale"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "badge-rupee",
+      "category": "Data & commerce",
+      "tags": [
+        "price",
+        "money",
+        "seal",
+        "inr",
+        "sale"
+      ],
+      "aliases": []
+    },
+    {
       "name": "badge-verified",
       "category": "Essentials",
       "tags": [
@@ -3894,6 +4062,18 @@
         "trusted",
         "seal",
         "check"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "badge-yen",
+      "category": "Data & commerce",
+      "tags": [
+        "price",
+        "money",
+        "seal",
+        "jpy",
+        "sale"
       ],
       "aliases": []
     },
@@ -4471,6 +4651,18 @@
       "aliases": []
     },
     {
+      "name": "bean",
+      "category": "Food & drink",
+      "tags": [
+        "legume",
+        "coffee bean",
+        "seed",
+        "vegetable",
+        "pulse"
+      ],
+      "aliases": []
+    },
+    {
       "name": "bed",
       "category": "Transport & Buildings",
       "tags": [
@@ -4494,6 +4686,18 @@
         "wasp",
         "buzz",
         "hive"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "beef",
+      "category": "Food & drink",
+      "tags": [
+        "steak",
+        "meat",
+        "butcher",
+        "protein",
+        "bbq"
       ],
       "aliases": []
     },
@@ -4821,6 +5025,18 @@
         "merge",
         "opacity",
         "layer"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "blender",
+      "category": "Food & drink",
+      "tags": [
+        "smoothie",
+        "kitchen",
+        "mixer",
+        "appliance",
+        "juice"
       ],
       "aliases": []
     },
@@ -5345,6 +5561,18 @@
       "aliases": []
     },
     {
+      "name": "bottle-wine",
+      "category": "Food & drink",
+      "tags": [
+        "alcohol",
+        "merlot",
+        "red wine",
+        "bar",
+        "vineyard"
+      ],
+      "aliases": []
+    },
+    {
       "name": "bow-tie",
       "category": "Data & commerce",
       "tags": [
@@ -5714,6 +5942,18 @@
       "aliases": []
     },
     {
+      "name": "broccoli",
+      "category": "Food & drink",
+      "tags": [
+        "vegetable",
+        "greens",
+        "healthy",
+        "vegan",
+        "florets"
+      ],
+      "aliases": []
+    },
+    {
       "name": "broom",
       "category": "Transport & Buildings",
       "tags": [
@@ -6033,6 +6273,18 @@
         "celebration",
         "candles",
         "bakery"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "cake-slice",
+      "category": "Food & drink",
+      "tags": [
+        "dessert",
+        "birthday",
+        "pastry",
+        "sweet",
+        "piece"
       ],
       "aliases": []
     },
@@ -6637,6 +6889,30 @@
       "aliases": []
     },
     {
+      "name": "can",
+      "category": "Food & drink",
+      "tags": [
+        "tin",
+        "canned food",
+        "preserve",
+        "pantry",
+        "container"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "can-soda",
+      "category": "Food & drink",
+      "tags": [
+        "soft drink",
+        "pop",
+        "cola",
+        "beverage",
+        "aluminum"
+      ],
+      "aliases": []
+    },
+    {
       "name": "candle",
       "category": "Religion & spirituality",
       "tags": [
@@ -6646,6 +6922,30 @@
         "memorial",
         "vigil",
         "fire"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "candy",
+      "category": "Food & drink",
+      "tags": [
+        "sweet",
+        "bonbon",
+        "treat",
+        "confectionery",
+        "sugar"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "candy-cane",
+      "category": "Food & drink",
+      "tags": [
+        "christmas",
+        "sweet",
+        "peppermint",
+        "holiday",
+        "treat"
       ],
       "aliases": []
     },
@@ -6859,6 +7159,18 @@
         "veggie",
         "healthy",
         "produce"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "carton",
+      "category": "Food & drink",
+      "tags": [
+        "milk",
+        "juice",
+        "box",
+        "packaging",
+        "dairy"
       ],
       "aliases": []
     },
@@ -7503,6 +7815,18 @@
       "aliases": []
     },
     {
+      "name": "check-line",
+      "category": "Essentials",
+      "tags": [
+        "done",
+        "confirm",
+        "complete",
+        "tick",
+        "underline"
+      ],
+      "aliases": []
+    },
+    {
       "name": "check-square",
       "category": "Essentials",
       "tags": [
@@ -7544,6 +7868,18 @@
       "aliases": []
     },
     {
+      "name": "cheese",
+      "category": "Food & drink",
+      "tags": [
+        "dairy",
+        "cheddar",
+        "swiss",
+        "wedge",
+        "snack"
+      ],
+      "aliases": []
+    },
+    {
       "name": "chef-hat",
       "category": "Food & drink",
       "tags": [
@@ -7553,6 +7889,18 @@
         "kitchen",
         "restaurant",
         "culinary"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "cherry",
+      "category": "Food & drink",
+      "tags": [
+        "fruit",
+        "berry",
+        "sweet",
+        "red",
+        "pair"
       ],
       "aliases": []
     },
@@ -8246,6 +8594,18 @@
       "aliases": []
     },
     {
+      "name": "chocolate-bar",
+      "category": "Food & drink",
+      "tags": [
+        "sweet",
+        "cocoa",
+        "snack",
+        "dessert",
+        "treat"
+      ],
+      "aliases": []
+    },
+    {
       "name": "christian-cross",
       "category": "Religion & spirituality",
       "tags": [
@@ -8466,6 +8826,18 @@
         "hardware",
         "chip",
         "computer"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "citrus",
+      "category": "Food & drink",
+      "tags": [
+        "lemon",
+        "orange",
+        "lime",
+        "fruit",
+        "slice"
       ],
       "aliases": []
     },
@@ -9561,6 +9933,18 @@
       "aliases": []
     },
     {
+      "name": "cooking-pot",
+      "category": "Food & drink",
+      "tags": [
+        "stew",
+        "soup",
+        "kitchen",
+        "cook",
+        "saucepan"
+      ],
+      "aliases": []
+    },
+    {
       "name": "copy",
       "category": "Essentials",
       "tags": [
@@ -9582,6 +9966,18 @@
         "copy file",
         "paste",
         "duplicate page"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "copy-slash",
+      "category": "Essentials",
+      "tags": [
+        "no copy",
+        "duplicate off",
+        "clipboard",
+        "disable",
+        "forbidden"
       ],
       "aliases": []
     },
@@ -10026,6 +10422,30 @@
         "rectangular prism",
         "3d",
         "container"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "cup-soda",
+      "category": "Food & drink",
+      "tags": [
+        "soft drink",
+        "straw",
+        "takeaway",
+        "beverage",
+        "fountain"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "cupcake",
+      "category": "Food & drink",
+      "tags": [
+        "muffin",
+        "dessert",
+        "bakery",
+        "sweet",
+        "party"
       ],
       "aliases": []
     },
@@ -11634,6 +12054,18 @@
       "aliases": []
     },
     {
+      "name": "drama",
+      "category": "Communication",
+      "tags": [
+        "theater",
+        "masks",
+        "comedy",
+        "tragedy",
+        "acting"
+      ],
+      "aliases": []
+    },
+    {
       "name": "dress",
       "category": "Data & commerce",
       "tags": [
@@ -11850,6 +12282,30 @@
         "chicken",
         "hatch",
         "easter"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "egg-crack",
+      "category": "Food & drink",
+      "tags": [
+        "broken egg",
+        "cooking",
+        "breakfast",
+        "shell",
+        "bake"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "egg-fried",
+      "category": "Food & drink",
+      "tags": [
+        "breakfast",
+        "sunny side up",
+        "cooking",
+        "brunch",
+        "yolk"
       ],
       "aliases": []
     },
@@ -12119,6 +12575,30 @@
       "aliases": []
     },
     {
+      "name": "eye-closed",
+      "category": "Essentials",
+      "tags": [
+        "hidden",
+        "sleep",
+        "private",
+        "invisible",
+        "hide"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "eye-dashed",
+      "category": "Essentials",
+      "tags": [
+        "preview",
+        "draft",
+        "visibility",
+        "partial",
+        "hidden"
+      ],
+      "aliases": []
+    },
+    {
       "name": "eye-off",
       "category": "Essentials",
       "tags": [
@@ -12157,6 +12637,18 @@
         "emotion",
         "frown",
         "annoyed"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "face-annoyed",
+      "category": "Communication",
+      "tags": [
+        "frustrated",
+        "emoji",
+        "irritated",
+        "grumpy",
+        "mood"
       ],
       "aliases": []
     },
@@ -16106,6 +16598,18 @@
       "aliases": []
     },
     {
+      "name": "groceries",
+      "category": "Food & drink",
+      "tags": [
+        "shopping",
+        "produce bag",
+        "supermarket",
+        "bag",
+        "produce"
+      ],
+      "aliases": []
+    },
+    {
       "name": "group",
       "category": "Interfaces",
       "tags": [
@@ -16153,6 +16657,18 @@
         "athlete",
         "flip",
         "sport"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "ham",
+      "category": "Food & drink",
+      "tags": [
+        "pork",
+        "meat",
+        "roast",
+        "deli",
+        "holiday"
       ],
       "aliases": []
     },
@@ -16609,6 +17125,18 @@
       "aliases": []
     },
     {
+      "name": "heart-crack",
+      "category": "Communication",
+      "tags": [
+        "heartbreak",
+        "sad",
+        "breakup",
+        "hurt",
+        "love"
+      ],
+      "aliases": []
+    },
+    {
       "name": "heart-hand",
       "category": "Essentials",
       "tags": [
@@ -16619,6 +17147,18 @@
         "kindness",
         "give",
         "volunteer"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "heart-handshake",
+      "category": "Essentials",
+      "tags": [
+        "charity",
+        "support",
+        "trust",
+        "partnership",
+        "care"
       ],
       "aliases": []
     },
@@ -20863,6 +21403,18 @@
       "aliases": []
     },
     {
+      "name": "link-interlocked",
+      "category": "Essentials",
+      "tags": [
+        "chain",
+        "connect",
+        "url",
+        "together",
+        "joined"
+      ],
+      "aliases": []
+    },
+    {
       "name": "link-off",
       "category": "Interfaces",
       "tags": [
@@ -21337,6 +21889,18 @@
       "aliases": []
     },
     {
+      "name": "lollipop",
+      "category": "Food & drink",
+      "tags": [
+        "candy",
+        "sweet",
+        "treat",
+        "sucker",
+        "sugar"
+      ],
+      "aliases": []
+    },
+    {
       "name": "lotus",
       "category": "Religion & spirituality",
       "tags": [
@@ -21422,6 +21986,18 @@
       "aliases": []
     },
     {
+      "name": "mail-clock",
+      "category": "Communication",
+      "tags": [
+        "scheduled",
+        "send later",
+        "email",
+        "pending",
+        "delayed"
+      ],
+      "aliases": []
+    },
+    {
       "name": "mail-letter",
       "category": "Communication",
       "tags": [
@@ -21472,6 +22048,30 @@
         "inbox",
         "postbox",
         "mail"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "mails",
+      "category": "Communication",
+      "tags": [
+        "inbox",
+        "emails",
+        "messages",
+        "stack",
+        "envelopes"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "mango",
+      "category": "Food & drink",
+      "tags": [
+        "fruit",
+        "tropical",
+        "sweet",
+        "juicy",
+        "summer"
       ],
       "aliases": []
     },
@@ -22048,6 +22648,42 @@
       "aliases": []
     },
     {
+      "name": "message-circle-dashed",
+      "category": "Communication",
+      "tags": [
+        "draft",
+        "chat",
+        "typing",
+        "pending",
+        "bubble"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "message-circle-dashed-check",
+      "category": "Communication",
+      "tags": [
+        "draft sent",
+        "chat",
+        "approved",
+        "delivered",
+        "bubble"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "message-circle-reply",
+      "category": "Communication",
+      "tags": [
+        "respond",
+        "answer",
+        "chat",
+        "thread",
+        "bubble"
+      ],
+      "aliases": []
+    },
+    {
       "name": "message-dismiss-circle",
       "category": "Communication",
       "tags": [
@@ -22288,6 +22924,54 @@
       "aliases": []
     },
     {
+      "name": "message-square-dashed",
+      "category": "Communication",
+      "tags": [
+        "draft",
+        "chat",
+        "typing",
+        "pending",
+        "bubble"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "message-square-diff",
+      "category": "Communication",
+      "tags": [
+        "changes",
+        "compare",
+        "review",
+        "chat",
+        "bubble"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "message-square-quote",
+      "category": "Communication",
+      "tags": [
+        "quotation",
+        "cite",
+        "testimonial",
+        "chat",
+        "bubble"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "message-square-reply",
+      "category": "Communication",
+      "tags": [
+        "respond",
+        "answer",
+        "chat",
+        "thread",
+        "bubble"
+      ],
+      "aliases": []
+    },
+    {
       "name": "message-text-circle",
       "category": "Communication",
       "tags": [
@@ -22470,6 +23154,18 @@
         "synth",
         "socket",
         "din"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "milk",
+      "category": "Food & drink",
+      "tags": [
+        "dairy",
+        "bottle",
+        "lactose",
+        "breakfast",
+        "calcium"
       ],
       "aliases": []
     },
@@ -23158,6 +23854,18 @@
         "pointer device",
         "computer",
         "peripheral"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "mouth",
+      "category": "Communication",
+      "tags": [
+        "lips",
+        "speak",
+        "talk",
+        "voice",
+        "kiss"
       ],
       "aliases": []
     },
@@ -25023,6 +25731,18 @@
       "aliases": []
     },
     {
+      "name": "persons-holding-hands",
+      "category": "Communication",
+      "tags": [
+        "couple",
+        "friends",
+        "together",
+        "walk",
+        "relationship"
+      ],
+      "aliases": []
+    },
+    {
       "name": "perspective",
       "category": "Workspace",
       "tags": [
@@ -25734,6 +26454,18 @@
         "entertainment",
         "film",
         "theater"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "popsicle",
+      "category": "Food & drink",
+      "tags": [
+        "ice lolly",
+        "summer",
+        "frozen",
+        "dessert",
+        "treat"
       ],
       "aliases": []
     },
@@ -27574,6 +28306,18 @@
       ]
     },
     {
+      "name": "search-slash",
+      "category": "Essentials",
+      "tags": [
+        "no results",
+        "not found",
+        "search off",
+        "find",
+        "empty"
+      ],
+      "aliases": []
+    },
+    {
       "name": "search-sparkles",
       "category": "Essentials",
       "tags": [
@@ -28590,6 +29334,18 @@
       "aliases": []
     },
     {
+      "name": "shrimp",
+      "category": "Food & drink",
+      "tags": [
+        "prawn",
+        "seafood",
+        "shellfish",
+        "ocean",
+        "dinner"
+      ],
+      "aliases": []
+    },
+    {
       "name": "shuffle",
       "category": "Arrows",
       "tags": [
@@ -28972,6 +29728,30 @@
         "blocked",
         "ban",
         "no entry"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "slash-square",
+      "category": "Essentials",
+      "tags": [
+        "divide",
+        "separator",
+        "forbidden",
+        "stroke",
+        "tile"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "slice",
+      "category": "Food & drink",
+      "tags": [
+        "cut",
+        "knife",
+        "chop",
+        "kitchen",
+        "blade"
       ],
       "aliases": []
     },
@@ -31465,6 +32245,18 @@
       "aliases": []
     },
     {
+      "name": "theater",
+      "category": "Communication",
+      "tags": [
+        "stage",
+        "curtains",
+        "play",
+        "performance",
+        "venue"
+      ],
+      "aliases": []
+    },
+    {
       "name": "thermometer",
       "category": "Weather",
       "tags": [
@@ -32005,6 +32797,18 @@
         "delete",
         "rubbish",
         "filled"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "trash-leaf",
+      "category": "Essentials",
+      "tags": [
+        "compost",
+        "organic waste",
+        "bin",
+        "eco",
+        "recycle"
       ],
       "aliases": []
     },
@@ -32832,6 +33636,18 @@
       ]
     },
     {
+      "name": "user-clock",
+      "category": "Communication",
+      "tags": [
+        "schedule",
+        "availability",
+        "shift",
+        "waiting",
+        "history"
+      ],
+      "aliases": []
+    },
+    {
       "name": "user-down",
       "category": "Communication",
       "tags": [
@@ -33086,6 +33902,18 @@
       "aliases": []
     },
     {
+      "name": "users-collaboration",
+      "category": "Communication",
+      "tags": [
+        "teamwork",
+        "group",
+        "partners",
+        "together",
+        "team"
+      ],
+      "aliases": []
+    },
+    {
       "name": "users-down",
       "category": "Communication",
       "tags": [
@@ -33166,6 +33994,18 @@
         "group",
         "members",
         "assign"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "users-round-collaboration",
+      "category": "Communication",
+      "tags": [
+        "teamwork",
+        "group",
+        "partners",
+        "together",
+        "team"
       ],
       "aliases": []
     },
@@ -33284,6 +34124,30 @@
         "points",
         "pen",
         "anchor"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "vegan",
+      "category": "Food & drink",
+      "tags": [
+        "plant based",
+        "vegetarian",
+        "leaf",
+        "diet",
+        "healthy"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "venetian-mask",
+      "category": "Communication",
+      "tags": [
+        "masquerade",
+        "carnival",
+        "costume",
+        "disguise",
+        "anonymous"
       ],
       "aliases": []
     },
@@ -34421,15 +35285,15 @@
     },
     {
       "name": "Communication",
-      "count": 135
+      "count": 155
     },
     {
       "name": "Data & commerce",
-      "count": 210
+      "count": 220
     },
     {
       "name": "Essentials",
-      "count": 95
+      "count": 105
     },
     {
       "name": "Files",
@@ -34437,7 +35301,7 @@
     },
     {
       "name": "Food & drink",
-      "count": 43
+      "count": 75
     },
     {
       "name": "Health & medical",
