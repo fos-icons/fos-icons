@@ -9,11 +9,11 @@
   "counts": {
     "exact": 569,
     "alias": 2,
-    "curated": 386,
+    "curated": 387,
     "normalized": 47,
     "reordered": 100,
     "suggested": 161,
-    "unmapped": 1264
+    "unmapped": 1263
   },
   "map": {
     "a-arrow-down": {
@@ -6071,6 +6071,11 @@
       "to": "shield-user",
       "match": "curated"
     },
+    "user-round-stethoscope": {
+      "component": "UserRoundStethoscope",
+      "to": "person-doctor",
+      "match": "curated"
+    },
     "user-shield": {
       "component": "UserShield",
       "to": "shield-user",
@@ -7546,7 +7551,6 @@
     "user-round-question-mark",
     "user-round-search",
     "user-round-star",
-    "user-round-stethoscope",
     "user-round-x",
     "user-search",
     "user-star",
