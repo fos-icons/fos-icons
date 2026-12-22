@@ -1,11 +1,11 @@
 # Fos Icons
 
 Open-source icons for product UI, drawn on one 24px grid with the same
-rules throughout. The library has <!-- fact:icons -->2,016<!-- /fact --> icons
-in <!-- fact:categories -->22<!-- /fact --> categories. Regular and Filled are
-free under the MIT license, each drawn at <!-- fact:sizes -->5<!-- /fact -->
-optical sizes (16, 24, 32, 48 and 64px): <!-- fact:svgs -->20,160<!-- /fact -->
-SVGs in this repository. Components cover React, React Native, Vue, Svelte,
+rules throughout. The library has <!-- fact:icons-plus -->2,100+<!-- /fact --> icons
+with <!-- fact:variants -->5<!-- /fact --> variants in <!-- fact:categories -->22<!-- /fact -->
+categories. Regular and Filled are free under the MIT license, each drawn at
+<!-- fact:sizes -->5<!-- /fact --> optical sizes (16, 24, 32, 48 and 64px).
+Components cover React, React Native, Vue, Svelte,
 Solid, Angular, Flutter, SwiftUI and Kotlin Compose. An MCP server lets coding
 agents find and import icons. Browse, customize and download them at
 [fosicons.com](https://www.fosicons.com).
@@ -22,7 +22,7 @@ consistently, from design to code. Icon count is not the success metric.
 | Duocolor | Regular with a second color on the meaningful detail | Pro |
 | Duotone | A tinted body under dark details | Pro |
 | Shaded | A sketched line with diagonal hatching | Advanced |
-| Animated | CSS-only motion for <!-- fact:animated -->1,780<!-- /fact --> Regular icons, in `icons/animated` | MIT, not in the packages |
+| Animated | CSS-only motion for <!-- fact:animated -->1,867<!-- /fact --> Regular icons, in `icons/animated` | MIT, not in the packages |
 
 Duocolor, Duotone and Shaded are paid styles kept in a private repository.
 Releases before December 3, 2026 included Duocolor and Duotone under MIT,

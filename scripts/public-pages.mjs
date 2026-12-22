@@ -27,6 +27,9 @@ const REPO = 'fos-icons/fos-icons';
 const SITE = 'https://www.fosicons.com';
 const NPM_PACKAGE = '@fos-icons/react';
 
+/** Every style an icon is drawn in: Regular and Filled (MIT), Duocolor and Duotone (Pro), Shaded (Advanced). */
+const VARIANTS = ['Regular', 'Filled', 'Duocolor', 'Duotone', 'Shaded'];
+
 /** What the organization and the library repository say about themselves. */
 export const DESCRIPTIONS = {
   org: 'Open-source icons for product UI: Regular and Filled under MIT, with Duocolor, Duotone and Shaded styles.',
@@ -51,6 +54,9 @@ export function facts(root = ROOT) {
   return {
     icons: n(icons),
     'icons-about': `about ${n(Math.floor(icons / 100) * 100)}`,
+    // Public copy counts icons, not icons × variants: rounded down, e.g. "2,100+ icons with 5 variants".
+    'icons-plus': `${n(Math.floor(icons / 100) * 100)}+`,
+    variants: String(VARIANTS.length),
     svgs: n(icons * manifest.styles.length * manifest.sizes.length),
     animated: n(animated),
     categories: n(new Set(manifest.icons.map((icon) => icon.category)).size),
