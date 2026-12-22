@@ -9,11 +9,11 @@
   "counts": {
     "exact": 569,
     "alias": 2,
-    "curated": 358,
+    "curated": 360,
     "normalized": 47,
     "reordered": 100,
     "suggested": 161,
-    "unmapped": 1292
+    "unmapped": 1290
   },
   "map": {
     "a-arrow-down": {
@@ -3866,6 +3866,11 @@
       "to": "mouse",
       "match": "suggested"
     },
+    "mouse-pointer-ban": {
+      "component": "MousePointerBan",
+      "to": "cursor-block",
+      "match": "curated"
+    },
     "mouse-pointer-click": {
       "component": "MousePointerClick",
       "to": "cursor-click",
@@ -4860,6 +4865,11 @@
       "component": "ShieldAlert",
       "to": "shield-alert",
       "match": "exact"
+    },
+    "shield-ban": {
+      "component": "ShieldBan",
+      "to": "shield-block",
+      "match": "curated"
     },
     "shield-check": {
       "component": "ShieldCheck",
@@ -6978,7 +6988,6 @@
     "mountain-snow",
     "mouse-off",
     "mouse-pointer-2-off",
-    "mouse-pointer-ban",
     "mouse-pointer-square-dashed",
     "mouth",
     "mouth-off",
@@ -7165,7 +7174,6 @@
     "sheet",
     "shelving-unit",
     "shield-arrow-right-enter",
-    "shield-ban",
     "shield-close",
     "shield-cog",
     "shield-cog-corner",
