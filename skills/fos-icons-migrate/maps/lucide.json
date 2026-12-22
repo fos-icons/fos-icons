@@ -9,11 +9,11 @@
   "counts": {
     "exact": 569,
     "alias": 2,
-    "curated": 361,
+    "curated": 369,
     "normalized": 47,
     "reordered": 100,
     "suggested": 161,
-    "unmapped": 1289
+    "unmapped": 1281
   },
   "map": {
     "a-arrow-down": {
@@ -1545,6 +1545,11 @@
       "component": "CirclePercent",
       "to": "percent-circle",
       "match": "reordered"
+    },
+    "circle-person-arms-spread": {
+      "component": "CirclePersonArmsSpread",
+      "to": "accessibility-circle",
+      "match": "curated"
     },
     "circle-play": {
       "component": "CirclePlay",
@@ -4206,10 +4211,35 @@
       "to": "person-cycling",
       "match": "exact"
     },
+    "person-running": {
+      "component": "PersonRunning",
+      "to": "runner",
+      "match": "curated"
+    },
+    "person-standing": {
+      "component": "PersonStanding",
+      "to": "accessibility",
+      "match": "curated"
+    },
+    "person-swimming": {
+      "component": "PersonSwimming",
+      "to": "swimming",
+      "match": "curated"
+    },
     "person-walking": {
       "component": "PersonWalking",
       "to": "person-walking",
       "match": "exact"
+    },
+    "person-walking-stick": {
+      "component": "PersonWalkingStick",
+      "to": "person-hiking",
+      "match": "curated"
+    },
+    "person-wheelchair": {
+      "component": "PersonWheelchair",
+      "to": "wheelchair",
+      "match": "curated"
     },
     "phi": {
       "component": "Phi",
@@ -5101,6 +5131,11 @@
       "to": "speaker",
       "match": "exact"
     },
+    "speech": {
+      "component": "Speech",
+      "to": "user-voice",
+      "match": "curated"
+    },
     "spell-check": {
       "component": "SpellCheck",
       "to": "spell-check",
@@ -5931,6 +5966,11 @@
       "to": "user",
       "match": "curated"
     },
+    "user-round-group": {
+      "component": "UserRoundGroup",
+      "to": "team",
+      "match": "curated"
+    },
     "user-round-key": {
       "component": "UserRoundKey",
       "to": "user-lock",
@@ -6505,7 +6545,6 @@
     "circle-letter-z",
     "circle-off",
     "circle-parking-off",
-    "circle-person-arms-spread",
     "circle-pile",
     "circle-slashed",
     "circle-small",
@@ -7070,13 +7109,8 @@
     "person-arms-spread",
     "person-ellipse",
     "person-height",
-    "person-running",
     "person-sitting",
-    "person-standing",
-    "person-swimming",
     "person-walking-cane",
-    "person-walking-stick",
-    "person-wheelchair",
     "person-wheelchair-mobility",
     "persons-holding-hands",
     "philippine-peso",
@@ -7212,7 +7246,6 @@
     "soap-dispenser-droplet",
     "solar-panel",
     "spade",
-    "speech",
     "spline-pointer",
     "split-square-horizontal",
     "split-square-vertical",
@@ -7440,7 +7473,6 @@
     "user-round-clock",
     "user-round-cog",
     "user-round-exclamation-point",
-    "user-round-group",
     "user-round-minus",
     "user-round-plus",
     "user-round-question-mark",
