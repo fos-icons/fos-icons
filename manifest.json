@@ -81899,25 +81899,25 @@
         "filled": "icons/filled/reply-all.svg"
       },
       "sha256": {
-        "regular": "7caf0f65cd0c906eb75ded8995eebe31302f2c0bcb9ca17f35aeb1c659d254ff",
-        "filled": "f944f4d923d5dffc4d96296a105ce53492bd60f3b527f22b2e1f11c3354993ae"
+        "regular": "463266173c2eb96caf04d812fa003b7a53d18f7e9fbee7b60934da47f22b06d2",
+        "filled": "a7f92f19a65f72325de0735273612e99a53ab6ea046d20aa4bf68eaf85dbd712"
       },
       "sizes": {
         "16": {
-          "regular": "08917b609b19d785f4d40967e35d523c58de5a31bb2517fb1b5cb33aaca70a0e",
-          "filled": "0d2242c55e5f76a76845f97eb99405b10929fbb944b417d64fbea033ad061fa7"
+          "regular": "23ed23355f57baae160cf0cb3a193fbd04b3a1bb87ceca185b3e09c49e17312f",
+          "filled": "9d26fc481dfd7801481c70d4731d6a587ced872055803f202aaf6efd4818c054"
         },
         "32": {
-          "regular": "2c51dd32799e8f4db4c4f8b372cbc333e49bf80fedd420f12da20d3a05cf61c6",
-          "filled": "dce7790432c305a61d30472ea490f059f7a2e56a4f4fa628dd48caa3e181d3f5"
+          "regular": "fbd91a3d0679505e529c0d41ce27868839cd6d59e834a597af52e883e367e5ab",
+          "filled": "38de01e411ffd735ff9275fbde515eeba18d763bbaa43c20917d017c2ff62d35"
         },
         "48": {
-          "regular": "62c29e5e1396058708a1e6670f77da1faf0fb5b80a0fe0146868630260f7bb89",
-          "filled": "aa1a175e033bc17a81af264a5ff0d197def8c611655738b6a305e153f512d174"
+          "regular": "703aad5757f39002c66c279848447abdfbdd7469d63e724ca60cc13a9313a9e4",
+          "filled": "188fa37f95e818de7b18fd6678f623689e7dcaee12da9e16722ce6ba2225595a"
         },
         "64": {
-          "regular": "d1091c090693e7005d0b0b8af0fa5061582c375be2eb4e329ecc4721bbc6cec8",
-          "filled": "29334a86fbc33698ccd4aa2b41b156cbffd3a83c3ad1587a12365679ff908b69"
+          "regular": "8c78a0f15c58cf26f6de1266009e553797770f6bb55c65ca76bc6d3a32209f2a",
+          "filled": "4c737a704a8e3a8d6faa93570c12d3c6f65ebceb75d5ff64a2815de16653af6d"
         }
       }
     },
