@@ -92463,25 +92463,25 @@
         "filled": "icons/filled/pilcrow-left.svg"
       },
       "sha256": {
-        "regular": "347fab7af4289186c715d0e7434c6b142d327c07f00e8f0e1803f1988dc4f56e",
-        "filled": "b7801c3b80bca9ffd22e01b23bd5431bd863468ee0b3ac5527b079f268703367"
+        "regular": "c01b7ae0574f96935246848a205f03474567e283d75c899d6834279f33c08962",
+        "filled": "f4a1ded2bd66f0391cf0a33b487204c6d22e3e53d6bbb89c489ef96d18c92e4a"
       },
       "sizes": {
         "16": {
-          "regular": "bfac751f3124035120847d2b9b156278fb89bfa6e3bdccd8bcdc8df2189dfa34",
-          "filled": "01869d9668bca709b57a84862e1e16d175a811deeab5de7d3867366c8444e029"
+          "regular": "850b888db2a4d171059a45026ff67c7f10fd083567e7b39e4b2da264e4c4cef6",
+          "filled": "5c7c6ad95c63e986c83eba1e5b7d93f4d82c3d4c6cb47d29252a6a44711b8cd3"
         },
         "32": {
-          "regular": "bf7aa11c3cd3c1000698cd5250008b2b02f89245a3922dce5eeb73887a2a9575",
-          "filled": "83a0d19028046b8dddeea46e977e2ced10723183f1e64ce3c409b41d379bbbdb"
+          "regular": "57586c97d59fb058830d945ee718ca1a8c4ef5483e4f13e4a1724f285a149fb4",
+          "filled": "acf841c12c97ade4970fac926e3b92414ea09181922af6c7275306d43024e7e5"
         },
         "48": {
-          "regular": "77bd88dddf43bb5a446a3d5eb701af67e57dfd2c905e6bf881719543407afa37",
-          "filled": "0d40258bce4c160dadead5124f6c7350de8e8fa09330eafa4a418cfc559a7bd3"
+          "regular": "7324591048cd797fe1f10d57d45b3266e2111e52ddd93a7f53f5b03aa59ebd04",
+          "filled": "6f49e00395ef61d2d0d9920c3acbb20cc7a0ff63a50a75618befb22fff82dc1d"
         },
         "64": {
-          "regular": "15703af4f86e1ec993866d356bd877a941ac4ad6f0b67e15000fb26184425508",
-          "filled": "986638914cb66f058fe749e7b6729cb2bdb510ca6736a4ae18974e78fb923a2f"
+          "regular": "fa9321c7d369041a6fd96c16b9f70b1160e0592ee62ecd5f5b6efc193c0b058a",
+          "filled": "9f319c392a986ca53e3d86bff160c85a5b8a68040272f0ec0e6f602e1ac03111"
         }
       }
     },
@@ -92513,25 +92513,25 @@
         "filled": "icons/filled/pilcrow-right.svg"
       },
       "sha256": {
-        "regular": "597f319b4ea8a2a1d6562af6813636ac33dcde7670b1ceb4c67c20af7ffc7852",
-        "filled": "0d74f80fe72f92df387000c8ae644fccbbd98655031fa2c9241c3328762333f0"
+        "regular": "8a5c71a69f7ec2b7bdda240b47a0229b892654dc12280b0253c85cd8a311b86d",
+        "filled": "cce319eed8c88eb50f50d5384f241a18f713c2744a62e7a6b42f9d450203575c"
       },
       "sizes": {
         "16": {
-          "regular": "252ed4da26b880107233fd6c74861a3cc887e6015218aca579219a717f5a7e99",
-          "filled": "c15a7ed61e5f79209b7088ba684c5534af328ad862b1ed07a6b4cbbf61b17600"
+          "regular": "1790060ba208d93c2fb4b06a29e589546cb500cec0956955384ce9b7d2ab3c2f",
+          "filled": "30942c2bf0be2b2abf4ed2029220df5f0b99dfc254b883e90727cc751b9b1e38"
         },
         "32": {
-          "regular": "a543dc26a871570c619390dd66b7eb534e2b99228482bd03a69d19ebeb3a7a0f",
-          "filled": "34af45dffc07e4cf9f582d49a927ef410df8e922ac3b04e16e462870032a54ae"
+          "regular": "e7df04d737bcc8fadaa1407d8a9ffe7cb7c5ca533996c676c5ec36b4022dbcf9",
+          "filled": "49b6674e4d7a9b7b6760928f8df6f343b6ecae3ed1ba79854d5bad9a80190d94"
         },
         "48": {
-          "regular": "01561460724fa3c1ea4b3ad0fe5231836a0082c16969359ed3b8214da16c39ed",
-          "filled": "3fbba9ba7fe7bef76db81a86cdf8f5aacddef5f408f9ef4c52d90825f36632d5"
+          "regular": "4271f1230d9df87ef64095d1c10d05150ac7ba76789be15292bd135a99869951",
+          "filled": "e68e1da51149ac38f3fec681bde34fa5d153d7c3592913bb290d3634343bb9f4"
         },
         "64": {
-          "regular": "1d21aa305f79b1df2625a66f3d652b438056b9390771325670ec843a47e20af2",
-          "filled": "445dbf02915f44835ad521267c802b2606cd53c4ec0d0e6286b3f351473de3dd"
+          "regular": "31b68e318a034c964e42a9a0d63c440bc83fcd78b1a98cf0041724e075cefdc0",
+          "filled": "370f4335846a9f2939b560d0718b9e653b48749ef0a0326c6868884f6abdae17"
         }
       }
     },
