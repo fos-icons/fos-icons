@@ -195,6 +195,7 @@ const recipes = {
   tag: [rock([0, 1], [8.2, 7.3], 8)],
   'tag-dollar': [rock([0, 1, 2, 3], [8.2, 7.3], 8)],
   'tag-percent': [rock([0, 1, 2, 3, 4], [8.2, 7.3], 8)],
+  'paper-bag': [rock([0, 1], [13, 21], 5)],
   // Lucide gap batch 5: notes and receipts write their mark; currencies trace the glyph; graphs light node by node.
   banknote: focus([[1], [2, 3]]),
   'banknote-arrow-down': [shift([3, 4], 0, 1.1)],
