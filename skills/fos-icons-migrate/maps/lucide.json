@@ -9,11 +9,11 @@
   "counts": {
     "exact": 569,
     "alias": 2,
-    "curated": 353,
+    "curated": 358,
     "normalized": 47,
     "reordered": 100,
-    "suggested": 162,
-    "unmapped": 1296
+    "suggested": 161,
+    "unmapped": 1292
   },
   "map": {
     "a-arrow-down": {
@@ -118,13 +118,23 @@
     },
     "align-center-horizontal": {
       "component": "AlignCenterHorizontal",
-      "to": "grid-dots-horizontal-center",
-      "match": "suggested"
+      "to": "align-middle-horizontal",
+      "match": "curated"
     },
     "align-center-vertical": {
       "component": "AlignCenterVertical",
       "to": "align-center-vertical",
       "match": "exact"
+    },
+    "align-end-horizontal": {
+      "component": "AlignEndHorizontal",
+      "to": "align-bottom",
+      "match": "curated"
+    },
+    "align-end-vertical": {
+      "component": "AlignEndVertical",
+      "to": "align-right",
+      "match": "curated"
     },
     "align-horizontal-space-around": {
       "component": "AlignHorizontalSpaceAround",
@@ -150,6 +160,16 @@
       "component": "AlignRight",
       "to": "align-right",
       "match": "exact"
+    },
+    "align-start-horizontal": {
+      "component": "AlignStartHorizontal",
+      "to": "align-top",
+      "match": "curated"
+    },
+    "align-start-vertical": {
+      "component": "AlignStartVertical",
+      "to": "align-left",
+      "match": "curated"
     },
     "align-vertical-space-around": {
       "component": "AlignVerticalSpaceAround",
@@ -6186,16 +6206,12 @@
     "a-large-small",
     "air-vent",
     "alarm-smoke",
-    "align-end-horizontal",
-    "align-end-vertical",
     "align-horizontal-distribute-center",
     "align-horizontal-distribute-end",
     "align-horizontal-distribute-start",
     "align-horizontal-justify-center",
     "align-horizontal-justify-end",
     "align-horizontal-justify-start",
-    "align-start-horizontal",
-    "align-start-vertical",
     "align-vertical-distribute-center",
     "align-vertical-distribute-end",
     "align-vertical-distribute-start",
