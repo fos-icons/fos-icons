@@ -9,11 +9,11 @@
   "counts": {
     "exact": 569,
     "alias": 2,
-    "curated": 352,
+    "curated": 353,
     "normalized": 47,
     "reordered": 100,
     "suggested": 162,
-    "unmapped": 1297
+    "unmapped": 1296
   },
   "map": {
     "a-arrow-down": {
@@ -4476,6 +4476,11 @@
       "to": "receipt",
       "match": "exact"
     },
+    "receipt-text": {
+      "component": "ReceiptText",
+      "to": "receipt",
+      "match": "curated"
+    },
     "rectangle-horizontal": {
       "component": "RectangleHorizontal",
       "to": "rectangle-landscape",
@@ -7078,7 +7083,6 @@
     "receipt-pound-sterling",
     "receipt-russian-ruble",
     "receipt-swiss-franc",
-    "receipt-text",
     "receipt-turkish-lira",
     "rectangle-circle",
     "rectangle-ellipsis",
