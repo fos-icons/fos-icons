@@ -9,11 +9,11 @@
   "counts": {
     "exact": 569,
     "alias": 2,
-    "curated": 378,
+    "curated": 381,
     "normalized": 47,
     "reordered": 100,
     "suggested": 161,
-    "unmapped": 1272
+    "unmapped": 1269
   },
   "map": {
     "a-arrow-down": {
@@ -3811,6 +3811,11 @@
       "to": "microwave",
       "match": "exact"
     },
+    "milestone": {
+      "component": "Milestone",
+      "to": "signpost",
+      "match": "curated"
+    },
     "minimize": {
       "component": "Minimize",
       "to": "minimize",
@@ -3895,6 +3900,11 @@
       "component": "Mountain",
       "to": "mountain",
       "match": "exact"
+    },
+    "mountain-snow": {
+      "component": "MountainSnow",
+      "to": "mountain",
+      "match": "curated"
     },
     "mouse": {
       "component": "Mouse",
@@ -5796,6 +5806,11 @@
       "to": "trash",
       "match": "normalized"
     },
+    "tree-deciduous": {
+      "component": "TreeDeciduous",
+      "to": "tree",
+      "match": "curated"
+    },
     "tree-palm": {
       "component": "TreePalm",
       "to": "palm-tree",
@@ -7045,7 +7060,6 @@
     "mic-signal",
     "mic-vocal",
     "midi-port",
-    "milestone",
     "milk",
     "milk-off",
     "mirror-rectangular",
@@ -7065,7 +7079,6 @@
     "monitor-x",
     "mop",
     "mop-sparkles",
-    "mountain-snow",
     "mouse-off",
     "mouse-pointer-2-off",
     "mouse-pointer-square-dashed",
@@ -7481,7 +7494,6 @@
     "transgender",
     "trash-leaf",
     "trash-off",
-    "tree-deciduous",
     "trending-up-down",
     "triangle-dashed",
     "triangle-exclamation-point",
