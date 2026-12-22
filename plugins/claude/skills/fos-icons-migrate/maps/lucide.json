@@ -9,11 +9,11 @@
   "counts": {
     "exact": 569,
     "alias": 2,
-    "curated": 350,
+    "curated": 352,
     "normalized": 47,
     "reordered": 100,
     "suggested": 162,
-    "unmapped": 1299
+    "unmapped": 1297
   },
   "map": {
     "a-arrow-down": {
@@ -3426,6 +3426,11 @@
       "to": "list-unordered",
       "match": "curated"
     },
+    "list-filter": {
+      "component": "ListFilter",
+      "to": "filter-lines",
+      "match": "curated"
+    },
     "list-ordered": {
       "component": "ListOrdered",
       "to": "list-ordered",
@@ -4940,6 +4945,11 @@
       "component": "Signal",
       "to": "signal",
       "match": "exact"
+    },
+    "signal-high": {
+      "component": "SignalHigh",
+      "to": "signal",
+      "match": "curated"
     },
     "signature": {
       "component": "Signature",
@@ -6845,7 +6855,6 @@
     "list-clock",
     "list-collapse",
     "list-end",
-    "list-filter",
     "list-filter-plus",
     "list-indent-decrease",
     "list-indent-increase",
@@ -7156,7 +7165,6 @@
     "shrimp-off",
     "shrink",
     "shrub",
-    "signal-high",
     "signal-low",
     "signal-medium",
     "signal-zero",
