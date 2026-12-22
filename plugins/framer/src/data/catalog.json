@@ -488,6 +488,78 @@
       ]
     },
     {
+      "name": "align-horizontal-distribute-center",
+      "category": "Interfaces",
+      "tags": [
+        "spacing",
+        "even",
+        "layout",
+        "objects",
+        "arrange"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "align-horizontal-distribute-end",
+      "category": "Interfaces",
+      "tags": [
+        "spacing",
+        "even",
+        "layout",
+        "objects",
+        "arrange"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "align-horizontal-distribute-start",
+      "category": "Interfaces",
+      "tags": [
+        "spacing",
+        "even",
+        "layout",
+        "objects",
+        "arrange"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "align-horizontal-justify-center",
+      "category": "Interfaces",
+      "tags": [
+        "layout",
+        "arrange",
+        "objects",
+        "spread",
+        "row"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "align-horizontal-justify-end",
+      "category": "Interfaces",
+      "tags": [
+        "layout",
+        "arrange",
+        "objects",
+        "flex end",
+        "row"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "align-horizontal-justify-start",
+      "category": "Interfaces",
+      "tags": [
+        "layout",
+        "arrange",
+        "objects",
+        "flex start",
+        "row"
+      ],
+      "aliases": []
+    },
+    {
       "name": "align-justify",
       "category": "Workspace",
       "tags": [
@@ -662,6 +734,78 @@
       "aliases": [
         "interface/align-top"
       ]
+    },
+    {
+      "name": "align-vertical-distribute-center",
+      "category": "Interfaces",
+      "tags": [
+        "spacing",
+        "even",
+        "layout",
+        "objects",
+        "arrange"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "align-vertical-distribute-end",
+      "category": "Interfaces",
+      "tags": [
+        "spacing",
+        "even",
+        "layout",
+        "objects",
+        "arrange"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "align-vertical-distribute-start",
+      "category": "Interfaces",
+      "tags": [
+        "spacing",
+        "even",
+        "layout",
+        "objects",
+        "arrange"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "align-vertical-justify-center",
+      "category": "Interfaces",
+      "tags": [
+        "layout",
+        "arrange",
+        "objects",
+        "spread",
+        "column"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "align-vertical-justify-end",
+      "category": "Interfaces",
+      "tags": [
+        "layout",
+        "arrange",
+        "objects",
+        "flex end",
+        "column"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "align-vertical-justify-start",
+      "category": "Interfaces",
+      "tags": [
+        "layout",
+        "arrange",
+        "objects",
+        "flex start",
+        "column"
+      ],
+      "aliases": []
     },
     {
       "name": "ambulance",
@@ -4210,6 +4354,54 @@
       "aliases": []
     },
     {
+      "name": "between-horizontal-end",
+      "category": "Interfaces",
+      "tags": [
+        "insert",
+        "column",
+        "layout",
+        "add",
+        "place"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "between-horizontal-start",
+      "category": "Interfaces",
+      "tags": [
+        "insert",
+        "column",
+        "layout",
+        "add",
+        "place"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "between-vertical-end",
+      "category": "Interfaces",
+      "tags": [
+        "insert",
+        "row",
+        "layout",
+        "add",
+        "place"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "between-vertical-start",
+      "category": "Interfaces",
+      "tags": [
+        "insert",
+        "row",
+        "layout",
+        "add",
+        "place"
+      ],
+      "aliases": []
+    },
+    {
       "name": "bezier-curve",
       "category": "Workspace",
       "tags": [
@@ -4341,6 +4533,18 @@
         "songbird",
         "chick",
         "avian"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "blend",
+      "category": "Interfaces",
+      "tags": [
+        "mix",
+        "overlap",
+        "merge",
+        "opacity",
+        "layer"
       ],
       "aliases": []
     },
@@ -4771,6 +4975,18 @@
       "aliases": []
     },
     {
+      "name": "box-dashed",
+      "category": "Files",
+      "tags": [
+        "placeholder",
+        "package",
+        "cube",
+        "empty",
+        "draft"
+      ],
+      "aliases": []
+    },
+    {
       "name": "boxes",
       "category": "Data & commerce",
       "tags": [
@@ -5027,6 +5243,18 @@
       "aliases": [
         "interface/briefcase-lock"
       ]
+    },
+    {
+      "name": "bring-to-front",
+      "category": "Interfaces",
+      "tags": [
+        "layer",
+        "order",
+        "arrange",
+        "stack",
+        "top"
+      ],
+      "aliases": []
     },
     {
       "name": "broadcast",
@@ -7594,6 +7822,18 @@
       "aliases": []
     },
     {
+      "name": "circles-small",
+      "category": "Shapes",
+      "tags": [
+        "dots",
+        "bubbles",
+        "pattern",
+        "cluster",
+        "round"
+      ],
+      "aliases": []
+    },
+    {
       "name": "clapperboard",
       "category": "Media & devices",
       "tags": [
@@ -8510,6 +8750,18 @@
       "aliases": []
     },
     {
+      "name": "combine",
+      "category": "Interfaces",
+      "tags": [
+        "merge",
+        "join",
+        "union",
+        "group",
+        "together"
+      ],
+      "aliases": []
+    },
+    {
       "name": "command",
       "category": "Workspace",
       "tags": [
@@ -8547,6 +8799,18 @@
         "browse",
         "north",
         "bearing"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "component",
+      "category": "Interfaces",
+      "tags": [
+        "design system",
+        "module",
+        "instance",
+        "library",
+        "part"
       ],
       "aliases": []
     },
@@ -10073,6 +10337,18 @@
         "double helix",
         "biology",
         "genome"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "dock",
+      "category": "Interfaces",
+      "tags": [
+        "taskbar",
+        "apps",
+        "launcher",
+        "bottom bar",
+        "desktop"
       ],
       "aliases": []
     },
@@ -12711,6 +12987,18 @@
       "aliases": []
     },
     {
+      "name": "frame",
+      "category": "Interfaces",
+      "tags": [
+        "artboard",
+        "crop marks",
+        "canvas",
+        "layout",
+        "board"
+      ],
+      "aliases": []
+    },
+    {
       "name": "fuel-pump",
       "category": "Transport & Buildings",
       "tags": [
@@ -12749,6 +13037,66 @@
         "fx",
         "spreadsheet",
         "calculate"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "gallery-horizontal",
+      "category": "Interfaces",
+      "tags": [
+        "carousel",
+        "slides",
+        "images",
+        "swipe",
+        "slider"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "gallery-horizontal-end",
+      "category": "Interfaces",
+      "tags": [
+        "carousel",
+        "slides",
+        "images",
+        "last",
+        "slider"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "gallery-thumbnails",
+      "category": "Interfaces",
+      "tags": [
+        "carousel",
+        "preview",
+        "images",
+        "slides",
+        "strip"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "gallery-vertical",
+      "category": "Interfaces",
+      "tags": [
+        "carousel",
+        "slides",
+        "images",
+        "scroll",
+        "feed"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "gallery-vertical-end",
+      "category": "Interfaces",
+      "tags": [
+        "carousel",
+        "slides",
+        "images",
+        "last",
+        "feed"
       ],
       "aliases": []
     },
@@ -13971,6 +14319,18 @@
       ]
     },
     {
+      "name": "grid-3x2",
+      "category": "Interfaces",
+      "tags": [
+        "table",
+        "cells",
+        "tiles",
+        "layout",
+        "matrix"
+      ],
+      "aliases": []
+    },
+    {
       "name": "grid-dots-bottom",
       "category": "Interfaces",
       "tags": [
@@ -14062,6 +14422,42 @@
       "aliases": []
     },
     {
+      "name": "grid-lines",
+      "category": "Interfaces",
+      "tags": [
+        "guides",
+        "table",
+        "cells",
+        "layout",
+        "matrix"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "grid-lines-horizontal",
+      "category": "Interfaces",
+      "tags": [
+        "guides",
+        "rows",
+        "rules",
+        "layout",
+        "stripes"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "grid-lines-vertical",
+      "category": "Interfaces",
+      "tags": [
+        "guides",
+        "columns",
+        "rules",
+        "layout",
+        "stripes"
+      ],
+      "aliases": []
+    },
+    {
       "name": "grip-drag",
       "category": "Interfaces",
       "tags": [
@@ -14076,6 +14472,42 @@
       "aliases": [
         "interface/grip-drag"
       ]
+    },
+    {
+      "name": "grip-horizontal",
+      "category": "Interfaces",
+      "tags": [
+        "drag",
+        "handle",
+        "move",
+        "reorder",
+        "dots"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "grip-vertical",
+      "category": "Interfaces",
+      "tags": [
+        "drag",
+        "handle",
+        "move",
+        "reorder",
+        "dots"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "group",
+      "category": "Interfaces",
+      "tags": [
+        "select",
+        "objects",
+        "bundle",
+        "collection",
+        "layers"
+      ],
+      "aliases": []
     },
     {
       "name": "guitar",
@@ -14215,6 +14647,18 @@
         "restraint",
         "law enforcement",
         "detain"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "handle-bottom-right",
+      "category": "Interfaces",
+      "tags": [
+        "resize",
+        "corner",
+        "drag",
+        "scale",
+        "window"
       ],
       "aliases": []
     },
@@ -15709,6 +16153,30 @@
       "aliases": []
     },
     {
+      "name": "inspect",
+      "category": "Interfaces",
+      "tags": [
+        "select",
+        "cursor",
+        "devtools",
+        "examine",
+        "pointer"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "inspection-panel",
+      "category": "Interfaces",
+      "tags": [
+        "devtools",
+        "properties",
+        "debug",
+        "examine",
+        "window"
+      ],
+      "aliases": []
+    },
+    {
       "name": "intersect-circle",
       "category": "Workspace",
       "tags": [
@@ -15847,6 +16315,18 @@
         "project",
         "agile",
         "workflow"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "kanban-square-dashed",
+      "category": "Workspace",
+      "tags": [
+        "board",
+        "tasks",
+        "draft",
+        "columns",
+        "planning"
       ],
       "aliases": []
     },
@@ -16170,6 +16650,30 @@
       ]
     },
     {
+      "name": "layout-arrow-down",
+      "category": "Interfaces",
+      "tags": [
+        "expand",
+        "panel",
+        "dropdown",
+        "window",
+        "more"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "layout-arrow-right",
+      "category": "Interfaces",
+      "tags": [
+        "next",
+        "panel",
+        "navigate",
+        "window",
+        "forward"
+      ],
+      "aliases": []
+    },
+    {
       "name": "layout-bento",
       "category": "Interfaces",
       "tags": [
@@ -16297,6 +16801,30 @@
       "aliases": [
         "interface/layout-columns-two"
       ]
+    },
+    {
+      "name": "layout-columns-two-add-left",
+      "category": "Interfaces",
+      "tags": [
+        "insert",
+        "column",
+        "split",
+        "panel",
+        "new"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "layout-columns-two-add-right",
+      "category": "Interfaces",
+      "tags": [
+        "insert",
+        "column",
+        "split",
+        "panel",
+        "new"
+      ],
+      "aliases": []
     },
     {
       "name": "layout-dashboard",
@@ -16489,6 +17017,30 @@
       ]
     },
     {
+      "name": "layout-freeform",
+      "category": "Interfaces",
+      "tags": [
+        "custom",
+        "canvas",
+        "blocks",
+        "arrange",
+        "free"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "layout-grid-circles",
+      "category": "Interfaces",
+      "tags": [
+        "avatars",
+        "tiles",
+        "mosaic",
+        "gallery",
+        "dots"
+      ],
+      "aliases": []
+    },
+    {
       "name": "layout-grid-four",
       "category": "Interfaces",
       "tags": [
@@ -16501,6 +17053,18 @@
       "aliases": [
         "interface/layout-grid-four"
       ]
+    },
+    {
+      "name": "layout-grid-plus",
+      "category": "Interfaces",
+      "tags": [
+        "add",
+        "tiles",
+        "new",
+        "dashboard",
+        "widget"
+      ],
+      "aliases": []
     },
     {
       "name": "layout-grid-rows",
@@ -16533,6 +17097,30 @@
       ]
     },
     {
+      "name": "layout-list",
+      "category": "Interfaces",
+      "tags": [
+        "rows",
+        "list view",
+        "items",
+        "stack",
+        "feed"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "layout-panel-bottom-close",
+      "category": "Interfaces",
+      "tags": [
+        "collapse",
+        "console",
+        "hide",
+        "drawer",
+        "footer"
+      ],
+      "aliases": []
+    },
+    {
       "name": "layout-panel-bottom-open",
       "category": "Interfaces",
       "tags": [
@@ -16557,6 +17145,18 @@
       "aliases": []
     },
     {
+      "name": "layout-panel-top-open",
+      "category": "Interfaces",
+      "tags": [
+        "expand",
+        "header",
+        "show",
+        "toolbar",
+        "drawer"
+      ],
+      "aliases": []
+    },
+    {
       "name": "layout-rows-two",
       "category": "Interfaces",
       "tags": [
@@ -16569,6 +17169,30 @@
       "aliases": [
         "interface/layout-rows-two"
       ]
+    },
+    {
+      "name": "layout-rows-two-add-bottom",
+      "category": "Interfaces",
+      "tags": [
+        "insert",
+        "row",
+        "split",
+        "panel",
+        "new"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "layout-rows-two-add-top",
+      "category": "Interfaces",
+      "tags": [
+        "insert",
+        "row",
+        "split",
+        "panel",
+        "new"
+      ],
+      "aliases": []
     },
     {
       "name": "layout-sidebar-left",
@@ -16584,6 +17208,18 @@
       "aliases": [
         "interface/layout-sidebar-left"
       ]
+    },
+    {
+      "name": "layout-sidebar-left-close",
+      "category": "Interfaces",
+      "tags": [
+        "collapse",
+        "hide",
+        "navigation",
+        "panel",
+        "drawer"
+      ],
+      "aliases": []
     },
     {
       "name": "layout-sidebar-left-close-dashed",
@@ -16691,6 +17327,18 @@
       "aliases": []
     },
     {
+      "name": "layout-sidebar-right-open",
+      "category": "Interfaces",
+      "tags": [
+        "expand",
+        "show",
+        "details",
+        "panel",
+        "drawer"
+      ],
+      "aliases": []
+    },
+    {
       "name": "layout-sidebar-rows",
       "category": "Interfaces",
       "tags": [
@@ -16704,6 +17352,18 @@
       "aliases": [
         "interface/layout-sidebar-rows"
       ]
+    },
+    {
+      "name": "layout-template",
+      "category": "Interfaces",
+      "tags": [
+        "blocks",
+        "page",
+        "wireframe",
+        "sections",
+        "starter"
+      ],
+      "aliases": []
     },
     {
       "name": "leaf",
@@ -18153,6 +18813,54 @@
       "aliases": []
     },
     {
+      "name": "line-dot-bottom-vertical",
+      "category": "Interfaces",
+      "tags": [
+        "connector",
+        "pin",
+        "anchor",
+        "endpoint",
+        "stem"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "line-dot-left-horizontal",
+      "category": "Interfaces",
+      "tags": [
+        "connector",
+        "pin",
+        "anchor",
+        "endpoint",
+        "stem"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "line-dot-right-horizontal",
+      "category": "Interfaces",
+      "tags": [
+        "connector",
+        "pin",
+        "anchor",
+        "endpoint",
+        "stem"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "line-dot-top-vertical",
+      "category": "Interfaces",
+      "tags": [
+        "connector",
+        "pin",
+        "anchor",
+        "endpoint",
+        "stem"
+      ],
+      "aliases": []
+    },
+    {
       "name": "line-height",
       "category": "Workspace",
       "tags": [
@@ -18163,6 +18871,18 @@
         "text format",
         "paragraph",
         "text spacing"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "line-squiggle",
+      "category": "Interfaces",
+      "tags": [
+        "wave",
+        "scribble",
+        "curve",
+        "doodle",
+        "wiggle"
       ],
       "aliases": []
     },
@@ -18284,6 +19004,18 @@
         "hepatology",
         "digestive",
         "detox"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "loader-pinwheel",
+      "category": "Interfaces",
+      "tags": [
+        "loading",
+        "spinner",
+        "progress",
+        "wait",
+        "busy"
       ],
       "aliases": []
     },
@@ -18481,6 +19213,18 @@
       ]
     },
     {
+      "name": "logs",
+      "category": "Interfaces",
+      "tags": [
+        "console",
+        "output",
+        "history",
+        "entries",
+        "records"
+      ],
+      "aliases": []
+    },
+    {
       "name": "lotus",
       "category": "Religion & spirituality",
       "tags": [
@@ -18643,6 +19387,90 @@
         "instrument",
         "rhythm",
         "party"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "margin",
+      "category": "Interfaces",
+      "tags": [
+        "spacing",
+        "outside",
+        "box model",
+        "css",
+        "gap"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "margin-bottom",
+      "category": "Interfaces",
+      "tags": [
+        "spacing",
+        "outside",
+        "box model",
+        "css",
+        "gap"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "margin-horizontal",
+      "category": "Interfaces",
+      "tags": [
+        "spacing",
+        "outside",
+        "box model",
+        "css",
+        "sides"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "margin-left",
+      "category": "Interfaces",
+      "tags": [
+        "spacing",
+        "outside",
+        "box model",
+        "css",
+        "gap"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "margin-right",
+      "category": "Interfaces",
+      "tags": [
+        "spacing",
+        "outside",
+        "box model",
+        "css",
+        "gap"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "margin-top",
+      "category": "Interfaces",
+      "tags": [
+        "spacing",
+        "outside",
+        "box model",
+        "css",
+        "gap"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "margin-vertical",
+      "category": "Interfaces",
+      "tags": [
+        "spacing",
+        "outside",
+        "box model",
+        "css",
+        "ends"
       ],
       "aliases": []
     },
@@ -20698,6 +21526,18 @@
       "aliases": []
     },
     {
+      "name": "opacity",
+      "category": "Interfaces",
+      "tags": [
+        "transparency",
+        "alpha",
+        "fade",
+        "checkerboard",
+        "see through"
+      ],
+      "aliases": []
+    },
+    {
       "name": "option",
       "category": "Characters",
       "tags": [
@@ -20966,6 +21806,42 @@
         "summer",
         "holiday",
         "coconut"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "panels-left-bottom",
+      "category": "Interfaces",
+      "tags": [
+        "split",
+        "dashboard",
+        "panes",
+        "workspace",
+        "console"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "panels-right-bottom",
+      "category": "Interfaces",
+      "tags": [
+        "split",
+        "dashboard",
+        "panes",
+        "workspace",
+        "console"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "panels-top-bottom",
+      "category": "Interfaces",
+      "tags": [
+        "split",
+        "dashboard",
+        "panes",
+        "header",
+        "footer"
       ],
       "aliases": []
     },
@@ -23405,6 +24281,18 @@
       "aliases": []
     },
     {
+      "name": "save-all",
+      "category": "Essentials",
+      "tags": [
+        "floppy",
+        "disk",
+        "store",
+        "keep",
+        "multiple"
+      ],
+      "aliases": []
+    },
+    {
       "name": "saxophone",
       "category": "Music & instruments",
       "tags": [
@@ -23969,6 +24857,18 @@
       "aliases": []
     },
     {
+      "name": "send-to-back",
+      "category": "Interfaces",
+      "tags": [
+        "layer",
+        "order",
+        "arrange",
+        "stack",
+        "bottom"
+      ],
+      "aliases": []
+    },
+    {
       "name": "send-up",
       "category": "Communication",
       "tags": [
@@ -23979,6 +24879,18 @@
         "navigate",
         "message",
         "location"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "separator-vertical",
+      "category": "Interfaces",
+      "tags": [
+        "divider",
+        "split",
+        "rule",
+        "pipe",
+        "columns"
       ],
       "aliases": []
     },
@@ -25799,6 +26711,18 @@
       "aliases": []
     },
     {
+      "name": "squircle-dashed",
+      "category": "Shapes",
+      "tags": [
+        "superellipse",
+        "outline",
+        "placeholder",
+        "rounded",
+        "draft"
+      ],
+      "aliases": []
+    },
+    {
       "name": "stack-add",
       "category": "Interfaces",
       "tags": [
@@ -26166,6 +27090,78 @@
       "aliases": []
     },
     {
+      "name": "stroke-line-cap-butt",
+      "category": "Workspace",
+      "tags": [
+        "end",
+        "path",
+        "outline",
+        "pen",
+        "flat"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "stroke-line-cap-round",
+      "category": "Workspace",
+      "tags": [
+        "end",
+        "path",
+        "outline",
+        "pen",
+        "rounded"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "stroke-line-cap-square",
+      "category": "Workspace",
+      "tags": [
+        "end",
+        "path",
+        "outline",
+        "pen",
+        "projecting"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "stroke-line-join-bevel",
+      "category": "Workspace",
+      "tags": [
+        "corner",
+        "path",
+        "outline",
+        "pen",
+        "angle"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "stroke-line-join-miter",
+      "category": "Workspace",
+      "tags": [
+        "corner",
+        "path",
+        "outline",
+        "pen",
+        "sharp"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "stroke-line-join-round",
+      "category": "Workspace",
+      "tags": [
+        "corner",
+        "path",
+        "outline",
+        "pen",
+        "rounded"
+      ],
+      "aliases": []
+    },
+    {
       "name": "submarine",
       "category": "Transport & Buildings",
       "tags": [
@@ -26201,6 +27197,18 @@
         "set",
         "folded",
         "group"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "summary",
+      "category": "Interfaces",
+      "tags": [
+        "overview",
+        "digest",
+        "abstract",
+        "brief",
+        "recap"
       ],
       "aliases": []
     },
@@ -27180,6 +28188,18 @@
       "aliases": []
     },
     {
+      "name": "timeline",
+      "category": "Interfaces",
+      "tags": [
+        "history",
+        "events",
+        "milestones",
+        "chronology",
+        "progress"
+      ],
+      "aliases": []
+    },
+    {
       "name": "timer",
       "category": "Time & calendar",
       "tags": [
@@ -27958,6 +28978,18 @@
       ]
     },
     {
+      "name": "ungroup",
+      "category": "Interfaces",
+      "tags": [
+        "separate",
+        "split",
+        "objects",
+        "release",
+        "layers"
+      ],
+      "aliases": []
+    },
+    {
       "name": "unlock",
       "category": "Security",
       "tags": [
@@ -28632,6 +29664,30 @@
       "aliases": []
     },
     {
+      "name": "vector-polygon",
+      "category": "Workspace",
+      "tags": [
+        "path",
+        "nodes",
+        "points",
+        "pen",
+        "anchor"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "vector-square",
+      "category": "Workspace",
+      "tags": [
+        "path",
+        "nodes",
+        "points",
+        "pen",
+        "anchor"
+      ],
+      "aliases": []
+    },
+    {
       "name": "venn",
       "category": "Data & commerce",
       "tags": [
@@ -28713,6 +29769,18 @@
         "mute",
         "no video",
         "hide camera"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "view",
+      "category": "Essentials",
+      "tags": [
+        "eye",
+        "visibility",
+        "preview",
+        "watch",
+        "see"
       ],
       "aliases": []
     },
@@ -29473,11 +30541,11 @@
     },
     {
       "name": "Essentials",
-      "count": 93
+      "count": 95
     },
     {
       "name": "Files",
-      "count": 121
+      "count": 122
     },
     {
       "name": "Food & drink",
@@ -29489,7 +30557,7 @@
     },
     {
       "name": "Interfaces",
-      "count": 180
+      "count": 255
     },
     {
       "name": "Media & devices",
@@ -29517,7 +30585,7 @@
     },
     {
       "name": "Shapes",
-      "count": 85
+      "count": 87
     },
     {
       "name": "Sports & fitness",
@@ -29537,7 +30605,7 @@
     },
     {
       "name": "Workspace",
-      "count": 196
+      "count": 205
     }
   ],
   "styles": [
