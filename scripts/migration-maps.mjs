@@ -78,6 +78,16 @@ const CURATED = {
     'list': 'list-unordered', 'layout-grid': 'grid-2x2', 'columns-2': 'layout-columns-two',
     'sliders-horizontal': 'settings-sliders', 'navigation': 'navigation-pointer', 'user-round': 'user',
     // Lucide 1.95.0 gap review 2026-12-22: names Fos covers under another name.
+    // Badge icons Fos already ships as their own icons.
+    'bookmark-plus': 'bookmark-add', 'calendar-arrow-down': 'calendar-download',
+    'calendar-arrow-up': 'calendar-upload', 'calendar-cog': 'calendar-settings', 'calendar-plus': 'calendar-add',
+    'calendar-plus-2': 'calendar-add', 'calendar-x': 'calendar-remove', 'calendar-x-2': 'calendar-remove',
+    'check-check': 'check-done', 'clipboard-plus': 'clipboard-add', 'clipboard-x': 'clipboard-remove',
+    'file-cog': 'file-settings', 'file-down': 'file-download', 'file-plus': 'file-add',
+    'file-text-sparkles': 'file-sparkles', 'file-x': 'file-remove', 'file-x-2': 'file-remove',
+    'folder-down': 'folder-download', 'folder-plus': 'folder-add', 'folder-x': 'folder-remove',
+    'message-square-dot': 'message-unread-square', 'monitor-down': 'download-monitor', 'shield-check': 'shield-tick',
+    'user-cog': 'settings-user', 'user-pen': 'user-edit', 'user-plus-2': 'user-add', 'user-x': 'user-remove',
     'trending-up': 'trend-up', 'trending-down': 'trend-down', 'playing-card': 'playing-cards', 'playing-cards-fan': 'playing-cards',
     'tags': 'tag', 'trees': 'tree', 'swatch-book': 'swatchbook', 'scissors-square-dashed-bottom': 'scissors-square-dashed',
     'a-arrow-down': 'sort-a-z-down', 'a-arrow-up': 'sort-a-z-up', 'ad': 'letters-ad', 'app-window-mac': 'window',

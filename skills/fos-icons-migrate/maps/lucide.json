@@ -9,11 +9,11 @@
   "counts": {
     "exact": 569,
     "alias": 2,
-    "curated": 307,
+    "curated": 334,
     "normalized": 47,
     "reordered": 100,
-    "suggested": 180,
-    "unmapped": 1324
+    "suggested": 169,
+    "unmapped": 1308
   },
   "map": {
     "a-arrow-down": {
@@ -834,7 +834,7 @@
     "bookmark-plus": {
       "component": "BookmarkPlus",
       "to": "bookmark-add",
-      "match": "suggested"
+      "match": "curated"
     },
     "bookmark-x": {
       "component": "BookmarkX",
@@ -966,6 +966,16 @@
       "to": "calendar-month-1",
       "match": "curated"
     },
+    "calendar-arrow-down": {
+      "component": "CalendarArrowDown",
+      "to": "calendar-download",
+      "match": "curated"
+    },
+    "calendar-arrow-up": {
+      "component": "CalendarArrowUp",
+      "to": "calendar-upload",
+      "match": "curated"
+    },
     "calendar-check": {
       "component": "CalendarCheck",
       "to": "calendar-check",
@@ -980,6 +990,11 @@
       "component": "CalendarClock",
       "to": "calendar-clock",
       "match": "exact"
+    },
+    "calendar-cog": {
+      "component": "CalendarCog",
+      "to": "calendar-settings",
+      "match": "curated"
     },
     "calendar-days": {
       "component": "CalendarDays",
@@ -1011,10 +1026,30 @@
       "to": "calendar-disabled",
       "match": "suggested"
     },
+    "calendar-plus": {
+      "component": "CalendarPlus",
+      "to": "calendar-add",
+      "match": "curated"
+    },
+    "calendar-plus-2": {
+      "component": "CalendarPlus2",
+      "to": "calendar-add",
+      "match": "curated"
+    },
     "calendar-sync": {
       "component": "CalendarSync",
       "to": "calendar-download",
       "match": "suggested"
+    },
+    "calendar-x": {
+      "component": "CalendarX",
+      "to": "calendar-remove",
+      "match": "curated"
+    },
+    "calendar-x-2": {
+      "component": "CalendarX2",
+      "to": "calendar-remove",
+      "match": "curated"
     },
     "camera": {
       "component": "Camera",
@@ -1178,8 +1213,8 @@
     },
     "check-check": {
       "component": "CheckCheck",
-      "to": "check",
-      "match": "suggested"
+      "to": "check-done",
+      "match": "curated"
     },
     "check-circle": {
       "component": "CheckCircle",
@@ -1589,7 +1624,12 @@
     "clipboard-plus": {
       "component": "ClipboardPlus",
       "to": "clipboard-add",
-      "match": "suggested"
+      "match": "curated"
+    },
+    "clipboard-x": {
+      "component": "ClipboardX",
+      "to": "clipboard-remove",
+      "match": "curated"
     },
     "clock": {
       "component": "Clock",
@@ -2361,10 +2401,20 @@
       "to": "file-code",
       "match": "normalized"
     },
+    "file-cog": {
+      "component": "FileCog",
+      "to": "file-settings",
+      "match": "curated"
+    },
     "file-database": {
       "component": "FileDatabase",
       "to": "file-sql",
       "match": "suggested"
+    },
+    "file-down": {
+      "component": "FileDown",
+      "to": "file-download",
+      "match": "curated"
     },
     "file-heart": {
       "component": "FileHeart",
@@ -2418,8 +2468,8 @@
     },
     "file-plus": {
       "component": "FilePlus",
-      "to": "file-plus-corner",
-      "match": "suggested"
+      "to": "file-add",
+      "match": "curated"
     },
     "file-plus-2": {
       "component": "FilePlus2",
@@ -2466,6 +2516,11 @@
       "to": "file-text",
       "match": "exact"
     },
+    "file-text-sparkles": {
+      "component": "FileTextSparkles",
+      "to": "file-sparkles",
+      "match": "curated"
+    },
     "file-video": {
       "component": "FileVideo",
       "to": "file-mov",
@@ -2478,13 +2533,13 @@
     },
     "file-x": {
       "component": "FileX",
-      "to": "file-cancel",
-      "match": "suggested"
+      "to": "file-remove",
+      "match": "curated"
     },
     "file-x-2": {
       "component": "FileX2",
-      "to": "file-cancel",
-      "match": "suggested"
+      "to": "file-remove",
+      "match": "curated"
     },
     "files": {
       "component": "Files",
@@ -2591,6 +2646,11 @@
       "to": "folder-code",
       "match": "exact"
     },
+    "folder-down": {
+      "component": "FolderDown",
+      "to": "folder-download",
+      "match": "curated"
+    },
     "folder-lock": {
       "component": "FolderLock",
       "to": "folder-lock",
@@ -2609,7 +2669,7 @@
     "folder-plus": {
       "component": "FolderPlus",
       "to": "folder-add",
-      "match": "suggested"
+      "match": "curated"
     },
     "folder-search": {
       "component": "FolderSearch",
@@ -2620,6 +2680,11 @@
       "component": "FolderSearch2",
       "to": "folder-search",
       "match": "normalized"
+    },
+    "folder-x": {
+      "component": "FolderX",
+      "to": "folder-remove",
+      "match": "curated"
     },
     "folders": {
       "component": "Folders",
@@ -3589,7 +3654,7 @@
     "message-square-dot": {
       "component": "MessageSquareDot",
       "to": "message-unread-square",
-      "match": "suggested"
+      "match": "curated"
     },
     "message-square-heart": {
       "component": "MessageSquareHeart",
@@ -3685,6 +3750,11 @@
       "component": "MonitorActivity",
       "to": "activity",
       "match": "suggested"
+    },
+    "monitor-down": {
+      "component": "MonitorDown",
+      "to": "download-monitor",
+      "match": "curated"
     },
     "moon": {
       "component": "Moon",
@@ -4736,6 +4806,11 @@
       "to": "shield-alert",
       "match": "exact"
     },
+    "shield-check": {
+      "component": "ShieldCheck",
+      "to": "shield-tick",
+      "match": "curated"
+    },
     "shield-keyhole": {
       "component": "ShieldKeyhole",
       "to": "shield-keyhole",
@@ -5719,7 +5794,7 @@
     "user-cog": {
       "component": "UserCog",
       "to": "settings-user",
-      "match": "suggested"
+      "match": "curated"
     },
     "user-cog-2": {
       "component": "UserCog2",
@@ -5746,6 +5821,11 @@
       "to": "user-minus",
       "match": "normalized"
     },
+    "user-pen": {
+      "component": "UserPen",
+      "to": "user-edit",
+      "match": "curated"
+    },
     "user-plus": {
       "component": "UserPlus",
       "to": "user-add",
@@ -5753,8 +5833,8 @@
     },
     "user-plus-2": {
       "component": "UserPlus2",
-      "to": "image-user-plus",
-      "match": "suggested"
+      "to": "user-add",
+      "match": "curated"
     },
     "user-round": {
       "component": "UserRound",
@@ -5793,8 +5873,8 @@
     },
     "user-x": {
       "component": "UserX",
-      "to": "image-user-x",
-      "match": "suggested"
+      "to": "user-remove",
+      "match": "curated"
     },
     "user-x-2": {
       "component": "UserX2",
@@ -6223,20 +6303,13 @@
     "cable",
     "cable-car",
     "cake-slice",
-    "calendar-arrow-down",
     "calendar-arrow-left",
     "calendar-arrow-right",
-    "calendar-arrow-up",
     "calendar-chevrons-left",
     "calendar-chevrons-right",
-    "calendar-cog",
-    "calendar-plus",
-    "calendar-plus-2",
     "calendar-range",
     "calendar-rss",
     "calendar-search",
-    "calendar-x",
-    "calendar-x-2",
     "calendars",
     "camcorder",
     "camcorder-off",
@@ -6359,7 +6432,6 @@
     "clipboard-pen-line",
     "clipboard-signature",
     "clipboard-type",
-    "clipboard-x",
     "clock-alert",
     "clock-arrow-down",
     "clock-arrow-left",
@@ -6466,11 +6538,9 @@
     "file-check-corner",
     "file-clock",
     "file-code-corner",
-    "file-cog",
     "file-cog-2",
     "file-diff",
     "file-digit",
-    "file-down",
     "file-edit",
     "file-exclamation-point",
     "file-headphone",
@@ -6490,7 +6560,6 @@
     "file-sliders",
     "file-symlink",
     "file-terminal",
-    "file-text-sparkles",
     "file-type",
     "file-type-2",
     "file-type-corner",
@@ -6523,7 +6592,6 @@
     "folder-cog",
     "folder-cog-2",
     "folder-dot",
-    "folder-down",
     "folder-edit",
     "folder-git",
     "folder-git-2",
@@ -6543,7 +6611,6 @@
     "folder-up",
     "folder-user",
     "folder-users",
-    "folder-x",
     "football-helmet",
     "fork-knife",
     "fork-knife-crossed",
@@ -6826,7 +6893,6 @@
     "monitor-cloud",
     "monitor-cog",
     "monitor-dot",
-    "monitor-down",
     "monitor-off",
     "monitor-pause",
     "monitor-pc",
@@ -7031,7 +7097,6 @@
     "shelving-unit",
     "shield-arrow-right-enter",
     "shield-ban",
-    "shield-check",
     "shield-close",
     "shield-cog",
     "shield-cog-corner",
@@ -7292,7 +7357,6 @@
     "usb-c-port",
     "user-exclamation-point",
     "user-key",
-    "user-pen",
     "user-question-mark",
     "user-round-arrow-left",
     "user-round-check",
