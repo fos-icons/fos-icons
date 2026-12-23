@@ -8,7 +8,7 @@
     "regular",
     "filled"
   ],
-  "iconCount": 2878,
+  "iconCount": 2876,
   "source": {
     "type": "figma",
     "fileKey": "5zcUV9E4Bu8FSssDfhyOWw",
@@ -24,6 +24,9 @@
   },
   "iconAliases": {
     "code-browser": "browser-code",
+    "layout-bottom": "layout-bottom-sidebar-left",
+    "layout-columns-header-two": "layout-columns-header",
+    "layout-dashboard-header": "layout-header-sidebar-left",
     "router": "modem",
     "skull-simple": "skull",
     "slash-divider": "slash"
@@ -4594,7 +4597,9 @@
         "new widget",
         "plus",
         "modules",
-        "grid"
+        "grid",
+        "new",
+        "widget"
       ],
       "aliases": [],
       "componentSet": "209:75616",
@@ -49474,25 +49479,25 @@
         "filled": "icons/filled/door-open.svg"
       },
       "sha256": {
-        "regular": "536bb876ce0077843094a1d787e7b82ea60e1f13ac983f419c6fa97f979e6d05",
-        "filled": "00de9a6178967593535e4b317491637d1db6ab9c0d96976b74bfa293c5a97832"
+        "regular": "904a07922d6b5e989352687a04d8f4817db1bbc0c61ea540bc658b2aa04d62e0",
+        "filled": "599b62a27df371d71d241988c04b668a646cbf7d29f6b3d320df4c1061f8a4e1"
       },
       "sizes": {
         "16": {
-          "regular": "2242cfe443a3845bb60c03f8b0110b60729f42c1f56e309bdf6162bf7c915fcb",
-          "filled": "adea21fdbd4f5aef4a71a63c85e32da730896e39224e4bcee3162e779fdb3f41"
+          "regular": "3171646b624763442ef7f84f609d97f398dd57048fbb86d20be599037eb650eb",
+          "filled": "a448b993bacb15d04ee4b10ab7d72c198e6941d9c111076b4d3910c2f1a6f85a"
         },
         "32": {
-          "regular": "bf258651563790589d401dcfc75b01edda92e7d1b124d22fc06c5ef4c2e1000e",
-          "filled": "5ba2252491d9b3b2609e8c9a36d56f35ab38f9fb27e17da96db41ed2cdff05e3"
+          "regular": "5786784c9e7e7b002c8cb6b65a413f507db2c89408820bc1529b0c2ea2a2a2d3",
+          "filled": "d5e434dc31c414667de5375d3656fe4f9ea89c89f3c542ee3b2111ca9b5cf2af"
         },
         "48": {
-          "regular": "3ef1b12017ee99479d205fa48334d343eaa7e36fb4ccfbc136b3ce6eb549f45c",
-          "filled": "c4995eace1c29f6336d751d9c3458f9150b8d7c62d6320bf0a04404752db7e1f"
+          "regular": "73c23fe2902c0293ab1b3ea5e7efa1c624079c95625878e316020788f95c456a",
+          "filled": "b8206ab320cd1e164cda52fdff9958903f151b114249a094c9e18f550c338364"
         },
         "64": {
-          "regular": "56dfa12284fd488d07e5c26c555b2daee58e4a21eb9f6de0d5f2c11e1d0d8aad",
-          "filled": "d0189a8ae6a3e50e97a8ab7d9847b12c108dd26f8756eef7c9d2f1389bbb055a"
+          "regular": "5208372c3d47586d97425884d52060f6ec434d060fd9da3d958aaf8295fdde9f",
+          "filled": "948acb8c2556ddb6776667bbf6dddd9fa0cd7f1256804ceaef1efc4bc6e61775"
         }
       }
     },
@@ -81647,58 +81652,6 @@
       }
     },
     {
-      "name": "layout-bottom",
-      "category": "Interfaces",
-      "tags": [
-        "panel",
-        "footer",
-        "bottom panel",
-        "drawer",
-        "split",
-        "console",
-        "pane"
-      ],
-      "aliases": [],
-      "componentSet": "45:40556",
-      "source": {
-        "regular": "33:14937",
-        "filled": "33:40695"
-      },
-      "keyline": {
-        "key": "Square",
-        "width": 18,
-        "height": 18,
-        "stroke": 1.25,
-        "margin": 2
-      },
-      "files": {
-        "regular": "icons/regular/layout-bottom.svg",
-        "filled": "icons/filled/layout-bottom.svg"
-      },
-      "sha256": {
-        "regular": "c6471b270c25eaad37f2e29355c5b93f819bd1c4edf5fcd64711251292a46f85",
-        "filled": "7350922585d7c37d26f37c2e3d35372e6f76897f59749aa6ca346cf62089b966"
-      },
-      "sizes": {
-        "16": {
-          "regular": "b4e340eeee212395de7d84dedd76e03ff5423565db10c836cdf14fa7fad4197c",
-          "filled": "610bcefe47d69b423e677f5552daa4c289fdf49371e22e1d56cc995f5b475d9c"
-        },
-        "32": {
-          "regular": "3d7efe914fdd9ca1367ca35e0e11429858208ca0b3b5c696c2c1abf99e9aa768",
-          "filled": "e46104b03d6e50bb9cd9ea712f359ffe8ef21d5e7945603795f35956420e07f0"
-        },
-        "48": {
-          "regular": "18db8b83f2424bef13da1e7e91653d55e18f249b24e32fa7a2fbebc1934e703b",
-          "filled": "6d463095b9a4e26d97d2b1496791d4a5f3c7c60b85967ed28c090221ddf44d07"
-        },
-        "64": {
-          "regular": "3a7c8b0e9abbe9b933e9e0c1f282f570238fcaaafa1a5b46a55c35903c5fb23a",
-          "filled": "c0bfab9ddd182f785506310be0d41be34068852ab7cc4a657e669069e0e7ab56"
-        }
-      }
-    },
-    {
       "name": "layout-bottom-dots",
       "category": "Interfaces",
       "tags": [
@@ -81749,6 +81702,60 @@
       }
     },
     {
+      "name": "layout-bottom-sidebar-left",
+      "category": "Interfaces",
+      "tags": [
+        "panel",
+        "footer",
+        "bottom panel",
+        "drawer",
+        "split",
+        "console",
+        "pane"
+      ],
+      "aliases": [
+        "layout-bottom"
+      ],
+      "componentSet": "45:40556",
+      "source": {
+        "regular": "33:14937",
+        "filled": "33:40695"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/layout-bottom-sidebar-left.svg",
+        "filled": "icons/filled/layout-bottom-sidebar-left.svg"
+      },
+      "sha256": {
+        "regular": "c6471b270c25eaad37f2e29355c5b93f819bd1c4edf5fcd64711251292a46f85",
+        "filled": "7350922585d7c37d26f37c2e3d35372e6f76897f59749aa6ca346cf62089b966"
+      },
+      "sizes": {
+        "16": {
+          "regular": "b4e340eeee212395de7d84dedd76e03ff5423565db10c836cdf14fa7fad4197c",
+          "filled": "610bcefe47d69b423e677f5552daa4c289fdf49371e22e1d56cc995f5b475d9c"
+        },
+        "32": {
+          "regular": "3d7efe914fdd9ca1367ca35e0e11429858208ca0b3b5c696c2c1abf99e9aa768",
+          "filled": "e46104b03d6e50bb9cd9ea712f359ffe8ef21d5e7945603795f35956420e07f0"
+        },
+        "48": {
+          "regular": "18db8b83f2424bef13da1e7e91653d55e18f249b24e32fa7a2fbebc1934e703b",
+          "filled": "6d463095b9a4e26d97d2b1496791d4a5f3c7c60b85967ed28c090221ddf44d07"
+        },
+        "64": {
+          "regular": "3a7c8b0e9abbe9b933e9e0c1f282f570238fcaaafa1a5b46a55c35903c5fb23a",
+          "filled": "c0bfab9ddd182f785506310be0d41be34068852ab7cc4a657e669069e0e7ab56"
+        }
+      }
+    },
+    {
       "name": "layout-columns-header",
       "category": "Interfaces",
       "tags": [
@@ -81757,10 +81764,12 @@
         "wireframe",
         "template",
         "page layout",
-        "sections"
+        "sections",
+        "split view"
       ],
       "aliases": [
-        "interface/layout-columns-header"
+        "interface/layout-columns-header",
+        "layout-columns-header-two"
       ],
       "componentSet": "45:38936",
       "source": {
@@ -81798,60 +81807,6 @@
         "64": {
           "regular": "df0ef64a9bae1363407b7b7051c44877c68315c17efd621c1c5f26889c8ed1e9",
           "filled": "c147f9447a6d095bb3419a8c4fe010ac79d9801b96e9edeaf63aaba740ee0e14"
-        }
-      }
-    },
-    {
-      "name": "layout-columns-header-two",
-      "category": "Interfaces",
-      "tags": [
-        "grid",
-        "table",
-        "wireframe",
-        "template",
-        "page layout",
-        "split view",
-        "sections"
-      ],
-      "aliases": [
-        "interface/layout-columns-header-two"
-      ],
-      "componentSet": "45:38952",
-      "source": {
-        "regular": "31:5299",
-        "filled": "33:40272"
-      },
-      "keyline": {
-        "key": "Squircle",
-        "width": 20,
-        "height": 20,
-        "stroke": 1.25,
-        "margin": 2
-      },
-      "files": {
-        "regular": "icons/regular/layout-columns-header-two.svg",
-        "filled": "icons/filled/layout-columns-header-two.svg"
-      },
-      "sha256": {
-        "regular": "9d9a7baf64d8ebca4157b14ad2071fbe94feed5006fbb6d3e0fba05178fc98ac",
-        "filled": "e9602a78284fc2737101d7d89ccc0059b8cb59d7db5c7fd79bbdfb5dd0d472de"
-      },
-      "sizes": {
-        "16": {
-          "regular": "8488282db0e29dacb2a5541018265e432a24d0b1a827cda4cfdbe882ad7030ab",
-          "filled": "9087dcb333b6db8d7e112cf692817c8017bfe956802ab9e0d7d4a680f69b1d85"
-        },
-        "32": {
-          "regular": "076bf508c1e847c8bbc773f4c909c8cf3ed1e87eb61cf65e89687f358a8660bd",
-          "filled": "348df20a994ffb0a116d6f39ff70171373acf25b475942571fb79ddcb5251668"
-        },
-        "48": {
-          "regular": "8856682f77d108dab709b01b437ad80389b4dff4db26684511720789bcd5527b",
-          "filled": "3458e7fd807b085d0d81fb09a1a8c38dc5539da278d6d4dc92bb774eccba1cb7"
-        },
-        "64": {
-          "regular": "0065330258a322662fba16421a88499b28685cb2fee7f3f8564f5bd013638db2",
-          "filled": "c6eb916c33a51ee8c0451fc33a118cb8d4c33d859d9ba0d4291b752ae002fa79"
         }
       }
     },
@@ -82166,60 +82121,6 @@
         "64": {
           "regular": "7e1a293cbeb8f616b7bf8c413e04d3d446aa4822d440f853d7405377b0f94484",
           "filled": "5a9f6cbfcbd20303c09486e21fafa017bb13aac4d6b6f0c00d3c5fa83abc93cd"
-        }
-      }
-    },
-    {
-      "name": "layout-dashboard-header",
-      "category": "Interfaces",
-      "tags": [
-        "grid",
-        "widgets",
-        "panels",
-        "overview",
-        "admin",
-        "template",
-        "title bar"
-      ],
-      "aliases": [
-        "interface/layout-dashboard-header"
-      ],
-      "componentSet": "45:38914",
-      "source": {
-        "regular": "31:5271",
-        "filled": "33:40249"
-      },
-      "keyline": {
-        "key": "Squircle",
-        "width": 20,
-        "height": 20,
-        "stroke": 1.25,
-        "margin": 2
-      },
-      "files": {
-        "regular": "icons/regular/layout-dashboard-header.svg",
-        "filled": "icons/filled/layout-dashboard-header.svg"
-      },
-      "sha256": {
-        "regular": "9e2b7815522aa5bf150363511f5b7c2ead9b9a6c81c68790ae826b5fc41f8cd3",
-        "filled": "58bb58b0a71e816af06356b76c5ca365b533ff15c7676f329188c29cc640f11f"
-      },
-      "sizes": {
-        "16": {
-          "regular": "0ae46604ca5d32dd24685ea787edb45fe630a83a9af8672b6b19c597d9d364e1",
-          "filled": "94541a65039213036bd51c78d500c583465a475165cb65fcff6748a7a745dc80"
-        },
-        "32": {
-          "regular": "13d62ea94d5b494cc736d133f47ff441aa421ba8d89c3d431d5c08c8e76eb3e6",
-          "filled": "6aa5a7a774ec918ee13426942271d8c189236be55e6660ac73c6600a8c078002"
-        },
-        "48": {
-          "regular": "928add0d64ca9918e67e3ed23d8a15241c533ccee70b31ab0d0a164c029e2192",
-          "filled": "e8caa0e27ce811280800db14c37fdca35cb213713bfb9a87d250690c96ab909b"
-        },
-        "64": {
-          "regular": "a1fcc49b9713c50571f032f63c92290bc32ba8db2a30e026ecf7307671f83325",
-          "filled": "0a80c7f2bcd467bed9ef916f8b4f50232320818e992918da8537712cf7442cb2"
         }
       }
     },
@@ -82914,56 +82815,6 @@
       }
     },
     {
-      "name": "layout-grid-plus",
-      "category": "Interfaces",
-      "tags": [
-        "add",
-        "tiles",
-        "new",
-        "dashboard",
-        "widget"
-      ],
-      "aliases": [],
-      "componentSet": "721:196053",
-      "source": {
-        "regular": "721:196060",
-        "filled": "721:196086"
-      },
-      "keyline": {
-        "key": "Square",
-        "width": 18,
-        "height": 18,
-        "stroke": 1.25,
-        "margin": 2
-      },
-      "files": {
-        "regular": "icons/regular/layout-grid-plus.svg",
-        "filled": "icons/filled/layout-grid-plus.svg"
-      },
-      "sha256": {
-        "regular": "6f67ba22751f115cf604de01f70668e88ed9408a08a8ab904bf6ad66e0205fd7",
-        "filled": "b85448284f79c4122b7bf140e7484a31dcc3601648c5b3321a0b7a99c6a87f9c"
-      },
-      "sizes": {
-        "16": {
-          "regular": "fc2802b0dd64b284e2722040714dfdb4929e5ea72188ae8242b28ae82f91d9f5",
-          "filled": "bb7abe1c3b54d3233185b933929c56bc463fadc81a0a96eef2f7423e98265132"
-        },
-        "32": {
-          "regular": "74dfcb728d2da2ebab8516506475a837b56b49b4612c8af82620d3bd8871f642",
-          "filled": "1c7e54b4aaa81a0fd1bb0337b354872bc7a219c214b98795c10ca656e6ac1046"
-        },
-        "48": {
-          "regular": "ba97e8a87d2cf688da0bffc47c1e2a8b94daf7b5f2cce458c6c15a084b3cdbb4",
-          "filled": "88ed8a6ce24e29227e0a2a382671858baa0bfe89427f53b7bac51c4c1526d7a1"
-        },
-        "64": {
-          "regular": "b94765a3bf076b25a6235074bcc09aa32ca88f35f6d912210927b14a9c5930bd",
-          "filled": "9288e119a2c2b3b7f659bc89c2ef1afb17e4b8f8bdac7931d8fc028e4416f6d4"
-        }
-      }
-    },
-    {
       "name": "layout-grid-rows",
       "category": "Interfaces",
       "tags": [
@@ -83066,6 +82917,61 @@
         "64": {
           "regular": "86bb404d8ba8deff814e89f2a1e9c1a848e00c94e91f8ce84793642f5bb7f5a7",
           "filled": "f3e2e218c5004c5f221feb5474d77bea4393f632875917e822955bbc00c399ea"
+        }
+      }
+    },
+    {
+      "name": "layout-header-sidebar-left",
+      "category": "Interfaces",
+      "tags": [
+        "grid",
+        "widgets",
+        "panels",
+        "overview",
+        "admin",
+        "template",
+        "title bar"
+      ],
+      "aliases": [
+        "interface/layout-dashboard-header",
+        "layout-dashboard-header"
+      ],
+      "componentSet": "45:38914",
+      "source": {
+        "regular": "31:5271",
+        "filled": "33:40249"
+      },
+      "keyline": {
+        "key": "Squircle",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/layout-header-sidebar-left.svg",
+        "filled": "icons/filled/layout-header-sidebar-left.svg"
+      },
+      "sha256": {
+        "regular": "9e2b7815522aa5bf150363511f5b7c2ead9b9a6c81c68790ae826b5fc41f8cd3",
+        "filled": "58bb58b0a71e816af06356b76c5ca365b533ff15c7676f329188c29cc640f11f"
+      },
+      "sizes": {
+        "16": {
+          "regular": "0ae46604ca5d32dd24685ea787edb45fe630a83a9af8672b6b19c597d9d364e1",
+          "filled": "94541a65039213036bd51c78d500c583465a475165cb65fcff6748a7a745dc80"
+        },
+        "32": {
+          "regular": "13d62ea94d5b494cc736d133f47ff441aa421ba8d89c3d431d5c08c8e76eb3e6",
+          "filled": "6aa5a7a774ec918ee13426942271d8c189236be55e6660ac73c6600a8c078002"
+        },
+        "48": {
+          "regular": "928add0d64ca9918e67e3ed23d8a15241c533ccee70b31ab0d0a164c029e2192",
+          "filled": "e8caa0e27ce811280800db14c37fdca35cb213713bfb9a87d250690c96ab909b"
+        },
+        "64": {
+          "regular": "a1fcc49b9713c50571f032f63c92290bc32ba8db2a30e026ecf7307671f83325",
+          "filled": "0a80c7f2bcd467bed9ef916f8b4f50232320818e992918da8537712cf7442cb2"
         }
       }
     },
@@ -83320,6 +83226,56 @@
       }
     },
     {
+      "name": "layout-rows-three",
+      "category": "Interfaces",
+      "tags": [
+        "split",
+        "dashboard",
+        "panes",
+        "header",
+        "footer"
+      ],
+      "aliases": [],
+      "componentSet": "721:201864",
+      "source": {
+        "regular": "721:201871",
+        "filled": "721:201897"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/layout-rows-three.svg",
+        "filled": "icons/filled/layout-rows-three.svg"
+      },
+      "sha256": {
+        "regular": "ce07c2e1a5fc0b44becb66f07d65e8b5714c2cb20c0a5255d2bb95c89ea24bed",
+        "filled": "721bdd8bcb6a5a9a5c672f520e42593d8b5a31d23a16389cd8350571f3ea75f4"
+      },
+      "sizes": {
+        "16": {
+          "regular": "4fa7982c71a8d144c28f2153052d0eef73747b978f1201b5873d26e54b406461",
+          "filled": "b3007c9ef8cd3d7b8e35a675fb12ba7458fe65ba0aedacd1839a592c25d37207"
+        },
+        "32": {
+          "regular": "3657b78cd5ce041aca0a11248b53365965f8e65bc40c0289dde6eb259c8209ed",
+          "filled": "1b4b2758af3110d67f2bb618a79b16304a8acd47b261d79e46538be25e6029f8"
+        },
+        "48": {
+          "regular": "3088f6f69b8de6116605cb6031a5b761d7edf1f50cac2f5f6e9850d1f15ce205",
+          "filled": "ff0b4b52b601e8e4098435b2d8945564072683b858a037d90dc31b2fda57f21e"
+        },
+        "64": {
+          "regular": "1ef626a6825322ae08ad27f2f69fcfaca5d9dc1520c15d34433e7989640ccf7f",
+          "filled": "cf83ba30b6f8111af2fdf88e5eeb57c6450f6cdcf61975b2ef71d136dbe9808f"
+        }
+      }
+    },
+    {
       "name": "layout-rows-two",
       "category": "Interfaces",
       "tags": [
@@ -83521,6 +83477,56 @@
         "64": {
           "regular": "fdbc5ba4da8fbeb471c420050da057ec5ae724bcb425701d6eaf736ff38a1f49",
           "filled": "80e49dde5654b0ffd02ee0d79c78d0523e9e777f2a9e2ea03c7dadf6fa1d5f20"
+        }
+      }
+    },
+    {
+      "name": "layout-sidebar-left-bottom",
+      "category": "Interfaces",
+      "tags": [
+        "split",
+        "dashboard",
+        "panes",
+        "workspace",
+        "console"
+      ],
+      "aliases": [],
+      "componentSet": "721:201422",
+      "source": {
+        "regular": "721:201429",
+        "filled": "721:201455"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/layout-sidebar-left-bottom.svg",
+        "filled": "icons/filled/layout-sidebar-left-bottom.svg"
+      },
+      "sha256": {
+        "regular": "4e162b85586dcd2e0effdef16f73cfa687bdc46ab76f348e969555c1d87c5bd3",
+        "filled": "62b167a58ba870bdb6b3161cb27e4d12cdbb9922a14bfa5298622d4d1d4140fc"
+      },
+      "sizes": {
+        "16": {
+          "regular": "eee81a71579fa132f83ea53fada60253fa16cf31dc36e46a30cdea1e12f28652",
+          "filled": "7497c829c267871c32c820ec0714f24a287ada7c0ea4201a87f3d81352fd4deb"
+        },
+        "32": {
+          "regular": "874b060a8333f95139895ce82c2f0ecfe2163f69d0531d3356e6f8a3fdfa04dc",
+          "filled": "6283ad6be6835843759c91a89b7bb2c55838e22f1b75f6483477ada811a9b0f6"
+        },
+        "48": {
+          "regular": "d1eca7e5106793b4604580722eee238585f0969efca779b59cdfe278345ac5b2",
+          "filled": "df9ea8277b1d06d12d3b07f045e9ea8129bfc49653cba0e24d7be00a4b327b11"
+        },
+        "64": {
+          "regular": "eb729b2c49a62f814c7e06bb25d81c6d49c51169700f770f86060902cc24ad75",
+          "filled": "fff64e0f00b7b5f85ccf08bb8265761ea4363fa3a87902729c49623385d549b7"
         }
       }
     },
@@ -83880,6 +83886,56 @@
         "64": {
           "regular": "e3bd9b315fe40f2245c1e61ca79f2c290dda92a813168ae3e26808eff19cc85b",
           "filled": "2ee28bfcdab0e19e7fcbaa5973c56bc34233f87bd4896bedd1fabf6579f7e3eb"
+        }
+      }
+    },
+    {
+      "name": "layout-sidebar-right-bottom",
+      "category": "Interfaces",
+      "tags": [
+        "split",
+        "dashboard",
+        "panes",
+        "workspace",
+        "console"
+      ],
+      "aliases": [],
+      "componentSet": "721:201643",
+      "source": {
+        "regular": "721:201650",
+        "filled": "721:201676"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/layout-sidebar-right-bottom.svg",
+        "filled": "icons/filled/layout-sidebar-right-bottom.svg"
+      },
+      "sha256": {
+        "regular": "a1ac7858cfa79aadaa49918f0ca512cb849531c2ae8645fc99ace3e10416176e",
+        "filled": "737e4d44ba17db96fc39d29dfcecda82e5c36b3857a6b95330bfae20103f8589"
+      },
+      "sizes": {
+        "16": {
+          "regular": "ec4c461d26cac6e9db0416898c9bf03f52fd0df535b3d9b80ada0a29f93ebe04",
+          "filled": "56c91c7732d4ad5ceedfe2967b9472c17f61aa01f65434d62918f3525439494e"
+        },
+        "32": {
+          "regular": "433c8f56a3e75efd48b5c4b782e3d441c54383352d95a5e6e382f6665ae6d675",
+          "filled": "6f2de99aa72f18437e8def7ff79ec81d7df8ff97b085fb9f59e9ff55cc83c601"
+        },
+        "48": {
+          "regular": "679d07e61ea16c1329535cb55388468710c7521ed6252502917cb2bf02ffd6cc",
+          "filled": "bfde4ab2a32e727bf06462a44937c5d26172d37c41e20615977e4d341c2f2b37"
+        },
+        "64": {
+          "regular": "b4ae3678995a195feb13c99f2067981a8ff0a73829887e338f7174275fc4397a",
+          "filled": "0ad3ae2ee9ca97477c8d4af072c589901b437e530ef1326530dac656ba6be1ae"
         }
       }
     },
@@ -105911,156 +105967,6 @@
         "64": {
           "regular": "39376ec00458ba219a50c206fa5f25c3198d811981b9351407a8ea3fe2974c16",
           "filled": "990a1ad2cc17db0323f8a5f9fd90bfcb3d525e08fe9f2c91ddfb777e18d4dcd3"
-        }
-      }
-    },
-    {
-      "name": "panels-left-bottom",
-      "category": "Interfaces",
-      "tags": [
-        "split",
-        "dashboard",
-        "panes",
-        "workspace",
-        "console"
-      ],
-      "aliases": [],
-      "componentSet": "721:201422",
-      "source": {
-        "regular": "721:201429",
-        "filled": "721:201455"
-      },
-      "keyline": {
-        "key": "Square",
-        "width": 18,
-        "height": 18,
-        "stroke": 1.25,
-        "margin": 2
-      },
-      "files": {
-        "regular": "icons/regular/panels-left-bottom.svg",
-        "filled": "icons/filled/panels-left-bottom.svg"
-      },
-      "sha256": {
-        "regular": "4e162b85586dcd2e0effdef16f73cfa687bdc46ab76f348e969555c1d87c5bd3",
-        "filled": "62b167a58ba870bdb6b3161cb27e4d12cdbb9922a14bfa5298622d4d1d4140fc"
-      },
-      "sizes": {
-        "16": {
-          "regular": "eee81a71579fa132f83ea53fada60253fa16cf31dc36e46a30cdea1e12f28652",
-          "filled": "7497c829c267871c32c820ec0714f24a287ada7c0ea4201a87f3d81352fd4deb"
-        },
-        "32": {
-          "regular": "874b060a8333f95139895ce82c2f0ecfe2163f69d0531d3356e6f8a3fdfa04dc",
-          "filled": "6283ad6be6835843759c91a89b7bb2c55838e22f1b75f6483477ada811a9b0f6"
-        },
-        "48": {
-          "regular": "d1eca7e5106793b4604580722eee238585f0969efca779b59cdfe278345ac5b2",
-          "filled": "df9ea8277b1d06d12d3b07f045e9ea8129bfc49653cba0e24d7be00a4b327b11"
-        },
-        "64": {
-          "regular": "eb729b2c49a62f814c7e06bb25d81c6d49c51169700f770f86060902cc24ad75",
-          "filled": "fff64e0f00b7b5f85ccf08bb8265761ea4363fa3a87902729c49623385d549b7"
-        }
-      }
-    },
-    {
-      "name": "panels-right-bottom",
-      "category": "Interfaces",
-      "tags": [
-        "split",
-        "dashboard",
-        "panes",
-        "workspace",
-        "console"
-      ],
-      "aliases": [],
-      "componentSet": "721:201643",
-      "source": {
-        "regular": "721:201650",
-        "filled": "721:201676"
-      },
-      "keyline": {
-        "key": "Square",
-        "width": 18,
-        "height": 18,
-        "stroke": 1.25,
-        "margin": 2
-      },
-      "files": {
-        "regular": "icons/regular/panels-right-bottom.svg",
-        "filled": "icons/filled/panels-right-bottom.svg"
-      },
-      "sha256": {
-        "regular": "a1ac7858cfa79aadaa49918f0ca512cb849531c2ae8645fc99ace3e10416176e",
-        "filled": "737e4d44ba17db96fc39d29dfcecda82e5c36b3857a6b95330bfae20103f8589"
-      },
-      "sizes": {
-        "16": {
-          "regular": "ec4c461d26cac6e9db0416898c9bf03f52fd0df535b3d9b80ada0a29f93ebe04",
-          "filled": "56c91c7732d4ad5ceedfe2967b9472c17f61aa01f65434d62918f3525439494e"
-        },
-        "32": {
-          "regular": "433c8f56a3e75efd48b5c4b782e3d441c54383352d95a5e6e382f6665ae6d675",
-          "filled": "6f2de99aa72f18437e8def7ff79ec81d7df8ff97b085fb9f59e9ff55cc83c601"
-        },
-        "48": {
-          "regular": "679d07e61ea16c1329535cb55388468710c7521ed6252502917cb2bf02ffd6cc",
-          "filled": "bfde4ab2a32e727bf06462a44937c5d26172d37c41e20615977e4d341c2f2b37"
-        },
-        "64": {
-          "regular": "b4ae3678995a195feb13c99f2067981a8ff0a73829887e338f7174275fc4397a",
-          "filled": "0ad3ae2ee9ca97477c8d4af072c589901b437e530ef1326530dac656ba6be1ae"
-        }
-      }
-    },
-    {
-      "name": "panels-top-bottom",
-      "category": "Interfaces",
-      "tags": [
-        "split",
-        "dashboard",
-        "panes",
-        "header",
-        "footer"
-      ],
-      "aliases": [],
-      "componentSet": "721:201864",
-      "source": {
-        "regular": "721:201871",
-        "filled": "721:201897"
-      },
-      "keyline": {
-        "key": "Square",
-        "width": 18,
-        "height": 18,
-        "stroke": 1.25,
-        "margin": 2
-      },
-      "files": {
-        "regular": "icons/regular/panels-top-bottom.svg",
-        "filled": "icons/filled/panels-top-bottom.svg"
-      },
-      "sha256": {
-        "regular": "ce07c2e1a5fc0b44becb66f07d65e8b5714c2cb20c0a5255d2bb95c89ea24bed",
-        "filled": "721bdd8bcb6a5a9a5c672f520e42593d8b5a31d23a16389cd8350571f3ea75f4"
-      },
-      "sizes": {
-        "16": {
-          "regular": "4fa7982c71a8d144c28f2153052d0eef73747b978f1201b5873d26e54b406461",
-          "filled": "b3007c9ef8cd3d7b8e35a675fb12ba7458fe65ba0aedacd1839a592c25d37207"
-        },
-        "32": {
-          "regular": "3657b78cd5ce041aca0a11248b53365965f8e65bc40c0289dde6eb259c8209ed",
-          "filled": "1b4b2758af3110d67f2bb618a79b16304a8acd47b261d79e46538be25e6029f8"
-        },
-        "48": {
-          "regular": "3088f6f69b8de6116605cb6031a5b761d7edf1f50cac2f5f6e9850d1f15ce205",
-          "filled": "ff0b4b52b601e8e4098435b2d8945564072683b858a037d90dc31b2fda57f21e"
-        },
-        "64": {
-          "regular": "1ef626a6825322ae08ad27f2f69fcfaca5d9dc1520c15d34433e7989640ccf7f",
-          "filled": "cf83ba30b6f8111af2fdf88e5eeb57c6450f6cdcf61975b2ef71d136dbe9808f"
         }
       }
     },
