@@ -128,6 +128,18 @@ export paths that `pack:release` needs. To stop that build from being published:
    (`REACT_PACKAGE_VERSION`), changelog and docs. Merge that PR only after
    steps 6 and 7 show the new version as latest. Package code snippets on the site
    and in its MCP server must only import Regular and Filled.
+9. **Update the READMEs and the GitHub release. Every version needs both.**
+   - In the release PR, read `README.md` from top to bottom, not only the
+     `<!-- fact:… -->` markers: modifier and composition counts, style and size
+     lists, package table and links. Do the same for the package READMEs.
+   - Prepare the organization profile (`fos-icons/.github`,
+     `profile/README.md`) in its own PR with
+     `node scripts/public-pages.mjs --write --profile <path>`, and check its
+     package table. Merge it after steps 6 and 7.
+   - Draft the GitHub release `v<version>` from the changelog: what changed,
+     what was removed or renamed, and how to upgrade. Publish it from the
+     tested `main` commit, which also creates the tag SwiftUI installs from.
+   - Finish with `npm run public:check -- --online`.
 
 ## Releasing Kotlin Compose
 
