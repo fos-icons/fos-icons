@@ -19,12 +19,16 @@ on:
       - 'LICENSE'
       - '.github/workflows/validate-kotlin.yml'
 
+concurrency:
+  group: kotlin-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
 permissions:
   contents: read
 
 jobs:
   desktop:
-    runs-on: macos-15
+    runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
@@ -50,13 +54,30 @@ jobs:
         working-directory: packages/kotlin
         env:
           FOS_KOTLIN_AUDIT_DIR: ${{ runner.temp }}/fos-compose-audit
-        run: ./gradlew -PdesktopOnly=true desktopTest --console=plain
+        run: xvfb-run -a ./gradlew -PdesktopOnly=true desktopTest --console=plain
       - name: Build local Maven artifacts
         working-directory: packages/kotlin
         run: ./gradlew -PdesktopOnly=true publishAllPublicationsToLocalBuildRepository --console=plain
       - name: Audit the staged publications
         run: python3 packages/kotlin/tool/check-publication.py --version "$(sed -n 's/^version = "\(.*\)"/\1/p' packages/kotlin/build.gradle.kts)"
-  android-ios:
+  android:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Use the runner's Android SDK
+        run: |
+          export PATH="$ANDROID_HOME/cmdline-tools/latest/bin:$PATH"
+          sdkmanager 'platforms;android-36' 'build-tools;36.0.0'
+      - name: Build Android library
+        working-directory: packages/kotlin
+        run: ./gradlew assembleRelease --console=plain
+  ios:
     runs-on: macos-15
     timeout-minutes: 30
     steps:
@@ -70,10 +91,11 @@ jobs:
         run: |
           export PATH="$ANDROID_HOME/cmdline-tools/latest/bin:$PATH"
           sdkmanager 'platforms;android-36' 'build-tools;36.0.0'
-      - name: Build Android and iOS libraries
+      - name: Build iOS libraries
         working-directory: packages/kotlin
-        run: ./gradlew assembleRelease compileKotlinIosSimulatorArm64 compileKotlinIosArm64 --console=plain
-      - name: Build and audit local Maven publications
+        run: ./gradlew compileKotlinIosSimulatorArm64 compileKotlinIosArm64 compileKotlinIosX64 --console=plain
+      # Stage the complete multiplatform publication on macOS, where all targets are available.
+      - name: Stage complete multiplatform Maven publications
         working-directory: packages/kotlin
         run: ./gradlew publishAllPublicationsToLocalBuildRepository --console=plain
       - name: Audit the staged publications
