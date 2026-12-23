@@ -678,6 +678,30 @@
       "aliases": []
     },
     {
+      "name": "ampersand",
+      "category": "Characters",
+      "tags": [
+        "and",
+        "conjunction",
+        "sign",
+        "typography",
+        "punctuation"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "ampersands",
+      "category": "Characters",
+      "tags": [
+        "and",
+        "logical",
+        "operator",
+        "conjunction",
+        "code"
+      ],
+      "aliases": []
+    },
+    {
       "name": "anchor",
       "category": "Transport & Buildings",
       "tags": [
@@ -3425,6 +3449,18 @@
       "aliases": []
     },
     {
+      "name": "asterism",
+      "category": "Characters",
+      "tags": [
+        "dinkus",
+        "section break",
+        "stars",
+        "typography",
+        "divider"
+      ],
+      "aliases": []
+    },
+    {
       "name": "at-sign",
       "category": "Communication",
       "tags": [
@@ -4773,6 +4809,18 @@
       "aliases": []
     },
     {
+      "name": "braces-sigma",
+      "category": "Characters",
+      "tags": [
+        "formula",
+        "sum",
+        "math",
+        "code",
+        "function"
+      ],
+      "aliases": []
+    },
+    {
       "name": "brackets",
       "category": "Interfaces",
       "tags": [
@@ -6059,6 +6107,18 @@
       "aliases": []
     },
     {
+      "name": "case-lower",
+      "category": "Characters",
+      "tags": [
+        "lowercase",
+        "text",
+        "typography",
+        "small letters",
+        "transform"
+      ],
+      "aliases": []
+    },
+    {
       "name": "case-sensitive",
       "category": "Workspace",
       "tags": [
@@ -6068,6 +6128,18 @@
         "match case",
         "text",
         "aa"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "case-upper",
+      "category": "Characters",
+      "tags": [
+        "uppercase",
+        "capitals",
+        "text",
+        "typography",
+        "transform"
       ],
       "aliases": []
     },
@@ -8578,6 +8650,18 @@
       "aliases": []
     },
     {
+      "name": "copyleft",
+      "category": "Characters",
+      "tags": [
+        "license",
+        "open source",
+        "rights",
+        "reverse copyright",
+        "legal"
+      ],
+      "aliases": []
+    },
+    {
       "name": "copyright",
       "category": "Professions",
       "tags": [
@@ -8629,6 +8713,18 @@
         "building site",
         "hoist",
         "heavy machinery"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "creative-commons",
+      "category": "Characters",
+      "tags": [
+        "license",
+        "cc",
+        "attribution",
+        "open content",
+        "legal"
       ],
       "aliases": []
     },
@@ -9931,6 +10027,30 @@
       "aliases": []
     },
     {
+      "name": "divide-circle",
+      "category": "Characters",
+      "tags": [
+        "division",
+        "math",
+        "operator",
+        "calculate",
+        "quotient"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "divide-square",
+      "category": "Characters",
+      "tags": [
+        "division",
+        "math",
+        "operator",
+        "calculate",
+        "quotient"
+      ],
+      "aliases": []
+    },
+    {
       "name": "divider",
       "category": "Interfaces",
       "tags": [
@@ -10008,6 +10128,18 @@
       "aliases": [
         "interface/door"
       ]
+    },
+    {
+      "name": "dot-square",
+      "category": "Characters",
+      "tags": [
+        "point",
+        "bullet",
+        "center",
+        "marker",
+        "period"
+      ],
+      "aliases": []
     },
     {
       "name": "dotpoints",
@@ -10527,6 +10659,30 @@
       "aliases": []
     },
     {
+      "name": "equal-approximately",
+      "category": "Characters",
+      "tags": [
+        "about",
+        "roughly",
+        "math",
+        "estimate",
+        "almost"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "equal-approximately-not",
+      "category": "Characters",
+      "tags": [
+        "math",
+        "unequal",
+        "estimate",
+        "operator",
+        "differs"
+      ],
+      "aliases": []
+    },
+    {
       "name": "equal-circle",
       "category": "Characters",
       "tags": [
@@ -10549,6 +10705,18 @@
         "operator",
         "different",
         "not equals"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "equal-square",
+      "category": "Characters",
+      "tags": [
+        "math",
+        "same",
+        "operator",
+        "calculate",
+        "result"
       ],
       "aliases": []
     },
@@ -10576,6 +10744,18 @@
         "earthmover",
         "backhoe",
         "dig"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "exclamation-mark",
+      "category": "Characters",
+      "tags": [
+        "alert",
+        "important",
+        "attention",
+        "warning",
+        "punctuation"
       ],
       "aliases": []
     },
@@ -12557,6 +12737,18 @@
         "spreadsheet",
         "calculation",
         "equation"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "function-square",
+      "category": "Characters",
+      "tags": [
+        "formula",
+        "math",
+        "fx",
+        "spreadsheet",
+        "calculate"
       ],
       "aliases": []
     },
@@ -16598,6 +16790,690 @@
       "aliases": []
     },
     {
+      "name": "letter-a",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "typography",
+        "monogram"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-a-circle",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "round badge",
+        "avatar"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-a-square",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "tile",
+        "key cap"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-b",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "typography",
+        "monogram"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-b-circle",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "round badge",
+        "avatar"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-b-square",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "tile",
+        "key cap"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-c",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "typography",
+        "monogram"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-c-circle",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "round badge",
+        "avatar"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-c-square",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "tile",
+        "key cap"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-d",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "typography",
+        "monogram"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-d-circle",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "round badge",
+        "avatar"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-d-square",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "tile",
+        "key cap"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-e",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "typography",
+        "monogram"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-e-circle",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "round badge",
+        "avatar"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-e-square",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "tile",
+        "key cap"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-f",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "typography",
+        "monogram"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-f-circle",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "round badge",
+        "avatar"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-f-square",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "tile",
+        "key cap"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-g",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "typography",
+        "monogram"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-g-circle",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "round badge",
+        "avatar"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-g-square",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "tile",
+        "key cap"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-h",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "typography",
+        "monogram"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-h-circle",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "round badge",
+        "avatar"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-h-square",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "tile",
+        "key cap"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-i",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "typography",
+        "monogram"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-i-circle",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "round badge",
+        "avatar"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-i-square",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "tile",
+        "key cap"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-j",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "typography",
+        "monogram"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-j-circle",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "round badge",
+        "avatar"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-j-square",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "tile",
+        "key cap"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-k",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "typography",
+        "monogram"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-k-circle",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "round badge",
+        "avatar"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-k-square",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "tile",
+        "key cap"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-l",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "typography",
+        "monogram"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-l-circle",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "round badge",
+        "avatar"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-l-square",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "tile",
+        "key cap"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-m",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "typography",
+        "monogram"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-m-circle",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "round badge",
+        "avatar"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-m-square",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "tile",
+        "key cap"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-n",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "typography",
+        "monogram"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-n-circle",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "round badge",
+        "avatar"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-n-square",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "tile",
+        "key cap"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-o",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "typography",
+        "monogram"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-o-circle",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "round badge",
+        "avatar"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-o-square",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "tile",
+        "key cap"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-p",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "typography",
+        "monogram"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-p-circle",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "round badge",
+        "avatar"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-p-square",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "tile",
+        "key cap"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-q",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "typography",
+        "monogram"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-q-circle",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "round badge",
+        "avatar"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-q-square",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "tile",
+        "key cap"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-r",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "typography",
+        "monogram"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-r-circle",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "round badge",
+        "avatar"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-r-square",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "tile",
+        "key cap"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-s",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "typography",
+        "monogram"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-s-circle",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "round badge",
+        "avatar"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-s-square",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "tile",
+        "key cap"
+      ],
+      "aliases": []
+    },
+    {
       "name": "letter-spacing",
       "category": "Workspace",
       "tags": [
@@ -16608,6 +17484,258 @@
         "text",
         "font",
         "horizontal"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-t",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "typography",
+        "monogram"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-t-circle",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "round badge",
+        "avatar"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-t-square",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "tile",
+        "key cap"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-u",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "typography",
+        "monogram"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-u-circle",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "round badge",
+        "avatar"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-u-square",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "tile",
+        "key cap"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-v",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "typography",
+        "monogram"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-v-circle",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "round badge",
+        "avatar"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-v-square",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "tile",
+        "key cap"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-w",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "typography",
+        "monogram"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-w-circle",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "round badge",
+        "avatar"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-w-square",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "tile",
+        "key cap"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-x",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "typography",
+        "monogram"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-x-circle",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "round badge",
+        "avatar"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-x-square",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "tile",
+        "key cap"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-y",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "typography",
+        "monogram"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-y-circle",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "round badge",
+        "avatar"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-y-square",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "tile",
+        "key cap"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-z",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "typography",
+        "monogram"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-z-circle",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "round badge",
+        "avatar"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "letter-z-square",
+      "category": "Characters",
+      "tags": [
+        "alphabet",
+        "initial",
+        "glyph",
+        "tile",
+        "key cap"
       ],
       "aliases": []
     },
@@ -16882,6 +18010,18 @@
         "ring",
         "float",
         "lifebelt"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "ligature",
+      "category": "Characters",
+      "tags": [
+        "typography",
+        "font",
+        "glyph",
+        "joined letters",
+        "fi"
       ],
       "aliases": []
     },
@@ -19492,6 +20632,18 @@
       "aliases": []
     },
     {
+      "name": "numbers",
+      "category": "Characters",
+      "tags": [
+        "digits",
+        "123",
+        "count",
+        "numeric",
+        "figures"
+      ],
+      "aliases": []
+    },
+    {
       "name": "octagon",
       "category": "Shapes",
       "tags": [
@@ -19542,6 +20694,18 @@
         "ocean",
         "marine",
         "cephalopod"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "option",
+      "category": "Characters",
+      "tags": [
+        "alt",
+        "modifier key",
+        "keyboard",
+        "mac",
+        "shortcut"
       ],
       "aliases": []
     },
@@ -19856,6 +21020,18 @@
         "skewed",
         "four sided",
         "polygon"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "parentheses",
+      "category": "Characters",
+      "tags": [
+        "brackets",
+        "group",
+        "math",
+        "code",
+        "round brackets"
       ],
       "aliases": []
     },
@@ -21383,6 +22559,18 @@
       "aliases": []
     },
     {
+      "name": "radical",
+      "category": "Characters",
+      "tags": [
+        "square root",
+        "math",
+        "root",
+        "formula",
+        "operator"
+      ],
+      "aliases": []
+    },
+    {
       "name": "radio-button",
       "category": "Interfaces",
       "tags": [
@@ -21638,6 +22826,18 @@
         "cold",
         "freezer",
         "groceries"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "regex",
+      "category": "Characters",
+      "tags": [
+        "pattern",
+        "search",
+        "code",
+        "match",
+        "expression"
       ],
       "aliases": []
     },
@@ -22524,6 +23724,18 @@
       "aliases": [
         "interface/search-window"
       ]
+    },
+    {
+      "name": "section",
+      "category": "Characters",
+      "tags": [
+        "legal",
+        "paragraph",
+        "law",
+        "clause",
+        "sign"
+      ],
+      "aliases": []
     },
     {
       "name": "sector",
@@ -24404,6 +25616,18 @@
       "aliases": []
     },
     {
+      "name": "square-radical",
+      "category": "Characters",
+      "tags": [
+        "square root",
+        "math",
+        "formula",
+        "root",
+        "operator"
+      ],
+      "aliases": []
+    },
+    {
       "name": "square-round-corner",
       "category": "Shapes",
       "tags": [
@@ -25443,6 +26667,66 @@
         "coupon",
         "promo",
         "markdown"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "tally-1",
+      "category": "Characters",
+      "tags": [
+        "count",
+        "mark",
+        "score",
+        "one",
+        "tally marks"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "tally-2",
+      "category": "Characters",
+      "tags": [
+        "count",
+        "mark",
+        "score",
+        "two",
+        "tally marks"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "tally-3",
+      "category": "Characters",
+      "tags": [
+        "count",
+        "mark",
+        "score",
+        "three",
+        "tally marks"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "tally-4",
+      "category": "Characters",
+      "tags": [
+        "count",
+        "mark",
+        "score",
+        "four",
+        "tally marks"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "tally-5",
+      "category": "Characters",
+      "tags": [
+        "count",
+        "mark",
+        "score",
+        "five",
+        "tally marks"
       ],
       "aliases": []
     },
@@ -27803,6 +29087,18 @@
       "aliases": []
     },
     {
+      "name": "whole-word",
+      "category": "Characters",
+      "tags": [
+        "match",
+        "search",
+        "find",
+        "text",
+        "exact"
+      ],
+      "aliases": []
+    },
+    {
       "name": "wifi",
       "category": "Media & devices",
       "tags": [
@@ -27930,6 +29226,18 @@
         "remove",
         "fail",
         "wrong"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "x-line-top",
+      "category": "Characters",
+      "tags": [
+        "math",
+        "mean",
+        "average",
+        "statistics",
+        "x bar"
       ],
       "aliases": []
     },
@@ -28153,7 +29461,7 @@
     },
     {
       "name": "Characters",
-      "count": 134
+      "count": 243
     },
     {
       "name": "Communication",
