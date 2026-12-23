@@ -22,7 +22,7 @@ consistently, from design to code. Icon count is not the success metric.
 | Duocolor | Regular with a second color on the meaningful detail | Pro |
 | Duotone | A tinted body under dark details | Pro |
 | Shaded | A sketched line with diagonal hatching | Advanced |
-| Animated | CSS-only motion for <!-- fact:animated -->2,601<!-- /fact --> Regular icons, in `icons/animated` | MIT, not in the packages |
+| Animated | CSS-only motion for <!-- fact:animated -->2,607<!-- /fact --> Regular icons, in `icons/animated` | MIT, not in the packages |
 
 Duocolor, Duotone and Shaded are paid styles kept in a private repository.
 Releases before December 3, 2026 included Duocolor and Duotone under MIT,
