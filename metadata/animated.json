@@ -8105,7 +8105,7 @@
     "door-open": {
       "split": true,
       "motions": [
-        {"type":"keyframes","parts":[3,4],"dur":2,"frames":{"0%,8%,63%,100%":"transform:none","28%,42%":"transform:rotate(-6deg)"},"origin":[6,12]}
+        {"type":"keyframes","parts":[2,3],"dur":2,"frames":{"0%,8%,63%,100%":"transform:none","28%,42%":"transform:scaleX(.86)"},"origin":[5.625,12]}
       ]
     },
     "door-stairwell": {
