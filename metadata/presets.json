@@ -2550,6 +2550,1028 @@
         "filled": "49:49262"
       },
       "componentSet": "45:42207"
+    },
+    {
+      "name": "bell-check",
+      "base": "bell",
+      "modifier": "check",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:387919",
+      "source": {
+        "regular": "723:387926",
+        "filled": "723:387952",
+        "duocolor": "723:387968",
+        "duotone": "723:388006"
+      }
+    },
+    {
+      "name": "book-add",
+      "base": "book-closed",
+      "modifier": "add",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:388250",
+      "source": {
+        "regular": "723:388257",
+        "filled": "723:388283",
+        "duocolor": "723:388299",
+        "duotone": "723:388337"
+      }
+    },
+    {
+      "name": "book-check",
+      "base": "book-closed",
+      "modifier": "check",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:388591",
+      "source": {
+        "regular": "723:388598",
+        "filled": "723:388624",
+        "duocolor": "723:388640",
+        "duotone": "723:388678"
+      }
+    },
+    {
+      "name": "book-copy",
+      "base": "book-closed",
+      "modifier": "copy",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:388932",
+      "source": {
+        "regular": "723:388939",
+        "filled": "723:388965",
+        "duocolor": "723:388981",
+        "duotone": "723:389019"
+      }
+    },
+    {
+      "name": "book-download",
+      "base": "book-closed",
+      "modifier": "download",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:389233",
+      "source": {
+        "regular": "723:389240",
+        "filled": "723:389266",
+        "duocolor": "723:389282",
+        "duotone": "723:389320"
+      }
+    },
+    {
+      "name": "book-key",
+      "base": "book-closed",
+      "modifier": "key",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:389494",
+      "source": {
+        "regular": "723:389501",
+        "filled": "723:389527",
+        "duocolor": "723:389543",
+        "duotone": "723:389581"
+      }
+    },
+    {
+      "name": "book-lock",
+      "base": "book-closed",
+      "modifier": "lock",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:389834",
+      "source": {
+        "regular": "723:389841",
+        "filled": "723:389867",
+        "duocolor": "723:389883",
+        "duotone": "723:389921"
+      }
+    },
+    {
+      "name": "book-minus",
+      "base": "book-closed",
+      "modifier": "remove",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:390095",
+      "source": {
+        "regular": "723:390102",
+        "filled": "723:390128",
+        "duocolor": "723:390144",
+        "duotone": "723:390182"
+      }
+    },
+    {
+      "name": "book-remove",
+      "base": "book-closed",
+      "modifier": "delete",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:390436",
+      "source": {
+        "regular": "723:390443",
+        "filled": "723:390469",
+        "duocolor": "723:390485",
+        "duotone": "723:390523"
+      }
+    },
+    {
+      "name": "book-search",
+      "base": "book-closed",
+      "modifier": "search",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:390777",
+      "source": {
+        "regular": "723:390784",
+        "filled": "723:390810",
+        "duocolor": "723:390826",
+        "duotone": "723:390864"
+      }
+    },
+    {
+      "name": "book-upload",
+      "base": "book-closed",
+      "modifier": "upload",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:391038",
+      "source": {
+        "regular": "723:391045",
+        "filled": "723:391071",
+        "duocolor": "723:391087",
+        "duotone": "723:391125"
+      }
+    },
+    {
+      "name": "book-user",
+      "base": "book-closed",
+      "modifier": "user",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:391299",
+      "source": {
+        "regular": "723:391306",
+        "filled": "723:391332",
+        "duocolor": "723:391348",
+        "duotone": "723:391386"
+      }
+    },
+    {
+      "name": "book-warning",
+      "base": "book-closed",
+      "modifier": "warning",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:391580",
+      "source": {
+        "regular": "723:391587",
+        "filled": "723:391613",
+        "duocolor": "723:391629",
+        "duotone": "723:391667"
+      }
+    },
+    {
+      "name": "calendar-refresh",
+      "base": "calendar",
+      "modifier": "refresh",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:391941",
+      "source": {
+        "regular": "723:391948",
+        "filled": "723:391974",
+        "duocolor": "723:391990",
+        "duotone": "723:392028"
+      }
+    },
+    {
+      "name": "calendar-search",
+      "base": "calendar",
+      "modifier": "search",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:392207",
+      "source": {
+        "regular": "723:392214",
+        "filled": "723:392240",
+        "duocolor": "723:392256",
+        "duotone": "723:392294"
+      }
+    },
+    {
+      "name": "cloud-check",
+      "base": "cloud",
+      "modifier": "check",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:392473",
+      "source": {
+        "regular": "723:392480",
+        "filled": "723:392506",
+        "duocolor": "723:392522",
+        "duotone": "723:392560"
+      }
+    },
+    {
+      "name": "copy-check",
+      "base": "copy",
+      "modifier": "check",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:392794",
+      "source": {
+        "regular": "723:392801",
+        "filled": "723:392827",
+        "duocolor": "723:392843",
+        "duotone": "723:392881"
+      }
+    },
+    {
+      "name": "database-search",
+      "base": "database",
+      "modifier": "search",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:393130",
+      "source": {
+        "regular": "723:393137",
+        "filled": "723:393163",
+        "duocolor": "723:393179",
+        "duotone": "723:393217"
+      }
+    },
+    {
+      "name": "door-lock",
+      "base": "door",
+      "modifier": "lock",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:393386",
+      "source": {
+        "regular": "723:393393",
+        "filled": "723:393419",
+        "duocolor": "723:393435",
+        "duotone": "723:393473"
+      }
+    },
+    {
+      "name": "door-settings",
+      "base": "door",
+      "modifier": "settings",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:393647",
+      "source": {
+        "regular": "723:393654",
+        "filled": "723:393680",
+        "duocolor": "723:393696",
+        "duotone": "723:393734"
+      }
+    },
+    {
+      "name": "face-smile-add",
+      "base": "face-smile",
+      "modifier": "add",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:393908",
+      "source": {
+        "regular": "723:393915",
+        "filled": "723:393941",
+        "duocolor": "723:393957",
+        "duotone": "723:393995"
+      }
+    },
+    {
+      "name": "file-import",
+      "base": "file",
+      "modifier": "arrow-right",
+      "position": "bottom-left",
+      "fit": null,
+      "componentSet": "723:394525",
+      "source": {
+        "regular": "723:394532",
+        "filled": "723:394558",
+        "duocolor": "723:394574",
+        "duotone": "723:394612"
+      }
+    },
+    {
+      "name": "file-key",
+      "base": "file",
+      "modifier": "key",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:394856",
+      "source": {
+        "regular": "723:394863",
+        "filled": "723:394889",
+        "duocolor": "723:394905",
+        "duotone": "723:394943"
+      }
+    },
+    {
+      "name": "file-link",
+      "base": "file",
+      "modifier": "link",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:395186",
+      "source": {
+        "regular": "723:395193",
+        "filled": "723:395219",
+        "duocolor": "723:395235",
+        "duotone": "723:395273"
+      }
+    },
+    {
+      "name": "file-star",
+      "base": "file",
+      "modifier": "star",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:395517",
+      "source": {
+        "regular": "723:395524",
+        "filled": "723:395550",
+        "duocolor": "723:395566",
+        "duotone": "723:395604"
+      }
+    },
+    {
+      "name": "file-upload",
+      "base": "file",
+      "modifier": "upload",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:395768",
+      "source": {
+        "regular": "723:395775",
+        "filled": "723:395801",
+        "duocolor": "723:395817",
+        "duotone": "723:395855"
+      }
+    },
+    {
+      "name": "file-user",
+      "base": "file",
+      "modifier": "user",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:396019",
+      "source": {
+        "regular": "723:396026",
+        "filled": "723:396052",
+        "duocolor": "723:396068",
+        "duotone": "723:396106"
+      }
+    },
+    {
+      "name": "folder-link",
+      "base": "folder",
+      "modifier": "link",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:396290",
+      "source": {
+        "regular": "723:396297",
+        "filled": "723:396323",
+        "duocolor": "723:396339",
+        "duotone": "723:396377"
+      }
+    },
+    {
+      "name": "folder-refresh",
+      "base": "folder",
+      "modifier": "refresh",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:396606",
+      "source": {
+        "regular": "723:396613",
+        "filled": "723:396639",
+        "duocolor": "723:396655",
+        "duotone": "723:396693"
+      }
+    },
+    {
+      "name": "folder-settings",
+      "base": "folder",
+      "modifier": "settings",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:396842",
+      "source": {
+        "regular": "723:396849",
+        "filled": "723:396875",
+        "duocolor": "723:396891",
+        "duotone": "723:396929"
+      }
+    },
+    {
+      "name": "folder-star",
+      "base": "folder",
+      "modifier": "star",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:397078",
+      "source": {
+        "regular": "723:397085",
+        "filled": "723:397111",
+        "duocolor": "723:397127",
+        "duotone": "723:397165"
+      }
+    },
+    {
+      "name": "folder-upload",
+      "base": "folder",
+      "modifier": "upload",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:397314",
+      "source": {
+        "regular": "723:397321",
+        "filled": "723:397347",
+        "duocolor": "723:397363",
+        "duotone": "723:397401"
+      }
+    },
+    {
+      "name": "folder-user",
+      "base": "folder",
+      "modifier": "user",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:397550",
+      "source": {
+        "regular": "723:397557",
+        "filled": "723:397583",
+        "duocolor": "723:397599",
+        "duotone": "723:397637"
+      }
+    },
+    {
+      "name": "globe-block",
+      "base": "globe",
+      "modifier": "block",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:397806",
+      "source": {
+        "regular": "723:397813",
+        "filled": "723:397839",
+        "duocolor": "723:397855",
+        "duotone": "723:397893"
+      }
+    },
+    {
+      "name": "globe-lock",
+      "base": "globe",
+      "modifier": "lock",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:398252",
+      "source": {
+        "regular": "723:398259",
+        "filled": "723:398285",
+        "duocolor": "723:398301",
+        "duotone": "723:398339"
+      }
+    },
+    {
+      "name": "hard-drive-download",
+      "base": "hard-drive",
+      "modifier": "download",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:398578",
+      "source": {
+        "regular": "723:398585",
+        "filled": "723:398611",
+        "duocolor": "723:398627",
+        "duotone": "723:398665"
+      }
+    },
+    {
+      "name": "hard-drive-upload",
+      "base": "hard-drive",
+      "modifier": "upload",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:398869",
+      "source": {
+        "regular": "723:398876",
+        "filled": "723:398902",
+        "duocolor": "723:398918",
+        "duotone": "723:398956"
+      }
+    },
+    {
+      "name": "heart-add",
+      "base": "heart",
+      "modifier": "add",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:399160",
+      "source": {
+        "regular": "723:399167",
+        "filled": "723:399193",
+        "duocolor": "723:399209",
+        "duotone": "723:399247"
+      }
+    },
+    {
+      "name": "home-add",
+      "base": "home",
+      "modifier": "add",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:399476",
+      "source": {
+        "regular": "723:399483",
+        "filled": "723:399509",
+        "duocolor": "723:399525",
+        "duotone": "723:399563"
+      }
+    },
+    {
+      "name": "home-settings",
+      "base": "home",
+      "modifier": "settings",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:399797",
+      "source": {
+        "regular": "723:399804",
+        "filled": "723:399830",
+        "duocolor": "723:399846",
+        "duotone": "723:399884"
+      }
+    },
+    {
+      "name": "image-star",
+      "base": "image",
+      "modifier": "star",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:400038",
+      "source": {
+        "regular": "723:400045",
+        "filled": "723:400071",
+        "duocolor": "723:400087",
+        "duotone": "723:400125"
+      }
+    },
+    {
+      "name": "image-warning",
+      "base": "image",
+      "modifier": "warning",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:400309",
+      "source": {
+        "regular": "723:400316",
+        "filled": "723:400342",
+        "duocolor": "723:400358",
+        "duotone": "723:400396"
+      }
+    },
+    {
+      "name": "kanban-add",
+      "base": "kanban",
+      "modifier": "add",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:400680",
+      "source": {
+        "regular": "723:400687",
+        "filled": "723:400713",
+        "duocolor": "723:400729",
+        "duotone": "723:400767"
+      }
+    },
+    {
+      "name": "laptop-check",
+      "base": "laptop",
+      "modifier": "check",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:401046",
+      "source": {
+        "regular": "723:401053",
+        "filled": "723:401079",
+        "duocolor": "723:401095",
+        "duotone": "723:401133"
+      }
+    },
+    {
+      "name": "laptop-remove",
+      "base": "laptop",
+      "modifier": "delete",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:401387",
+      "source": {
+        "regular": "723:401394",
+        "filled": "723:401420",
+        "duocolor": "723:401436",
+        "duotone": "723:401474"
+      }
+    },
+    {
+      "name": "mail-add",
+      "base": "mail",
+      "modifier": "add",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:401728",
+      "source": {
+        "regular": "723:401735",
+        "filled": "723:401761",
+        "duocolor": "723:401777",
+        "duotone": "723:401815"
+      }
+    },
+    {
+      "name": "mail-check",
+      "base": "mail",
+      "modifier": "check",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:402064",
+      "source": {
+        "regular": "723:402071",
+        "filled": "723:402097",
+        "duocolor": "723:402113",
+        "duotone": "723:402151"
+      }
+    },
+    {
+      "name": "mail-dot",
+      "base": "mail",
+      "modifier": "dot",
+      "position": "top-right",
+      "fit": null,
+      "componentSet": "723:402400",
+      "source": {
+        "regular": "723:402407",
+        "filled": "723:402433",
+        "duocolor": "723:402449",
+        "duotone": "723:402487"
+      }
+    },
+    {
+      "name": "mail-star",
+      "base": "mail",
+      "modifier": "star",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:402656",
+      "source": {
+        "regular": "723:402663",
+        "filled": "723:402689",
+        "duocolor": "723:402705",
+        "duotone": "723:402743"
+      }
+    },
+    {
+      "name": "marker-pin-edit",
+      "base": "marker-pin",
+      "modifier": "edit",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:402907",
+      "source": {
+        "regular": "723:402914",
+        "filled": "723:402940",
+        "duocolor": "723:402956",
+        "duotone": "723:402994"
+      }
+    },
+    {
+      "name": "marker-pin-home",
+      "base": "marker-pin",
+      "modifier": "home",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:403163",
+      "source": {
+        "regular": "723:403170",
+        "filled": "723:403196",
+        "duocolor": "723:403212",
+        "duotone": "723:403250"
+      }
+    },
+    {
+      "name": "marker-pin-search",
+      "base": "marker-pin",
+      "modifier": "search",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:403419",
+      "source": {
+        "regular": "723:403426",
+        "filled": "723:403452",
+        "duocolor": "723:403468",
+        "duotone": "723:403506"
+      }
+    },
+    {
+      "name": "message-square-forward",
+      "base": "message-square",
+      "modifier": "forward",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:403675",
+      "source": {
+        "regular": "723:403682",
+        "filled": "723:403708",
+        "duocolor": "723:403724",
+        "duotone": "723:403762"
+      }
+    },
+    {
+      "name": "message-square-star",
+      "base": "message-square",
+      "modifier": "star",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:403991",
+      "source": {
+        "regular": "723:403998",
+        "filled": "723:404024",
+        "duocolor": "723:404040",
+        "duotone": "723:404078"
+      }
+    },
+    {
+      "name": "mobile-phone-user",
+      "base": "mobile-phone",
+      "modifier": "user",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:404227",
+      "source": {
+        "regular": "723:404234",
+        "filled": "723:404260",
+        "duocolor": "723:404276",
+        "duotone": "723:404314"
+      }
+    },
+    {
+      "name": "monitor-check",
+      "base": "monitor",
+      "modifier": "check",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:404518",
+      "source": {
+        "regular": "723:404525",
+        "filled": "723:404551",
+        "duocolor": "723:404567",
+        "duotone": "723:404605"
+      }
+    },
+    {
+      "name": "note-add",
+      "base": "note",
+      "modifier": "add",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:404859",
+      "source": {
+        "regular": "723:404866",
+        "filled": "723:404892",
+        "duocolor": "723:404908",
+        "duotone": "723:404946"
+      }
+    },
+    {
+      "name": "note-check",
+      "base": "note",
+      "modifier": "check",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:405195",
+      "source": {
+        "regular": "723:405202",
+        "filled": "723:405228",
+        "duocolor": "723:405244",
+        "duotone": "723:405282"
+      }
+    },
+    {
+      "name": "note-minus",
+      "base": "note",
+      "modifier": "remove",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:405531",
+      "source": {
+        "regular": "723:405538",
+        "filled": "723:405564",
+        "duocolor": "723:405580",
+        "duotone": "723:405618"
+      }
+    },
+    {
+      "name": "note-remove",
+      "base": "note",
+      "modifier": "delete",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:405867",
+      "source": {
+        "regular": "723:405874",
+        "filled": "723:405900",
+        "duocolor": "723:405916",
+        "duotone": "723:405954"
+      }
+    },
+    {
+      "name": "package-question",
+      "base": "package",
+      "modifier": "question",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:406203",
+      "source": {
+        "regular": "723:406210",
+        "filled": "723:406236",
+        "duocolor": "723:406252",
+        "duotone": "723:406290"
+      }
+    },
+    {
+      "name": "package-reply",
+      "base": "package",
+      "modifier": "reply",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:406514",
+      "source": {
+        "regular": "723:406521",
+        "filled": "723:406547",
+        "duocolor": "723:406563",
+        "duotone": "723:406601"
+      }
+    },
+    {
+      "name": "phone-forward",
+      "base": "phone",
+      "modifier": "forward",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:406865",
+      "source": {
+        "regular": "723:406872",
+        "filled": "723:406898",
+        "duocolor": "723:406914",
+        "duotone": "723:406952"
+      }
+    },
+    {
+      "name": "rotate-counterclockwise-key",
+      "base": "rotate-counterclockwise",
+      "modifier": "key",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:407181",
+      "source": {
+        "regular": "723:407188",
+        "filled": "723:407214",
+        "duocolor": "723:407230",
+        "duotone": "723:407268"
+      }
+    },
+    {
+      "name": "shield-home",
+      "base": "shield",
+      "modifier": "home",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:407512",
+      "source": {
+        "regular": "723:407519",
+        "filled": "723:407545",
+        "duocolor": "723:407561",
+        "duotone": "723:407599"
+      }
+    },
+    {
+      "name": "shield-settings",
+      "base": "shield",
+      "modifier": "settings",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:407748",
+      "source": {
+        "regular": "723:407755",
+        "filled": "723:407781",
+        "duocolor": "723:407797",
+        "duotone": "723:407835"
+      }
+    },
+    {
+      "name": "shopping-cart-add",
+      "base": "shopping-cart",
+      "modifier": "add",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:407984",
+      "source": {
+        "regular": "723:407991",
+        "filled": "723:408017",
+        "duocolor": "723:408033",
+        "duotone": "723:408071"
+      }
+    },
+    {
+      "name": "table-settings",
+      "base": "table",
+      "modifier": "settings",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:408385",
+      "source": {
+        "regular": "723:408392",
+        "filled": "723:408418",
+        "duocolor": "723:408434",
+        "duotone": "723:408472"
+      }
+    },
+    {
+      "name": "user-question",
+      "base": "user",
+      "modifier": "question",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:408696",
+      "source": {
+        "regular": "723:408703",
+        "filled": "723:408729",
+        "duocolor": "723:408745",
+        "duotone": "723:408783"
+      }
+    },
+    {
+      "name": "user-search",
+      "base": "user",
+      "modifier": "search",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:408997",
+      "source": {
+        "regular": "723:409004",
+        "filled": "723:409030",
+        "duocolor": "723:409046",
+        "duotone": "723:409084"
+      }
+    },
+    {
+      "name": "user-star",
+      "base": "user",
+      "modifier": "star",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:409258",
+      "source": {
+        "regular": "723:409265",
+        "filled": "723:409291",
+        "duocolor": "723:409307",
+        "duotone": "723:409345"
+      }
+    },
+    {
+      "name": "user-warning",
+      "base": "user",
+      "modifier": "warning",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:409519",
+      "source": {
+        "regular": "723:409526",
+        "filled": "723:409552",
+        "duocolor": "723:409568",
+        "duotone": "723:409606"
+      }
+    },
+    {
+      "name": "wifi-refresh",
+      "base": "wifi",
+      "modifier": "refresh",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:409880",
+      "source": {
+        "regular": "723:409887",
+        "filled": "723:409913",
+        "duocolor": "723:409929",
+        "duotone": "723:409967"
+      }
     }
   ],
   "styleSafeFamilyAudit": {
