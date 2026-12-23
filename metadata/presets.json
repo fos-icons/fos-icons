@@ -2822,7 +2822,11 @@
       "base": "door",
       "modifier": "settings",
       "position": "bottom-right",
-      "fit": null,
+      "fit": {
+        "scale": 0.9,
+        "x": 0,
+        "y": 0.6
+      },
       "componentSet": "723:393647",
       "source": {
         "regular": "723:393654",

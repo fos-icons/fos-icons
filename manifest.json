@@ -49500,32 +49500,36 @@
         "filled": "icons/filled/door-settings.svg"
       },
       "sha256": {
-        "regular": "3b332cd2d1e481c603f7f95a401975dd7c052ea3767adab08347175d6b0a9268",
-        "filled": "3fbdb83aaf3bc4d99bae807d41d9a7cccf3aa829f8bfaf26bbe2c2888f355018"
+        "regular": "8060a895aef68c16257039e254eba6993f35cd30c954a7ce0fc6c9268adacc99",
+        "filled": "ef510cd0ed13d9d64090f65a331897e7f78a4730ceb8d275bb82441c4783e833"
       },
       "sizes": {
         "16": {
-          "regular": "6db4e87eaf7f79538c2a73ea0bbaf8236ab1ccd8045d78b7cf5e9019adb86c07",
-          "filled": "57f66b08182fb4073a814ea2682de5da4988e2f1e702f91651c558ff82b72caa"
+          "regular": "5a3376759c6108dc7a6bd18c2a0c93ba99a0fc7e8ded144ca7dbca8414cf80ee",
+          "filled": "53182aeed657d8d8cee97192860e02b20f3dfad18ad96c2bb33c67fbc096cb26"
         },
         "32": {
-          "regular": "47dacd3492cd4be7d280ab272e21957802f042388e958217a1e893491b168b79",
-          "filled": "3a1c10b79afe9b54f988d62cda7546a6f4b23535a83ccb55829de697519ca2bd"
+          "regular": "0fd57662f132f70843efd077ada7df1ecbe770398d307cfbe926f7455645bc55",
+          "filled": "3ef2cdc93182488e942961b59cd6da7f0874630a9edb52a66466e252da2f6686"
         },
         "48": {
-          "regular": "6b38e0be8117033768bb71e894edf72112d1f65c3b7cfb51269f697244400bb2",
-          "filled": "ef6d03becaec265a07f62a0c7824337fb977e1bb9aa9071d081072687550f3d8"
+          "regular": "26ad64564845c3f6800c94bc26f44020107a4249532702660d8cc2f07c71907a",
+          "filled": "6f3dc35f6b44f618802e6cc7656cb377b15f68a8441be8c101029354102edb7f"
         },
         "64": {
-          "regular": "1cfebd935990136a93c1dd7dafe41bef77df797dacc85c7107e7805dcf95bcbf",
-          "filled": "cdbe03beff8db2643e105c704afa25e2e6ea35676aa702d2b5eab130f6cf4c9c"
+          "regular": "a03482c2edf5c8f554b85754f29ca54b31295c4d5895e66a5c68f3e0528fa352",
+          "filled": "f5ba6c36567217caa5f3800308b6a3ee12bd3fab09d473608307e5a5e610b29d"
         }
       },
       "composition": {
         "base": "door",
         "modifier": "settings",
         "position": "bottom-right",
-        "fit": null
+        "fit": {
+          "scale": 0.9,
+          "x": 0,
+          "y": 0.6
+        }
       }
     },
     {
@@ -127767,25 +127771,25 @@
         "filled": "icons/filled/square-dashed-plus.svg"
       },
       "sha256": {
-        "regular": "d09afa3b103b328a50c1e01c5b1c26561dbafd0a11e1966a83a042a7040e2016",
-        "filled": "9dac836087d487d518098b3fe3ff19d7f57feaf9e5c7dbcd70025cd2c4dfde4f"
+        "regular": "42bf86ad1985ccee898eb472482683703334313debb7adce691288604b4e14c1",
+        "filled": "04a5eac003f65ba3f11f78c0064b7aa4c2561e09269c773c29f74aca0870679b"
       },
       "sizes": {
         "16": {
-          "regular": "39bf8ed23f170fd14ea5147603a3c05ec48b2d58d3ee5d487e2a3008416fe98a",
-          "filled": "d52e43eb20d78641bbc2bb7c862c6a46806e6d74e800ee1cf1008a0315101353"
+          "regular": "0ef5f6a109974f80c6b77bc0eb125154149ddcd1c55e324ea3ce73d7296169a4",
+          "filled": "e4173f07698fdc1340708855c65a0f36b041598f7865ac32ac5215ef0f2c42c7"
         },
         "32": {
-          "regular": "7906e10c0511e61fdacca08fe45d0c505509b55ca3dc9dd05ce288f85944e737",
-          "filled": "c923ecfddcef30d3f466b2951342a03f176b6e852f0f8f3ba69dab06eff7302e"
+          "regular": "78c865bb83f3b80507dee0be59283d25abdf8e32082782630e7b1b532cf1fdc5",
+          "filled": "bc02ff9f5f09854e4c4dae187872fb7b1d45daec3d504a744eadbe432b9d7751"
         },
         "48": {
-          "regular": "9099dd924d7d5a966a4fa3c05350bb37d054b6dbc4cd46ac2d1d6eb2dd443caf",
-          "filled": "361ae9365ec440839de5340d19628c169e4c44cd4f0a3925048489dbd5df5520"
+          "regular": "862639e84c93f4381867a212c7cb8d8782ecd493147398a19abb9aec0989d867",
+          "filled": "08168b469a24a69ddee129ddf9490b689111d1772dfe726fd6c4385883cad730"
         },
         "64": {
-          "regular": "6c07f11df013f161ac290723dd0011d0a3ad34682009a3fda0a63f249f2f3c0a",
-          "filled": "a38c04532ca0b49305e5d64fad26aa3a6f2f73e974244055d61b9ff275435b7f"
+          "regular": "6280f82b2394526f1d8ca29e73c3acb50d8332877afa0b6ddb1d43a4e51a2605",
+          "filled": "6441c25691d03c4418a830c81b3ee2dae49d3ad779faf62b46f10bbe46ace8b7"
         }
       }
     },
@@ -127817,25 +127821,25 @@
         "filled": "icons/filled/square-dashed-x.svg"
       },
       "sha256": {
-        "regular": "8e6255f4e65b48737a06d14494aab7234efa3a5b585e147701da5babdf634b91",
-        "filled": "657549442ed6aacac6f9cab941288f75e4fd5bae6398f4bb06243f39eb08c5b1"
+        "regular": "be53e2594cea82b03d9c32f0f806edcc8481982a91b4276abc18de12b55a2d35",
+        "filled": "356e13fd8c65f758e94538e2ff914f6c753e3d646cb7439c6c8dc17e4f91d7a1"
       },
       "sizes": {
         "16": {
-          "regular": "815b4f7a5b56ec13d0723e0a46193c7f2784830337c13d0c0601b0134c209db3",
-          "filled": "006fd23a9aa04da9471dc420510ec607f7a84c73cde0d2dd150e372ddef9007c"
+          "regular": "3945103d79f1c31ffc14adf3c603bcd5ca46a940fa2665a15c2ef1d01d7ece75",
+          "filled": "8b2b653a1bdefce1648e116894b7c2519d47f487a762fd0ef38958e9a9d5bb75"
         },
         "32": {
-          "regular": "e1fc895c2c1a083b41388959f398f1b7593f471de26d3eec329b3fc663315419",
-          "filled": "7c5f95614cdf303b40eab5c136bbebbc4eb6452d4535a2fcdabd5ae6cb2a04d2"
+          "regular": "446b409b336494f3962bb6759954a12296dbe5750fb0fb19e24133c6623bf7b1",
+          "filled": "2a84187bf824f602fc5c19e2dc3386a5594b928d6c7395762de8c518f021d1c0"
         },
         "48": {
-          "regular": "23e823571226752807d14fb5e5cd80723fac84aee8819b0b1dc15029c8b306e4",
-          "filled": "0b63c0d6c2c178ea32720545fd0fbf4b2ef0423d3b212044261ff58e799b9d6b"
+          "regular": "fbd5346a17fe033edf6be263218bd80c673476c9ea5a5d819a580b46ea2e1492",
+          "filled": "8356382f754ea76b8f53e4bad880ff1e5cd8de5448afac7e90ffcd78d89cfe70"
         },
         "64": {
-          "regular": "f2d4996b615e89139b00e6c001d27868c065825ea2b95451d0668e185abdb1dc",
-          "filled": "7356e7ca2fa1d2a9eefe2e522a9af76b217a71bdb59d705abefddacb8e870fbb"
+          "regular": "e2b9bf0d848702aa78f22dbe6c9d1826949e2b4661256eb8bbe38cb51b9e7911",
+          "filled": "41c479eb9e56fd96e3aa5709b8a0964b6cffe4bfb1d3901184fc8852b13620cb"
         }
       }
     },
