@@ -1183,7 +1183,9 @@
         "new widget",
         "plus",
         "modules",
-        "grid"
+        "grid",
+        "new",
+        "widget"
       ],
       "aliases": []
     },
@@ -20276,20 +20278,6 @@
       "aliases": []
     },
     {
-      "name": "layout-bottom",
-      "category": "Interfaces",
-      "tags": [
-        "panel",
-        "footer",
-        "bottom panel",
-        "drawer",
-        "split",
-        "console",
-        "pane"
-      ],
-      "aliases": []
-    },
-    {
       "name": "layout-bottom-dots",
       "category": "Interfaces",
       "tags": [
@@ -20302,6 +20290,22 @@
       "aliases": []
     },
     {
+      "name": "layout-bottom-sidebar-left",
+      "category": "Interfaces",
+      "tags": [
+        "panel",
+        "footer",
+        "bottom panel",
+        "drawer",
+        "split",
+        "console",
+        "pane"
+      ],
+      "aliases": [
+        "layout-bottom"
+      ]
+    },
+    {
       "name": "layout-columns-header",
       "category": "Interfaces",
       "tags": [
@@ -20310,26 +20314,12 @@
         "wireframe",
         "template",
         "page layout",
-        "sections"
+        "sections",
+        "split view"
       ],
       "aliases": [
-        "interface/layout-columns-header"
-      ]
-    },
-    {
-      "name": "layout-columns-header-two",
-      "category": "Interfaces",
-      "tags": [
-        "grid",
-        "table",
-        "wireframe",
-        "template",
-        "page layout",
-        "split view",
-        "sections"
-      ],
-      "aliases": [
-        "interface/layout-columns-header-two"
+        "interface/layout-columns-header",
+        "layout-columns-header-two"
       ]
     },
     {
@@ -20416,22 +20406,6 @@
       ],
       "aliases": [
         "interface/layout-dashboard"
-      ]
-    },
-    {
-      "name": "layout-dashboard-header",
-      "category": "Interfaces",
-      "tags": [
-        "grid",
-        "widgets",
-        "panels",
-        "overview",
-        "admin",
-        "template",
-        "title bar"
-      ],
-      "aliases": [
-        "interface/layout-dashboard-header"
       ]
     },
     {
@@ -20631,18 +20605,6 @@
       ]
     },
     {
-      "name": "layout-grid-plus",
-      "category": "Interfaces",
-      "tags": [
-        "add",
-        "tiles",
-        "new",
-        "dashboard",
-        "widget"
-      ],
-      "aliases": []
-    },
-    {
       "name": "layout-grid-rows",
       "category": "Interfaces",
       "tags": [
@@ -20670,6 +20632,23 @@
       ],
       "aliases": [
         "interface/layout-header"
+      ]
+    },
+    {
+      "name": "layout-header-sidebar-left",
+      "category": "Interfaces",
+      "tags": [
+        "grid",
+        "widgets",
+        "panels",
+        "overview",
+        "admin",
+        "template",
+        "title bar"
+      ],
+      "aliases": [
+        "interface/layout-dashboard-header",
+        "layout-dashboard-header"
       ]
     },
     {
@@ -20733,6 +20712,18 @@
       "aliases": []
     },
     {
+      "name": "layout-rows-three",
+      "category": "Interfaces",
+      "tags": [
+        "split",
+        "dashboard",
+        "panes",
+        "header",
+        "footer"
+      ],
+      "aliases": []
+    },
+    {
       "name": "layout-rows-two",
       "category": "Interfaces",
       "tags": [
@@ -20784,6 +20775,18 @@
       "aliases": [
         "interface/layout-sidebar-left"
       ]
+    },
+    {
+      "name": "layout-sidebar-left-bottom",
+      "category": "Interfaces",
+      "tags": [
+        "split",
+        "dashboard",
+        "panes",
+        "workspace",
+        "console"
+      ],
+      "aliases": []
     },
     {
       "name": "layout-sidebar-left-close",
@@ -20877,6 +20880,18 @@
       "aliases": [
         "interface/layout-sidebar-right"
       ]
+    },
+    {
+      "name": "layout-sidebar-right-bottom",
+      "category": "Interfaces",
+      "tags": [
+        "split",
+        "dashboard",
+        "panes",
+        "workspace",
+        "console"
+      ],
+      "aliases": []
     },
     {
       "name": "layout-sidebar-right-close",
@@ -26390,42 +26405,6 @@
         "wildlife",
         "bamboo",
         "china"
-      ],
-      "aliases": []
-    },
-    {
-      "name": "panels-left-bottom",
-      "category": "Interfaces",
-      "tags": [
-        "split",
-        "dashboard",
-        "panes",
-        "workspace",
-        "console"
-      ],
-      "aliases": []
-    },
-    {
-      "name": "panels-right-bottom",
-      "category": "Interfaces",
-      "tags": [
-        "split",
-        "dashboard",
-        "panes",
-        "workspace",
-        "console"
-      ],
-      "aliases": []
-    },
-    {
-      "name": "panels-top-bottom",
-      "category": "Interfaces",
-      "tags": [
-        "split",
-        "dashboard",
-        "panes",
-        "header",
-        "footer"
       ],
       "aliases": []
     },
@@ -37205,7 +37184,7 @@
     },
     {
       "name": "Interfaces",
-      "count": 255
+      "count": 253
     },
     {
       "name": "Media & devices",

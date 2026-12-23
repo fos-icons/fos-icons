@@ -2,14 +2,14 @@
   "library": "lucide",
   "source": "lucide-static@1.95.0",
   "fosIcons": {
-    "iconCount": 2878,
-    "manifestSha256": "e3524bbdbdff884838719e746cbd4f355489bdd793e7041b181de5dcd25c3cb2"
+    "iconCount": 2876,
+    "manifestSha256": "68b1b684c9156b980a81c7cd0c991007ec0324018ad5963c765de68d1cec381f"
   },
   "usage": "Keys are lucide names (kebab-case). `component` is the PascalCase name used by lucide-react, lucide-vue-next, lucide-svelte and lucide-angular (also with an Icon suffix or Lucide prefix), and by react-icons/lu with an Lu prefix.",
   "counts": {
-    "exact": 1242,
+    "exact": 1238,
     "alias": 2,
-    "curated": 601,
+    "curated": 605,
     "normalized": 52,
     "reordered": 189,
     "suggested": 139,
@@ -5703,8 +5703,8 @@
     },
     "layout-grid-plus": {
       "component": "LayoutGridPlus",
-      "to": "layout-grid-plus",
-      "match": "exact"
+      "to": "apps-square-add",
+      "match": "curated"
     },
     "layout-list": {
       "component": "LayoutList",
@@ -7158,7 +7158,7 @@
     },
     "panel-bottom": {
       "component": "PanelBottom",
-      "to": "layout-bottom",
+      "to": "layout-bottom-dots",
       "match": "curated"
     },
     "panel-bottom-close": {
@@ -7228,18 +7228,18 @@
     },
     "panels-left-bottom": {
       "component": "PanelsLeftBottom",
-      "to": "panels-left-bottom",
-      "match": "exact"
+      "to": "layout-sidebar-left-bottom",
+      "match": "curated"
     },
     "panels-right-bottom": {
       "component": "PanelsRightBottom",
-      "to": "panels-right-bottom",
-      "match": "exact"
+      "to": "layout-sidebar-right-bottom",
+      "match": "curated"
     },
     "panels-top-bottom": {
       "component": "PanelsTopBottom",
-      "to": "panels-top-bottom",
-      "match": "exact"
+      "to": "layout-rows-three",
+      "match": "curated"
     },
     "paper-bag": {
       "component": "PaperBag",

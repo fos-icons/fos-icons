@@ -2,8 +2,8 @@
   "library": "heroicons",
   "source": "heroicons@2.2.0",
   "fosIcons": {
-    "iconCount": 2878,
-    "manifestSha256": "e3524bbdbdff884838719e746cbd4f355489bdd793e7041b181de5dcd25c3cb2"
+    "iconCount": 2876,
+    "manifestSha256": "68b1b684c9156b980a81c7cd0c991007ec0324018ad5963c765de68d1cec381f"
   },
   "usage": "Keys are heroicons names (kebab-case). `component` is the @heroicons/react and @heroicons/vue name (24/outline, 24/solid, 20/solid, 16/solid). react-icons/hi2 uses HiOutline<Name>, Hi<Name> and HiMini<Name> without the Icon suffix.",
   "counts": {
