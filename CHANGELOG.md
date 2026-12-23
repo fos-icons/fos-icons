@@ -4,6 +4,8 @@ Changes are recorded under Unreleased until a package release is published and t
 
 ## Unreleased
 
+- **Kotlin Compose** is on Maven Central as `com.fosicons:fos-icons-compose`.
+
 ## 1.0.0 (2026-12-23)
 
 ### Added
