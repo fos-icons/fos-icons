@@ -184,8 +184,8 @@ after it is published, so audit the signed artifacts first.
    KEY_ID=<KEY_ID> packages/kotlin/tool/publish.sh
    ```
 
-   Add `CHECK_ONLY=1` to stop before the upload. The audit must list
-   `fos-icons-compose` plus its `-android`, `-desktop`, `-iosarm64`,
+   Add `CHECK_ONLY=1` to stop before the upload. The audit fails
+   unless it finds `fos-icons-compose` plus its `-android`, `-desktop`, `-iosarm64`,
    `-iossimulatorarm64` and `-iosx64` publications, with all files signed.
 3. Releases are not automatic: the upload waits in the Portal.
 4. In the Portal's **Deployments** page, check that the deployment validated
