@@ -18,6 +18,8 @@ Changes are recorded under Unreleased until a package release is published and t
   `'both'`) and `rotate` (degrees clockwise). SwiftUI takes `flip:` and
   `rotation:`, Compose `flip` and `rotate`, and Flutter `flip:` and `rotate:`.
   Both turn the artwork around its centre without changing the icon's size.
+- `strokeWidth` and `absoluteStrokeWidth` in all six npm packages, working like
+  Lucide's props of the same name.
 
 ### Removed
 

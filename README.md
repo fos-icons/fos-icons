@@ -31,7 +31,8 @@ transparent in every style; see [Optical sizes](#optical-sizes) for each
 size's grid and stroke, and the [docs](https://www.fosicons.com/docs) for
 colors, sizes, modifiers and code.
 
-See [CHANGELOG.md](CHANGELOG.md) for what changed in each release.
+See the [releases](https://github.com/fos-icons/fos-icons/releases) for what
+changed in each version, or [CHANGELOG.md](CHANGELOG.md) for the full history.
 
 ## Packages
 
@@ -202,7 +203,7 @@ npm run animate:check  # CI: fail if a file is stale
   sets `animation: none` until hover, shows it unchanged.
 - **Don't run SVGO on these files.** Its `collapseGroups` merges the animated
   groups into transformed paths, which sends rotations off-canvas. `npm run
-  optimize` only touches the four static styles.
+  optimize` only touches the static styles.
 
 To add one, add an entry to `metadata/animated.json` and run
 `npm run animate`. The motions are documented in
@@ -276,8 +277,9 @@ For design guidance and the review checklist, see the
 
 ## Core SVGs
 
-The core source release is `v0.1.0`. It contains all four SVG styles, reusable
-modifiers, and a Python composition tool.
+This repository holds every icon as Regular and Filled SVG, the reusable
+modifiers, and a Python composition tool. Each version is tagged on the
+[releases](https://github.com/fos-icons/fos-icons/releases) page.
 
 Duocolor and Duotone colors, palettes and authoring notes are documented in the
 private `fos-icons-pro` repository.
@@ -295,7 +297,7 @@ AI editing includes `image-user-sparkles` (portrait/reference),
 `image-hd-sparkles` (resolution enhancement), `layers-rename-sparkles`,
 `content-replace-sparkles`, `scissors-sparkles`, and `wand-sparkles`.
 These six additions and the existing `image-sparkles`, `edit-sparkles`, and
-`translate-sparkles` use solid AI sparkle accents in all four styles.
+`translate-sparkles` use solid AI sparkle accents in every style.
 Standalone `sparkle`/`sparkles` style choices remain unchanged.
 `metadata/ai-editing.json` records native sources, action meanings, and
 Light/Dark proof verification.
@@ -305,7 +307,7 @@ Light/Dark proof verification.
 wallet flap are recorded in `metadata/commerce-refinements.json`.
 
 Modifiers compose a base icon with a reusable glyph rather than requiring a
-separate drawing for every combination. There are 70 modifiers in seven
+separate drawing for every combination. There are 82 modifiers in seven
 groups: actions, statuses, access and identity, commerce, time, image quality,
 and file-type labels (see [the full list](#compose-an-svg-with-a-modifier)).
 All of them are reusable Figma components and SVG assets.
@@ -354,8 +356,8 @@ stroked styles. Select a frame or instance and apply a collection mode:
 | 48 px | 2px |
 | 64 px | 2.5px |
 
-Edit a mode's value in local variables to customize its weight. All 10,094 live
-core outline strokes are bound; Filled silhouettes, filled accents, and legacy
+Edit a mode's value in local variables to customize its weight. Core outline
+strokes are bound; Filled silhouettes, filled accents, and legacy
 brands are excluded. The default 24px appearance is preserved.
 
 Modes change stroke weight, **not icon dimensions**. Each component set also
@@ -431,21 +433,21 @@ python3 scripts/compose_svg.py home-smile --modifier key --position bottom-right
   --color '#212121' --modifier-color '#245B9E' --output home-key.svg
 ```
 
-Available modifiers (70, grouped as in `metadata/modifiers.json`):
+Available modifiers (82, grouped as in `metadata/modifiers.json`):
 
 | Group | Modifiers |
 | --- | --- |
-| Actions | `add`, `arrow-down`, `arrow-left`, `arrow-right`, `arrow-up`, `block`, `chat`, `code`, `copy`, `delete`, `download`, `edit`, `forward`, `hash`, `home`, `link`, `list`, `note`, `phone`, `question`, `record`, `refresh`, `remove`, `reply`, `search`, `shield`, `sparkle`, `upload` |
+| Actions | `add`, `arrow-down`, `arrow-left`, `arrow-right`, `arrow-up`, `block`, `bug`, `chat`, `code`, `copy`, `delete`, `download`, `edit`, `forward`, `hash`, `home`, `link`, `list`, `note`, `phone`, `play`, `question`, `record`, `refresh`, `remove`, `reply`, `rss`, `search`, `settings`, `shield`, `sparkle`, `star`, `stop`, `upload`, `zap` |
 | Status | `check`, `dot`, `warning` |
 | Access and identity | `clip`, `key`, `lock`, `user` |
-| Commerce | `coins`, `money`, `tag` |
-| Time | `24` |
-| Image | `hd`, `indent-left`, `indent-right`, `4k` |
-| File types | `ai`, `css`, `csv`, `doc`, `eps`, `fig`, `gif`, `html`, `jpg`, `js`, `json`, `md`, `mov`, `mp3`, `mp4`, `pdf`, `png`, `ppt`, `psd`, `sql`, `svg`, `ts`, `txt`, `wav`, `xls`, `xml`, `zip` |
+| Commerce | `coins`, `database`, `dollar`, `money`, `tag` |
+| Time | `12`, `24`, `clock` |
+| Image | `4k`, `hd`, `indent-left`, `indent-right` |
+| File types | `ai`, `css`, `csv`, `doc`, `eps`, `fig`, `gif`, `html`, `jpg`, `js`, `json`, `md`, `mov`, `mp3`, `mp4`, `pdf`, `png`, `ppt`, `psd`, `sms`, `sql`, `svg`, `ts`, `txt`, `wav`, `xls`, `xml`, `zip` |
 
 `auto` (the default) uses the modifier's approved corner where it has one:
-Add top-left; Delete, Sparkle, and `24` bottom-right; Dot top-right; file
-types bottom-left. Other modifiers require an explicit `--position`:
+Add top-left; Dot top-right; file types bottom-left; and Delete, Sparkle, Star,
+Clock, Play, Stop, RSS, Zap, Database, `12` and `24` bottom-right. Other modifiers require an explicit `--position`:
 `top-left`, `top-right`, `bottom-left`, or `bottom-right`.
 
 Use `--theme dark` for dark-theme modifier colors. `--color` controls the base;
@@ -463,8 +465,8 @@ the selected theme or custom colors into the output.
 
 `metadata/modifiers.json` is the shared source contract for downstream generators:
 native dimensions, glyph provenance, theme colors, approved defaults, four corner
-origins, and actual 1.25px clearance contours. The Python composer supports all
-four styles. The website's modifier picker composes them in the browser.
+origins, and actual 1.25px clearance contours. The Python composer supports
+Regular and Filled. The website's modifier picker composes them in the browser.
 Runtime modifier composition in the framework packages and automatic modifier
 conflict rules have not shipped.
 
@@ -477,7 +479,7 @@ and `message-sparkles`. Their names, paths, and canonical component IDs are unch
 `user-circle`, `user-square`, `user-focus`, `user-identity`, and `user-badge`
 retain their structural artwork.
 
-The catalog now contains **174 named compositions**, including the paper/file families,
+The catalog now contains **243 named compositions**, including the paper/file families,
 `palette-sparkles`, `scissors-sparkles`, and the calendar actions (`calendar-add`,
 `calendar-reply`, `calendar-phone`, and others, each with a bottom-right badge), and
 `clock-check` / `clock-plus` (`clock` with a bottom-left badge, so neither hand is clipped). Native family-specific wrappers keep
@@ -495,7 +497,7 @@ modifier, and corner exactly match a declared preset.
 
 Regular/Filled presets remain monochrome `currentColor`. All use genuinely
 transparent stencil marks and clearance gaps in SVG. The same presets are native
-four-style Figma components. Regenerate the named
+five-style Figma components. Regenerate the named
 SVGs after changing their shared base or modifier:
 
 ```sh
@@ -539,12 +541,12 @@ print(matches)
 
 ## Figma source
 
-The Fos Icons design file (`5zcUV9E4Bu8FSssDfhyOWw`) has 1,589 core sets on
-the Components page with
-`Style=Regular/Filled/Duocolor/Duotone` and `Size=24`, with original
-Regular/Filled component IDs preserved. The separate Brands page contains the
+The Fos Icons design file (`5zcUV9E4Bu8FSssDfhyOWw`) has one component set
+per icon on the Components page, with
+`Style=Regular/Filled/Duocolor/Duotone/Shaded` and `Size=16/24/32/48/64`, and the
+original Regular/Filled component IDs preserved. The separate Brands page contains the
 Fos Icons mark and five existing third-party sets, with Regular/Filled only
-and an ownership disclaimer. Brand drawings remain outside the four-style SVG
+and an ownership disclaimer. Brand drawings remain outside the SVG
 core. Source catalogs and native/4x validation tiles remain
 linked. Select a catalog or verification board and change its **Fos / Theme**
 mode to switch Light/Dark.
@@ -566,7 +568,7 @@ python3 -m unittest discover -s tests
 python3 scripts/validate.py
 ```
 
-Validation checks twenty files per name (four styles at five sizes), XML, each
+Validation checks ten files per name (Regular and Filled at five sizes), XML, each
 size's dimensions, explicit color roles, line-style stroke widths for that size
 (including strokes that rely on the 1-unit default), internal references, unique
 source IDs, searchable metadata, SHA-256 digests, and unmanifested SVGs.
@@ -587,7 +589,7 @@ splits the sheet into standalone 24px SVGs, restores each tile's coordinate
 origin, converts visible primary paints to `currentColor`, maps secondary duo
 paints explicitly, retains referenced definitions, and regenerates the manifest.
 Only Regular and Filled are written here: Duocolor and Duotone columns in a
-four-style export are skipped, and `scripts/validate.py` fails if Pro artwork
+full export are skipped, and `scripts/validate.py` fails if Pro artwork
 appears in this repository.
 Add or remove icons in the manifest
 deliberately before exporting; unmanifested files are not silently deleted.
@@ -634,14 +636,14 @@ python3 -m unittest discover -s tests
 ```
 
 The modifier importer preserves the core; the preset builder updates only the
-151 compositions declared in `metadata/presets.json`. `exportFosPresets()` in the same JavaScript
+243 compositions declared in `metadata/presets.json`. `exportFosPresets()` in the same JavaScript
 file exports the live preset definitions after checking their nested sources.
 Import an updated preset snapshot with
 `python3 scripts/build_presets.py --snapshot /path/to/preset-export.json`.
 Core sheet imports automatically rebuild declared presets so monochrome
 normalization cannot collapse stencil marks into solid badges.
 
-Modifier tests verify all 76 corner compositions in both monochrome styles, source
+Modifier tests verify the corner compositions in both monochrome styles, source
 digests, transparent-clearance paths, ID isolation, theme/custom colors, and
 rejection of unapproved automatic defaults. Preset tests cover transparent
 stencils, optical fits, deterministic regeneration, shared-glyph updates,
