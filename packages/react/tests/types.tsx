@@ -2,8 +2,14 @@ import { createRef } from 'react';
 import { CameraRegular, type FosIcon, type IconProps } from '@fos-icons/react';
 import Camera from '@fos-icons/react/regular/camera';
 import { CameraFilled } from '@fos-icons/react/filled';
+import { Camera as ShortCamera, Infinity as InfinityIcon, Map as MapIcon } from '@fos-icons/react';
+import { Camera as ShortFilled } from '@fos-icons/react/filled';
 import SlashDivider, { SlashDividerRegular } from '@fos-icons/react/regular/slash-divider';
 export const legacySlash: typeof SlashDividerRegular = SlashDivider;
+
+export const shortRegular: typeof CameraRegular = ShortCamera;
+export const shortFilled: typeof CameraFilled = ShortFilled;
+export const globalNames = <><InfinityIcon /><MapIcon size={16} /></>;
 
 const props: IconProps = {
   size: '1em',

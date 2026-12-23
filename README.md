@@ -21,7 +21,7 @@ consistently, from design to code. Icon count is not the success metric.
 | Filled | Its own solid interpretation, with counters and details kept open | MIT, in this repository |
 | Duocolor | Regular with a second color on the meaningful detail | Pro |
 | Duotone | A tinted body under dark details | Pro |
-| Shaded | A sketched line with diagonal hatching | Advanced |
+| Shaded | A sketched line with diagonal shading | Advanced |
 | Animated | CSS-only motion for <!-- fact:animated -->2,607<!-- /fact --> Regular icons, in `icons/animated` | MIT, not in the packages |
 
 Duocolor, Duotone and Shaded are paid styles kept in a private repository.

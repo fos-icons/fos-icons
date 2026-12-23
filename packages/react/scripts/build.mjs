@@ -14,9 +14,13 @@ const tags = new Set([
 ]);
 const svgNamespace = 'http://www.w3.org/2000/svg';
 
-export function componentName(name, style) {
+export function shortName(name) {
   const pascal = name.split('-').map(part => part[0].toUpperCase() + part.slice(1)).join('');
-  return `${/^\d/.test(pascal) ? 'Icon' : ''}${pascal}${style[0].toUpperCase()}${style.slice(1)}`;
+  return `${/^\d/.test(pascal) ? 'Icon' : ''}${pascal}`;
+}
+
+export function componentName(name, style) {
+  return `${shortName(name)}${style[0].toUpperCase()}${style.slice(1)}`;
 }
 
 function attributeName(name) {
@@ -122,6 +126,22 @@ export async function build() {
     }
   }
 
+  // Every style entry point exports short names (Camera) next to the suffixed
+  // ones (CameraRegular). The root takes its short names from Regular only:
+  // `export *` drops a name that two styles share, so the other styles
+  // re-export just their suffixed names there.
+  const shortNames = new Map();
+  for (const canonical of [...canonicalNames, ...Object.keys(manifest.iconAliases ?? {})]) {
+    const short = shortName(canonical);
+    if (allNames.has(short) || ['FosIcon', 'IconProps', 'IconStyle'].includes(short)) {
+      throw new Error(`Short name collision: ${short}`);
+    }
+    allNames.add(short);
+    shortNames.set(canonical, short);
+  }
+  if (shortNames.has('suffixed') || shortNames.has('index')) throw new Error('Icon name is reserved for a build file');
+  const rootStyle = 'regular';
+
   const rootExports = { esm: [], cjs: [], ts: [], cts: [] };
   for (const style of styles) {
     for (const { alias, target, name, original } of iconAliasExports(manifest, style, componentName, allNames)) {
@@ -134,24 +154,29 @@ export async function build() {
       outputs.set(`dist/types/${style}/${alias}.d.cts`, aliasModule(target, original, name, 'cjs'));
       indexes[style].push({ canonical: alias, name });
     }
-    const esm = indexes[style].map(({ canonical, name }) =>
-      `export { ${name} } from './${canonical}.js';`).join('\n') + '\n';
-    const cjs = indexes[style].map(({ canonical, name }) =>
-      `Object.defineProperty(exports, '${name}', { enumerable: true, get: () => require('./${canonical}.cjs').${name} });`)
+    const suffixed = extension => indexes[style].map(({ canonical, name }) =>
+      `export { ${name} } from './${canonical}.${extension}';`).join('\n') + '\n';
+    const short = extension => indexes[style].map(({ canonical, name }) =>
+      `export { ${name} as ${shortNames.get(canonical)} } from './${canonical}.${extension}';`).join('\n') + '\n';
+    const cjs = indexes[style].flatMap(({ canonical, name }) => [name, shortNames.get(canonical)].map(key =>
+      `Object.defineProperty(exports, '${key}', { enumerable: true, get: () => require('./${canonical}.cjs').${name} });`))
       .join('\n') + '\n';
-    outputs.set(`dist/esm/${style}/index.js`, esm);
+    const rootFile = style === rootStyle ? 'index' : 'suffixed';
+    outputs.set(`dist/esm/${style}/suffixed.js`, suffixed('js'));
+    outputs.set(`dist/esm/${style}/index.js`, `export * from './suffixed.js';\n${short('js')}`);
     outputs.set(`dist/cjs/${style}/index.cjs`, `'use strict';\n${cjs}`);
     for (const extension of ['ts', 'cts']) {
       const importExtension = extension === 'ts' ? 'js' : 'cjs';
       outputs.set(`dist/types/${style}/index.d.${extension}`,
         `export type { FosIcon, IconProps, IconStyle } from '../types.${importExtension}';\n`
-        + indexes[style].map(({ canonical, name }) =>
-          `export { ${name} } from './${canonical}.${importExtension}';`).join('\n') + '\n');
-      rootExports[extension].push(`export * from './${style}/index.${importExtension}';`);
+        + `export * from './suffixed.${importExtension}';\n${short(importExtension)}`);
+      outputs.set(`dist/types/${style}/suffixed.d.${extension}`, suffixed(importExtension));
+      rootExports[extension].push(`export * from './${style}/${rootFile}.${importExtension}';`);
     }
-    rootExports.esm.push(`export * from './${style}/index.js';`);
-    rootExports.cjs.push(...indexes[style].map(({ canonical, name }) =>
-      `Object.defineProperty(exports, '${name}', { enumerable: true, get: () => require('./${style}/${canonical}.cjs').${name} });`));
+    rootExports.esm.push(`export * from './${style}/${rootFile}.js';`);
+    rootExports.cjs.push(...indexes[style].flatMap(({ canonical, name }) =>
+      (style === rootStyle ? [name, shortNames.get(canonical)] : [name]).map(key =>
+        `Object.defineProperty(exports, '${key}', { enumerable: true, get: () => require('./${style}/${canonical}.cjs').${name} });`)));
   }
 
   outputs.set('dist/esm/index.js', rootExports.esm.join('\n') + '\n');
@@ -184,7 +209,7 @@ export async function build() {
   for (let offset = 0; offset < entries.length; offset += 64) {
     await Promise.all(entries.slice(offset, offset + 64).map(([name, content]) => write(name, content)));
   }
-  console.log(`Built ${allNames.size} React components from ${canonicalNames.size} icons in ${styles.length} styles.`);
+  console.log(`Built ${allNames.size - shortNames.size} React components from ${canonicalNames.size} icons in ${styles.length} styles.`);
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {

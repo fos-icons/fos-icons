@@ -78304,25 +78304,25 @@
         "filled": "icons/filled/inbox.svg"
       },
       "sha256": {
-        "regular": "734004105ea051b3f906c0b108afd4cf309d2a6437e9da2db4691d7faf0ce481",
-        "filled": "e3d833348ebc05f4a4439d2fbcb962d6c47e27b53025e88c5989d942c6d47710"
+        "regular": "780ea8a6a37f3d53cafcee89c6aa4a89a552ea70710dd4c2bee2d9b439696a0f",
+        "filled": "e1143cf2825ce5a580fcba68155e071c401770ce78ab4c88d78605754785bdcc"
       },
       "sizes": {
         "16": {
-          "regular": "0a4b9288e6340453067d04d1cbe38d5e0dd4ca75b739848eff35361dab1caca8",
-          "filled": "9b91ed85a89531fa8c80a2efa0e3b9f969fda672d86e43273c8247de6ffec324"
+          "regular": "3a872c21668c9265e2122dd0dd006e9778e6647e679b4e76cbc6e2abbd1c6b8b",
+          "filled": "6050c68d40bb3632c919866225f1456d77b344ecb0f2adc3ff3bf26dd0891949"
         },
         "32": {
-          "regular": "a8045eaa5eef0934168ff288c7191c423891a2e90db62dd1d01032d9ebd595ce",
-          "filled": "65fe382aa511cb7b29e4a3f932249c90fb39af977085ec8ca7a29d86ebf66ed0"
+          "regular": "91b6259eac4504d45b7e21cd8d1d3e9f8ca4781f39cdfc07cb513c6d967d683e",
+          "filled": "441f9299f7b9479593ed0ee39eb55303a88cf2cb2ad4663ec5e5b23d07bddbda"
         },
         "48": {
-          "regular": "c0b57f032bca73b8dd333a2fc5ece114930272fbbc8d4a4a13c4735ec03d5d89",
-          "filled": "cac3947294f9c90798bcc9d3448a20ec6621d1d3f894655e602ba15319dcfc7d"
+          "regular": "cdded5419df5015fc12b8aad5caa08d4567ef23bcde8f978188cf69086fecad7",
+          "filled": "bb1106b2ab312af3e30326ede58d43ac5b69300933c0163aa9ef89c86669bae3"
         },
         "64": {
-          "regular": "2a83a952f747bbfeca3a24d672a7e54baa79c77987cb2610ac7f13fae8df079a",
-          "filled": "bceb89824e56306bae9d518f140decb623fd69945e11f410a2ed05cc2d7322a8"
+          "regular": "12e64f4e4a785ff653072be8e4ea3defa004f53ad31e2a8e606e4d01f9b57413",
+          "filled": "a217b56f748072666318114a891d194cb94739e384c4c4519811e02bd81e722c"
         }
       }
     },

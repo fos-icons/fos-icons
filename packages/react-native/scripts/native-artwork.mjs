@@ -23,7 +23,7 @@ export function nativeArtwork(root, filename) {
   function paint(value, inherited) {
     if (value === 'currentColor') return inherited;
     if (!value.startsWith('var(')) return value;
-    // Shaded hatching: native has no CSS variables, so it uses the stroke color.
+    // Shaded fill: native has no CSS variables, so it uses the stroke color.
     if (value === 'var(--fos-shade, currentColor)') return inherited;
     const match = /^var\(--fos-(primary|secondary|modifier),\s*(#[0-9a-f]{6})\)$/i.exec(value);
     if (!match) throw new Error(`${filename}: unsupported color token ${value}`);
@@ -62,7 +62,7 @@ export function nativeArtwork(root, filename) {
         continue;
       }
       if (name === 'opacity' && value.startsWith('var(')) {
-        // Shaded hatching opacity: native uses the default.
+        // Shaded opacity: native uses the default.
         const match = /^var\(--fos-shade-opacity,\s*(0?\.\d+|1|0)\)$/.exec(value);
         if (!match) throw new Error(`${filename}: unsupported opacity token ${value}`);
         props.opacity = match[1];

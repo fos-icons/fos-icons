@@ -40,7 +40,7 @@ function narrowRoot(contents, selected, filename) {
   const lines = contents.split(/\r?\n/).filter((line) => {
     if (!line || /^'use (?:client|strict)';$/.test(line) ||
       /^export type \{ [\w, ]+ \} from '\.\/types\.(?:js|cjs)';$/.test(line)) return true;
-    const style = /^export \* from '\.\/([a-z]+)\/index\.(?:js|cjs)';$/.exec(line)?.[1]
+    const style = /^export \* from '\.\/([a-z]+)\/(?:index|suffixed)\.(?:js|cjs)';$/.exec(line)?.[1]
       ?? /^Object\.defineProperty\(exports, '\w+', \{ enumerable: true, get: \(\) => require\('\.\/([a-z]+)\/[a-z0-9-]+\.cjs'\)\.\w+ \}\);$/.exec(line)?.[1];
     if (!allStyles.includes(style)) throw new Error(`Unexpected generated root export in ${filename}: ${line}`);
     found.add(style);
@@ -98,11 +98,13 @@ export async function stagePackage({ framework, tier, source, target, version, l
   const installation = paid(tier)
     ? `npm install ./${scope[tier].slice(1)}-${framework}-${version}.tgz`
     : `npm install ${name}`;
+  // React exports short names from every style; the other frameworks don't yet.
+  const suffix = (style) => framework === 'react' ? '' : style;
   const example = tier === 'advanced'
-    ? `import { CameraShaded } from '${name}/shaded';`
+    ? `import { Camera${suffix('Shaded')} } from '${name}/shaded';`
     : tier === 'pro'
-    ? `import { CameraDuotone } from '${name}/duotone';`
-    : `import { CameraRegular } from '${name}/regular';`;
+    ? `import { Camera${suffix('Duotone')} } from '${name}/duotone';`
+    : `import { Camera${suffix('Regular')} } from '${name}/regular';`;
   await writeFile(path.join(target, 'README.md'), `# ${name}\n\n${manifest.description}.\n\n`
     + (preview ? '**Local preview. Not a production release.**\n\n' : '')
     + (paid(tier) ? 'Download the matching archive from your Polar customer portal before installing.\n\n' : '')
