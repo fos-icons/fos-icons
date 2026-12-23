@@ -195,6 +195,7 @@ const recipes = {
   tag: [rock([0, 1], [8.2, 7.3], 8)],
   'tag-dollar': [rock([0, 1, 2, 3], [8.2, 7.3], 8)],
   'tag-percent': [rock([0, 1, 2, 3, 4], [8.2, 7.3], 8)],
+  'diamond-percent': [rock([1, 2, 3], [12, 12], 10)],
   venn: [shift([0], -.65, .45), shift([1], .65, .45), shift([2], 0, -.65)],
   wallet: [trace([3])],
   'wallet-money': [shift([1, 2], 0, -.75), trace([5])],

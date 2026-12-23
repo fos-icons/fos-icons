@@ -1398,6 +1398,54 @@
       "aliases": []
     },
     {
+      "name": "arrow-circle-out-down-left",
+      "category": "Arrows",
+      "tags": [
+        "exit",
+        "leave",
+        "external",
+        "southwest",
+        "escape"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-circle-out-down-right",
+      "category": "Arrows",
+      "tags": [
+        "exit",
+        "leave",
+        "external",
+        "southeast",
+        "escape"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-circle-out-up-left",
+      "category": "Arrows",
+      "tags": [
+        "exit",
+        "leave",
+        "external",
+        "northwest",
+        "escape"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-circle-out-up-right",
+      "category": "Arrows",
+      "tags": [
+        "exit",
+        "leave",
+        "external",
+        "northeast",
+        "open link"
+      ],
+      "aliases": []
+    },
+    {
       "name": "arrow-circle-right",
       "category": "Arrows",
       "tags": [
@@ -1474,6 +1522,18 @@
       "aliases": []
     },
     {
+      "name": "arrow-down-from-line",
+      "category": "Arrows",
+      "tags": [
+        "drop",
+        "lower",
+        "pull",
+        "south",
+        "detach"
+      ],
+      "aliases": []
+    },
+    {
       "name": "arrow-down-left",
       "category": "Arrows",
       "tags": [
@@ -1496,6 +1556,18 @@
         "corner",
         "pointer",
         "direction"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-down-to-dot",
+      "category": "Arrows",
+      "tags": [
+        "target",
+        "land",
+        "point",
+        "destination",
+        "south"
       ],
       "aliases": []
     },
@@ -1563,6 +1635,18 @@
         "dotted",
         "path",
         "route"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-left-from-line",
+      "category": "Arrows",
+      "tags": [
+        "back",
+        "move",
+        "west",
+        "detach",
+        "previous"
       ],
       "aliases": []
     },
@@ -1849,6 +1933,18 @@
       "aliases": []
     },
     {
+      "name": "arrow-right-from-line",
+      "category": "Arrows",
+      "tags": [
+        "forward",
+        "move",
+        "east",
+        "detach",
+        "next"
+      ],
+      "aliases": []
+    },
+    {
       "name": "arrow-right-rhombus",
       "category": "Arrows",
       "tags": [
@@ -2118,6 +2214,30 @@
       "aliases": []
     },
     {
+      "name": "arrow-square-down-enter",
+      "category": "Arrows",
+      "tags": [
+        "download",
+        "receive",
+        "inbox",
+        "import",
+        "save"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-square-down-exit",
+      "category": "Arrows",
+      "tags": [
+        "eject",
+        "leave",
+        "out",
+        "export",
+        "release"
+      ],
+      "aliases": []
+    },
+    {
       "name": "arrow-square-down-left",
       "category": "Arrows",
       "tags": [
@@ -2126,6 +2246,18 @@
         "lower left",
         "corner",
         "pointer"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-square-down-left-enter",
+      "category": "Arrows",
+      "tags": [
+        "import",
+        "inbox",
+        "receive",
+        "southwest",
+        "in"
       ],
       "aliases": []
     },
@@ -2142,6 +2274,18 @@
       "aliases": []
     },
     {
+      "name": "arrow-square-down-right-enter",
+      "category": "Arrows",
+      "tags": [
+        "import",
+        "inbox",
+        "receive",
+        "southeast",
+        "in"
+      ],
+      "aliases": []
+    },
+    {
       "name": "arrow-square-left",
       "category": "Arrows",
       "tags": [
@@ -2150,6 +2294,66 @@
         "west",
         "return",
         "pointer"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-square-left-enter",
+      "category": "Arrows",
+      "tags": [
+        "sign in",
+        "login",
+        "import",
+        "west",
+        "in"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-square-left-exit",
+      "category": "Arrows",
+      "tags": [
+        "sign out",
+        "logout",
+        "leave",
+        "west",
+        "out"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-square-out-down-left",
+      "category": "Arrows",
+      "tags": [
+        "external",
+        "open",
+        "launch",
+        "southwest",
+        "leave"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-square-out-down-right",
+      "category": "Arrows",
+      "tags": [
+        "external",
+        "open",
+        "launch",
+        "southeast",
+        "leave"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-square-out-up-left",
+      "category": "Arrows",
+      "tags": [
+        "external",
+        "open",
+        "launch",
+        "northwest",
+        "leave"
       ],
       "aliases": []
     },
@@ -2166,6 +2370,30 @@
       "aliases": []
     },
     {
+      "name": "arrow-square-right-enter",
+      "category": "Arrows",
+      "tags": [
+        "sign in",
+        "login",
+        "import",
+        "east",
+        "in"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-square-right-exit",
+      "category": "Arrows",
+      "tags": [
+        "sign out",
+        "logout",
+        "leave",
+        "east",
+        "out"
+      ],
+      "aliases": []
+    },
+    {
       "name": "arrow-square-up",
       "category": "Arrows",
       "tags": [
@@ -2174,6 +2402,30 @@
         "raise",
         "north",
         "pointer"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-square-up-enter",
+      "category": "Arrows",
+      "tags": [
+        "import",
+        "receive",
+        "in",
+        "north",
+        "inbox"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-square-up-exit",
+      "category": "Arrows",
+      "tags": [
+        "upload",
+        "share",
+        "send",
+        "export",
+        "out"
       ],
       "aliases": []
     },
@@ -2190,6 +2442,18 @@
       "aliases": []
     },
     {
+      "name": "arrow-square-up-left-enter",
+      "category": "Arrows",
+      "tags": [
+        "import",
+        "receive",
+        "in",
+        "northwest",
+        "inbox"
+      ],
+      "aliases": []
+    },
+    {
       "name": "arrow-square-up-right",
       "category": "Arrows",
       "tags": [
@@ -2198,6 +2462,18 @@
         "upper right",
         "external",
         "pointer"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-square-up-right-enter",
+      "category": "Arrows",
+      "tags": [
+        "import",
+        "receive",
+        "in",
+        "northeast",
+        "inbox"
       ],
       "aliases": []
     },
@@ -2385,6 +2661,30 @@
         "ascend",
         "boundary",
         "target"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-up-from-dot",
+      "category": "Arrows",
+      "tags": [
+        "launch",
+        "origin",
+        "rise",
+        "start point",
+        "north"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrow-up-from-line",
+      "category": "Arrows",
+      "tags": [
+        "upload",
+        "lift",
+        "raise",
+        "north",
+        "detach"
       ],
       "aliases": []
     },
@@ -2807,6 +3107,18 @@
       "aliases": []
     },
     {
+      "name": "arrows-from-axis-horizontal",
+      "category": "Arrows",
+      "tags": [
+        "expand",
+        "spread",
+        "widen",
+        "separate",
+        "stretch"
+      ],
+      "aliases": []
+    },
+    {
       "name": "arrows-horizontal",
       "category": "Arrows",
       "tags": [
@@ -2933,6 +3245,18 @@
         "scroll up",
         "direction",
         "upload"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "arrows-up-from-line",
+      "category": "Arrows",
+      "tags": [
+        "upload",
+        "bulk",
+        "rise",
+        "multiple",
+        "lift"
       ],
       "aliases": []
     },
@@ -5662,6 +5986,66 @@
       "aliases": []
     },
     {
+      "name": "carets-from-axis-dashed-horizontal",
+      "category": "Arrows",
+      "tags": [
+        "expand",
+        "spread",
+        "guide",
+        "separate",
+        "widen"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "carets-from-axis-dashed-vertical",
+      "category": "Arrows",
+      "tags": [
+        "expand",
+        "spread",
+        "guide",
+        "separate",
+        "heighten"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "carets-from-axis-horizontal",
+      "category": "Arrows",
+      "tags": [
+        "expand",
+        "spread",
+        "separate",
+        "widen",
+        "apart"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "carets-from-axis-vertical",
+      "category": "Arrows",
+      "tags": [
+        "expand",
+        "spread",
+        "separate",
+        "heighten",
+        "apart"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "carets-to-axis-horizontal",
+      "category": "Arrows",
+      "tags": [
+        "collapse",
+        "merge",
+        "join",
+        "squeeze",
+        "together"
+      ],
+      "aliases": []
+    },
+    {
       "name": "carrot",
       "category": "Food & drink",
       "tags": [
@@ -6389,6 +6773,18 @@
       "aliases": []
     },
     {
+      "name": "chevron-first",
+      "category": "Arrows",
+      "tags": [
+        "start",
+        "beginning",
+        "skip back",
+        "rewind",
+        "previous page"
+      ],
+      "aliases": []
+    },
+    {
       "name": "chevron-large-down",
       "category": "Arrows",
       "tags": [
@@ -6445,6 +6841,18 @@
         "collapse",
         "north",
         "top"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "chevron-last",
+      "category": "Arrows",
+      "tags": [
+        "end",
+        "final",
+        "skip forward",
+        "next page",
+        "jump"
       ],
       "aliases": []
     },
@@ -6641,6 +7049,42 @@
       "aliases": []
     },
     {
+      "name": "chevrons-circle-left",
+      "category": "Arrows",
+      "tags": [
+        "rewind",
+        "back",
+        "previous",
+        "west",
+        "double"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "chevrons-circle-right",
+      "category": "Arrows",
+      "tags": [
+        "fast forward",
+        "next",
+        "skip",
+        "east",
+        "double"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "chevrons-circle-up",
+      "category": "Arrows",
+      "tags": [
+        "boost",
+        "top",
+        "rise",
+        "north",
+        "double"
+      ],
+      "aliases": []
+    },
+    {
       "name": "chevrons-collapse-horizontal",
       "category": "Arrows",
       "tags": [
@@ -6679,6 +7123,66 @@
       "aliases": []
     },
     {
+      "name": "chevrons-down-up-offset",
+      "category": "Arrows",
+      "tags": [
+        "collapse",
+        "fold",
+        "compress",
+        "shrink",
+        "minimize"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "chevrons-from-axis-dashed-horizontal",
+      "category": "Arrows",
+      "tags": [
+        "expand",
+        "spread",
+        "guide",
+        "widen",
+        "separate"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "chevrons-from-axis-dashed-vertical",
+      "category": "Arrows",
+      "tags": [
+        "expand",
+        "spread",
+        "guide",
+        "heighten",
+        "separate"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "chevrons-from-axis-horizontal",
+      "category": "Arrows",
+      "tags": [
+        "expand",
+        "spread",
+        "widen",
+        "separate",
+        "apart"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "chevrons-from-axis-vertical",
+      "category": "Arrows",
+      "tags": [
+        "expand",
+        "spread",
+        "heighten",
+        "separate",
+        "apart"
+      ],
+      "aliases": []
+    },
+    {
       "name": "chevrons-left",
       "category": "Arrows",
       "tags": [
@@ -6693,6 +7197,18 @@
       "aliases": []
     },
     {
+      "name": "chevrons-left-right-ellipsis",
+      "category": "Arrows",
+      "tags": [
+        "pagination",
+        "more pages",
+        "navigate",
+        "skip",
+        "overflow"
+      ],
+      "aliases": []
+    },
+    {
       "name": "chevrons-right",
       "category": "Arrows",
       "tags": [
@@ -6703,6 +7219,18 @@
         "skip",
         "next",
         "arrow head"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "chevrons-right-left-offset",
+      "category": "Arrows",
+      "tags": [
+        "collapse",
+        "compress",
+        "narrow",
+        "squeeze",
+        "merge"
       ],
       "aliases": []
     },
@@ -6727,6 +7255,30 @@
         "back",
         "double",
         "box"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "chevrons-square-right",
+      "category": "Arrows",
+      "tags": [
+        "fast forward",
+        "next",
+        "skip",
+        "east",
+        "double"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "chevrons-square-up",
+      "category": "Arrows",
+      "tags": [
+        "boost",
+        "top",
+        "rise",
+        "north",
+        "double"
       ],
       "aliases": []
     },
@@ -6848,6 +7400,18 @@
       "aliases": []
     },
     {
+      "name": "circle-bounce",
+      "category": "Shapes",
+      "tags": [
+        "ball",
+        "jump",
+        "physics",
+        "spring",
+        "animation"
+      ],
+      "aliases": []
+    },
+    {
       "name": "circle-cut",
       "category": "Shapes",
       "tags": [
@@ -6870,6 +7434,90 @@
         "target",
         "status",
         "selected"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "circle-fading-arrow-up",
+      "category": "Arrows",
+      "tags": [
+        "upgrade",
+        "update",
+        "progress",
+        "rise",
+        "improve"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "circle-fading-check",
+      "category": "Essentials",
+      "tags": [
+        "done",
+        "complete",
+        "progress",
+        "success",
+        "loading"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "circle-fading-play",
+      "category": "Media & devices",
+      "tags": [
+        "start",
+        "loading",
+        "stream",
+        "video",
+        "begin"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "circle-fading-plus",
+      "category": "Essentials",
+      "tags": [
+        "add",
+        "new",
+        "create",
+        "progress",
+        "loading"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "circle-pile",
+      "category": "Shapes",
+      "tags": [
+        "stack",
+        "balls",
+        "heap",
+        "group",
+        "coins"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "circle-small",
+      "category": "Shapes",
+      "tags": [
+        "dot",
+        "bullet",
+        "point",
+        "tiny",
+        "status"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "circle-speed-lines",
+      "category": "Shapes",
+      "tags": [
+        "fast",
+        "motion",
+        "quick",
+        "rolling",
+        "velocity"
       ],
       "aliases": []
     },
@@ -9110,6 +9758,18 @@
       "aliases": [
         "interface/diamond"
       ]
+    },
+    {
+      "name": "diamond-percent",
+      "category": "Data & commerce",
+      "tags": [
+        "discount",
+        "sale",
+        "offer",
+        "promotion",
+        "deal"
+      ],
+      "aliases": []
     },
     {
       "name": "diamond-rounded",
@@ -11437,6 +12097,30 @@
       ]
     },
     {
+      "name": "flip-vertical",
+      "category": "Workspace",
+      "tags": [
+        "mirror",
+        "reflect",
+        "invert",
+        "upside down",
+        "transform"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "flip-vertical-2",
+      "category": "Workspace",
+      "tags": [
+        "mirror",
+        "reflect",
+        "invert",
+        "upside down",
+        "transform"
+      ],
+      "aliases": []
+    },
+    {
       "name": "flower",
       "category": "Nature & animals",
       "tags": [
@@ -11831,6 +12515,18 @@
         "fill in",
         "submit",
         "layout"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "forward",
+      "category": "Arrows",
+      "tags": [
+        "share",
+        "send on",
+        "pass along",
+        "redirect",
+        "relay"
       ],
       "aliases": []
     },
@@ -14673,6 +15369,18 @@
       "aliases": []
     },
     {
+      "name": "import",
+      "category": "Arrows",
+      "tags": [
+        "bring in",
+        "load",
+        "receive",
+        "inbox",
+        "add file"
+      ],
+      "aliases": []
+    },
+    {
       "name": "inbox",
       "category": "Communication",
       "tags": [
@@ -14886,6 +15594,30 @@
         "font style",
         "format",
         "typography"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "iteration-ccw",
+      "category": "Arrows",
+      "tags": [
+        "loop",
+        "cycle",
+        "repeat",
+        "counterclockwise",
+        "rotate"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "iteration-cw",
+      "category": "Arrows",
+      "tags": [
+        "loop",
+        "cycle",
+        "repeat",
+        "clockwise",
+        "rotate"
       ],
       "aliases": []
     },
@@ -15154,6 +15886,30 @@
         "champion",
         "victory",
         "top"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "layer-arrow-down",
+      "category": "Arrows",
+      "tags": [
+        "send backward",
+        "lower",
+        "stack",
+        "order",
+        "move behind"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "layer-arrow-up",
+      "category": "Arrows",
+      "tags": [
+        "bring forward",
+        "raise",
+        "stack",
+        "order",
+        "move ahead"
       ],
       "aliases": []
     },
@@ -18100,6 +18856,42 @@
       "aliases": []
     },
     {
+      "name": "move-3d",
+      "category": "Arrows",
+      "tags": [
+        "axis",
+        "transform",
+        "position",
+        "translate",
+        "xyz"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "move-horizontal",
+      "category": "Arrows",
+      "tags": [
+        "drag",
+        "slide",
+        "left right",
+        "resize",
+        "pan"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "move-vertical",
+      "category": "Arrows",
+      "tags": [
+        "drag",
+        "slide",
+        "up down",
+        "resize",
+        "scroll"
+      ],
+      "aliases": []
+    },
+    {
       "name": "movie-camera",
       "category": "Media & devices",
       "tags": [
@@ -18713,6 +19505,18 @@
       "aliases": [
         "interface/octagon"
       ]
+    },
+    {
+      "name": "octagon-pause",
+      "category": "Media & devices",
+      "tags": [
+        "stop",
+        "halt",
+        "hold",
+        "suspend",
+        "wait"
+      ],
+      "aliases": []
     },
     {
       "name": "octagon-rounded",
@@ -20646,6 +21450,42 @@
       "aliases": []
     },
     {
+      "name": "rectangle-circle",
+      "category": "Shapes",
+      "tags": [
+        "toggle",
+        "switch",
+        "pill",
+        "badge",
+        "capsule"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "rectangle-goggles",
+      "category": "Media & devices",
+      "tags": [
+        "vr",
+        "headset",
+        "virtual reality",
+        "glasses",
+        "immersive"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "rectangle-horizontal-plus",
+      "category": "Shapes",
+      "tags": [
+        "add",
+        "new",
+        "create",
+        "frame",
+        "insert"
+      ],
+      "aliases": []
+    },
+    {
       "name": "rectangle-landscape",
       "category": "Shapes",
       "tags": [
@@ -20655,6 +21495,18 @@
         "frame",
         "canvas",
         "widescreen"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "rectangle-landscape-play",
+      "category": "Media & devices",
+      "tags": [
+        "video",
+        "clip",
+        "player",
+        "watch",
+        "movie"
       ],
       "aliases": []
     },
@@ -20682,6 +21534,18 @@
         "card",
         "container",
         "pill shape"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "rectangle-vertical-arrow-down",
+      "category": "Shapes",
+      "tags": [
+        "download",
+        "save",
+        "phone",
+        "portrait",
+        "receive"
       ],
       "aliases": []
     },
@@ -20721,6 +21585,18 @@
         "renew",
         "reset",
         "circular arrows"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "refresh-ccw-dot",
+      "category": "Arrows",
+      "tags": [
+        "reload",
+        "sync",
+        "update",
+        "status",
+        "rotate"
       ],
       "aliases": []
     },
@@ -20841,6 +21717,42 @@
         "music",
         "track",
         "once"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "replace",
+      "category": "Arrows",
+      "tags": [
+        "swap",
+        "substitute",
+        "find",
+        "exchange",
+        "change"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "replace-all",
+      "category": "Arrows",
+      "tags": [
+        "swap",
+        "substitute",
+        "find",
+        "bulk",
+        "everything"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "reply",
+      "category": "Communication",
+      "tags": [
+        "respond",
+        "answer",
+        "back",
+        "message",
+        "return"
       ],
       "aliases": []
     },
@@ -21054,6 +21966,18 @@
       "aliases": []
     },
     {
+      "name": "rotate-ccw-square",
+      "category": "Arrows",
+      "tags": [
+        "turn",
+        "counterclockwise",
+        "transform",
+        "orient",
+        "spin"
+      ],
+      "aliases": []
+    },
+    {
       "name": "rotate-clockwise",
       "category": "Arrows",
       "tags": [
@@ -21076,6 +22000,30 @@
         "rotate left",
         "reverse",
         "circular arrow"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "rotate-cw-fading-clock",
+      "category": "Arrows",
+      "tags": [
+        "history",
+        "time",
+        "recent",
+        "clockwise",
+        "elapsed"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "rotate-cw-square",
+      "category": "Arrows",
+      "tags": [
+        "turn",
+        "clockwise",
+        "transform",
+        "orient",
+        "spin"
       ],
       "aliases": []
     },
@@ -23288,6 +24236,186 @@
       "aliases": []
     },
     {
+      "name": "square-axis-vertical",
+      "category": "Shapes",
+      "tags": [
+        "guide",
+        "center",
+        "symmetry",
+        "line",
+        "divide"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "square-dashed-bottom-code",
+      "category": "Shapes",
+      "tags": [
+        "snippet",
+        "embed",
+        "developer",
+        "selection",
+        "markup"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "square-dashed-plus",
+      "category": "Shapes",
+      "tags": [
+        "add",
+        "new",
+        "placeholder",
+        "selection",
+        "create"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "square-dashed-x",
+      "category": "Shapes",
+      "tags": [
+        "remove",
+        "delete",
+        "clear",
+        "selection",
+        "cancel"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "square-dashed-x-corner",
+      "category": "Shapes",
+      "tags": [
+        "remove",
+        "close",
+        "selection",
+        "dismiss",
+        "cancel"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "square-dimensions",
+      "category": "Interfaces",
+      "tags": [
+        "size",
+        "measure",
+        "width",
+        "height",
+        "resize"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "square-padding",
+      "category": "Interfaces",
+      "tags": [
+        "spacing",
+        "inset",
+        "layout",
+        "box model",
+        "gutter"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "square-padding-bottom",
+      "category": "Interfaces",
+      "tags": [
+        "spacing",
+        "inset",
+        "layout",
+        "box model",
+        "below"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "square-padding-horizontal",
+      "category": "Interfaces",
+      "tags": [
+        "spacing",
+        "inset",
+        "layout",
+        "box model",
+        "sides"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "square-padding-left",
+      "category": "Interfaces",
+      "tags": [
+        "spacing",
+        "inset",
+        "layout",
+        "box model",
+        "start"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "square-padding-right",
+      "category": "Interfaces",
+      "tags": [
+        "spacing",
+        "inset",
+        "layout",
+        "box model",
+        "end"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "square-padding-top",
+      "category": "Interfaces",
+      "tags": [
+        "spacing",
+        "inset",
+        "layout",
+        "box model",
+        "above"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "square-padding-vertical",
+      "category": "Interfaces",
+      "tags": [
+        "spacing",
+        "inset",
+        "layout",
+        "box model",
+        "up down"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "square-plus-corner",
+      "category": "Shapes",
+      "tags": [
+        "add",
+        "new",
+        "create",
+        "badge",
+        "insert"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "square-round-corner",
+      "category": "Shapes",
+      "tags": [
+        "radius",
+        "rounded",
+        "border",
+        "curve",
+        "fillet"
+      ],
+      "aliases": []
+    },
+    {
       "name": "square-rounded",
       "category": "Shapes",
       "tags": [
@@ -23298,6 +24426,138 @@
         "button",
         "card",
         "app icon"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "square-square",
+      "category": "Shapes",
+      "tags": [
+        "nested",
+        "inner",
+        "frame",
+        "inset",
+        "box"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "square-stack",
+      "category": "Shapes",
+      "tags": [
+        "layers",
+        "copies",
+        "duplicate",
+        "pile",
+        "cards"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "square-text-align-bottom-center",
+      "category": "Workspace",
+      "tags": [
+        "position",
+        "typography",
+        "placement",
+        "layout",
+        "justify"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "square-text-align-bottom-left",
+      "category": "Workspace",
+      "tags": [
+        "position",
+        "typography",
+        "placement",
+        "layout",
+        "justify"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "square-text-align-bottom-right",
+      "category": "Workspace",
+      "tags": [
+        "position",
+        "typography",
+        "placement",
+        "layout",
+        "justify"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "square-text-align-middle-center",
+      "category": "Workspace",
+      "tags": [
+        "position",
+        "typography",
+        "placement",
+        "layout",
+        "justify"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "square-text-align-middle-left",
+      "category": "Workspace",
+      "tags": [
+        "position",
+        "typography",
+        "placement",
+        "layout",
+        "justify"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "square-text-align-middle-right",
+      "category": "Workspace",
+      "tags": [
+        "position",
+        "typography",
+        "placement",
+        "layout",
+        "justify"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "square-text-align-top-center",
+      "category": "Workspace",
+      "tags": [
+        "position",
+        "typography",
+        "placement",
+        "layout",
+        "justify"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "square-text-align-top-left",
+      "category": "Workspace",
+      "tags": [
+        "position",
+        "typography",
+        "placement",
+        "layout",
+        "justify"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "square-text-align-top-right",
+      "category": "Workspace",
+      "tags": [
+        "position",
+        "typography",
+        "placement",
+        "layout",
+        "justify"
       ],
       "aliases": []
     },
@@ -23369,6 +24629,30 @@
         "steps",
         "milestone",
         "phase"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "stairs-arrow-down-left",
+      "category": "Arrows",
+      "tags": [
+        "descend",
+        "steps",
+        "decrease",
+        "downstairs",
+        "decline"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "stairs-arrow-up-right",
+      "category": "Arrows",
+      "tags": [
+        "climb",
+        "steps",
+        "increase",
+        "upstairs",
+        "progress"
       ],
       "aliases": []
     },
@@ -25010,6 +26294,18 @@
       "aliases": []
     },
     {
+      "name": "trending-up-down",
+      "category": "Arrows",
+      "tags": [
+        "volatile",
+        "fluctuate",
+        "market",
+        "chart",
+        "mixed"
+      ],
+      "aliases": []
+    },
+    {
       "name": "triangle",
       "category": "Shapes",
       "tags": [
@@ -25035,6 +26331,18 @@
       "aliases": [
         "interface/triangle-circle"
       ]
+    },
+    {
+      "name": "triangle-dashed",
+      "category": "Shapes",
+      "tags": [
+        "placeholder",
+        "draft",
+        "outline",
+        "selection",
+        "sketch"
+      ],
+      "aliases": []
     },
     {
       "name": "triangle-down",
@@ -25334,6 +26642,18 @@
         "history",
         "rollback",
         "step back"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "unfold-horizontal",
+      "category": "Arrows",
+      "tags": [
+        "expand",
+        "open",
+        "spread",
+        "widen",
+        "reveal"
       ],
       "aliases": []
     },
@@ -26829,7 +28149,7 @@
     },
     {
       "name": "Arrows",
-      "count": 211
+      "count": 277
     },
     {
       "name": "Characters",
@@ -26837,15 +28157,15 @@
     },
     {
       "name": "Communication",
-      "count": 134
+      "count": 135
     },
     {
       "name": "Data & commerce",
-      "count": 153
+      "count": 154
     },
     {
       "name": "Essentials",
-      "count": 91
+      "count": 93
     },
     {
       "name": "Files",
@@ -26861,11 +28181,11 @@
     },
     {
       "name": "Interfaces",
-      "count": 172
+      "count": 180
     },
     {
       "name": "Media & devices",
-      "count": 164
+      "count": 168
     },
     {
       "name": "Music & instruments",
@@ -26889,7 +28209,7 @@
     },
     {
       "name": "Shapes",
-      "count": 68
+      "count": 85
     },
     {
       "name": "Sports & fitness",
@@ -26909,7 +28229,7 @@
     },
     {
       "name": "Workspace",
-      "count": 185
+      "count": 196
     }
   ],
   "styles": [
