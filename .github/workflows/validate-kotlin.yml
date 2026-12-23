@@ -45,11 +45,8 @@ jobs:
           java-version: '21'
       - uses: gradle/actions/setup-gradle@v4
       - run: npm ci
-      - name: Verify generated free catalog and reference images
-        run: |
-          python3 packages/kotlin/tool/generate.py --check
-          cmp LICENSE packages/kotlin/LICENSE
-          node packages/swift/tool/generate-fixtures.mjs "$RUNNER_TEMP/fos-compose-audit"
+      - name: Generate reference images
+        run: node packages/swift/tool/generate-fixtures.mjs "$RUNNER_TEMP/fos-compose-audit"
       - name: Test Compose desktop and all canonical vectors
         working-directory: packages/kotlin
         env:
@@ -82,6 +79,14 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+      # Compare serialized SVG arc coordinates on the same platform used to generate them.
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify generated free catalog
+        run: |
+          python3 packages/kotlin/tool/generate.py --check
+          cmp LICENSE packages/kotlin/LICENSE
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
