@@ -4,6 +4,11 @@ Changes are recorded under Unreleased until a package release is published and t
 
 ## Unreleased
 
+### Changed
+
+- **inbox** redrawn with the rounded tray of **inbox-full**. Filled now shows the
+  tray slot as a clear line.
+
 ## 1.0.0 (2026-12-23)
 
 ### Added
