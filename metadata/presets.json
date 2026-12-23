@@ -3576,6 +3576,104 @@
         "duocolor": "723:409929",
         "duotone": "723:409967"
       }
+    },
+    {
+      "name": "mail-clock",
+      "base": "mail",
+      "modifier": "clock",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:330459",
+      "source": {
+        "regular": "723:330466",
+        "filled": "723:330492",
+        "duocolor": "723:330508",
+        "duotone": "723:330546"
+      }
+    },
+    {
+      "name": "user-clock",
+      "base": "user",
+      "modifier": "clock",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:334759",
+      "source": {
+        "regular": "723:334766",
+        "filled": "723:334792",
+        "duocolor": "723:334808",
+        "duotone": "723:334846"
+      }
+    },
+    {
+      "name": "globe-clock",
+      "base": "globe",
+      "modifier": "clock",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "722:300399",
+      "source": {
+        "regular": "722:300406",
+        "filled": "722:300432",
+        "duocolor": "722:300448",
+        "duotone": "722:300486"
+      }
+    },
+    {
+      "name": "bug-play",
+      "base": "bug",
+      "modifier": "play",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "721:250600",
+      "source": {
+        "regular": "721:250607",
+        "filled": "721:250633",
+        "duocolor": "721:250649",
+        "duotone": "721:250687"
+      }
+    },
+    {
+      "name": "bug-stop",
+      "base": "bug",
+      "modifier": "stop",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "721:250896",
+      "source": {
+        "regular": "721:250903",
+        "filled": "721:250929",
+        "duocolor": "721:250945",
+        "duotone": "721:250983"
+      }
+    },
+    {
+      "name": "calendar-rss",
+      "base": "calendar",
+      "modifier": "rss",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "723:346650",
+      "source": {
+        "regular": "723:346657",
+        "filled": "723:346683",
+        "duocolor": "723:346699",
+        "duotone": "723:346737"
+      }
+    },
+    {
+      "name": "database-zap",
+      "base": "database",
+      "modifier": "zap",
+      "position": "bottom-right",
+      "fit": null,
+      "componentSet": "721:257024",
+      "source": {
+        "regular": "721:257031",
+        "filled": "721:257057",
+        "duocolor": "721:257073",
+        "duotone": "721:257111"
+      }
     }
   ],
   "styleSafeFamilyAudit": {

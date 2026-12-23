@@ -8147,13 +8147,6 @@
         {"type":"spin","parts":[0,1,2],"deg":60,"hold":0.4,"dur":2,"origin":[12,12]}
       ]
     },
-    "globe-clock": {
-      "split": true,
-      "motions": [
-        {"type":"keyframes","parts":[7],"dur":2,"frames":{"0%,100%":"opacity:1","14%,24%":"opacity:.15","36%":"opacity:1"}},
-        {"type":"keyframes","parts":[8],"dur":2,"frames":{"0%,100%":"opacity:1","14%,24%":"opacity:.15","36%":"opacity:1"},"delay":0.12}
-      ]
-    },
     "hand-truck": {
       "split": true,
       "motions": [
@@ -8797,13 +8790,6 @@
         {"type":"keyframes","parts":[2],"dur":2,"frames":{"0%,100%":"opacity:1","14%,24%":"opacity:.15","36%":"opacity:1"},"delay":0.12}
       ]
     },
-    "mail-clock": {
-      "split": true,
-      "motions": [
-        {"type":"keyframes","parts":[4],"dur":2,"frames":{"0%,100%":"opacity:1","14%,24%":"opacity:.15","36%":"opacity:1"}},
-        {"type":"keyframes","parts":[5],"dur":2,"frames":{"0%,100%":"opacity:1","14%,24%":"opacity:.15","36%":"opacity:1"},"delay":0.12}
-      ]
-    },
     "mails": {
       "split": true,
       "motions": [
@@ -8883,13 +8869,6 @@
       "motions": [
         {"type":"keyframes","parts":[1],"dur":2,"frames":{"0%,100%":"opacity:1","14%,24%":"opacity:.15","36%":"opacity:1"}},
         {"type":"keyframes","parts":[2],"dur":2,"frames":{"0%,100%":"opacity:1","14%,24%":"opacity:.15","36%":"opacity:1"},"delay":0.12}
-      ]
-    },
-    "user-clock": {
-      "split": true,
-      "motions": [
-        {"type":"keyframes","parts":[3],"dur":2,"frames":{"0%,100%":"opacity:1","14%,24%":"opacity:.15","36%":"opacity:1"}},
-        {"type":"keyframes","parts":[4],"dur":2,"frames":{"0%,100%":"opacity:1","14%,24%":"opacity:.15","36%":"opacity:1"},"delay":0.12}
       ]
     },
     "users-collaboration": {
@@ -8974,14 +8953,6 @@
         {"type":"keyframes","parts":[5],"dur":2,"frames":{"0%,100%":"opacity:1","14%,24%":"opacity:.15","36%":"opacity:1"},"delay":0.1},
         {"type":"keyframes","parts":[6],"dur":2,"frames":{"0%,100%":"opacity:1","14%,24%":"opacity:.15","36%":"opacity:1"},"delay":0.2},
         {"type":"keyframes","parts":[7],"dur":2,"frames":{"0%,100%":"opacity:1","14%,24%":"opacity:.15","36%":"opacity:1"},"delay":0.3}
-      ]
-    },
-    "calendar-rss": {
-      "split": true,
-      "motions": [
-        {"type":"keyframes","parts":[5],"dur":2,"frames":{"0%,100%":"opacity:1","14%,24%":"opacity:.15","36%":"opacity:1"}},
-        {"type":"keyframes","parts":[6],"dur":2,"frames":{"0%,100%":"opacity:1","14%,24%":"opacity:.15","36%":"opacity:1"},"delay":0.12},
-        {"type":"keyframes","parts":[7],"dur":2,"frames":{"0%,100%":"opacity:1","14%,24%":"opacity:.15","36%":"opacity:1"},"delay":0.24}
       ]
     },
     "cannabis": {

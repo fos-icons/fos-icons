@@ -237,7 +237,6 @@ const recipes = {
   'currency-taka-circle': [trace([1, 2])],
   'currency-tenge': [trace([0, 1, 2])],
   'currency-tenge-circle': [trace([1, 2, 3])],
-  'database-zap': focus([[5]]),
   'diagram-flow-vertical': [trace([3, 4, 5])],
   'diagram-sankey': [trace([0, 1])],
   'emirati-dirham': [trace([0, 1, 2])],

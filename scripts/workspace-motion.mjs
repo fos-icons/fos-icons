@@ -138,8 +138,6 @@ export const workspaceMotion = {
   feather: write([1], { span: .69, reverse: [1] }),
   'flip-horizontal': splitPlane(0, 1, -1.4, 0),
   // Lucide gap batch 5
-  'bug-play': [step([11])],
-  'bug-stop': [step([10])],
   'weight-tilde': [move([0, 1, 2], 0, .7)],
   proportions: [move([1, 2], .6, -.6)],
   ratio: [move([1], .8, 0)],

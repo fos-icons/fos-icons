@@ -22,6 +22,7 @@ const recipes = {
   block: inPlace('rotate(-12deg)'),
   bug: inPlace('rotate(12deg)'),
   clip: inPlace('translateY(-1px) rotate(9deg)'),
+  clock: { '0%,10%': 'transform:rotate(0)', '58%,100%': 'transform:rotate(360deg)' },
   code: { '0%,10%,55%,100%': 'transform:none;opacity:1', '22%': 'transform:scaleX(.56);opacity:.55', '39%': 'transform:scaleX(1.06);opacity:1' },
   copy: inPlace('translate(.75px,-.75px)'),
   delete: { '0%,8%,47%,100%': 'transform:none;opacity:1', '24%': 'transform:scale(.5) rotate(-12deg);opacity:.18' },
@@ -37,18 +38,22 @@ const recipes = {
   link: inPlace('translate(.6px,-.6px) rotate(-8deg)'),
   list: { '0%,9%': 'clip-path:inset(0 0 0 0)', '16%': 'clip-path:inset(0 0 100% 0)', '43%,100%': 'clip-path:inset(0 0 0 0)' },
   lock: { '0%,12%,65%,100%': 'transform:none', '23%,31%': 'transform:translateY(-1px)', '43%': 'transform:translateY(.25px)' },
+  play: transfer(1.5, 0),
   question: { '0%,8%,56%,100%': 'transform:none;opacity:1', '25%': 'transform:rotate(-13deg);opacity:.56' },
   refresh: { '0%,11%': 'transform:rotate(0)', '62%,100%': 'transform:rotate(360deg)' },
   reply: transfer(-1.65, 0),
+  rss: { '0%,10%,58%,100%': 'opacity:1', '20%': 'opacity:.2', '32%': 'opacity:1', '44%': 'opacity:.45' },
   search,
   settings: { '0%,10%': 'transform:rotate(0)', '58%,100%': 'transform:rotate(90deg)' },
   shield: stamp,
   sparkle: { '0%,9%,52%,100%': 'transform:none;opacity:1', '18%': 'transform:scale(.48);opacity:.36', '35%': 'transform:scale(1.12);opacity:1' },
   star: { '0%,9%,52%,100%': 'transform:none;opacity:1', '18%': 'transform:scale(.55) rotate(-36deg);opacity:.4', '35%': 'transform:scale(1.1);opacity:1' },
+  stop: stamp,
   tag: inPlace('rotate(-15deg)'),
   upload: transfer(0, -1.75),
   user: stamp,
   warning: { '0%,12%,60%,100%': 'transform:none', '22%': 'transform:rotate(-10deg)', '34%': 'transform:rotate(8deg)', '46%': 'transform:rotate(-3deg)' },
+  zap: { '0%,8%,24%,44%,100%': 'opacity:1', '16%': 'opacity:.15', '34%': 'opacity:.3' },
 };
 
 const el = (name, attributes, children = []) => ({ type: 'element', name, attributes, children });
@@ -151,6 +156,7 @@ const workspaceBadges = {
   lock: { '0%,10%,76%,100%': 'transform:none', '24%,30%': 'transform:translateY(-.95px)', '43%,62%': 'transform:none' },
   question: { '0%,100%': 'opacity:1', '18%,28%': 'opacity:.18', '50%': 'opacity:1' },
   sparkle: { '0%,100%': 'opacity:1', '14%,20%': 'opacity:.22', '34%,65%': 'opacity:1' },
+  stop: { '0%,100%': 'opacity:1', '18%,28%': 'opacity:.18', '48%': 'opacity:1' },
   user: { '0%,100%': 'opacity:1', '16%,26%': 'opacity:.2', '46%': 'opacity:1' },
 };
 
