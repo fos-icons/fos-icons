@@ -120,7 +120,7 @@ Changes are recorded under Unreleased until a package release is published and t
   upload squares. Nearly straight shafts are now straight lines, and the
   Filled style is rebuilt from the new lines, at all five optical sizes.
 - **Shaded style (2026-12-19).** A fifth style, Shaded, draws each icon
-  as a sketched line with diagonal hatching. Like Duocolor and Duotone it is
+  as a sketched line with diagonal shading. Like Duocolor and Duotone it is
   a paid style kept in the private repository; free packages still contain
   Regular and Filled only.
 
