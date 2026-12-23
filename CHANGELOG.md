@@ -4,7 +4,14 @@ Changes are recorded under Unreleased until a package release is published and t
 
 ## Unreleased
 
+## 1.0.0 (2026-12-23)
+
 ### Added
+
+- **861 icons**, bringing the library to 2,876: arrows and shapes, letters and
+  currencies, git and developer tools, files and folders, places, people, food,
+  sports, weather, zodiac signs and more.
+- **Six modifiers:** star, clock, play, stop, rss and zap.
 
 - `flip` and `rotate` on every package's icon: React, Vue, Solid, Svelte,
   Angular and React Native take `flip` (`'horizontal'`, `'vertical'` or
@@ -18,6 +25,16 @@ Changes are recorded under Unreleased until a package release is published and t
   flip **scissors** horizontally for a left-facing pair.
 
 ### Changed
+
+- **Clearer layout names.** `layout-dashboard-header` is now
+  `layout-header-sidebar-left`, `layout-bottom` is `layout-bottom-sidebar-left`,
+  and `layout-columns-header-two` is merged into `layout-columns-header`. The old
+  names still work as aliases.
+- **Flat line ends.** In Filled and Duotone, lines that meet the edge of a solid
+  shape are cut straight instead of rounded, and Duotone lines no longer carry a
+  pale rim.
+- **Piano, gift, mailbox, edit, syringe, coffee-beans, ball-basketball** and
+  **ball-volleyball** were redrawn in Filled and Duotone.
 
 - Letters share one sans alphabet. Every A follows `font-size`: rounded
   apex, the same width-to-height ratio and crossbar height (`case-sensitive`,
@@ -40,10 +57,7 @@ Changes are recorded under Unreleased until a package release is published and t
   other icons; square tiles keep the 3.05 corner inset.
 
 - **Kotlin Compose.** Added a native vector library for Android, JVM desktop
-  and iOS, with all 2,018 icons in Regular and Filled. Local Maven builds are
-  available from `packages/kotlin`; Maven Central publication is pending. The
-  first release will be `com.fosicons:fos-icons-compose:0.10.1`, matching the
-  library release whose artwork it carries.
+  and iOS in Regular and Filled, `com.fosicons:fos-icons-compose`.
 
 ## 0.10.1 (2026-12-20)
 

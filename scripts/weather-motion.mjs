@@ -83,6 +83,7 @@ export const weatherChoreography = {
   'cloud-moon-lightning': ['The crescent tilts while the bolt flashes twice.', [moonTilt(2), bolt(3)]],
   'cloud-moon-rain': ['The crescent tilts while staggered rain falls.', [moonTilt(2), rain([3, 4, 5])]],
   'cloud-moon-snow': ['The crescent tilts while three flakes drift down.', [moonTilt(2), ...snow([3, 6, 9])]],
+  'cloud-check': ['The checkmark badge draws beside the still cloud.', null],
   'cloud-off': ['The diagonal slash draws across the cloud.', [trace([2], { span: .63, retract: .91 })]],
   'cloud-rain': ['Reference: staggered drops fall; the cloud stays still.', null],
   'cloud-rain-lightning': ['Rain keeps falling through both flashes of the bolt.', [rain([2, 3]), bolt(4)]],
@@ -167,4 +168,11 @@ export const weatherChoreography = {
   ], { cuts: { 0: 5 } }],
   waves: ['Three crests roll across from left to right.', [trace([0, 1, 2], { span: .87, retract: .81, ease: drift })]],
   wind: ['Gusts travel from the line origins through their curls.', [trace([0, 1, 2], { span: .89, retract: .89 })]],
+  // Lucide gap batch 8
+  'big-wave': ['The wave rolls forward and settles back.', [motion([0, 1], { '0%,10%,70%,100%': 'transform:none', '35%,45%': 'transform:translate(.6px,0)' }, { ease: drift })]],
+  'cloud-rain-wind': ['Rain falls in staggered drops while the cloud holds.', [rain([2, 3, 4])]],
+  cloudy: ['The back cloud drifts while the front one holds.', [motion([0], { '0%,10%,70%,100%': 'transform:none', '35%,45%': 'transform:translate(.8px,0)' }, { ease: drift })]],
+  haze: ['Haze lines drift sideways at different speeds.', [motion([4, 5, 6], { '0%,10%,70%,100%': 'transform:none', '35%,45%': 'transform:translate(.7px,0)' }, { ease: drift }), motion([7, 8, 9], { '0%,10%,70%,100%': 'transform:none', '35%,45%': 'transform:translate(-.7px,0)' }, { ease: drift })]],
+  rainbow: ['The arcs trace up from the left in sequence.', [trace([2, 1, 0], { span: .76, retract: .75 })]],
+  'sun-moon': ['The rays draw out around the still disc.', [trace([2, 3, 4, 5, 6], { span: .7, retract: .8 })]],
 };

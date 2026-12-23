@@ -1,6 +1,6 @@
 # Angular Fos Icons
 
-Fos Icons for Angular ships <!-- fact:icons -->2,324<!-- /fact --> icons in Regular and Filled.
+Fos Icons for Angular ships <!-- fact:icons -->2,876<!-- /fact --> icons in Regular and Filled.
 Duocolor and Duotone are Pro styles and are not part of this package. Each standalone component renders on a native SVG element
 using the artwork from the core Fos Icons library.
 
@@ -14,7 +14,7 @@ npm run pack:release -- --tier free --framework angular --out /path/to/archives
 ```
 
 ```sh
-npm install /path/to/archives/fos-icons-angular-0.10.0.tgz --registry https://registry.npmjs.org
+npm install /path/to/archives/fos-icons-angular-1.0.0.tgz --registry https://registry.npmjs.org
 ```
 
 The package targets Angular 22 and is tested with Angular 22. It

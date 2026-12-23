@@ -1,6 +1,6 @@
 # Fos Icons for Compose
 
-Native vector icons for Jetpack Compose and Compose Multiplatform, with the <!-- fact:icons -->2,324<!-- /fact -->
+Native vector icons for Jetpack Compose and Compose Multiplatform, with the <!-- fact:icons -->2,876<!-- /fact -->
 canonical icons in Regular and Filled under the MIT license. The library targets
 Android (API 21+), JVM desktop, and iOS. It loads the 24-unit vector artwork on
 demand from Compose Multiplatform resources and inherits Material 3's content color.
@@ -17,7 +17,7 @@ includeBuild("../fos-icons/packages/kotlin")
 Add the dependency to your shared Compose source set or Android app module:
 
 ```kotlin
-implementation("com.fosicons:fos-icons-compose:0.10.1")
+implementation("com.fosicons:fos-icons-compose:1.0.0")
 ```
 
 The library builds for Android, JVM desktop and iOS. Its version matches the
@@ -80,7 +80,7 @@ FOS_KOTLIN_AUDIT_DIR=/tmp/fos-compose-audit packages/kotlin/gradlew -p packages/
 
 `./gradlew publishAllPublicationsToLocalBuildRepository` builds the multiplatform
 Maven artifacts, with sources and javadoc jars, into `build/repository`.
-`python3 tool/check-publication.py --version 0.10.1` then audits them: complete
+`python3 tool/check-publication.py --version 1.0.0` then audits them: complete
 POMs, only Regular and Filled artwork, and the MIT license. Builds without a
 signing key stay unsigned and need no credentials. Releases to Maven Central
 follow "Releasing Kotlin Compose" in the repository's `PACKAGING.md`.

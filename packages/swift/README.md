@@ -1,7 +1,7 @@
 # Fos Icons for SwiftUI
 
 Native, scalable Fos Icons for SwiftUI on iOS, macOS, tvOS and watchOS. The
-package includes <!-- fact:icons -->2,324<!-- /fact --> icons in the free Regular and Filled styles from the canonical 24-unit
+package includes <!-- fact:icons -->2,876<!-- /fact --> icons in the free Regular and Filled styles from the canonical 24-unit
 artwork, licensed under MIT. It requires no external runtime dependency.
 
 ## Installation
@@ -13,7 +13,7 @@ In Xcode, choose **File > Add Package Dependencies** and enter:
 https://github.com/fos-icons/fos-icons.git
 ```
 
-Choose [version `0.10.1`](https://github.com/fos-icons/fos-icons/releases/tag/v0.10.1) or later and add the `FosIcons` library product to your app. See the [website setup guide](https://www.fosicons.com/docs/swift).
+Choose [version `1.0.0`](https://github.com/fos-icons/fos-icons/releases/tag/v1.0.0) or later and add the `FosIcons` library product to your app. See the [website setup guide](https://www.fosicons.com/docs/swift).
 
 To try the package from a local checkout, choose **File > Add Package Dependencies**
 in Xcode, choose **Add Local**, and select the `fos-icons` repository directory.

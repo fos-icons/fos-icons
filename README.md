@@ -1,7 +1,7 @@
 # Fos Icons
 
 Open-source icons for product UI, drawn on one 24px grid with the same
-rules throughout. The library has <!-- fact:icons-plus -->2,300+<!-- /fact --> icons
+rules throughout. The library has <!-- fact:icons-plus -->2,800+<!-- /fact --> icons
 with <!-- fact:variants -->5<!-- /fact --> variants in <!-- fact:categories -->22<!-- /fact -->
 categories. Regular and Filled are free under the MIT license, each drawn at
 <!-- fact:sizes -->5<!-- /fact --> optical sizes (16, 24, 32, 48 and 64px).
@@ -22,7 +22,7 @@ consistently, from design to code. Icon count is not the success metric.
 | Duocolor | Regular with a second color on the meaningful detail | Pro |
 | Duotone | A tinted body under dark details | Pro |
 | Shaded | A sketched line with diagonal hatching | Advanced |
-| Animated | CSS-only motion for <!-- fact:animated -->2,068<!-- /fact --> Regular icons, in `icons/animated` | MIT, not in the packages |
+| Animated | CSS-only motion for <!-- fact:animated -->2,607<!-- /fact --> Regular icons, in `icons/animated` | MIT, not in the packages |
 
 Duocolor, Duotone and Shaded are paid styles kept in a private repository.
 Releases before December 3, 2026 included Duocolor and Duotone under MIT,
@@ -44,7 +44,7 @@ See [CHANGELOG.md](CHANGELOG.md) for what changed in each release.
 | SolidJS | `@fos-icons/solid` | [packages/solid](packages/solid/) |
 | Angular | `@fos-icons/angular` | [packages/angular](packages/angular/) |
 | Flutter | [`fos_icons`](https://pub.dev/packages/fos_icons) | [packages/flutter](packages/flutter/) |
-| SwiftUI | [`FosIcons` 0.10.1](https://github.com/fos-icons/fos-icons/releases/tag/v0.10.1) (Swift Package Manager) | [packages/swift](packages/swift/) |
+| SwiftUI | [`FosIcons` 1.0.0](https://github.com/fos-icons/fos-icons/releases/tag/v1.0.0) (Swift Package Manager) | [packages/swift](packages/swift/) |
 | Kotlin Compose | `com.fosicons:fos-icons-compose` (local Maven build) | [packages/kotlin](packages/kotlin/) |
 
 Flutter is available on pub.dev, SwiftUI through Swift Package Manager, and Kotlin
@@ -81,7 +81,7 @@ install them from a downloaded file.
 Archives take each package's own version; pass `--version x.y.z` to override.
 Already released MIT versions keep their original license.
 
-**Publishing to npm:** build and audit the <!-- fact:version -->0.10.0<!-- /fact --> free archives using the
+**Publishing to npm:** build and audit the <!-- fact:version -->1.0.0<!-- /fact --> free archives using the
 [release workflow](PACKAGING.md). The framework folders are marked private to
 prevent direct publication.
 

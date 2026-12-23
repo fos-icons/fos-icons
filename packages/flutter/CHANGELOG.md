@@ -1,3 +1,16 @@
+## 1.0.0
+
+- Added 861 icons in Regular and Filled, bringing both styles to 2,876 icons.
+- Removed `codepen` and `scissors-left`. Use `cube`, and `scissors` flipped
+  horizontally.
+- Renamed `layout-dashboard-header` to `layout-header-sidebar-left` and
+  `layout-bottom` to `layout-bottom-sidebar-left`, and merged
+  `layout-columns-header-two` into `layout-columns-header`. The old names
+  still work as aliases.
+- Lines that meet the edge of a Filled icon now end flat instead of rounded.
+- Letters, professions, books, receipts and several workspace icons were redrawn.
+- Added `flip` and `rotate` to the icon widget.
+
 ## 0.10.0
 
 First release on pub.dev. The version now matches the npm packages, so
