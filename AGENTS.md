@@ -11,6 +11,9 @@ working in this repository follows these files.
   - Never remove `"private": true` from the framework packages.
   - Check and report what each archive contains before giving anyone a
     publish command.
+- Every version bump includes updating `README.md`, the package READMEs and the
+  organization profile, and a GitHub release for that version. See step 9 of
+  "Releasing the free packages" in `PACKAGING.md`.
 - Use Node 26 for tooling.
 - Keep the public pages current: after adding or removing icons, releasing
   packages or moving site pages, run `npm run public:sync`, then
