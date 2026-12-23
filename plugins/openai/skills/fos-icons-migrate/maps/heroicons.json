@@ -2,18 +2,18 @@
   "library": "heroicons",
   "source": "heroicons@2.2.0",
   "fosIcons": {
-    "iconCount": 2016,
-    "manifestSha256": "0d1dfb1940a1dec56da37e49077077e9d895a228289f8c8b95e60b0dc6e045c6"
+    "iconCount": 2878,
+    "manifestSha256": "e3524bbdbdff884838719e746cbd4f355489bdd793e7041b181de5dcd25c3cb2"
   },
   "usage": "Keys are heroicons names (kebab-case). `component` is the @heroicons/react and @heroicons/vue name (24/outline, 24/solid, 20/solid, 16/solid). react-icons/hi2 uses HiOutline<Name>, Hi<Name> and HiMini<Name> without the Icon suffix.",
   "counts": {
-    "exact": 120,
+    "exact": 122,
     "alias": 0,
     "curated": 32,
     "normalized": 1,
-    "reordered": 3,
-    "suggested": 24,
-    "unmapped": 144
+    "reordered": 4,
+    "suggested": 30,
+    "unmapped": 135
   },
   "map": {
     "archive-box": {
@@ -286,6 +286,11 @@
       "to": "calendar",
       "match": "exact"
     },
+    "calendar-date-range": {
+      "component": "CalendarDateRangeIcon",
+      "to": "calendar-range",
+      "match": "suggested"
+    },
     "calendar-days": {
       "component": "CalendarDaysIcon",
       "to": "calendar-dots",
@@ -346,6 +351,11 @@
       "to": "chevron-up",
       "match": "exact"
     },
+    "circle-stack": {
+      "component": "CircleStackIcon",
+      "to": "circle-pile",
+      "match": "suggested"
+    },
     "clipboard": {
       "component": "ClipboardIcon",
       "to": "clipboard",
@@ -370,6 +380,11 @@
       "component": "Cog8ToothIcon",
       "to": "settings",
       "match": "curated"
+    },
+    "computer-desktop": {
+      "component": "ComputerDesktopIcon",
+      "to": "computer",
+      "match": "suggested"
     },
     "cpu-chip": {
       "component": "CpuChipIcon",
@@ -430,6 +445,11 @@
       "component": "DocumentIcon",
       "to": "file",
       "match": "curated"
+    },
+    "document-chart-bar": {
+      "component": "DocumentChartBarIcon",
+      "to": "file-bar-chart-2",
+      "match": "suggested"
     },
     "document-check": {
       "component": "DocumentCheckIcon",
@@ -496,6 +516,11 @@
       "to": "film",
       "match": "exact"
     },
+    "fire": {
+      "component": "FireIcon",
+      "to": "fire-extinguisher",
+      "match": "suggested"
+    },
     "flag": {
       "component": "FlagIcon",
       "to": "flag",
@@ -523,8 +548,8 @@
     },
     "forward": {
       "component": "ForwardIcon",
-      "to": "clock-forward",
-      "match": "suggested"
+      "to": "forward",
+      "match": "exact"
     },
     "funnel": {
       "component": "FunnelIcon",
@@ -560,6 +585,11 @@
       "component": "InboxIcon",
       "to": "inbox",
       "match": "exact"
+    },
+    "inbox-arrow-down": {
+      "component": "InboxArrowDownIcon",
+      "to": "arrow-square-down-enter",
+      "match": "suggested"
     },
     "information-circle": {
       "component": "InformationCircleIcon",
@@ -661,6 +691,11 @@
       "to": "pause-circle",
       "match": "exact"
     },
+    "pencil": {
+      "component": "PencilIcon",
+      "to": "pencil-line",
+      "match": "suggested"
+    },
     "pencil-square": {
       "component": "PencilSquareIcon",
       "to": "edit",
@@ -668,8 +703,8 @@
     },
     "percent-badge": {
       "component": "PercentBadgeIcon",
-      "to": "percent-burst",
-      "match": "suggested"
+      "to": "badge-percent",
+      "match": "reordered"
     },
     "phone": {
       "component": "PhoneIcon",
@@ -726,10 +761,15 @@
       "to": "help-circle",
       "match": "curated"
     },
+    "queue-list": {
+      "component": "QueueListIcon",
+      "to": "list-end",
+      "match": "suggested"
+    },
     "radio": {
       "component": "RadioIcon",
-      "to": "radio-button",
-      "match": "suggested"
+      "to": "radio",
+      "match": "exact"
     },
     "rocket-launch": {
       "component": "RocketLaunchIcon",
@@ -785,6 +825,11 @@
       "component": "SparklesIcon",
       "to": "sparkles",
       "match": "exact"
+    },
+    "square-2-stack": {
+      "component": "Square2StackIcon",
+      "to": "square-stack",
+      "match": "suggested"
     },
     "squares-2x2": {
       "component": "Squares2x2Icon",
@@ -959,7 +1004,6 @@
     "bookmark-slash",
     "bug-ant",
     "building-library",
-    "calendar-date-range",
     "chat-bubble-bottom-center",
     "chat-bubble-bottom-center-text",
     "chat-bubble-left",
@@ -972,7 +1016,6 @@
     "chevron-double-right",
     "chevron-double-up",
     "chevron-up-down",
-    "circle-stack",
     "clipboard-document",
     "clipboard-document-check",
     "clipboard-document-list",
@@ -982,14 +1025,12 @@
     "code-bracket-square",
     "cog",
     "command-line",
-    "computer-desktop",
     "cube-transparent",
     "currency-bangladeshi",
     "cursor-arrow-rays",
     "cursor-arrow-ripple",
     "document-arrow-down",
     "document-arrow-up",
-    "document-chart-bar",
     "document-currency-bangladeshi",
     "document-currency-dollar",
     "document-currency-euro",
@@ -1004,7 +1045,6 @@
     "eye-dropper",
     "eye-slash",
     "finger-print",
-    "fire",
     "folder-arrow-down",
     "gift-top",
     "globe-alt",
@@ -1019,7 +1059,6 @@
     "hashtag",
     "home-modern",
     "identification",
-    "inbox-arrow-down",
     "inbox-stack",
     "language",
     "lifebuoy",
@@ -1033,7 +1072,6 @@
     "minus-small",
     "musical-note",
     "no-symbol",
-    "pencil",
     "phone-arrow-down-left",
     "phone-arrow-up-right",
     "phone-x-mark",
@@ -1041,7 +1079,6 @@
     "play-pause",
     "plus-small",
     "presentation-chart-bar",
-    "queue-list",
     "receipt-percent",
     "receipt-refund",
     "rectangle-group",
@@ -1052,7 +1089,6 @@
     "signal-slash",
     "speaker-wave",
     "speaker-x-mark",
-    "square-2-stack",
     "square-3-stack-3d",
     "squares-plus",
     "swatch",
