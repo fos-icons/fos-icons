@@ -18,22 +18,22 @@ npm install @fos-icons/react
 ## Usage
 
 ```tsx
-import { CameraRegular } from '@fos-icons/react';
+import { Camera } from '@fos-icons/react';
 
 export default function App() {
-  return <CameraRegular color="currentColor" size={24} />;
+  return <Camera color="currentColor" size={24} />;
 }
 ```
 
 For an icon-only button, give the button an accessible name:
 
 ```tsx
-import { CameraRegular } from '@fos-icons/react';
+import { Camera } from '@fos-icons/react';
 
 export function PhotoButton() {
   return (
     <button type="button" aria-label="Take a photo">
-      <CameraRegular size={24} />
+      <Camera size={24} />
     </button>
   );
 }
@@ -41,19 +41,25 @@ export function PhotoButton() {
 
 ## Two styles
 
-```tsx
-import {
-  CameraRegular,
-  CameraFilled,
-} from '@fos-icons/react';
+The import path picks the style. The package root is Regular:
 
-<CameraRegular />;
-<CameraFilled />;
+```tsx
+import { Camera } from '@fos-icons/react';        // Regular
+import { Camera } from '@fos-icons/react/filled'; // Filled
 ```
 
-Canonical names become PascalCase with a style suffix: `fuel-pump` becomes
-`FuelPumpRegular` or `FuelPumpFilled`.
-Both styles are separate components, not runtime variants.
+Canonical names become PascalCase: `fuel-pump` becomes `FuelPump`. Names that
+start with a digit get an `Icon` prefix.
+
+Every icon also has a name with its style, such as `CameraRegular` and
+`CameraFilled`. Use these to show both styles in one file, or to avoid short
+names that match a browser or framework name, such as `Image`, `Map` and `Link`:
+
+```tsx
+import { CameraRegular, CameraFilled } from '@fos-icons/react';
+```
+
+Both forms are the same component, so existing imports keep working.
 
 ## Imports
 
@@ -61,12 +67,12 @@ Root ESM exports are tree-shakeable. Style and individual-icon entry points
 are also available, including matching TypeScript and CommonJS exports:
 
 ```tsx
-import { CameraFilled } from '@fos-icons/react/filled';
+import { Bell } from '@fos-icons/react/filled';
 import Camera from '@fos-icons/react/regular/camera';
 ```
 
 ```js
-const { CameraRegular } = require('@fos-icons/react');
+const { Camera } = require('@fos-icons/react');
 ```
 
 The components are client components that also support server rendering and
@@ -110,8 +116,8 @@ avoid collisions when the same masked icon appears more than once.
 ## Stroke width
 
 ```tsx
-<CameraRegular strokeWidth={2} />;
-<CameraRegular size={16} absoluteStrokeWidth />;
+<Camera strokeWidth={2} />;
+<Camera size={16} absoluteStrokeWidth />;
 ```
 
 `strokeWidth` sets the width of the standard line in the 24 grid. It defaults
@@ -123,8 +129,8 @@ Filled shapes are not affected.
 ## Flip and rotate
 
 ```tsx
-<ScissorsRegular flip="horizontal" />;
-<ArrowUpRegular rotate={45} />;
+<Scissors flip="horizontal" />;
+<ArrowUp rotate={45} />;
 ```
 
 `flip` mirrors the icon (`'horizontal'`, `'vertical'` or `'both'`), and
@@ -141,9 +147,9 @@ For a meaningful standalone icon, provide `title`, `aria-label`, or
 `aria-labelledby`:
 
 ```tsx
-<CameraRegular title="Photography" />;
-<CameraRegular aria-label="Photography" />;
-<CameraRegular aria-labelledby="photography-heading" />;
+<Camera title="Photography" />;
+<Camera aria-label="Photography" />;
+<Camera aria-labelledby="photography-heading" />;
 ```
 
 `title` creates an escaped SVG title and a unique associated ID. `titleId`

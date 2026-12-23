@@ -11,7 +11,7 @@ import { build as bundle } from 'esbuild';
 import * as icons from '@fos-icons/react';
 import Camera from '@fos-icons/react/regular/camera';
 import { CameraFilled } from '@fos-icons/react/filled';
-import { componentName, parseSvg } from '../scripts/build.mjs';
+import { componentName, parseSvg, shortName } from '../scripts/build.mjs';
 
 const require = createRequire(import.meta.url);
 const packageRoot = fileURLToPath(new URL('../', import.meta.url));
@@ -63,6 +63,9 @@ test('every component preserves the canonical SVG geometry, paints, and nested v
     for (const alias of Object.keys(manifest.iconAliases ?? {})) {
       expected.push(...manifest.styles.map(style => componentName(alias, style)));
     }
+    for (const name of [...manifest.icons.map(icon => icon.name), ...Object.keys(manifest.iconAliases ?? {})]) {
+      expected.push(shortName(name));
+    }
     assert.deepEqual(Object.keys(icons).sort(), expected.sort());
     assert.deepEqual(warnings, [], 'React emitted SVG property warnings');
   } finally {
@@ -83,6 +86,28 @@ test('root, style, per-icon, and CommonJS imports resolve consistently', () => {
     require('@fos-icons/react/regular/camera').default,
     require('@fos-icons/react/regular').CameraRegular,
   );
+});
+
+test('short names pick the style from the import path, and Regular at the root', async () => {
+  const names = [...manifest.icons.map(icon => icon.name), ...Object.keys(manifest.iconAliases ?? {})];
+  const common = require('@fos-icons/react');
+  for (const style of manifest.styles) {
+    const esm = await import(`@fos-icons/react/${style}`);
+    const cjs = require(`@fos-icons/react/${style}`);
+    assert.equal(Object.keys(esm).length, names.length * 2);
+    assert.deepEqual(Object.keys(cjs).sort(), Object.keys(esm).sort());
+    for (const name of names) {
+      const short = shortName(name);
+      const suffixed = componentName(name, style);
+      assert.ok(esm[short], `Missing ${style} ${short}`);
+      assert.equal(esm[short], icons[suffixed]);
+      assert.equal(cjs[short], common[suffixed]);
+      if (style === 'regular') {
+        assert.equal(icons[short], icons[suffixed]);
+        assert.equal(common[short], common[suffixed]);
+      }
+    }
+  }
 });
 
 test('slash-divider exports the same slash component in every style and module format', async () => {
@@ -175,27 +200,31 @@ test('size, SVG props, color roles, and style overrides reach the SVG', () => {
   assert.equal(primary.getAttribute('color'), 'teal');
 });
 
-test('root named imports tree-shake down to the requested icon and shared runtime', async () => {
-  const result = await bundle({
-    stdin: {
-      contents: "export { CameraRegular } from '@fos-icons/react';",
-      resolveDir: packageRoot,
-    },
-    bundle: true,
-    format: 'esm',
-    platform: 'browser',
-    external: ['react'],
-    write: false,
-    metafile: true,
-    logLevel: 'silent',
-  });
-  const retained = Object.values(result.metafile.outputs).flatMap(output =>
-    Object.entries(output.inputs)
-      .filter(([name, data]) => /dist\/esm\/(regular|filled|duocolor|duotone)\/[^/]+\.js$/.test(name)
-        && !name.endsWith('/index.js') && data.bytesInOutput > 0)
-      .map(([name]) => name));
-  assert.equal(retained.length, 1);
-  assert.ok(retained[0].endsWith('/regular/camera.js'));
+test('named imports tree-shake down to the requested icon and shared runtime', async () => {
+  for (const [statement, file] of [
+    ["export { CameraRegular } from '@fos-icons/react';", 'regular/camera.js'],
+    ["export { Camera } from '@fos-icons/react';", 'regular/camera.js'],
+    ["export { Camera } from '@fos-icons/react/regular';", 'regular/camera.js'],
+    ["export { Camera } from '@fos-icons/react/filled';", 'filled/camera.js'],
+  ]) {
+    const result = await bundle({
+      stdin: { contents: statement, resolveDir: packageRoot },
+      bundle: true,
+      format: 'esm',
+      platform: 'browser',
+      external: ['react'],
+      write: false,
+      metafile: true,
+      logLevel: 'silent',
+    });
+    const retained = Object.values(result.metafile.outputs).flatMap(output =>
+      Object.entries(output.inputs)
+        .filter(([name, data]) => /dist\/esm\/(regular|filled|duocolor|duotone)\/[^/]+\.js$/.test(name)
+          && data.bytesInOutput > 0)
+        .map(([name]) => name));
+    assert.equal(retained.length, 1, statement);
+    assert.ok(retained[0].endsWith(`/${file}`), statement);
+  }
 });
 
 test('SVG conversion preserves presentation and namespace attributes and rejects malformed input', () => {
