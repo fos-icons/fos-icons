@@ -16499,7 +16499,7 @@
     },
     {
       "name": "graph-hub",
-      "category": "Data & commerce",
+      "category": "AI & agents",
       "tags": [
         "nodes",
         "network",
@@ -16523,7 +16523,7 @@
     },
     {
       "name": "graph-ring",
-      "category": "Data & commerce",
+      "category": "AI & agents",
       "tags": [
         "nodes",
         "cycle",
@@ -16535,7 +16535,7 @@
     },
     {
       "name": "graph-star",
-      "category": "Data & commerce",
+      "category": "AI & agents",
       "tags": [
         "nodes",
         "network",
@@ -29068,7 +29068,7 @@
     },
     {
       "name": "robot-vacuum",
-      "category": "Transport & Buildings",
+      "category": "AI & agents",
       "tags": [
         "cleaning",
         "roomba",
@@ -37169,7 +37169,7 @@
   "categories": [
     {
       "name": "AI & agents",
-      "count": 23
+      "count": 27
     },
     {
       "name": "Arrows",
@@ -37185,7 +37185,7 @@
     },
     {
       "name": "Data & commerce",
-      "count": 223
+      "count": 220
     },
     {
       "name": "Essentials",
@@ -37245,7 +37245,7 @@
     },
     {
       "name": "Transport & Buildings",
-      "count": 188
+      "count": 187
     },
     {
       "name": "Weather",
