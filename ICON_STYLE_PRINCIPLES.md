@@ -71,24 +71,24 @@ main shape with diagonal lines, like a quick pen sketch. It's an Advanced
 style: its artwork lives in the private Pro repository and ships only in the
 Pro packages, never in the public ones.
 
-Three marks set Shaded apart from Regular. An icon that has the hatching
+Three marks set Shaded apart from Regular. An icon that has the shading
 without all three is not Shaded yet:
 
 1. **Crossed corners.** At sharp corners, the two sides run straight past
    each other and cross like a quick pen stroke, instead of turning a
    rounded corner. See **Corners**.
-2. **Overshooting lines.** About 1 in 7 hatch lines runs past the outline,
-   and crossed corners overshoot by about 1.4. See **Hatch lines**.
-3. **Filled hatch shapes.** The hatch lines are thin filled shapes, cut off
+2. **Overshooting lines.** About 1 in 7 shading lines runs past the outline,
+   and crossed corners overshoot by about 1.4. See **Shading lines**.
+3. **Filled shading shapes.** The shading lines are thin filled shapes, cut off
    square where they meet the white gap. They are not stroked lines with
-   round caps. See **Hatch shapes**.
+   round caps. See **Shading shapes**.
 
 **Generate, don't hand-draw.** In the private Pro repository,
 `scripts/shaded/shaded.py` applies every rule below. It takes the Regular
 outline and the shape Duotone tints, at body opacity 0.35. For a new icon,
-run it and adjust the result instead of drawing the hatching by hand. If a
+run it and adjust the result instead of drawing the shading by hand. If a
 draft Duotone uses gradient fills, the light tint layer is the shape to
-hatch. Run `scripts/shaded/check.mjs` on the output.
+shade. Run `scripts/shaded/check.mjs` on the output.
 
 - **Outline.** Start from the Regular icon: the same paths, 1.25 stroke, round
   caps and currentColor. Filled details, such as dots and piano keys, stay
@@ -96,7 +96,7 @@ hatch. Run `scripts/shaded/check.mjs` on the output.
   "ab" stay open.
 - **Modifiers.** In an icon with a modifier badge, draw the base layer the
   same way as the base icon on its own, at the badge layout's position and
-  scale. Keep the badge solid and exactly as in Regular. Hatching, overshoots
+  scale. Keep the badge solid and exactly as in Regular. Shading, overshoots
   and ticks never enter the badge or its clearance gap, so the badge stays
   easy to read.
 - **Corners.** Shaded corners are sharper than Regular, and the two sides
@@ -115,34 +115,34 @@ hatch. Run `scripts/shaded/check.mjs` on the output.
     up into its dot.
   - Each side runs on in a straight line past the crossing and ends in a
     round cap, like the rest of the outline.
-- **Where the hatching goes.** Hatch the shape that Duotone tints. Leave
+- **Where the shading goes.** Shade the shape that Duotone tints. Leave
   details such as clock hands, the pin's center and calendar dots clear.
   - Icons that share a base shade it the same way. For example, users-check,
-    users-edit and users-up all hatch both heads and the body.
-  - The hatching fills the sharpened corners too, so a crossed corner never
+    users-edit and users-up all shade both heads and the body.
+  - The shading fills the sharpened corners too, so a crossed corner never
     leaves an empty wedge.
   - Where Duotone tints only a plate's frame, as with the clipboard family
     and airplay, Shaded fills the whole plate. Openings that are part of
     the drawing, such as letter counters, hourglass bulbs and the eye, stay
     clear.
-- **Hatch lines.** "/" diagonals at 45°, 0.5 wide and 1.75 apart at 24 px.
+- **Shading lines.** "/" diagonals at 45°, 0.5 wide and 1.75 apart at 24 px.
   Drop pieces shorter than 1.0, except in corners, where pieces down to 0.5
   stay so the corner reads as shaded. Never leave a short piece in a narrow
   gap. About 1 in 7 lines runs up to 0.7 past the outline, staying clear of
   inner details.
-- **Hatch shapes.** Draw the hatching as one filled path of thin strips,
+- **Shading shapes.** Draw the shading as one filled path of thin strips,
   not as stroked lines. Each strip is a closed shape 0.5 wide. Its ends
   follow the boundary they're cut against: the shape's white gap, or the
   overshoot limit. So the ends are angled where the lines meet the outline,
   never rounded. All strips of an icon go in a single `<path>` with the
-  hatch fill and opacity. In Figma that's one vector layer named `Shade`,
+  shading fill and opacity. In Figma that's one vector layer named `Shade`,
   with a fill and no stroke, and its opacity bound to `icon/shade-opacity`.
   The outline layers are named `Vector`, with their stroke weight bound to
   the size's stroke variable.
-- **White around strokes.** Keep the hatching 0.6 away from every stroke, so
+- **White around strokes.** Keep the shading 0.6 away from every stroke, so
   outlines and inner details stay easy to read.
-- **Icons with nothing to hatch.** If the tinted shape leaves fewer than 4
-  hatch pieces, as with arrows, sunrise or a snowflake, add light ticks across
+- **Icons with nothing to shade.** If the tinted shape leaves fewer than 4
+  shading pieces, as with arrows, sunrise or a snowflake, add light ticks across
   the strokes instead: 0.45 wide and 2.7 long, crossing the stroke at 60°,
   about every 3.2 along it, with no ticks within 1.1 of a stroke's ends.
   Icons drawn only as solid shapes, such as the sport figures, stay as they
@@ -152,14 +152,14 @@ hatch. Run `scripts/shaded/check.mjs` on the output.
 - **Sizes.** Build 16, 32, 48 and 64 from that size's Regular and Duotone
   icons, with the same rules in 24-unit terms, so spacing, overshoots and
   the live area scale with the icon. Line weights follow the size's stroke
-  instead: the hatch, the ticks and the white gap scale by the size's stroke
-  relative to 1.25 at 24. At 16 px, for example, the hatch is 0.4 px wide.
-- **Color.** The hatching has its own color and opacity:
+  instead: the shading lines, the ticks and the white gap scale by the size's stroke
+  relative to 1.25 at 24. At 16 px, for example, the lines are 0.4 px wide.
+- **Color.** The shading has its own color and opacity:
   `fill="var(--fos-shade, currentColor)"` and
   `opacity="var(--fos-shade-opacity, 0.6)"`. By default it's the stroke
-  color at 60%. In Figma, the hatch layer's opacity is bound to the Theme
-  variable `icon/shade-opacity`, as Duotone's tinted body is bound to
-  `icon/duotone-opacity`.
+  color at 60%. In Figma, the shading layer's fill is bound to the Theme
+  variable `color/shade` and its opacity to `icon/shade-opacity`, as Duotone's
+  tinted body is bound to `icon/duotone-opacity`.
 
 ## Animated icons
 
