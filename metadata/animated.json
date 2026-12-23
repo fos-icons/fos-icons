@@ -7814,6 +7814,36 @@
         {"type":"keyframes","parts":[1],"dur":2,"frames":{"0%,100%":"opacity:1","14%,24%":"opacity:.15","36%":"opacity:1"}}
       ]
     },
+    "graph-hub": {
+      "split": true,
+      "motions": [
+        {"type":"keyframes","parts":[0],"dur":2.4,"ease":"cubic-bezier(.65,0,.35,1)","frames":{"0%,100%":"opacity:1","10%,18%":"opacity:.14","30%":"opacity:1"}},
+        {"type":"keyframes","parts":[1,2],"dur":2.4,"ease":"cubic-bezier(.65,0,.35,1)","frames":{"0%,100%":"opacity:1","22%,30%":"opacity:.14","42%":"opacity:1"}},
+        {"type":"keyframes","parts":[3,4],"dur":2.4,"ease":"cubic-bezier(.65,0,.35,1)","frames":{"0%,100%":"opacity:1","34%,42%":"opacity:.14","54%":"opacity:1"}},
+        {"type":"keyframes","parts":[5,6],"dur":2.4,"ease":"cubic-bezier(.65,0,.35,1)","frames":{"0%,100%":"opacity:1","46%,54%":"opacity:.14","66%":"opacity:1"}}
+      ]
+    },
+    "graph-ring": {
+      "split": true,
+      "motions": [
+        {"type":"keyframes","parts":[0],"dur":2.4,"ease":"cubic-bezier(.65,0,.35,1)","frames":{"0%,100%":"opacity:1","10%,18%":"opacity:.14","30%":"opacity:1"}},
+        {"type":"keyframes","parts":[1],"dur":2.4,"ease":"cubic-bezier(.65,0,.35,1)","frames":{"0%,100%":"opacity:1","19%,27%":"opacity:.14","39%":"opacity:1"}},
+        {"type":"keyframes","parts":[2],"dur":2.4,"ease":"cubic-bezier(.65,0,.35,1)","frames":{"0%,100%":"opacity:1","28%,36%":"opacity:.14","48%":"opacity:1"}},
+        {"type":"keyframes","parts":[3],"dur":2.4,"ease":"cubic-bezier(.65,0,.35,1)","frames":{"0%,100%":"opacity:1","37%,45%":"opacity:.14","57%":"opacity:1"}},
+        {"type":"keyframes","parts":[4],"dur":2.4,"ease":"cubic-bezier(.65,0,.35,1)","frames":{"0%,100%":"opacity:1","46%,54%":"opacity:.14","66%":"opacity:1"}},
+        {"type":"keyframes","parts":[5],"dur":2.4,"ease":"cubic-bezier(.65,0,.35,1)","frames":{"0%,100%":"opacity:1","55%,63%":"opacity:.14","75%":"opacity:1"}}
+      ]
+    },
+    "graph-star": {
+      "split": true,
+      "motions": [
+        {"type":"keyframes","parts":[0],"dur":2.4,"ease":"cubic-bezier(.65,0,.35,1)","frames":{"0%,100%":"opacity:1","10%,18%":"opacity:.14","30%":"opacity:1"}},
+        {"type":"keyframes","parts":[1],"dur":2.4,"ease":"cubic-bezier(.65,0,.35,1)","frames":{"0%,100%":"opacity:1","20%,28%":"opacity:.14","40%":"opacity:1"}},
+        {"type":"keyframes","parts":[2],"dur":2.4,"ease":"cubic-bezier(.65,0,.35,1)","frames":{"0%,100%":"opacity:1","30%,38%":"opacity:.14","50%":"opacity:1"}},
+        {"type":"keyframes","parts":[3],"dur":2.4,"ease":"cubic-bezier(.65,0,.35,1)","frames":{"0%,100%":"opacity:1","40%,48%":"opacity:.14","60%":"opacity:1"}},
+        {"type":"keyframes","parts":[4],"dur":2.4,"ease":"cubic-bezier(.65,0,.35,1)","frames":{"0%,100%":"opacity:1","50%,58%":"opacity:.14","70%":"opacity:1"}}
+      ]
+    },
     "radio-receiver": {
       "split": true,
       "motions": [

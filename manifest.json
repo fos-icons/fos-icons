@@ -66094,7 +66094,7 @@
     },
     {
       "name": "graph-hub",
-      "category": "Data & commerce",
+      "category": "AI & agents",
       "tags": [
         "nodes",
         "network",
@@ -66194,7 +66194,7 @@
     },
     {
       "name": "graph-ring",
-      "category": "Data & commerce",
+      "category": "AI & agents",
       "tags": [
         "nodes",
         "cycle",
@@ -66244,7 +66244,7 @@
     },
     {
       "name": "graph-star",
-      "category": "Data & commerce",
+      "category": "AI & agents",
       "tags": [
         "nodes",
         "network",
@@ -116464,7 +116464,7 @@
     },
     {
       "name": "robot-vacuum",
-      "category": "Transport & Buildings",
+      "category": "AI & agents",
       "tags": [
         "cleaning",
         "roomba",
