@@ -2,8 +2,13 @@ import { defineComponent, h, ref } from 'vue';
 import { CameraRegular, type FosIcon, type IconProps } from '@fos-icons/vue';
 import Camera from '@fos-icons/vue/regular/camera';
 import { CameraFilled } from '@fos-icons/vue/filled';
+import { Camera as ShortCamera, Infinity as InfinityIcon, Map as MapIcon } from '@fos-icons/vue';
+import { Camera as ShortFilled } from '@fos-icons/vue/filled';
 import SlashDivider, { SlashDividerRegular } from '@fos-icons/vue/regular/slash-divider';
 export const legacySlash: typeof SlashDividerRegular = SlashDivider;
+export const shortRegular: typeof CameraRegular = ShortCamera;
+export const shortFilled: typeof CameraFilled = ShortFilled;
+export const globalNames = [h(InfinityIcon), h(MapIcon, { size: 16 })];
 
 const props: IconProps = {
   size: '1em',

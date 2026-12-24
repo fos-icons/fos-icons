@@ -4,7 +4,9 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { DOMParser } from '@xmldom/xmldom';
 import { aliasModule, iconAliasExports } from '../../../scripts/icon-aliases.mjs';
-import { packageStyles } from '../../../scripts/framework-svg.mjs';
+import { componentName, packageStyles, rootStyle, shortNames as iconShortNames } from '../../../scripts/framework-svg.mjs';
+
+export { componentName };
 
 const packageRoot = fileURLToPath(new URL('../', import.meta.url));
 let styles = [];
@@ -13,11 +15,6 @@ const tags = new Set([
   'polyline', 'polygon', 'defs', 'clipPath', 'mask', 'use', 'linearGradient', 'stop',
 ]);
 const svgNamespace = 'http://www.w3.org/2000/svg';
-
-export function componentName(name, style) {
-  const pascal = name.split('-').map(part => part[0].toUpperCase() + part.slice(1)).join('');
-  return `${/^\d/.test(pascal) ? 'Icon' : ''}${pascal}${style[0].toUpperCase()}${style.slice(1)}`;
-}
 
 export function parseSvg(source, filename) {
   if (/<!DOCTYPE|<!ENTITY/i.test(source)) throw new Error(`${filename}: unsupported XML declarations`);
@@ -116,6 +113,7 @@ export async function build() {
     }
   }
 
+  const shortNames = iconShortNames(manifest, styles);
   const rootExports = { esm: [], cjs: [], ts: [], cts: [] };
   for (const style of styles) {
     for (const { alias, target, name, original } of iconAliasExports(manifest, style, componentName, allNames)) {
@@ -128,24 +126,29 @@ export async function build() {
       outputs.set(`dist/types/${style}/${alias}.d.cts`, aliasModule(target, original, name, 'cjs'));
       indexes[style].push({ canonical: alias, name });
     }
-    const esm = indexes[style].map(({ canonical, name }) =>
-      `export { ${name} } from './${canonical}.js';`).join('\n') + '\n';
-    const cjs = indexes[style].map(({ canonical, name }) =>
-      `Object.defineProperty(exports, '${name}', { enumerable: true, get: () => require('./${canonical}.cjs').${name} });`)
+    const suffixed = extension => indexes[style].map(({ canonical, name }) =>
+      `export { ${name} } from './${canonical}.${extension}';`).join('\n') + '\n';
+    const short = extension => indexes[style].map(({ canonical, name }) =>
+      `export { ${name} as ${shortNames.get(canonical)} } from './${canonical}.${extension}';`).join('\n') + '\n';
+    const cjs = indexes[style].flatMap(({ canonical, name }) => [name, shortNames.get(canonical)].map(key =>
+      `Object.defineProperty(exports, '${key}', { enumerable: true, get: () => require('./${canonical}.cjs').${name} });`))
       .join('\n') + '\n';
-    outputs.set(`dist/esm/${style}/index.js`, esm);
+    const rootFile = style === rootStyle ? 'index' : 'suffixed';
+    outputs.set(`dist/esm/${style}/suffixed.js`, suffixed('js'));
+    outputs.set(`dist/esm/${style}/index.js`, `export * from './suffixed.js';\n${short('js')}`);
     outputs.set(`dist/cjs/${style}/index.cjs`, `'use strict';\n${cjs}`);
     for (const extension of ['ts', 'cts']) {
       const importExtension = extension === 'ts' ? 'js' : 'cjs';
       outputs.set(`dist/types/${style}/index.d.${extension}`,
         `export type { FosIcon, IconProps, IconStyle } from '../types.${importExtension}';\n`
-        + indexes[style].map(({ canonical, name }) =>
-          `export { ${name} } from './${canonical}.${importExtension}';`).join('\n') + '\n');
-      rootExports[extension].push(`export * from './${style}/index.${importExtension}';`);
+        + `export * from './suffixed.${importExtension}';\n${short(importExtension)}`);
+      outputs.set(`dist/types/${style}/suffixed.d.${extension}`, suffixed(importExtension));
+      rootExports[extension].push(`export * from './${style}/${rootFile}.${importExtension}';`);
     }
-    rootExports.esm.push(`export * from './${style}/index.js';`);
-    rootExports.cjs.push(...indexes[style].map(({ canonical, name }) =>
-      `Object.defineProperty(exports, '${name}', { enumerable: true, get: () => require('./${style}/${canonical}.cjs').${name} });`));
+    rootExports.esm.push(`export * from './${style}/${rootFile}.js';`);
+    rootExports.cjs.push(...indexes[style].flatMap(({ canonical, name }) =>
+      (style === rootStyle ? [name, shortNames.get(canonical)] : [name]).map(key =>
+        `Object.defineProperty(exports, '${key}', { enumerable: true, get: () => require('./${style}/${canonical}.cjs').${name} });`)));
   }
 
   outputs.set('dist/esm/index.js', rootExports.esm.join('\n') + '\n');

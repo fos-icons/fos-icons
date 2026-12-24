@@ -1,6 +1,8 @@
 <script lang="ts">
   import { CameraRegular, CameraFilled, type IconProps, type FosIcon } from '@fos-icons/svelte';
   import { CameraFilled as CameraFilledByStyle } from '@fos-icons/svelte/filled';
+  import { Camera as ShortCamera, Map as MapIcon } from '@fos-icons/svelte';
+  import { Camera as ShortFilled } from '@fos-icons/svelte/filled';
   import Camera from '@fos-icons/svelte/regular/camera';
 
   const props: IconProps = { size: '2em', strokeWidth: 2, 'aria-label': 'Camera' };
@@ -19,4 +21,7 @@
 <CameraFilled width={32} height={32} style="color: red" />
 <Camera titleId="camera-title" title="Take a photo" />
 <Icon size={24} />
+<ShortCamera size={24} />
+<ShortFilled title="Camera" />
+<MapIcon />
 <span>{clicks}</span>

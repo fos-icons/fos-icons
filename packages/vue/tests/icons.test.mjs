@@ -12,6 +12,7 @@ import * as icons from '@fos-icons/vue';
 import Camera from '@fos-icons/vue/regular/camera';
 import { CameraFilled } from '@fos-icons/vue/filled';
 import { componentName, parseSvg } from '../scripts/build.mjs';
+import { shortName } from '../../../scripts/framework-svg.mjs';
 
 const require = createRequire(import.meta.url);
 const packageRoot = fileURLToPath(new URL('../', import.meta.url));
@@ -80,6 +81,9 @@ test('every component preserves the canonical SVG geometry, paints, and nested v
   for (const alias of Object.keys(manifest.iconAliases ?? {})) {
     expected.push(...manifest.styles.map(style => componentName(alias, style)));
   }
+  for (const name of [...manifest.icons.map(icon => icon.name), ...Object.keys(manifest.iconAliases ?? {})]) {
+    expected.push(shortName(name));
+  }
   assert.deepEqual(Object.keys(icons).sort(), expected.sort());
   assert.deepEqual(warnings, [], 'Vue emitted warnings while rendering');
 });
@@ -94,6 +98,28 @@ test('root, style, per-icon, and CommonJS imports resolve consistently', async (
     require('@fos-icons/vue/regular/camera').default,
     require('@fos-icons/vue/regular').CameraRegular,
   );
+});
+
+test('short names pick the style from the import path, and Regular at the root', async () => {
+  const names = [...manifest.icons.map(icon => icon.name), ...Object.keys(manifest.iconAliases ?? {})];
+  const common = require('@fos-icons/vue');
+  for (const style of manifest.styles) {
+    const esm = await import(`@fos-icons/vue/${style}`);
+    const cjs = require(`@fos-icons/vue/${style}`);
+    assert.equal(Object.keys(esm).length, names.length * 2);
+    assert.deepEqual(Object.keys(cjs).sort(), Object.keys(esm).sort());
+    for (const name of names) {
+      const short = shortName(name);
+      const suffixed = componentName(name, style);
+      assert.ok(esm[short], `Missing ${style} ${short}`);
+      assert.equal(esm[short], icons[suffixed]);
+      assert.equal(cjs[short], common[suffixed]);
+      if (style === 'regular') {
+        assert.equal(icons[short], icons[suffixed]);
+        assert.equal(common[short], common[suffixed]);
+      }
+    }
+  }
 });
 
 test('slash-divider exports the same slash component in every style and module format', async () => {
@@ -201,27 +227,30 @@ test('size, attributes, color roles, style overrides, and slots reach the SVG', 
   assert.match(stringStyle.getAttribute('style'), /opacity:\s*0.25/);
 });
 
-test('root named imports tree-shake down to the requested icon and shared runtime', async () => {
-  const result = await bundle({
-    stdin: {
-      contents: "export { CameraRegular } from '@fos-icons/vue';",
-      resolveDir: packageRoot,
-    },
-    bundle: true,
-    format: 'esm',
-    platform: 'browser',
-    external: ['vue'],
-    write: false,
-    metafile: true,
-    logLevel: 'silent',
-  });
-  const retained = Object.values(result.metafile.outputs).flatMap(output =>
-    Object.entries(output.inputs)
-      .filter(([name, data]) => /dist\/esm\/(regular|filled|duocolor|duotone)\/[^/]+\.js$/.test(name)
-        && !name.endsWith('/index.js') && data.bytesInOutput > 0)
-      .map(([name]) => name));
-  assert.equal(retained.length, 1);
-  assert.ok(retained[0].endsWith('/regular/camera.js'));
+test('named imports tree-shake down to the requested icon and shared runtime', async () => {
+  for (const [statement, file] of [
+    ["export { CameraRegular } from '@fos-icons/vue';", 'regular/camera.js'],
+    ["export { Camera } from '@fos-icons/vue';", 'regular/camera.js'],
+    ["export { Camera } from '@fos-icons/vue/filled';", 'filled/camera.js'],
+  ]) {
+    const result = await bundle({
+      stdin: { contents: statement, resolveDir: packageRoot },
+      bundle: true,
+      format: 'esm',
+      platform: 'browser',
+      external: ['vue'],
+      write: false,
+      metafile: true,
+      logLevel: 'silent',
+    });
+    const retained = Object.values(result.metafile.outputs).flatMap(output =>
+      Object.entries(output.inputs)
+        .filter(([name, data]) => /dist\/esm\/(regular|filled|duocolor|duotone)\/[^/]+\.js$/.test(name)
+          && data.bytesInOutput > 0)
+        .map(([name]) => name));
+    assert.equal(retained.length, 1, statement);
+    assert.ok(retained[0].endsWith(`/${file}`), statement);
+  }
 });
 
 test('SVG conversion preserves attribute names and rejects malformed input', () => {

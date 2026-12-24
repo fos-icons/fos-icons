@@ -5,7 +5,9 @@ import { fileURLToPath } from 'node:url';
 import { DOMParser } from '@xmldom/xmldom';
 import { compile } from 'svelte/compiler';
 import { aliasModule, iconAliasExports } from '../../../scripts/icon-aliases.mjs';
-import { packageStyles } from '../../../scripts/framework-svg.mjs';
+import { componentName, packageStyles, rootStyle, shortNames } from '../../../scripts/framework-svg.mjs';
+
+export { componentName };
 
 export const packageRoot = fileURLToPath(new URL('../', import.meta.url));
 let styles = [];
@@ -13,11 +15,6 @@ const tags = new Set(['svg', 'g', 'path', 'circle', 'ellipse', 'rect', 'line',
   'polyline', 'polygon', 'defs', 'clipPath', 'mask', 'use',
   'linearGradient', 'stop']);
 const namespace = 'http://www.w3.org/2000/svg';
-
-export function componentName(name, style) {
-  const pascal = name.split('-').map(part => part[0].toUpperCase() + part.slice(1)).join('');
-  return `${/^\d/.test(pascal) ? 'Icon' : ''}${pascal}${style[0].toUpperCase()}${style.slice(1)}`;
-}
 
 export function parseSvg(source, filename) {
   if (/<!DOCTYPE|<!ENTITY/i.test(source)) throw new Error(`${filename}: unsupported XML declarations`);
@@ -86,8 +83,11 @@ export async function build() {
   const canonicalNames = new Set();
   const names = new Set();
   const rootExports = [];
+  const shorts = shortNames(manifest, styles);
   for (const style of styles) {
     const exports = [];
+    const short = (file, name) => `export { ${name} as ${shorts.get(file)} } from './${file}.js';`;
+    const shortExports = [];
     for (const icon of manifest.icons) {
       if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(icon.name)
         || (style === styles[0] && canonicalNames.has(icon.name))) {
@@ -110,17 +110,22 @@ export async function build() {
       outputs.set(`${style}/${icon.name}.d.ts`,
         `import type { FosIcon } from '../types.js';\nexport declare const ${name}: FosIcon;\nexport default ${name};\n`);
       exports.push(`export { ${name} } from './${icon.name}.js';`);
+      shortExports.push(short(icon.name, name));
     }
     for (const { alias, target, name, original } of iconAliasExports(manifest, style, componentName, names)) {
       const source = aliasModule(target, original, name);
       outputs.set(`${style}/${alias}.js`, source);
       outputs.set(`${style}/${alias}.d.ts`, source);
       exports.push(`export { ${name} } from './${alias}.js';`);
+      shortExports.push(short(alias, name));
     }
-    const index = `${exports.join('\n')}\n`;
+    const suffixed = `${exports.join('\n')}\n`;
+    const index = `export * from './suffixed.js';\n${shortExports.join('\n')}\n`;
+    outputs.set(`${style}/suffixed.js`, suffixed);
+    outputs.set(`${style}/suffixed.d.ts`, suffixed);
     outputs.set(`${style}/index.js`, index);
     outputs.set(`${style}/index.d.ts`, `export type { FosIcon, IconProps } from '../types.js';\n${index}`);
-    rootExports.push(`export * from './${style}/index.js';`);
+    rootExports.push(`export * from './${style}/${style === rootStyle ? 'index' : 'suffixed'}.js';`);
   }
   outputs.set('index.js', `${rootExports.join('\n')}\n`);
   outputs.set('index.d.ts', `export type { FosIcon, IconProps } from './types.js';\n${rootExports.join('\n')}\n`);

@@ -21,7 +21,7 @@ test('packed package uses one Svelte source for mixed imports in Vite optimizati
   assert.deepEqual(packageFiles.filter(file => file.endsWith('.svelte')), ['dist/Icon.svelte']);
   assert.equal(packageFiles.filter(file => file.endsWith('.svelte.d.ts')).length, 0);
   assert.equal(packageFiles.filter(file => /^dist\/(?:regular|filled|duocolor|duotone)\/[^/]+\.js$/.test(file)
-    && !file.endsWith('/index.js')).length, exportCount * snapshot.styles.length);
+    && !/\/(?:index|suffixed)\.js$/.test(file)).length, exportCount * snapshot.styles.length);
   assert.ok(!packageFiles.some(file => /^(?:source|src|tests|node_modules)\//.test(file)));
 
   const root = path.join(directory, 'app');

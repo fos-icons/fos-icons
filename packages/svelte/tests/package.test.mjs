@@ -10,6 +10,7 @@ import { compile } from 'svelte/compiler';
 import { render } from 'svelte/server';
 import { JSDOM } from 'jsdom';
 import { componentName, componentSource, packageRoot, parseSvg } from '../scripts/build.mjs';
+import { shortName } from '../../../scripts/framework-svg.mjs';
 import { assertVisualParity } from './svg-parity.mjs';
 import { scopeAttributes, strokeScale } from '../src/attributes.js';
 
@@ -42,14 +43,18 @@ test('exports cover every canonical icon and style with matching declarations', 
   const root = await readFile(path.join(packageRoot, 'dist/index.js'), 'utf8');
   const exportCount = manifest.iconCount + Object.keys(manifest.iconAliases ?? {}).length;
   for (const style of styles) {
-    assert.ok(root.includes(`./${style}/index.js`));
+    // Only Regular's short names reach the root, so no two styles share a name there.
+    assert.ok(root.includes(`./${style}/${style === 'regular' ? 'index' : 'suffixed'}.js`));
+    const suffixed = await readFile(path.join(packageRoot, `dist/${style}/suffixed.js`), 'utf8');
     const index = await readFile(path.join(packageRoot, `dist/${style}/index.js`), 'utf8');
     const files = await readdir(path.join(packageRoot, 'dist', style));
     assert.equal(files.filter(file => file.endsWith('.svelte')).length, 0);
-    assert.equal(files.filter(file => file.endsWith('.js') && file !== 'index.js').length, exportCount);
-    assert.equal(files.filter(file => file.endsWith('.d.ts') && file !== 'index.d.ts').length, exportCount);
+    assert.equal(files.filter(file => file.endsWith('.js') && !['index.js', 'suffixed.js'].includes(file)).length, exportCount);
+    assert.equal(files.filter(file => file.endsWith('.d.ts') && !['index.d.ts', 'suffixed.d.ts'].includes(file)).length, exportCount);
     for (const icon of manifest.icons) {
-      assert.ok(index.includes(`${componentName(icon.name, style)} } from './${icon.name}.js'`));
+      const name = componentName(icon.name, style);
+      assert.ok(suffixed.includes(`export { ${name} } from './${icon.name}.js'`));
+      assert.ok(index.includes(`export { ${name} as ${shortName(icon.name)} } from './${icon.name}.js'`));
       assert.equal(createHash('sha256').update(icon.svg[style]).digest('hex'), icon.sha256[style]);
     }
   }
@@ -79,6 +84,24 @@ test('legacy imports bundle only the canonical icon and do not bundle the Svelte
     ['dist/regular/slash.js']);
   assert.deepEqual(included.filter(filename => filename.endsWith('.svelte')), ['dist/Icon.svelte']);
   assert.ok(included.every(filename => !filename.includes('node_modules/svelte/')));
+});
+
+test('short names pick the style from the import path, and Regular at the root', async () => {
+  for (const [statement, file] of [
+    ["export { Camera } from '@fos-icons/svelte';", 'dist/regular/camera.js'],
+    ["export { Camera } from '@fos-icons/svelte/regular';", 'dist/regular/camera.js'],
+    ["export { Camera } from '@fos-icons/svelte/filled';", 'dist/filled/camera.js'],
+    ["export { SlashDivider } from '@fos-icons/svelte/filled';", 'dist/filled/slash.js'],
+  ]) {
+    const result = await bundle({
+      stdin: { contents: statement, resolveDir: packageRoot },
+      bundle: true, platform: 'node', format: 'esm', write: false, metafile: true,
+      external: ['svelte', 'svelte/*'], plugins: [sveltePlugin()],
+    });
+    const included = Object.entries(Object.values(result.metafile.outputs)[0].inputs)
+      .filter(([, details]) => details.bytesInOutput > 0).map(([filename]) => filename);
+    assert.deepEqual(included.filter(filename => /dist\/(?:regular|filled|duocolor|duotone)\/.*\.js$/.test(filename)), [file], statement);
+  }
 });
 
 test('SVG parsing fails explicitly for unsupported input', () => {
