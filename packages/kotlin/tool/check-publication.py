@@ -5,8 +5,8 @@ Run after `./gradlew publishAllPublicationsToLocalBuildRepository`. For every
 publication in build/repository it checks what Maven Central requires (a POM
 with name, description, URL, MIT license, developers and SCM; sources and
 javadoc jars) and what PACKAGING.md requires (only Regular and Filled artwork
-and the MIT license). With --signed it also requires a .asc signature for every
-file, as the Central Portal does.
+and the MIT license). With --signed, the check before an upload, it also requires
+all six publications and a .asc signature for every file.
 """
 import argparse
 import re
@@ -17,6 +17,8 @@ from pathlib import Path
 
 GROUP = Path('com/fosicons')
 ARTIFACT = 'fos-icons-compose'
+RELEASE_MODULES = [ARTIFACT + suffix for suffix in (
+    '', '-android', '-desktop', '-iosarm64', '-iossimulatorarm64', '-iosx64')]
 PREMIUM = re.compile(r'duocolor|duotone|shaded|animated', re.IGNORECASE)
 STYLE_DIR = re.compile(r'composeResources/[^/]+/files/([^/]+)/')
 ALLOWED_STYLES = {'regular', 'filled'}
@@ -60,7 +62,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--repository', type=Path, default=Path(__file__).resolve().parent.parent / 'build/repository')
     parser.add_argument('--version', required=True)
-    parser.add_argument('--signed', action='store_true', help='require a .asc signature for every file')
+    parser.add_argument('--signed', action='store_true', help='require every publication and a .asc signature for every file')
     args = parser.parse_args()
 
     root = args.repository / GROUP
@@ -69,6 +71,8 @@ def main():
         sys.exit(f'No {ARTIFACT} publication in {root}. Run publishAllPublicationsToLocalBuildRepository first.')
 
     problems, styles = [], set()
+    if args.signed:
+        problems += [f'{module}: publication is missing' for module in RELEASE_MODULES if module not in modules]
     for module in modules:
         folder = root / module / args.version
         if not folder.is_dir():

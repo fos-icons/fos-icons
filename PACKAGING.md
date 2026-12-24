@@ -175,27 +175,19 @@ after it is published, so audit the signed artifacts first.
 1. Set `version` in `packages/kotlin/build.gradle.kts` to the library release
    whose artwork it ships (it matches npm, pub.dev and the SwiftUI tag), update
    the README install line and the changelog, and merge after CI passes.
-2. From a clean `main`, in the maintainer's own terminal, stage and audit the
-   signed artifacts:
+2. Check out the release tag and, in the maintainer's own terminal, run the
+   publish script. It asks for the signing passphrase, builds and signs every
+   target, audits the result and uploads it only if the audit passes:
 
    ```sh
-   cd packages/kotlin
-   export ORG_GRADLE_PROJECT_signingInMemoryKey="$(gpg --export-secret-keys --armor <KEY_ID>)"
-   export ORG_GRADLE_PROJECT_signingInMemoryKeyPassword='<passphrase>'
-   rm -rf build/repository
-   ./gradlew publishAllPublicationsToLocalBuildRepository
-   python3 tool/check-publication.py --version <version> --signed
+   git checkout v<version>
+   KEY_ID=<KEY_ID> packages/kotlin/tool/publish.sh
    ```
 
-   It must list `fos-icons-compose` plus its `-android`, `-desktop`,
-   `-iosarm64`, `-iossimulatorarm64` and `-iosx64` publications. If it reports
-   any problem, stop. Do not publish.
-3. Upload. Releases are not automatic: the upload waits in the Portal.
-
-   ```sh
-   ./gradlew publishToMavenCentral
-   ```
-
+   Add `CHECK_ONLY=1` to stop before the upload. The audit fails
+   unless it finds `fos-icons-compose` plus its `-android`, `-desktop`, `-iosarm64`,
+   `-iossimulatorarm64` and `-iosx64` publications, with all files signed.
+3. Releases are not automatic: the upload waits in the Portal.
 4. In the Portal's **Deployments** page, check that the deployment validated
    and lists the same publications, then select **Publish**.
 5. Verify on Maven Central, which can take 30 minutes or more:

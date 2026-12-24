@@ -46,10 +46,10 @@ changed in each version, or [CHANGELOG.md](CHANGELOG.md) for the full history.
 | Angular | `@fos-icons/angular` | [packages/angular](packages/angular/) |
 | Flutter | [`fos_icons`](https://pub.dev/packages/fos_icons) | [packages/flutter](packages/flutter/) |
 | SwiftUI | [`FosIcons` 1.0.0](https://github.com/fos-icons/fos-icons/releases/tag/v1.0.0) (Swift Package Manager) | [packages/swift](packages/swift/) |
-| Kotlin Compose | `com.fosicons:fos-icons-compose` (local Maven build) | [packages/kotlin](packages/kotlin/) |
+| Kotlin Compose | [`com.fosicons:fos-icons-compose`](https://central.sonatype.com/artifact/com.fosicons/fos-icons-compose) (Maven Central) | [packages/kotlin](packages/kotlin/) |
 
 Flutter is available on pub.dev, SwiftUI through Swift Package Manager, and Kotlin
-Compose as a local Gradle/Maven build. Each native package includes Regular and
+Compose on Maven Central. Each native package includes Regular and
 Filled artwork. See the package READMEs or the [SwiftUI setup guide](https://www.fosicons.com/docs/swift).
 
 ### Preparing downloadable releases

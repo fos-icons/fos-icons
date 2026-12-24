@@ -4,6 +4,10 @@ Changes are recorded under Unreleased until a package release is published and t
 
 ## Unreleased
 
+### Added
+
+- **Kotlin Compose** is on Maven Central as `com.fosicons:fos-icons-compose`.
+
 ### Changed
 
 - **inbox** redrawn with the rounded tray of **inbox-full**. Filled now shows the

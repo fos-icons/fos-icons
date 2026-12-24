@@ -5,13 +5,15 @@ canonical icons in Regular and Filled under the MIT license. The library targets
 Android (API 21+), JVM desktop, and iOS. It loads the 24-unit vector artwork on
 demand from Compose Multiplatform resources and inherits Material 3's content color.
 
-## Try it locally
+## Install
 
-Clone the Fos Icons repository alongside your app. Include this package in your
-app's `settings.gradle.kts`:
+The package is on Maven Central. Make sure your project uses that repository
+(new Android and Compose projects already do):
 
 ```kotlin
-includeBuild("../fos-icons/packages/kotlin")
+repositories {
+    mavenCentral()
+}
 ```
 
 Add the dependency to your shared Compose source set or Android app module:
@@ -22,8 +24,10 @@ implementation("com.fosicons:fos-icons-compose:1.0.0")
 
 The library builds for Android, JVM desktop and iOS. Its version matches the
 Fos Icons release whose artwork it carries, like the npm, pub.dev and SwiftUI
-packages. Maven Central publication is pending: until the first release, build
-it locally (below).
+packages.
+
+To work on the library itself, clone this repository beside your app and add
+`includeBuild("../fos-icons/packages/kotlin")` to your `settings.gradle.kts`.
 
 ## Usage
 
@@ -87,8 +91,8 @@ follow "Releasing Kotlin Compose" in the repository's `PACKAGING.md`.
 
 ### Validation
 
-All 4,036 vector renderings passed comparison against the canonical SVGs in
+Every vector rendering passed comparison against the canonical SVGs in
 Compose desktop. CI builds the Android release and iOS targets and generates
 local Maven publications. An independent desktop consumer has resolved the
 locally published Maven artifact and loaded its artwork successfully. The desktop JAR is
-approximately 3.49 MB and includes the complete free catalog and MIT license.
+approximately 5.1 MB and includes the complete free catalog and MIT license.
