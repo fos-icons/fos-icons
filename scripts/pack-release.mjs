@@ -98,8 +98,8 @@ export async function stagePackage({ framework, tier, source, target, version, l
   const installation = paid(tier)
     ? `npm install ./${scope[tier].slice(1)}-${framework}-${version}.tgz`
     : `npm install ${name}`;
-  // React exports short names from every style; the other frameworks don't yet.
-  const suffix = (style) => framework === 'react' ? '' : style;
+  // These frameworks export short names from every style; Angular and React Native don't yet.
+  const suffix = (style) => ['react', 'vue', 'svelte', 'solid'].includes(framework) ? '' : style;
   const example = tier === 'advanced'
     ? `import { Camera${suffix('Shaded')} } from '${name}/shaded';`
     : tier === 'pro'

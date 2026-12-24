@@ -13,19 +13,26 @@ npm install @fos-icons/solid solid-js @solidjs/web
 ```
 
 ```tsx
-import { BinocularsRegular, TelescopeFilled } from '@fos-icons/solid';
+import { Binoculars } from '@fos-icons/solid';
+import { Telescope } from '@fos-icons/solid/filled';
 
 export function ExploreIcons() {
   return (
     <>
-      <BinocularsRegular size={20} aria-label="Explore" />
-      <TelescopeFilled color="#245B9E" />
+      <Binoculars size={20} aria-label="Explore" />
+      <Telescope color="#245B9E" />
     </>
   );
 }
 ```
 
-Import by style from `@fos-icons/solid/regular` or `/filled`. Individual icons are also default exports, such as
+The import path picks the style: the package root and `@fos-icons/solid/regular`
+are Regular, and `@fos-icons/solid/filled` is Filled. Every icon also has a name
+with its style, such as `BinocularsRegular` and `BinocularsFilled`. Use these to
+show both styles in one file, or to avoid short names that match a browser or
+Solid name, such as `Image`, `Map` and `Repeat`. Both forms are the same component.
+
+Individual icons are also default exports, such as
 `@fos-icons/solid/regular/binoculars`. Components accept native SVG attributes,
 `size`, `strokeWidth`, `absoluteStrokeWidth`, `flip` (`'horizontal'`, `'vertical'` or `'both'`), `rotate`
 (degrees clockwise, around the centre), and color overrides. Icons are decorative by default.

@@ -4,10 +4,15 @@ Changes are recorded under Unreleased until a release is published to npm.
 
 ## Unreleased
 
+## 1.1.0
+
 - Added short names: `import { Camera } from '@fos-icons/react'` is the Regular
   icon, and each style path (`/regular`, `/filled`) exports the same names in
   its own style. Suffixed names such as `CameraRegular` and `CameraFilled`
   still work and are the same components.
+- Redrew `inbox`, and gave nine Filled icons the rounded points of Regular:
+  `sparkle`, `sparkles`, `stars`, `crescent-star`, `moon-star`, `zap`,
+  `zap-fast`, `fast-backward` and `fast-forward`.
 
 ## 1.0.0
 

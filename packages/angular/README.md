@@ -14,7 +14,7 @@ npm run pack:release -- --tier free --framework angular --out /path/to/archives
 ```
 
 ```sh
-npm install /path/to/archives/fos-icons-angular-1.0.0.tgz --registry https://registry.npmjs.org
+npm install /path/to/archives/fos-icons-angular-1.1.0.tgz --registry https://registry.npmjs.org
 ```
 
 The package targets Angular 22 and is tested with Angular 22. It

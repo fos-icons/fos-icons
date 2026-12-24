@@ -14,10 +14,40 @@ const tags = new Set(['svg', 'g', 'path', 'circle', 'ellipse', 'rect', 'line',
   'linearGradient', 'stop']);
 const namespace = 'http://www.w3.org/2000/svg';
 
-export function componentName(name, style) {
+/** The name without its style: camera → Camera. */
+export function shortName(name) {
   const pascal = name.split('-').map(part => part[0].toUpperCase() + part.slice(1)).join('');
-  return `${/^\d/.test(pascal) ? 'Icon' : ''}${pascal}${style[0].toUpperCase()}${style.slice(1)}`;
+  return `${/^\d/.test(pascal) ? 'Icon' : ''}${pascal}`;
 }
+
+export function componentName(name, style) {
+  return `${shortName(name)}${style[0].toUpperCase()}${style.slice(1)}`;
+}
+
+/**
+ * Every icon and alias name with its short component name. Each style entry
+ * point exports the short names (Camera) next to the suffixed ones
+ * (CameraRegular). The package root takes its short names from Regular only:
+ * `export *` drops a name that two styles share, so the other styles re-export
+ * just their suffixed names there, from suffixed.js.
+ */
+export function shortNames(manifest, styles) {
+  const names = [...manifest.icons.map(icon => icon.name), ...Object.keys(manifest.iconAliases ?? {})];
+  const taken = new Set(['FosIcon', 'IconProps', 'IconStyle',
+    ...names.flatMap(name => styles.map(style => componentName(name, style)))]);
+  const result = new Map();
+  for (const name of names) {
+    if (name === 'suffixed' || name === 'index') throw new Error(`Icon name is reserved for a build file: ${name}`);
+    const short = shortName(name);
+    if (taken.has(short)) throw new Error(`Short name collision: ${short}`);
+    taken.add(short);
+    result.set(name, short);
+  }
+  return result;
+}
+
+/** The style whose short names the package root exports. */
+export const rootStyle = 'regular';
 
 export function parseSvg(DOMParser, source, filename) {
   if (/<!DOCTYPE|<!ENTITY/i.test(source)) throw new Error(`${filename}: unsupported XML declarations`);

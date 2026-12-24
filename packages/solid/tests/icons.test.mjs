@@ -13,13 +13,15 @@ import * as icons from '@fos-icons/solid';
 import { BinocularsRegular } from '@fos-icons/solid/regular';
 import CreditCardDown from '@fos-icons/solid/regular/credit-card-down';
 import TelescopeRegular from '@fos-icons/solid/regular/telescope';
+import { componentName, shortName } from '../../../scripts/framework-svg.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const manifest = JSON.parse(readFileSync(new URL('../../../manifest.json', import.meta.url), 'utf8'));
 const cardProps = { title: 'Download card', size: 24, strokeWidth: 1.25 };
 
 test('exports every canonical icon and selects the server renderer for SSR', () => {
-  assert.equal(Object.keys(icons).length, (manifest.iconCount + Object.keys(manifest.iconAliases ?? {}).length) * manifest.styles.length);
+  // Every style's suffixed names, plus Regular's short names.
+  assert.equal(Object.keys(icons).length, (manifest.iconCount + Object.keys(manifest.iconAliases ?? {}).length) * (manifest.styles.length + 1));
   assert.equal(icons.BinocularsRegular, BinocularsRegular);
   assert.equal(icons.TelescopeRegular, TelescopeRegular);
   const html = renderToString(() => [
@@ -59,6 +61,20 @@ test('slash-divider re-exports slash in each style', async () => {
   }
 });
 
+test('short names pick the style from the import path, and Regular at the root', async () => {
+  const names = [...manifest.icons.map(icon => icon.name), ...Object.keys(manifest.iconAliases ?? {})];
+  for (const style of manifest.styles) {
+    const entry = await import(`@fos-icons/solid/${style}`);
+    assert.equal(Object.keys(entry).length, names.length * 2);
+    for (const name of names) {
+      const target = icons[componentName(name, style)];
+      assert.ok(target, `Missing ${style} ${name}`);
+      assert.equal(entry[shortName(name)], target);
+      if (style === 'regular') assert.equal(icons[shortName(name)], target);
+    }
+  }
+});
+
 test('hydrates the existing SVG, then updates reactive attributes and handles events', () => {
   const output = renderToString(() => createComponent(CreditCardDown, cardProps));
   flush();
@@ -70,19 +86,22 @@ test('hydrates the existing SVG, then updates reactive attributes and handles ev
 });
 
 test('a browser bundle includes just the selected glyph and the client renderer', async () => {
-  const result = await bundle({
-    stdin: {
-      contents: "export { BinocularsRegular } from '@fos-icons/solid';",
-      resolveDir: root,
-    },
-    platform: 'browser', format: 'esm', bundle: true, write: false, metafile: true,
-    external: ['solid-js', '@solidjs/web'],
-  });
-  const inputs = Object.values(result.metafile.outputs)[0].inputs;
-  assert.ok(Object.keys(inputs).includes('dist/client.js'));
-  assert.ok(!Object.keys(inputs).includes('dist/server.js'));
-  const glyphs = Object.keys(inputs).filter(file => /dist\/(regular|filled|duocolor|duotone)\/(?!index\.js).+\.js$/.test(file));
-  assert.deepEqual(glyphs, ['dist/regular/binoculars.js']);
+  for (const [statement, glyph] of [
+    ["export { BinocularsRegular } from '@fos-icons/solid';", 'dist/regular/binoculars.js'],
+    ["export { Binoculars } from '@fos-icons/solid';", 'dist/regular/binoculars.js'],
+    ["export { Binoculars } from '@fos-icons/solid/filled';", 'dist/filled/binoculars.js'],
+  ]) {
+    const result = await bundle({
+      stdin: { contents: statement, resolveDir: root },
+      platform: 'browser', format: 'esm', bundle: true, write: false, metafile: true,
+      external: ['solid-js', '@solidjs/web'],
+    });
+    const inputs = Object.values(result.metafile.outputs)[0].inputs;
+    assert.ok(Object.keys(inputs).includes('dist/client.js'));
+    assert.ok(!Object.keys(inputs).includes('dist/server.js'));
+    const glyphs = Object.keys(inputs).filter(file => /dist\/(regular|filled|duocolor|duotone)\/(?!(?:index|suffixed)\.js).+\.js$/.test(file));
+    assert.deepEqual(glyphs, [glyph], statement);
+  }
 });
 
 test('a Solid 2 Vite consumer compiles TSX and bundles the client renderer', async () => {

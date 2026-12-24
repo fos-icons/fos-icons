@@ -21,11 +21,11 @@ npm install @fos-icons/vue
 
 ```vue
 <script setup lang="ts">
-import { CameraRegular } from '@fos-icons/vue';
+import { Camera } from '@fos-icons/vue';
 </script>
 
 <template>
-  <CameraRegular color="currentColor" :size="24" />
+  <Camera color="currentColor" :size="24" />
 </template>
 ```
 
@@ -34,7 +34,7 @@ For an icon-only button, give the button an accessible name:
 ```vue
 <template>
   <button type="button" aria-label="Take a photo">
-    <CameraRegular :size="24" />
+    <Camera :size="24" />
   </button>
 </template>
 ```
@@ -43,31 +43,36 @@ Render functions and JSX work the same way:
 
 ```ts
 import { h } from 'vue';
-import { CameraRegular } from '@fos-icons/vue';
+import { Camera } from '@fos-icons/vue';
 
-h(CameraRegular, { size: 32, title: 'Camera' });
+h(Camera, { size: 32, title: 'Camera' });
 ```
 
 ## Two styles
 
-```vue
-<script setup lang="ts">
-import {
-  CameraRegular,
-  CameraFilled,
-} from '@fos-icons/vue';
-</script>
+The import path picks the style. The package root is Regular:
 
-<template>
-  <CameraRegular />
-  <CameraFilled />
-</template>
+```ts
+import { Camera } from '@fos-icons/vue';        // Regular
+import { Camera } from '@fos-icons/vue/filled'; // Filled
 ```
 
-Canonical names become PascalCase with a style suffix: `fuel-pump` becomes
-`FuelPumpRegular` or `FuelPumpFilled`.
-Both styles are separate components, not runtime variants. Names are the
-same as in `@fos-icons/react`.
+Canonical names become PascalCase: `fuel-pump` becomes `FuelPump`. Names that
+start with a digit get an `Icon` prefix.
+
+Every icon also has a name with its style, such as `CameraRegular` and
+`CameraFilled`. Use these to show both styles in one file, or to avoid short
+names that match a browser or framework name, such as `Image`, `Map` and `Link`:
+
+```ts
+import { CameraRegular, CameraFilled } from '@fos-icons/vue';
+```
+
+Vue reserves `<Component>` for dynamic components, so use `ComponentRegular` or
+`ComponentFilled` for the `component` icon in a template.
+
+Both forms are the same component, so existing imports keep working. Names are
+the same as in `@fos-icons/react`.
 
 ## Imports
 
@@ -75,12 +80,12 @@ Root ESM exports are tree-shakeable. Style and individual-icon entry points
 are also available, including matching TypeScript and CommonJS exports:
 
 ```ts
-import { CameraFilled } from '@fos-icons/vue/filled';
+import { Bell } from '@fos-icons/vue/filled';
 import Camera from '@fos-icons/vue/regular/camera';
 ```
 
 ```js
-const { CameraRegular } = require('@fos-icons/vue');
+const { Camera } = require('@fos-icons/vue');
 ```
 
 Import the icons you use rather than registering the whole library globally;
@@ -152,9 +157,9 @@ For a meaningful standalone icon, provide `title`, `aria-label`, or
 
 ```vue
 <template>
-  <CameraRegular title="Photography" />
-  <CameraRegular aria-label="Photography" />
-  <CameraRegular aria-labelledby="photography-heading" />
+  <Camera title="Photography" />
+  <Camera aria-label="Photography" />
+  <Camera aria-labelledby="photography-heading" />
 </template>
 ```
 

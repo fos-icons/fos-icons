@@ -4,7 +4,9 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { DOMParser } from '@xmldom/xmldom';
 import { aliasModule, iconAliasExports } from '../../../scripts/icon-aliases.mjs';
-import { packageStyles } from '../../../scripts/framework-svg.mjs';
+import { componentName, packageStyles, rootStyle, shortName, shortNames as iconShortNames } from '../../../scripts/framework-svg.mjs';
+
+export { componentName, shortName };
 
 const packageRoot = fileURLToPath(new URL('../', import.meta.url));
 let styles = [];
@@ -13,15 +15,6 @@ const tags = new Set([
   'polyline', 'polygon', 'defs', 'clipPath', 'mask', 'use', 'linearGradient', 'stop',
 ]);
 const svgNamespace = 'http://www.w3.org/2000/svg';
-
-export function shortName(name) {
-  const pascal = name.split('-').map(part => part[0].toUpperCase() + part.slice(1)).join('');
-  return `${/^\d/.test(pascal) ? 'Icon' : ''}${pascal}`;
-}
-
-export function componentName(name, style) {
-  return `${shortName(name)}${style[0].toUpperCase()}${style.slice(1)}`;
-}
 
 function attributeName(name) {
   if (/^(aria-|data-)/.test(name) || name === 'mask-type') return name;
@@ -126,22 +119,7 @@ export async function build() {
     }
   }
 
-  // Every style entry point exports short names (Camera) next to the suffixed
-  // ones (CameraRegular). The root takes its short names from Regular only:
-  // `export *` drops a name that two styles share, so the other styles
-  // re-export just their suffixed names there.
-  const shortNames = new Map();
-  for (const canonical of [...canonicalNames, ...Object.keys(manifest.iconAliases ?? {})]) {
-    const short = shortName(canonical);
-    if (allNames.has(short) || ['FosIcon', 'IconProps', 'IconStyle'].includes(short)) {
-      throw new Error(`Short name collision: ${short}`);
-    }
-    allNames.add(short);
-    shortNames.set(canonical, short);
-  }
-  if (shortNames.has('suffixed') || shortNames.has('index')) throw new Error('Icon name is reserved for a build file');
-  const rootStyle = 'regular';
-
+  const shortNames = iconShortNames(manifest, styles);
   const rootExports = { esm: [], cjs: [], ts: [], cts: [] };
   for (const style of styles) {
     for (const { alias, target, name, original } of iconAliasExports(manifest, style, componentName, allNames)) {
@@ -209,7 +187,7 @@ export async function build() {
   for (let offset = 0; offset < entries.length; offset += 64) {
     await Promise.all(entries.slice(offset, offset + 64).map(([name, content]) => write(name, content)));
   }
-  console.log(`Built ${allNames.size - shortNames.size} React components from ${canonicalNames.size} icons in ${styles.length} styles.`);
+  console.log(`Built ${allNames.size} React components from ${canonicalNames.size} icons in ${styles.length} styles.`);
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
