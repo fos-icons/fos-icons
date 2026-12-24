@@ -45,7 +45,7 @@ changed in each version, or [CHANGELOG.md](CHANGELOG.md) for the full history.
 | SolidJS | `@fos-icons/solid` | [packages/solid](packages/solid/) |
 | Angular | `@fos-icons/angular` | [packages/angular](packages/angular/) |
 | Flutter | [`fos_icons`](https://pub.dev/packages/fos_icons) | [packages/flutter](packages/flutter/) |
-| SwiftUI | [`FosIcons` 1.0.0](https://github.com/fos-icons/fos-icons/releases/tag/v1.0.0) (Swift Package Manager) | [packages/swift](packages/swift/) |
+| SwiftUI | [`FosIcons` 1.1.0](https://github.com/fos-icons/fos-icons/releases/tag/v1.1.0) (Swift Package Manager) | [packages/swift](packages/swift/) |
 | Kotlin Compose | [`com.fosicons:fos-icons-compose`](https://central.sonatype.com/artifact/com.fosicons/fos-icons-compose) (Maven Central) | [packages/kotlin](packages/kotlin/) |
 
 Flutter is available on pub.dev, SwiftUI through Swift Package Manager, and Kotlin
@@ -82,7 +82,7 @@ install them from a downloaded file.
 Archives take each package's own version; pass `--version x.y.z` to override.
 Already released MIT versions keep their original license.
 
-**Publishing to npm:** build and audit the <!-- fact:version -->1.0.0<!-- /fact --> free archives using the
+**Publishing to npm:** build and audit the <!-- fact:version -->1.1.0<!-- /fact --> free archives using the
 [release workflow](PACKAGING.md). The framework folders are marked private to
 prevent direct publication.
 

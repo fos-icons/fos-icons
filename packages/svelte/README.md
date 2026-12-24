@@ -31,30 +31,41 @@ remain useful when minimizing development-time dependency traversal.
 
 ```svelte
 <script lang="ts">
-  import { CameraRegular, CameraFilled } from '@fos-icons/svelte';
+  import { Camera } from '@fos-icons/svelte';
 </script>
 
 <button type="button" aria-label="Take a photo">
-  <CameraRegular size={24} />
+  <Camera size={24} />
 </button>
-<CameraFilled size="2em" color="#245B9E" />
-<CameraFilled title="Camera" />
-<CameraRegular size={32} strokeWidth={1.5} />
+<Camera size="2em" color="#245B9E" />
+<Camera title="Camera" />
+<Camera size={32} strokeWidth={1.5} />
 ```
 
-Canonical names become PascalCase with the same style suffix as the React
-and Vue packages: `fuel-pump` becomes `FuelPumpRegular` and
-`FuelPumpFilled`. Names beginning with a digit gain
-an `Icon` prefix. Import only the icons you use; root and style indexes are
+The import path picks the style, and the package root is Regular:
+
+```ts
+import { Camera } from '@fos-icons/svelte';        // Regular
+import { Camera } from '@fos-icons/svelte/filled'; // Filled
+```
+
+Canonical names become PascalCase, as in the React and Vue packages:
+`fuel-pump` becomes `FuelPump`. Names beginning with a digit gain an `Icon`
+prefix. Every icon also has a name with its style, such as `CameraRegular` and
+`CameraFilled`. Use these to show both styles in one file, or to avoid short
+names that match a browser name, such as `Image`, `Map` and `Link`. Both forms
+are the same component.
+
+Import only the icons you use; root and style indexes are
 tree-shakeable, and individual paths avoid importing an index altogether.
 Choose one import style consistently in your app:
 
 ```ts
 // Style-scoped alternative:
-import { CameraFilled } from '@fos-icons/svelte/filled';
+import { Camera } from '@fos-icons/svelte/filled';
 
 // Individual-icon alternative:
-import CameraRegular from '@fos-icons/svelte/regular/camera';
+import Camera from '@fos-icons/svelte/regular/camera';
 ```
 
 Mixed root/subpath imports are covered by Vite integration checks, but the

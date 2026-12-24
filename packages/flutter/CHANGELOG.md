@@ -1,3 +1,9 @@
+## 1.1.0
+
+- Redrew `inbox`, and gave nine Filled icons the rounded points of Regular:
+  `sparkle`, `sparkles`, `stars`, `crescent-star`, `moon-star`, `zap`,
+  `zap-fast`, `fast-backward` and `fast-forward`.
+
 ## 1.0.0
 
 - Added 861 icons in Regular and Filled, bringing both styles to 2,876 icons.

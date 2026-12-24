@@ -13,7 +13,7 @@ In Xcode, choose **File > Add Package Dependencies** and enter:
 https://github.com/fos-icons/fos-icons.git
 ```
 
-Choose [version `1.0.0`](https://github.com/fos-icons/fos-icons/releases/tag/v1.0.0) or later and add the `FosIcons` library product to your app. See the [website setup guide](https://www.fosicons.com/docs/swift).
+Choose [version `1.1.0`](https://github.com/fos-icons/fos-icons/releases/tag/v1.1.0) or later and add the `FosIcons` library product to your app. See the [website setup guide](https://www.fosicons.com/docs/swift).
 
 To try the package from a local checkout, choose **File > Add Package Dependencies**
 in Xcode, choose **Add Local**, and select the `fos-icons` repository directory.

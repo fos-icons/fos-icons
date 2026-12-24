@@ -4,8 +4,14 @@ Changes are recorded under Unreleased until a package release is published and t
 
 ## Unreleased
 
+## 1.1.0 (2026-12-24)
+
 ### Added
 
+- **Short names** in the React, Vue, Svelte and Solid packages. `import { Camera }`
+  from the package root is the Regular icon, and each style path (`/regular`,
+  `/filled`) exports the same names in its own style. Names with a style, such as
+  `CameraRegular` and `CameraFilled`, still work and are the same components.
 - **Kotlin Compose** is on Maven Central as `com.fosicons:fos-icons-compose`.
 
 ### Changed

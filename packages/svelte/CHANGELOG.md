@@ -2,6 +2,16 @@
 
 ## Unreleased
 
+## 1.1.0
+
+- Added short names: `import { Camera } from '@fos-icons/svelte'` is the Regular
+  icon, and each style path (`/regular`, `/filled`) exports the same names in
+  its own style. Suffixed names such as `CameraRegular` and `CameraFilled`
+  still work and are the same components.
+- Redrew `inbox`, and gave nine Filled icons the rounded points of Regular:
+  `sparkle`, `sparkles`, `stars`, `crescent-star`, `moon-star`, `zap`,
+  `zap-fast`, `fast-backward` and `fast-forward`.
+
 ## 1.0.0
 
 - Added 861 icons in Regular and Filled, bringing both styles to 2,876 icons.
