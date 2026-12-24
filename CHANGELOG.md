@@ -12,6 +12,8 @@ Changes are recorded under Unreleased until a package release is published and t
 
 - **inbox** redrawn with the rounded tray of **inbox-full**. Filled now shows the
   tray slot as a clear line.
+- **sparkle** and **sparkles** Filled now have the same rounded points as
+  Regular.
 
 ## 1.0.0 (2026-12-23)
 
