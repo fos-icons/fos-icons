@@ -269,7 +269,7 @@ test('TypeScript 7 accepts the published declarations under Bundler and NodeNext
     // @ts-expect-error Size must be a number or CSS length.
     export const invalid: IconProps = { size: { width: 24 } };
   `);
-  const tsc = path.join(packageRoot, 'node_modules/typescript7/bin/tsc');
+  const tsc = path.join(packageRoot, 'node_modules/typescript/bin/tsc');
   for (const [module, resolution] of [['ESNext', 'Bundler'], ['NodeNext', 'NodeNext']]) {
     execFileSync(process.execPath, [
       tsc, '--noEmit', '--strict', '--target', 'ES2022', '--module', module, '--moduleResolution', resolution,

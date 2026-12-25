@@ -9,5 +9,6 @@
     "noEmit": true,
     "skipLibCheck": true
   },
-  "include": ["./Usage.svelte", "../src/**/*.svelte", "../src/**/*.ts"]
+  "include": ["./Usage.svelte", "../src/**/*.svelte", "../src/**/*.ts"],
+  "contentMappers": [{ "package": "@sveltejs/ts-content-mapper" }]
 }

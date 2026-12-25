@@ -71,14 +71,14 @@
   },
   "devDependencies": {
     "@resvg/resvg-js": "2.6.2",
+    "@sveltejs/ts-content-mapper": "^0.2.2",
     "@sveltejs/vite-plugin-svelte": "^7.3.3",
     "@xmldom/xmldom": "^0.9.0",
     "esbuild": "^0.28.2",
     "jsdom": "^31.0.1",
     "svelte": "^5.60.2",
     "svelte-check": "^4.7.9",
-    "typescript": "^5.0.0",
-    "typescript7": "npm:typescript@^7.0.2",
+    "typescript": "^7.1.2",
     "vite": "^8.4.2"
   },
   "engines": {
