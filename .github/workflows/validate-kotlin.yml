@@ -57,6 +57,12 @@ jobs:
         run: ./gradlew -PdesktopOnly=true publishAllPublicationsToLocalBuildRepository --console=plain
       - name: Audit the staged publications
         run: python3 packages/kotlin/tool/check-publication.py --version "$(sed -n 's/^version = "\(.*\)"/\1/p' packages/kotlin/build.gradle.kts)"
+      # The library stays on older versions for its users; this app is on the newest.
+      - uses: gradle/actions/setup-gradle@v5
+        with:
+          gradle-version: '9.8.1'
+      - name: Use the package from an app on the newest Kotlin and Compose
+        run: xvfb-run -a gradle -p packages/kotlin/consumer -PdesktopOnly=true desktopRun --console=plain
   android:
     runs-on: ubuntu-latest
     timeout-minutes: 30
@@ -105,3 +111,8 @@ jobs:
         run: ./gradlew publishAllPublicationsToLocalBuildRepository --console=plain
       - name: Audit the staged publications
         run: python3 packages/kotlin/tool/check-publication.py --version "$(sed -n 's/^version = "\(.*\)"/\1/p' packages/kotlin/build.gradle.kts)"
+      - uses: gradle/actions/setup-gradle@v5
+        with:
+          gradle-version: '9.8.1'
+      - name: Link the package into an iOS app on the newest Kotlin and Compose
+        run: gradle -p packages/kotlin/consumer linkDebugFrameworkIosSimulatorArm64 --console=plain

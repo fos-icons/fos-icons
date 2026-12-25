@@ -62,8 +62,12 @@ cached in a bounded cache. The 24-unit master scales to any display size.
 
 ## Development
 
-The build uses Kotlin 2.2.21, Compose Multiplatform 1.9.3, Gradle 8.14.3, JDK 17+
+The build uses Kotlin 2.2.21, Compose Multiplatform 1.9.3, Gradle 8.14.9, JDK 17+
 and Android SDK 36 when building Android. Xcode is needed for the iOS targets.
+
+These versions are older than the newest ones on purpose, so apps that haven't
+upgraded can use the library. `consumer/` is a small app on the newest Kotlin and
+Compose; CI builds it against the staged package to confirm newer apps work too.
 
 From the repository root:
 
