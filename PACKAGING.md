@@ -166,7 +166,7 @@ after it is published, so audit the signed artifacts first.
    gpg --keyserver keyserver.ubuntu.com --send-keys <KEY_ID>
    ```
 
-4. Install JDK 21 and the Android SDK (`platforms;android-36`,
+4. Install JDK 21 and the Android SDK (`platforms;android-37.1`,
    `build-tools;36.0.0`) and set `sdk.dir` in `packages/kotlin/local.properties`.
    The iOS artifacts build only on macOS.
 
@@ -185,8 +185,8 @@ after it is published, so audit the signed artifacts first.
    ```
 
    Add `CHECK_ONLY=1` to stop before the upload. The audit fails
-   unless it finds `fos-icons-compose` plus its `-android`, `-desktop`, `-iosarm64`,
-   `-iossimulatorarm64` and `-iosx64` publications, with all files signed.
+   unless it finds `fos-icons-compose` plus its `-android`, `-desktop`, `-iosarm64`
+   and `-iossimulatorarm64` publications, with all files signed.
 3. Releases are not automatic: the upload waits in the Portal.
 4. In the Portal's **Deployments** page, check that the deployment validated
    and lists the same publications, then select **Publish**.

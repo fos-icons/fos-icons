@@ -2,7 +2,7 @@
 
 Native vector icons for Jetpack Compose and Compose Multiplatform, with the <!-- fact:icons -->2,876<!-- /fact -->
 canonical icons in Regular and Filled under the MIT license. The library targets
-Android (API 21+), JVM desktop, and iOS. It loads the 24-unit vector artwork on
+Android (API 24+), JVM desktop, and iOS (devices and Apple silicon simulators). It loads the 24-unit vector artwork on
 demand from Compose Multiplatform resources and inherits Material 3's content color.
 
 ## Install
@@ -62,12 +62,11 @@ cached in a bounded cache. The 24-unit master scales to any display size.
 
 ## Development
 
-The build uses Kotlin 2.2.21, Compose Multiplatform 1.9.3, Gradle 8.14.9, JDK 17+
-and Android SDK 36 when building Android. Xcode is needed for the iOS targets.
+The build uses Kotlin 2.5.0, Compose Multiplatform 1.13.0, Gradle 9.8.1, JDK 17+
+and Android SDK 37.1 when building Android. Xcode is needed for the iOS targets.
 
-These versions are older than the newest ones on purpose, so apps that haven't
-upgraded can use the library. `consumer/` is a small app on the newest Kotlin and
-Compose; CI builds it against the staged package to confirm newer apps work too.
+`consumer/` is a small app that uses the staged package the way an app would. CI
+renders icons with it on desktop and links it for the iOS simulator.
 
 From the repository root:
 

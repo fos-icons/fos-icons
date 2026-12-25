@@ -4,6 +4,17 @@ Changes are recorded under Unreleased until a package release is published and t
 
 ## Unreleased
 
+### Changed
+
+- **Kotlin Compose** now builds with Kotlin 2.5 and Compose Multiplatform 1.13.
+  It needs Android 7.0 (API 24) or later instead of API 21, and Kotlin 2.5 for
+  iOS apps. Version 1.1.0 stays available for older projects.
+
+### Removed
+
+- **Kotlin Compose** no longer supports the iOS simulator on Intel Macs, because
+  Compose Multiplatform dropped it.
+
 ## 1.1.0 (2026-12-24)
 
 ### Added

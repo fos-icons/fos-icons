@@ -19,6 +19,8 @@ import kotlin.test.assertEquals
 import kotlin.test.assertTrue
 
 class ArtworkTest {
+    init { startGraphics() }
+
     @Test fun catalog() {
         assertEquals("home", FosIcons.Home.Regular.name)
         assertEquals(FosIconStyle.Filled, FosIcons.Home.Filled.style)

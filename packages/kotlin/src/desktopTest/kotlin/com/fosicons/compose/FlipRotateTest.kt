@@ -13,6 +13,8 @@ import kotlin.test.Test
 import kotlin.test.assertEquals
 
 class FlipRotateTest {
+    init { startGraphics() }
+
     /** Draws a strip along the left edge of the 24 grid, then reports which edge it ended on. */
     private fun edge(flip: FosIconFlip?, rotate: Float): String {
         val bitmap = ImageBitmap(24, 24)
