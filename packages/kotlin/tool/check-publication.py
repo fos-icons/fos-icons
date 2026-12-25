@@ -6,7 +6,7 @@ publication in build/repository it checks what Maven Central requires (a POM
 with name, description, URL, MIT license, developers and SCM; sources and
 javadoc jars) and what PACKAGING.md requires (only Regular and Filled artwork
 and the MIT license). With --signed, the check before an upload, it also requires
-all six publications and a .asc signature for every file.
+all five publications and a .asc signature for every file.
 """
 import argparse
 import re
@@ -18,7 +18,7 @@ from pathlib import Path
 GROUP = Path('com/fosicons')
 ARTIFACT = 'fos-icons-compose'
 RELEASE_MODULES = [ARTIFACT + suffix for suffix in (
-    '', '-android', '-desktop', '-iosarm64', '-iossimulatorarm64', '-iosx64')]
+    '', '-android', '-desktop', '-iosarm64', '-iossimulatorarm64')]
 PREMIUM = re.compile(r'duocolor|duotone|shaded|animated', re.IGNORECASE)
 STYLE_DIR = re.compile(r'composeResources/[^/]+/files/([^/]+)/')
 ALLOWED_STYLES = {'regular', 'filled'}
@@ -90,7 +90,11 @@ def main():
             if PREMIUM.search(path.name):
                 problems.append(f'{module}: premium file name {path.name}')
             if path.suffix in ('.jar', '.aar', '.klib'):
-                styles |= audit_jar(path, problems)
+                found = audit_jar(path, problems)
+                styles |= found
+                # The Android plugin leaves resources out unless told otherwise.
+                if path.suffix == '.aar' and found != ALLOWED_STYLES:
+                    problems.append(f'{module}: {path.name} is missing artwork')
             if args.signed and not (folder / f'{path.name}.asc').exists():
                 problems.append(f'{module}: {path.name} is not signed')
 

@@ -57,6 +57,8 @@ jobs:
         run: ./gradlew -PdesktopOnly=true publishAllPublicationsToLocalBuildRepository --console=plain
       - name: Audit the staged publications
         run: python3 packages/kotlin/tool/check-publication.py --version "$(sed -n 's/^version = "\(.*\)"/\1/p' packages/kotlin/build.gradle.kts)"
+      - name: Use the staged package from an app
+        run: xvfb-run -a packages/kotlin/gradlew -p packages/kotlin/consumer -PdesktopOnly=true desktopRun --console=plain
   android:
     runs-on: ubuntu-latest
     timeout-minutes: 30
@@ -70,10 +72,10 @@ jobs:
       - name: Use the runner's Android SDK
         run: |
           export PATH="$ANDROID_HOME/cmdline-tools/latest/bin:$PATH"
-          sdkmanager 'platforms;android-36' 'build-tools;36.0.0'
+          sdkmanager 'platforms;android-37.1' 'build-tools;36.0.0'
       - name: Build Android library
         working-directory: packages/kotlin
-        run: ./gradlew assembleRelease --console=plain
+        run: ./gradlew assembleAndroidMain --console=plain
   ios:
     runs-on: macos-15
     timeout-minutes: 30
@@ -95,13 +97,15 @@ jobs:
       - name: Use the runner's Android SDK
         run: |
           export PATH="$ANDROID_HOME/cmdline-tools/latest/bin:$PATH"
-          sdkmanager 'platforms;android-36' 'build-tools;36.0.0'
+          sdkmanager 'platforms;android-37.1' 'build-tools;36.0.0'
       - name: Build iOS libraries
         working-directory: packages/kotlin
-        run: ./gradlew compileKotlinIosSimulatorArm64 compileKotlinIosArm64 compileKotlinIosX64 --console=plain
+        run: ./gradlew compileKotlinIosSimulatorArm64 compileKotlinIosArm64 --console=plain
       # Stage the complete multiplatform publication on macOS, where all targets are available.
       - name: Stage complete multiplatform Maven publications
         working-directory: packages/kotlin
         run: ./gradlew publishAllPublicationsToLocalBuildRepository --console=plain
       - name: Audit the staged publications
         run: python3 packages/kotlin/tool/check-publication.py --version "$(sed -n 's/^version = "\(.*\)"/\1/p' packages/kotlin/build.gradle.kts)"
+      - name: Link the staged package into an iOS app
+        run: packages/kotlin/gradlew -p packages/kotlin/consumer linkDebugFrameworkIosSimulatorArm64 --console=plain

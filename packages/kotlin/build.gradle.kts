@@ -1,13 +1,14 @@
+import com.android.build.api.dsl.KotlinMultiplatformAndroidLibraryTarget
 import com.vanniktech.maven.publish.JavadocJar
 import com.vanniktech.maven.publish.KotlinMultiplatform
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 
 plugins {
-    kotlin("multiplatform") version "2.2.21"
-    kotlin("plugin.compose") version "2.2.21"
-    kotlin("plugin.serialization") version "2.2.21"
-    id("org.jetbrains.compose") version "1.9.3"
-    id("com.android.library") version "8.13.2" apply false
+    kotlin("multiplatform") version "2.5.0"
+    kotlin("plugin.compose") version "2.5.0"
+    kotlin("plugin.serialization") version "2.5.0"
+    id("org.jetbrains.compose") version "1.13.0"
+    id("com.android.kotlin.multiplatform.library") version "9.4.1" apply false
     id("com.vanniktech.maven.publish") version "0.37.0"
 }
 
@@ -16,47 +17,41 @@ version = "1.1.0"
 
 // Desktop-only development does not require downloading the Android SDK.
 val desktopOnly = providers.gradleProperty("desktopOnly").orNull == "true"
-if (!desktopOnly) apply(plugin = "com.android.library")
+if (!desktopOnly) apply(plugin = "com.android.kotlin.multiplatform.library")
+
+val composeVersion = "1.13.0"
 
 kotlin {
     jvm("desktop") {
         compilerOptions.jvmTarget.set(JvmTarget.JVM_17)
     }
     if (!desktopOnly) {
-        androidTarget {
+        extensions.configure<KotlinMultiplatformAndroidLibraryTarget>("android") {
+            namespace = "com.fosicons.compose"
+            compileSdk { version = release(37) { minorApiLevel = 1 } }
+            minSdk = 24
             compilerOptions.jvmTarget.set(JvmTarget.JVM_17)
+            // Off by default here; without it the AAR ships without any artwork.
+            androidResources { enable = true }
         }
         iosArm64()
         iosSimulatorArm64()
-        iosX64()
     }
     sourceSets {
         commonMain.dependencies {
-            api(compose.runtime)
-            api(compose.foundation)
-            api(compose.ui)
-            implementation(compose.material3)
-            implementation(compose.components.resources)
-            implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.9.0")
+            api("org.jetbrains.compose.runtime:runtime:$composeVersion")
+            api("org.jetbrains.compose.foundation:foundation:$composeVersion")
+            api("org.jetbrains.compose.ui:ui:$composeVersion")
+            implementation("org.jetbrains.compose.material3:material3:$composeVersion")
+            implementation("org.jetbrains.compose.components:components-resources:$composeVersion")
+            implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.13.0")
         }
         commonTest.dependencies { implementation(kotlin("test")) }
         val desktopTest by getting {
             dependencies {
                 implementation(compose.desktop.currentOs)
-                implementation("org.jetbrains.kotlinx:kotlinx-coroutines-core:1.10.2")
+                implementation("org.jetbrains.kotlinx:kotlinx-coroutines-core:1.11.0")
             }
-        }
-    }
-}
-
-if (!desktopOnly) {
-    extensions.configure<com.android.build.gradle.LibraryExtension> {
-        namespace = "com.fosicons.compose"
-        compileSdk = 36
-        defaultConfig { minSdk = 21 }
-        compileOptions {
-            sourceCompatibility = JavaVersion.VERSION_17
-            targetCompatibility = JavaVersion.VERSION_17
         }
     }
 }
@@ -75,7 +70,6 @@ mavenPublishing {
         KotlinMultiplatform(
             javadocJar = JavadocJar.Empty(),
             sourcesJar = true,
-            androidVariantsToPublish = listOf("release"),
         ),
     )
     publishToMavenCentral(automaticRelease = false)
