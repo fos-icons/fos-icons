@@ -1,0 +1,33 @@
+name: Retry jobs that never started
+
+# GitHub cancels a job when no hosted runner picks it up within 15 minutes.
+# This reruns a failed check only when none of its failed jobs ran a single step,
+# so a real test failure is never retried or hidden.
+on:
+  workflow_run:
+    workflows:
+      - Validate SwiftUI package
+      - Validate Kotlin Compose package
+    types: [completed]
+
+permissions:
+  actions: write
+
+jobs:
+  retry:
+    if: github.event.workflow_run.conclusion == 'failure' && github.event.workflow_run.run_attempt < 4
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+      RUN: repos/${{ github.repository }}/actions/runs/${{ github.event.workflow_run.id }}
+    steps:
+      - name: Rerun the jobs that never started
+        run: |
+          failed='.jobs[] | select(.conclusion == "failure" or .conclusion == "cancelled" or .conclusion == "timed_out")'
+          total=$(gh api "$RUN/jobs?per_page=100" --jq "[$failed] | length")
+          started=$(gh api "$RUN/jobs?per_page=100" --jq "[$failed | select(.steps | length > 0)] | length")
+          echo "$total failed, $started of them started"
+          if [ "$total" -eq 0 ] || [ "$started" -gt 0 ]; then exit 0; fi
+          sleep 300
+          gh api --method POST "$RUN/rerun-failed-jobs"
