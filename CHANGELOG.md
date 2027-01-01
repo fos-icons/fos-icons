@@ -10,6 +10,9 @@ Changes are recorded under Unreleased until a package release is published and t
   **currency-manat-circle**, **currency-naira-circle**, **currency-peso-circle**,
   **currency-taka-circle** and **currency-tenge-circle** have squarer corners at 32, 48
   and 64 px, like the other currency circles. 16 and 24 px are unchanged.
+- **Letters, Greek letters and numbers** are redrawn with the letter shapes of Fos
+  Sans, so every character in the set matches: A to Z, 24 Greek letters and 1 to 20,
+  170 icons in all sizes, with their animations. Names are unchanged.
 
 ## 1.2.0 (2027-01-01)
 
