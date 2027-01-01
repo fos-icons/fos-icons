@@ -4,6 +4,13 @@ Changes are recorded under Unreleased until a package release is published and t
 
 ## Unreleased
 
+### Changed
+
+- The circles of **currency-circle**, **currency-dram-circle**, **currency-lari-circle**,
+  **currency-manat-circle**, **currency-naira-circle**, **currency-peso-circle**,
+  **currency-taka-circle** and **currency-tenge-circle** have squarer corners at 32, 48
+  and 64 px, like the other currency circles. 16 and 24 px are unchanged.
+
 ## 1.2.0 (2027-01-01)
 
 ### Added
