@@ -466,7 +466,7 @@ test('Characters have authored motion with no whole-icon zoom', async () => {
   assert.match(built['greek-phi-square'], /stroke-dashoffset:/);
   assert.match(built['asterisk-8-circle'], /35%,100%\{transform:rotate\(45deg\)\}/);
   const [off] = built['letters-ab-off'].split('</style>');
-  assert.deepEqual([...off.matchAll(/\.fa-letters-ab-off-(\d+)\{[^}]*animation:/g)].map(([, n]) => Number(n)), [6, 7]);
+  assert.deepEqual([...off.matchAll(/\.fa-letters-ab-off-(\d+)\{[^}]*animation:/g)].map(([, n]) => Number(n)), [2]);
 });
 
 test('character strokes stay invisible until there is a line to show', () => {

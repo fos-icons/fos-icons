@@ -83,7 +83,7 @@ const recipes = {
   'gift-card': [rock([3, 4], [8.5, 12.5], 8)],
   hanger: [rock([0, 1], [12, 5], 6)],
   'hanger-shirt': [rock([0, 1, 2], [11, 4.5], 5)],
-  'letters-vip': [trace([1, 2, 3])],
+  'letters-vip': [trace([1, 2, 3, 4, 5])],
   'plus-minus': focus([[0, 1], [2]]),
   'plus-minus-circle': focus([[1, 2], [4], [3]]),
   sandal: [rock([0, 1], [12, 20], 4)],

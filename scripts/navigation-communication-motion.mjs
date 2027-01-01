@@ -184,7 +184,7 @@ function navigation(name, all) {
     elevator: opposing([1], [2], 'up', 'down', .7),
     'globe-americas': [turn(all, 10, [12, 12])],
     'repeat-off': [mark([0, 1, 2, 3]), accent([4])],
-    'repeat-one': [...trace([0, 2, 1, 3]), mark([4])],
+    'repeat-one': [...trace([0, 2, 1, 3]), mark([4, 5])],
     'shuffle-off': [mark([0, 1, 2, 3, 4]), accent([5])],
     signpost: [turn([0], 4, [12, 5.75])],
     'signpost-double': [turn([0], 4, [12, 5]), { ...turn([1], -4, [12, 11.25]), delay: .2 }],

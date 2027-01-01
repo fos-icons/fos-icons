@@ -364,7 +364,7 @@ export function animateSvg(name, svg, spec, extras = {}, playback = {}) {
   const letterParts = new Set(Array.isArray(label?.letters) ? label.letters.flat() : []);
   if (label) {
     const back = parts[label.background];
-    if (!back || back.clip || back.stencil || back.attrs !== 'fill="currentColor"'
+    if (!back || back.clip || back.stencil || !/^fill="currentColor"(?: fill-rule="evenodd")?$/.test(back.attrs)
       || !Array.isArray(label.letters) || !label.letters.length
       || label.letters.some((letter) => !Array.isArray(letter) || !letter.length)
       || letterParts.has(label.background) || letterParts.size !== label.letters.flat().length

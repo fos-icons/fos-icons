@@ -9,7 +9,7 @@ const mark = (parts, x, y) => pose(parts, [x, y], 'scale(.5)');
 const sweep = (parts, x, y, scale) => pose(parts, [x, y], scale);
 const slide = (parts, x, y) => pose(parts, undefined, `translate(${x}px,${y}px)`);
 const scan = (...parts) => parts.map((part, i) => ({
-  type: 'keyframes', parts: [part], dur,
+  type: 'keyframes', parts: [part].flat(), dur,
   frames: {
     [`${10 + i * 7}%`]: 'opacity:1',
     [`${21 + i * 7}%`]: 'opacity:.22',
@@ -50,7 +50,7 @@ export const detailMotion = {
   'police-badge': [trace(1)],
   'police-cap': [trace(3)],
   prison: [trace(1, 2, 3)],
-  registered: [trace(2, 3, 1, 4)],
+  registered: [trace(1, 2)],
   'road-barrier': [...scan(7, 8, 9), ...scan(10, 11)],
   scales: [pivot([0, 1, 5, 6, 7], 12, 7.578, 7)],
   'sheriff-star': [trace(7)],
@@ -58,7 +58,7 @@ export const detailMotion = {
   'traffic-cone': [trace(2, 3)],
   trowel: [pivot([0, 1, 2], 17, 7, -4)],
 
-  encryption: [slide([4, 5, 6], 1.25, 0), ...scan(0, 3, 1, 2)],
+  encryption: [slide([7, 8, 9], 1.25, 0), ...scan([0, 1], 6, [2, 3], [4, 5])],
   'face-id-square': [{ type: 'blink', parts: [1, 2], dur }, trace(4)],
   fingerprint: [trace(0, 2, 5, 6)],
   'fingerprint-scan': [trace(4, 5, 7, 8, 6)],

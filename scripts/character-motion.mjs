@@ -6,7 +6,7 @@ const fade = (parts, start, peak, end, dur = 2.15) => ({
   frames: { [`0%,${start}%`]: 'opacity:1', [`${peak}%`]: 'opacity:.1', [`${end}%,100%`]: 'opacity:1' },
 });
 const letters = {
-  ab: [1, 2, 4, 3], ad: [1, 2, 3, 4], bc: [2, 1, 3], do: [1, 2, 3], ed: [1, 2, 3],
+  ab: [2, 1, 3, 4], ad: [2, 1, 4, 3], bc: [1, 2, 3], do: [2, 1, 3], ed: [1, 3, 2],
   no: [1, 2, 3], ok: [1, 2, 3, 4], on: [1, 2, 3], xy: [1, 2, 3, 4],
 };
 const filledGreek = new Set(['beta', 'phi', 'psi', 'xi', 'zeta']);
@@ -44,10 +44,11 @@ export function characterMotion(name, svg) {
   const pair = /^letters-([a-z]{2})(-off)?$/.exec(name);
   const star = /^asterisk(?:-(8|12))?-(?:square|circle)$/.exec(name);
   const filledLetter = greek && filledGreek.has(greek[1]) && !/stroke=/.test(parseParts(svg).at(-1)?.attrs ?? '');
-  const split = !filledLetter;
+  // The letters of an off icon are one filled shape: splitting it would paint the counters solid.
+  const split = !filledLetter && !pair?.[2];
   const parts = parseParts(svg, { split });
   let motions;
-  if (greek && !split) {
+  if (filledLetter) {
     if (parts.length !== Number(shape) + 1) throw new Error(`${name}: expected a single filled letter`);
     motions = [{
       type: 'keyframes', parts: [Number(shape)], dur: 2.15, ease: 'cubic-bezier(.22,1,.36,1)',
@@ -61,8 +62,7 @@ export function characterMotion(name, svg) {
     const start = Number(shape);
     motions = writeInk(range(start, parts.length), { reverse: (reversedGreek[greek[1]] ?? []).map((part) => part + start) });
   } else if (pair?.[2]) {
-    const slash = range(parts.length - 2, parts.length);
-    motions = writeInk(slash, { span: 52, dur: 1.95 });
+    motions = writeInk([parts.length - 1], { span: 52, dur: 1.95 });
   } else if (pair && Object.hasOwn(letters, pair[1])) {
     motions = writeInk(letters[pair[1]], { span: 69 });
   } else if (star) {
