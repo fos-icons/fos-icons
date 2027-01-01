@@ -4754,6 +4754,18 @@
       "aliases": []
     },
     {
+      "name": "belarusian-ruble-circle",
+      "category": "Data & commerce",
+      "tags": [
+        "byn",
+        "belarus",
+        "money",
+        "currency",
+        "coin"
+      ],
+      "aliases": []
+    },
+    {
       "name": "bell",
       "category": "Communication",
       "tags": [
@@ -11004,6 +11016,54 @@
       "aliases": []
     },
     {
+      "name": "currency-afghani",
+      "category": "Data & commerce",
+      "tags": [
+        "afn",
+        "afghan afghani",
+        "afghanistan",
+        "money",
+        "price"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "currency-afghani-circle",
+      "category": "Data & commerce",
+      "tags": [
+        "afn",
+        "afghan afghani",
+        "afghanistan",
+        "money",
+        "coin"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "currency-baht",
+      "category": "Data & commerce",
+      "tags": [
+        "thb",
+        "thai baht",
+        "thailand",
+        "money",
+        "price"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "currency-baht-circle",
+      "category": "Data & commerce",
+      "tags": [
+        "thb",
+        "thai baht",
+        "thailand",
+        "money",
+        "coin"
+      ],
+      "aliases": []
+    },
+    {
       "name": "currency-bitcoin",
       "category": "Data & commerce",
       "tags": [
@@ -11024,6 +11084,30 @@
         "crypto",
         "cryptocurrency",
         "blockchain",
+        "money",
+        "coin"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "currency-cedi",
+      "category": "Data & commerce",
+      "tags": [
+        "ghs",
+        "ghanaian cedi",
+        "ghana",
+        "money",
+        "price"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "currency-cedi-circle",
+      "category": "Data & commerce",
+      "tags": [
+        "ghs",
+        "ghanaian cedi",
+        "ghana",
         "money",
         "coin"
       ],
@@ -11064,6 +11148,30 @@
       "aliases": []
     },
     {
+      "name": "currency-colon",
+      "category": "Data & commerce",
+      "tags": [
+        "crc",
+        "costa rican colon",
+        "costa rica",
+        "money",
+        "price"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "currency-colon-circle",
+      "category": "Data & commerce",
+      "tags": [
+        "crc",
+        "costa rican colon",
+        "costa rica",
+        "money",
+        "coin"
+      ],
+      "aliases": []
+    },
+    {
       "name": "currency-dollar",
       "category": "Data & commerce",
       "tags": [
@@ -11088,6 +11196,30 @@
         "coin",
         "payment",
         "cash"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "currency-dong",
+      "category": "Data & commerce",
+      "tags": [
+        "vnd",
+        "vietnamese dong",
+        "vietnam",
+        "money",
+        "price"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "currency-dong-circle",
+      "category": "Data & commerce",
+      "tags": [
+        "vnd",
+        "vietnamese dong",
+        "vietnam",
+        "money",
+        "coin"
       ],
       "aliases": []
     },
@@ -11190,6 +11322,78 @@
         "switzerland",
         "coin",
         "payment"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "currency-guarani",
+      "category": "Data & commerce",
+      "tags": [
+        "pyg",
+        "paraguayan guarani",
+        "paraguay",
+        "money",
+        "price"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "currency-guarani-circle",
+      "category": "Data & commerce",
+      "tags": [
+        "pyg",
+        "paraguayan guarani",
+        "paraguay",
+        "money",
+        "coin"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "currency-hryvnia",
+      "category": "Data & commerce",
+      "tags": [
+        "uah",
+        "ukrainian hryvnia",
+        "ukraine",
+        "money",
+        "price"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "currency-hryvnia-circle",
+      "category": "Data & commerce",
+      "tags": [
+        "uah",
+        "ukrainian hryvnia",
+        "ukraine",
+        "money",
+        "coin"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "currency-kip",
+      "category": "Data & commerce",
+      "tags": [
+        "lak",
+        "lao kip",
+        "laos",
+        "money",
+        "price"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "currency-kip-circle",
+      "category": "Data & commerce",
+      "tags": [
+        "lak",
+        "lao kip",
+        "laos",
+        "money",
+        "coin"
       ],
       "aliases": []
     },
@@ -11342,6 +11546,44 @@
       "aliases": []
     },
     {
+      "name": "currency-rial",
+      "category": "Data & commerce",
+      "tags": [
+        "irr",
+        "yer",
+        "iranian rial",
+        "iran",
+        "yemen",
+        "money",
+        "price"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "currency-riel",
+      "category": "Data & commerce",
+      "tags": [
+        "khr",
+        "cambodian riel",
+        "cambodia",
+        "money",
+        "price"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "currency-riel-circle",
+      "category": "Data & commerce",
+      "tags": [
+        "khr",
+        "cambodian riel",
+        "cambodia",
+        "money",
+        "coin"
+      ],
+      "aliases": []
+    },
+    {
       "name": "currency-ruble",
       "category": "Data & commerce",
       "tags": [
@@ -11368,6 +11610,30 @@
       "aliases": []
     },
     {
+      "name": "currency-rufiyaa",
+      "category": "Data & commerce",
+      "tags": [
+        "mvr",
+        "maldivian rufiyaa",
+        "maldives",
+        "money",
+        "price"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "currency-rufiyaa-circle",
+      "category": "Data & commerce",
+      "tags": [
+        "mvr",
+        "maldivian rufiyaa",
+        "maldives",
+        "money",
+        "coin"
+      ],
+      "aliases": []
+    },
+    {
       "name": "currency-rupee",
       "category": "Data & commerce",
       "tags": [
@@ -11390,6 +11656,82 @@
         "money",
         "coin",
         "payment"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "currency-rupee-generic",
+      "category": "Data & commerce",
+      "tags": [
+        "rs",
+        "pkr",
+        "lkr",
+        "pakistan",
+        "sri lanka",
+        "money",
+        "price"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "currency-rupee-generic-circle",
+      "category": "Data & commerce",
+      "tags": [
+        "rs",
+        "pkr",
+        "lkr",
+        "pakistan",
+        "sri lanka",
+        "money",
+        "coin"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "currency-shekel",
+      "category": "Data & commerce",
+      "tags": [
+        "ils",
+        "israeli new shekel",
+        "israel",
+        "money",
+        "price"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "currency-shekel-circle",
+      "category": "Data & commerce",
+      "tags": [
+        "ils",
+        "israeli new shekel",
+        "israel",
+        "money",
+        "coin"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "currency-som",
+      "category": "Data & commerce",
+      "tags": [
+        "kgs",
+        "kyrgyz som",
+        "kyrgyzstan",
+        "money",
+        "price"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "currency-som-circle",
+      "category": "Data & commerce",
+      "tags": [
+        "kgs",
+        "kyrgyz som",
+        "kyrgyzstan",
+        "money",
+        "coin"
       ],
       "aliases": []
     },
@@ -11438,6 +11780,32 @@
         "money",
         "price",
         "finance"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "currency-tugrik",
+      "category": "Data & commerce",
+      "tags": [
+        "mnt",
+        "mongolian tugrik",
+        "togrog",
+        "mongolia",
+        "money",
+        "price"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "currency-tugrik-circle",
+      "category": "Data & commerce",
+      "tags": [
+        "mnt",
+        "mongolian tugrik",
+        "togrog",
+        "mongolia",
+        "money",
+        "coin"
       ],
       "aliases": []
     },
@@ -12983,6 +13351,19 @@
         "aed",
         "uae",
         "price"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "emirati-dirham-circle",
+      "category": "Data & commerce",
+      "tags": [
+        "aed",
+        "united arab emirates",
+        "uae",
+        "money",
+        "currency",
+        "coin"
       ],
       "aliases": []
     },
@@ -25386,6 +25767,18 @@
       "aliases": []
     },
     {
+      "name": "nepali-rupee-circle",
+      "category": "Data & commerce",
+      "tags": [
+        "npr",
+        "nepal",
+        "money",
+        "currency",
+        "coin"
+      ],
+      "aliases": []
+    },
+    {
       "name": "net-volleyball",
       "category": "Sports & fitness",
       "tags": [
@@ -26061,6 +26454,30 @@
         "ocean",
         "marine",
         "cephalopod"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "omani-rial",
+      "category": "Data & commerce",
+      "tags": [
+        "omr",
+        "oman",
+        "money",
+        "currency",
+        "price"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "omani-rial-circle",
+      "category": "Data & commerce",
+      "tags": [
+        "omr",
+        "oman",
+        "money",
+        "currency",
+        "coin"
       ],
       "aliases": []
     },
@@ -29391,6 +29808,18 @@
         "sar",
         "saudi arabia",
         "price"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "saudi-riyal-circle",
+      "category": "Data & commerce",
+      "tags": [
+        "sar",
+        "saudi arabia",
+        "money",
+        "currency",
+        "coin"
       ],
       "aliases": []
     },
@@ -37164,7 +37593,7 @@
     },
     {
       "name": "Data & commerce",
-      "count": 220
+      "count": 255
     },
     {
       "name": "Essentials",
