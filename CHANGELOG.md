@@ -17,6 +17,7 @@ Changes are recorded under Unreleased until a package release is published and t
   149 icons, among them the calendar days, file types, text formatting, sorting,
   network, skip, letter-pair and parking icons. All sizes and animations are updated;
   names are unchanged.
+- The small **12**, **24**, **4K**, **HD**, **AI** and file-type badges use the Fos shapes too.
 
 ### Fixed
 
