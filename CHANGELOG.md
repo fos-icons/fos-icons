@@ -4,6 +4,14 @@ Changes are recorded under Unreleased until a package release is published and t
 
 ## Unreleased
 
+### Added
+
+- **35 currency icons.** 16 new signs: afghani, baht, cedi, colón, đồng, guaraní,
+  hryvnia, kip, rial, riel, rufiyaa, rupee (Rs), shekel, som, tugrik and the Omani
+  rial. Each has a circle version except the rial, which would be too dense to
+  read. The Belarusian ruble, UAE dirham, Nepali rupee and Saudi riyal get their
+  circle versions too.
+
 ### Changed
 
 - **Kotlin Compose** now builds with Kotlin 2.5 and Compose Multiplatform 1.13.

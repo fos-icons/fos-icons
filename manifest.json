@@ -8,7 +8,7 @@
     "regular",
     "filled"
   ],
-  "iconCount": 2876,
+  "iconCount": 2911,
   "source": {
     "type": "figma",
     "fileKey": "5zcUV9E4Bu8FSssDfhyOWw",
@@ -18804,6 +18804,56 @@
         "64": {
           "regular": "a30fab3f93e7c18c9a33ed013cf82b395f7b48304701a868b7ad30f0e669e910",
           "filled": "bd6907fcc6397b8c2a5c4bfe74a23b1c40e308a0761197a20135462e6e04002a"
+        }
+      }
+    },
+    {
+      "name": "belarusian-ruble-circle",
+      "category": "Data & commerce",
+      "tags": [
+        "byn",
+        "belarus",
+        "money",
+        "currency",
+        "coin"
+      ],
+      "aliases": [],
+      "componentSet": "794:134053",
+      "source": {
+        "regular": "794:134056",
+        "filled": "794:134066"
+      },
+      "keyline": {
+        "key": "Circle",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/belarusian-ruble-circle.svg",
+        "filled": "icons/filled/belarusian-ruble-circle.svg"
+      },
+      "sha256": {
+        "regular": "5aedd71a29f989a0678769bfb3470fd23d6952db30e3ab601a567e04d8a68149",
+        "filled": "4d2bb1d743e9ee19f2ff5dbf5e70e40324cf14e832ba004747c3fd287b83fb2c"
+      },
+      "sizes": {
+        "16": {
+          "regular": "4241f5f8edb83ee300201ba1f851f7c89c952ca5b3bbd6986c0d35fb87f3bdda",
+          "filled": "b5c3abc243308d31e7355cf99bc0d0dcd2fe398a481039424296158585dc4615"
+        },
+        "32": {
+          "regular": "0a6133c270eca5a8e1e302fcd7f5a3368de9652364154687ffca86cca99ff4d4",
+          "filled": "838bfcd15c9d262615b48d73c8086607fb82c90bf2783ade1d8861cb0f252b17"
+        },
+        "48": {
+          "regular": "0cb1cdc26f6cd3789cacbd717d5b33425ee87f42ebe59616ba958afdadfd6bcb",
+          "filled": "6b834f9a0b2abff69f58b3967fb2700e851244d3ef51fbcae3938bd2a0542bfe"
+        },
+        "64": {
+          "regular": "db2cbdf4c46a2282253d4e1a1becc8cf82df50e2f784f38c458e9a6146cbb75f",
+          "filled": "ded535bbbb14ae20c2648bbb09538001a90d95dceb9a6a7ad06a4fd782d04108"
         }
       }
     },
@@ -43878,6 +43928,206 @@
       }
     },
     {
+      "name": "currency-afghani",
+      "category": "Data & commerce",
+      "tags": [
+        "afn",
+        "afghan afghani",
+        "afghanistan",
+        "money",
+        "price"
+      ],
+      "aliases": [],
+      "componentSet": "794:134350",
+      "source": {
+        "regular": "794:134353",
+        "filled": "794:134363"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/currency-afghani.svg",
+        "filled": "icons/filled/currency-afghani.svg"
+      },
+      "sha256": {
+        "regular": "130ee527071216fd848af3b228b9363c10de767197da6e40e209d88f713ac2e2",
+        "filled": "329d220c3ea7cb4de8d85a368a9f95981662f250c1e7af62bd8cb4ac9e0b9a53"
+      },
+      "sizes": {
+        "16": {
+          "regular": "cdb11f3a961d43737325c5a84499b6264626df4c05053bf7578d4ee3894b2bda",
+          "filled": "7617312d52bdcc2826fa1ead1673ade07b80cb7bf42966425b5f4bd7f735f2bf"
+        },
+        "32": {
+          "regular": "aa0d4e31ba333b2c6eadbc46c65210ac89131da28acd817edf31472e9fb6b236",
+          "filled": "88b7f83eb46b801ae2dc7b5dce77a0713b109bd51ff6c9c8c9dbacef4569de23"
+        },
+        "48": {
+          "regular": "f7a51635c7329e620c218f25b94cfb79d800b44012ee5ce06f5e3029fedf6bee",
+          "filled": "260581fa978ab0bad515f5a176b589c6fca1871804d3f760de4f9e6f832cfb93"
+        },
+        "64": {
+          "regular": "18e8e69bc4ff47c8b6e673bf66b3e0dc012f3f05341f545b4be744f958e57065",
+          "filled": "17f076f20d942abe40f44e969c9c31f84bb4a1ad99911938ca6881bf0460d8bc"
+        }
+      }
+    },
+    {
+      "name": "currency-afghani-circle",
+      "category": "Data & commerce",
+      "tags": [
+        "afn",
+        "afghan afghani",
+        "afghanistan",
+        "money",
+        "coin"
+      ],
+      "aliases": [],
+      "componentSet": "794:134194",
+      "source": {
+        "regular": "794:134197",
+        "filled": "794:134207"
+      },
+      "keyline": {
+        "key": "Circle",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/currency-afghani-circle.svg",
+        "filled": "icons/filled/currency-afghani-circle.svg"
+      },
+      "sha256": {
+        "regular": "88a19f75e2d107ae8fc05cc21460ae17051b8f137d103f002f6db76096a93a2a",
+        "filled": "cfe5663ca7f617ac1b58e17e771e5950db21ee4d4516ef334b1c4f72a128b777"
+      },
+      "sizes": {
+        "16": {
+          "regular": "2c7169d143cfe8ea859ea7e03e0249a3bea291944260665a4042476118697227",
+          "filled": "1437b82ac8c3eba1db7bd3c8a9f9f7fbbdeb3aefa6dffd0816349a885a7adb58"
+        },
+        "32": {
+          "regular": "4e0401dd6910e3515a6422127b9bf753e5a84b9191279e656fdd6f03cd6c04b4",
+          "filled": "c894e1e825e9b7d07f752baa3f4c9e58e834eba28cd17f5d0beeebda7dea4f90"
+        },
+        "48": {
+          "regular": "99c300d299fef98fca517a5d52672c1526fd4a8da16b01486ec463bc115610cb",
+          "filled": "dbc5022a22cdce38b01b8a7dff3ffcbfa4d79ffcf13a6a777cfaf004b291517b"
+        },
+        "64": {
+          "regular": "adcdaf769d62e7967b6843e2571a883faab2878881c677a278acc9b02d747554",
+          "filled": "6cc3935252559f7bdef04f1245989991479e30f283331bb7e7b960f22a4c319d"
+        }
+      }
+    },
+    {
+      "name": "currency-baht",
+      "category": "Data & commerce",
+      "tags": [
+        "thb",
+        "thai baht",
+        "thailand",
+        "money",
+        "price"
+      ],
+      "aliases": [],
+      "componentSet": "794:134647",
+      "source": {
+        "regular": "794:134650",
+        "filled": "794:134660"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/currency-baht.svg",
+        "filled": "icons/filled/currency-baht.svg"
+      },
+      "sha256": {
+        "regular": "fab44dc0d199219ee1740cea698af499e52ee6cf9d5fe01a9291f0d1952f0e6b",
+        "filled": "ec6846cbab6e5e9ecb6eae6907fc194dc399145e37f632336f73edcee021c7ba"
+      },
+      "sizes": {
+        "16": {
+          "regular": "4f2ae0be19b8b6bff087d89eae44021adcf8b90a1bfe67eee6d0130246d8e280",
+          "filled": "ca965c8a18d10874c0535ab23e869216252050fb34a716fab44d70f501e4691f"
+        },
+        "32": {
+          "regular": "e2fc4b7834eda6926aff1cc294aa83b5409eb9ed828d34393ba6b4674351172e",
+          "filled": "9d881962aec23b4631271ba26766e457b1f7f97ff966c3a5e7ab2492c6ea9e1b"
+        },
+        "48": {
+          "regular": "bcb9ca286646b62ad7d9cfb9910c329006d679b742180b79baa6fde6db57bdf1",
+          "filled": "5abbc36e3ab66490d18e2616525f5d28104c3b07c0101867a4ba5c91ec6df29b"
+        },
+        "64": {
+          "regular": "4ee2da40cab5535b79cd204de95e91146d5164846209d9c3665dab489d1bb788",
+          "filled": "121a14406fc22eb9b29de08f70d7de6973fbca00f950fd387948d55980b7cfcd"
+        }
+      }
+    },
+    {
+      "name": "currency-baht-circle",
+      "category": "Data & commerce",
+      "tags": [
+        "thb",
+        "thai baht",
+        "thailand",
+        "money",
+        "coin"
+      ],
+      "aliases": [],
+      "componentSet": "794:134496",
+      "source": {
+        "regular": "794:134499",
+        "filled": "794:134509"
+      },
+      "keyline": {
+        "key": "Circle",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/currency-baht-circle.svg",
+        "filled": "icons/filled/currency-baht-circle.svg"
+      },
+      "sha256": {
+        "regular": "13775f6fe9174b13ff747dcb73cc28526c8fc28a6d8ef096ec866bd1df344b72",
+        "filled": "783e5f38e407718699908ae12d84bd4cbd56487ba3f4889eea12ae2ea4966c7a"
+      },
+      "sizes": {
+        "16": {
+          "regular": "dd911eebad0b4fc8fad10854636b1d4ce5ae962924861d5a5c03032398bdc38d",
+          "filled": "32ccedf9caac06bf4d433be3a9159df912edcba6032afa39bf30a168f40bfb32"
+        },
+        "32": {
+          "regular": "8e862a38af304cea7b1f9f20044e53dd36de58ddbe2a7fd2d41ee44b0fce76ca",
+          "filled": "5ba94dda47bbe4c067256d0c190c1b0f4c7b56fd29e3294442bd0675eaadb65e"
+        },
+        "48": {
+          "regular": "18b064c19b20f61106aa1bc239891cf7e49b914a30aaf9e4cf59bb08bbdb2c9d",
+          "filled": "76e1516b76b437aeef43ffa49b96c08cbbe387bed0e3226a5b3993ec7a86e3f9"
+        },
+        "64": {
+          "regular": "40cfa7f969e10c709b23d5161a94dbbb008b2b1711f7e9815efab46bcca75a8f",
+          "filled": "003e0797c4ed21f431098ff49853fe5146cbaf398cda3e60f4ad946bc8c235d2"
+        }
+      }
+    },
+    {
       "name": "currency-bitcoin",
       "category": "Data & commerce",
       "tags": [
@@ -43976,6 +44226,106 @@
         "64": {
           "regular": "c192bb442c3db79aba617bb3458f6980db6bb7367e07b094a4aa2deab4609cef",
           "filled": "92f0365a7138e9e5700845587a148821772675da8810c8da83788ce01f797a0f"
+        }
+      }
+    },
+    {
+      "name": "currency-cedi",
+      "category": "Data & commerce",
+      "tags": [
+        "ghs",
+        "ghanaian cedi",
+        "ghana",
+        "money",
+        "price"
+      ],
+      "aliases": [],
+      "componentSet": "794:134929",
+      "source": {
+        "regular": "794:134932",
+        "filled": "794:134942"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/currency-cedi.svg",
+        "filled": "icons/filled/currency-cedi.svg"
+      },
+      "sha256": {
+        "regular": "0c8e60103ee0866a38c39572525380ed86353943905ce0b53da5e47d34a2de33",
+        "filled": "b0f128c2dfad58011f887cc9dd777c18d17bf2bb6f732260fa26672b24270e19"
+      },
+      "sizes": {
+        "16": {
+          "regular": "13634c85bcf384fa9dbfd875dfa7a1f4eee3a0109a9c9bb331d324dcee98fb53",
+          "filled": "039bd449093f51f0c1eff33617fbf7945e431bf57fd0dfde90a57a8b9ce11d87"
+        },
+        "32": {
+          "regular": "706efb38de9b06967fc0624f63ea3f6bd5d556aac41863fc03f863c7a294de4d",
+          "filled": "f150a5e9c423ae342444eb8c14e94812ece621c06501af3de96f0579e158a9b0"
+        },
+        "48": {
+          "regular": "192749f26a62323ab3fa52b89659644229bbfe55308c3d9a17e7794cdc3307f3",
+          "filled": "aefa215fc6d75e78d0a53165463eb9e4a10c099ccb21074bb6cca4cc2f670f8e"
+        },
+        "64": {
+          "regular": "07f5708de86f52b4c11094f218ed3db0bcaad834a9e52fc5c3f6acd0ab535631",
+          "filled": "d480d7841cbb4980891f12dbc6d84746b22f45588f09f1362ae8b14eb8fea49c"
+        }
+      }
+    },
+    {
+      "name": "currency-cedi-circle",
+      "category": "Data & commerce",
+      "tags": [
+        "ghs",
+        "ghanaian cedi",
+        "ghana",
+        "money",
+        "coin"
+      ],
+      "aliases": [],
+      "componentSet": "794:134788",
+      "source": {
+        "regular": "794:134791",
+        "filled": "794:134801"
+      },
+      "keyline": {
+        "key": "Circle",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/currency-cedi-circle.svg",
+        "filled": "icons/filled/currency-cedi-circle.svg"
+      },
+      "sha256": {
+        "regular": "5d51db9d701da30a64005ceb927e14ee772a8d5ad29842e49532699cfe2b1e76",
+        "filled": "403252976d55cf39705a599ba8b749e8cacdacc7990cdbac71dbf892d246be82"
+      },
+      "sizes": {
+        "16": {
+          "regular": "9c5dcf0e645c439b2042b69a7a96e42eca0ee8a7487a8fe9c8a49fa74ccc9e67",
+          "filled": "035fac6a0e7c64cb33dad0221cf25adb3468280d3fc051372f31796af166f974"
+        },
+        "32": {
+          "regular": "ed5698c42b324006917de28bf60a7617b1c19e65cf5b4dbc80238eeba26f537c",
+          "filled": "00bd09cdafcc540b04527c2f3a2169733328e1e994b36d2fb43a00b801909274"
+        },
+        "48": {
+          "regular": "7d85308a491e0239e5d041ea0c4bfddde71554c71e7fc5738a393f29c92eb955",
+          "filled": "2727fb834b30225f75fdb3c0abbb8e85a3ad226b931aa596b2753da856a866a0"
+        },
+        "64": {
+          "regular": "4d24c347068494342528aa81ffea53b3fd2a7608f6bbe7c4f83a5353c0df8b56",
+          "filled": "6143c31f87be9b0bf9c500854ca418f1112996227adfd716eddae332d7ff0a7b"
         }
       }
     },
@@ -44128,6 +44478,106 @@
       }
     },
     {
+      "name": "currency-colon",
+      "category": "Data & commerce",
+      "tags": [
+        "crc",
+        "costa rican colon",
+        "costa rica",
+        "money",
+        "price"
+      ],
+      "aliases": [],
+      "componentSet": "794:135201",
+      "source": {
+        "regular": "794:135204",
+        "filled": "794:135214"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/currency-colon.svg",
+        "filled": "icons/filled/currency-colon.svg"
+      },
+      "sha256": {
+        "regular": "3c633c2b5a8eddb61498d47de70cbe036aa797b1f671d1fab09b99ee9e5398d0",
+        "filled": "936963315355343020c94236724bd994d43c7efc4df59af8cc2b50f31f04a441"
+      },
+      "sizes": {
+        "16": {
+          "regular": "830825c3c362972e8c7d06ac72151865ea019c0a32ecb7158d53f643b83c8b7e",
+          "filled": "ca038a26d33494e3831c2308adefece1d174ef97dfaa4286b1f1480aa62c3bb9"
+        },
+        "32": {
+          "regular": "bcf51c5c7496fad3b4051bc89bcfd5754dfe968b61e71d6a68beace8d7e74e78",
+          "filled": "f95584704162d1523cdfc73d10b87b698aea4121dee9b0487a5fe7d514572108"
+        },
+        "48": {
+          "regular": "72786000c8f857b221ddeda44099e6858584082cbb1f1518ff4429a5cc49d0ee",
+          "filled": "5a76ad6b403095b7070caf5a78603041312b5b535d26abd39564bdd7d7205549"
+        },
+        "64": {
+          "regular": "3f41e6bd62ee93776e3f13907e41a619cb3b8e920a734b3ede5c56920dea5e86",
+          "filled": "b100647476f06fcdf070bcd4520561fa29aae05f0541062ef12e26db3998909b"
+        }
+      }
+    },
+    {
+      "name": "currency-colon-circle",
+      "category": "Data & commerce",
+      "tags": [
+        "crc",
+        "costa rican colon",
+        "costa rica",
+        "money",
+        "coin"
+      ],
+      "aliases": [],
+      "componentSet": "794:135060",
+      "source": {
+        "regular": "794:135063",
+        "filled": "794:135073"
+      },
+      "keyline": {
+        "key": "Circle",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/currency-colon-circle.svg",
+        "filled": "icons/filled/currency-colon-circle.svg"
+      },
+      "sha256": {
+        "regular": "ca01bbffe59c921b55eedd336fb558ed95a0879949b02bcc33e659a2a0ccf652",
+        "filled": "b5daba90d75746336150bb21d654bf43dc94c55b52e7f383736cf5f00acc2359"
+      },
+      "sizes": {
+        "16": {
+          "regular": "b9e70689756a5badc6b0367278513ee87290298254c0175a47d4b989789117c0",
+          "filled": "5fbd48b5064fa95fb767f4306957773113888b64375065081e99a8383dc997db"
+        },
+        "32": {
+          "regular": "9c3d262bb169cef7c20d3401514413467aa38d3d0ebf0486b4c005fce2204c5b",
+          "filled": "2bd43162d5626af74c699c2c198cf14804edf2a5e9e217c4514d0efeda15bdf2"
+        },
+        "48": {
+          "regular": "6ec5d2488b495d0ebb863f165fc5a955656600a542feacc554a08930bc20862b",
+          "filled": "96bf3e69a1901eee6f1e5f44242cb9fae4fc815aa019e896d5c380461dc9f6f9"
+        },
+        "64": {
+          "regular": "dbaabd4e3473006798b6b0bb82a44958c75f8a5e59d86f06d171935e9281dd95",
+          "filled": "9cb47a58b84b230d469db7ab9acfe682188ea8618e809caea28b5f1d66cc92a1"
+        }
+      }
+    },
+    {
       "name": "currency-dollar",
       "category": "Data & commerce",
       "tags": [
@@ -44228,6 +44678,106 @@
         "64": {
           "regular": "29b30761816d80f142694b549474ea644a79da58e9af51d60a08805f0bcf9129",
           "filled": "c82facf8a70ef646dc9b00c913de0fd0731bbcec98c49e8ee1a2df0f77c92469"
+        }
+      }
+    },
+    {
+      "name": "currency-dong",
+      "category": "Data & commerce",
+      "tags": [
+        "vnd",
+        "vietnamese dong",
+        "vietnam",
+        "money",
+        "price"
+      ],
+      "aliases": [],
+      "componentSet": "794:135483",
+      "source": {
+        "regular": "794:135486",
+        "filled": "794:135496"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/currency-dong.svg",
+        "filled": "icons/filled/currency-dong.svg"
+      },
+      "sha256": {
+        "regular": "73dcbcc5686474c77c4190e259cb0860162de7bc1ff5a9be2562dc61c6231a91",
+        "filled": "ec5dce93c594a8a6b34ca84da336ab7abf40f23a619d60ee1a36c40b9f06942f"
+      },
+      "sizes": {
+        "16": {
+          "regular": "4b919fdffbd6002815aedb0d3709a80103c825f9483a16b77d607d58c5c102a3",
+          "filled": "1d8e154f83f27c0b26dcfac57b5bfb3c4e837a93e5cccaac5e211a25f3ed8824"
+        },
+        "32": {
+          "regular": "9250b03e5e1f74feb9b8f6863a45ed9bf115c1780d1267c4fa8f45b14c8f29a6",
+          "filled": "0a073a76dda34203a3e92d2abdc5ee1c35885305093b75fe00c69d0b2e8716a4"
+        },
+        "48": {
+          "regular": "6c1299c1abdede0160abaaf46ebd8e6c4242f7b9d21a0e3ec4864d989fda0aae",
+          "filled": "9993931bf0e9961e3fc948c8c4b6a59094d3e875082ee85b9290d914b65f4c1b"
+        },
+        "64": {
+          "regular": "51990f64e826421e831a2e603643ab7ab2aecc918ccae5c4b2b82cdd264dfd9f",
+          "filled": "b5550d4c92c7af7d893b1e640c1e42f524ee9af9c38376cd802c2121cc11db21"
+        }
+      }
+    },
+    {
+      "name": "currency-dong-circle",
+      "category": "Data & commerce",
+      "tags": [
+        "vnd",
+        "vietnamese dong",
+        "vietnam",
+        "money",
+        "coin"
+      ],
+      "aliases": [],
+      "componentSet": "794:135332",
+      "source": {
+        "regular": "794:135335",
+        "filled": "794:135345"
+      },
+      "keyline": {
+        "key": "Circle",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/currency-dong-circle.svg",
+        "filled": "icons/filled/currency-dong-circle.svg"
+      },
+      "sha256": {
+        "regular": "1aa2b293d0fb3b9fab16b67b425fadd55fe3ff07d0803264aafb04e6a49e86b4",
+        "filled": "0bd3aec418acf8d14ed6eb1c69f0de8afe86ac3c7d6c511b1d5488eb4338a00c"
+      },
+      "sizes": {
+        "16": {
+          "regular": "52e39ead919d759648ca7ee13516e21f0cdb08af270032693df999464c951043",
+          "filled": "16351d7a936c7a9337b27f585960a3fc56ac140f334f2ec4ddf62175ef16bb9c"
+        },
+        "32": {
+          "regular": "8eab292c6554647ec48bb5c89c8d611b668c9340dc1a4bafc4b58b3bb6569cfa",
+          "filled": "bf831cfff9747156c9016c6f2918092896c4e200ee40d181e5a4e442494090da"
+        },
+        "48": {
+          "regular": "8a5dc13ce74401f72551a01c9cd2e519364164c431e1b80019d781957b6cd54d",
+          "filled": "b6250daf0674a42a74f43e5c5559516f65d4b6caf48d730363544b99432e0875"
+        },
+        "64": {
+          "regular": "6d8e1d40df86aab93fe33507e3c9a8a36dd3f780e88c48702e86309796a49eef",
+          "filled": "8437d46330b3ceea5d0d78153d16d9dd29ea90c6cd31db47eccbabbf91ac7d9a"
         }
       }
     },
@@ -44620,6 +45170,306 @@
         "64": {
           "regular": "da4a8dd87953fa2671ff9ee030d11be39b0aecfd7f0c213b87deb5baef3baac0",
           "filled": "5664e635230982257eb64f30e94a19916cafa060a8ab9b4dc20c40ae1100b989"
+        }
+      }
+    },
+    {
+      "name": "currency-guarani",
+      "category": "Data & commerce",
+      "tags": [
+        "pyg",
+        "paraguayan guarani",
+        "paraguay",
+        "money",
+        "price"
+      ],
+      "aliases": [],
+      "componentSet": "794:135765",
+      "source": {
+        "regular": "794:135768",
+        "filled": "794:135778"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/currency-guarani.svg",
+        "filled": "icons/filled/currency-guarani.svg"
+      },
+      "sha256": {
+        "regular": "1b2a77ffc6abb6daa847b7377ef0c95a2cbe919bd3c797e27d8122c276667a6e",
+        "filled": "172a05d050e7daa11fd0fcfeb822835d054894fedf6b7db18578811fb3c16fd5"
+      },
+      "sizes": {
+        "16": {
+          "regular": "80a2639ff9366251a2b3929b7ecb04340f91cb3d11d37bf5dc12de74b9e8976d",
+          "filled": "4fd24e361ed6bf96fa5e303329560731d5bcd9275e752c0992482b84ac5c557e"
+        },
+        "32": {
+          "regular": "e1340298a6e7c7ad38e1a9292339e29fefb0385fb5002d2e19aa5e48ea673a49",
+          "filled": "7051d6181d07b0c0a66f7dd4901b4bf9788d1965361e7746fb4d421082b804b7"
+        },
+        "48": {
+          "regular": "846bfa48b65833103a4c27ad17aea5e0177fb3d6dd4f1084e5b77d38377f3af0",
+          "filled": "f2db2b290e8ade5a351730229a700cb65af11d50769e3667552e4238fce726f6"
+        },
+        "64": {
+          "regular": "7b1aba15d2575ddd7cf629282eb57b7307faa701175eb7aad28b92916b8d357d",
+          "filled": "4c6a09c91a90bbc7fef928e55359c117e3e1ef674423f0ab7f2fa2baa46f2809"
+        }
+      }
+    },
+    {
+      "name": "currency-guarani-circle",
+      "category": "Data & commerce",
+      "tags": [
+        "pyg",
+        "paraguayan guarani",
+        "paraguay",
+        "money",
+        "coin"
+      ],
+      "aliases": [],
+      "componentSet": "794:135624",
+      "source": {
+        "regular": "794:135627",
+        "filled": "794:135637"
+      },
+      "keyline": {
+        "key": "Circle",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/currency-guarani-circle.svg",
+        "filled": "icons/filled/currency-guarani-circle.svg"
+      },
+      "sha256": {
+        "regular": "b64eacc9ef62408fbe2ee4def2dbb7b70f90a3bcd0b552dfe7e2fe6367245795",
+        "filled": "aba99e9fd8a320f7d56e523d234d08f383794e7caa8e4db371703dec91a4350b"
+      },
+      "sizes": {
+        "16": {
+          "regular": "383a5cc2ce2944da7ada3db5a9f905230b394a554f09f374d2659efc0d86d407",
+          "filled": "1ea41c63cfdfac2894cab0dc1f80fd933d31d52eb9e77bb3ee00e81e69c8f648"
+        },
+        "32": {
+          "regular": "a3dfb579fafe879a46aa5535dfad82cca8752960c28da175ed9a101d678825dd",
+          "filled": "e24c370309eaf746c1a1878a1dd93587507b6b36ffb5cf2ca0d08f7ccfbaae0d"
+        },
+        "48": {
+          "regular": "6088f4d2dff6300a0ff16b9becb887f9610392fd294188ec66080a3038cb4826",
+          "filled": "2dcc4643595e77580c1fc703b41c00c0e20594db4af87cf4733428f57976c165"
+        },
+        "64": {
+          "regular": "fe5538a7d3dd4ac46a8afd639f27710be83fcea49c8eb2e9762da3c2477bd62a",
+          "filled": "59939bff7fbf7ac15ab6d2fecc7739ed5fc36a14ce74511829d019b3d7e3aa0f"
+        }
+      }
+    },
+    {
+      "name": "currency-hryvnia",
+      "category": "Data & commerce",
+      "tags": [
+        "uah",
+        "ukrainian hryvnia",
+        "ukraine",
+        "money",
+        "price"
+      ],
+      "aliases": [],
+      "componentSet": "794:136037",
+      "source": {
+        "regular": "794:136040",
+        "filled": "794:136050"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/currency-hryvnia.svg",
+        "filled": "icons/filled/currency-hryvnia.svg"
+      },
+      "sha256": {
+        "regular": "155bad48f560a8db02262737a163a5cc8164c115496cc3919c15f9303ff579e3",
+        "filled": "5d6da61bf42058817cab28201f9e82891ab932994e16d1fa30c030c9f770b76e"
+      },
+      "sizes": {
+        "16": {
+          "regular": "dddf34636b9a78b817b239b636b1a8971ef242998cec1e11131bb33f4b347e12",
+          "filled": "4c916e603ccb89aec48a6b4f8e20cbfa56316ef6f22f17b7900a01bc59d4f32c"
+        },
+        "32": {
+          "regular": "db76725c5b9158d2ff076daadf41586ab9f976ec57b0e235c3714fb0aec69d85",
+          "filled": "58b0fabfab82d711350679ea28ac5c30fed8b650ed56721f7c25c29c88df39f9"
+        },
+        "48": {
+          "regular": "bbd8ab644a124fcbd3fdf3be3467d5903d2b5255154d17d8f0ffd95b13c837ef",
+          "filled": "9e4cc85a3bb209948e730450e55fad28862a4eb3f525f0b48094c6513f2a8386"
+        },
+        "64": {
+          "regular": "d496fa32f3072dc0b7b378dfac9ee583dd4a8d24cc0d76713ad700844ccfc885",
+          "filled": "a599ce9c6658d11e79d3386df947865381f65387f8ce2402c69dcb9e6fa739b2"
+        }
+      }
+    },
+    {
+      "name": "currency-hryvnia-circle",
+      "category": "Data & commerce",
+      "tags": [
+        "uah",
+        "ukrainian hryvnia",
+        "ukraine",
+        "money",
+        "coin"
+      ],
+      "aliases": [],
+      "componentSet": "794:135896",
+      "source": {
+        "regular": "794:135899",
+        "filled": "794:135909"
+      },
+      "keyline": {
+        "key": "Circle",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/currency-hryvnia-circle.svg",
+        "filled": "icons/filled/currency-hryvnia-circle.svg"
+      },
+      "sha256": {
+        "regular": "e55f1541d9280ff5c874734a9ea29f6b36c8791bfec9db46a9fd1887581e4f56",
+        "filled": "032432f833b44b450fa35ca82be2392b632a56e9ec401574b2177b718485f782"
+      },
+      "sizes": {
+        "16": {
+          "regular": "dec4432d07dbf14945803530271fe4d36f1e8c988cb7e7672055a40e0f0141cf",
+          "filled": "feb777b3388afbd0c2aa15229940e74ecff8e0c5b57846b3da63dc5006d16e59"
+        },
+        "32": {
+          "regular": "ef78f555ebbdd36ffa205d2ab8521ee1a5c9bac4004a04d676244cfbc75340ee",
+          "filled": "1d2f7213ba51cc7f430d5f131509a3de6e3be00f8cf2382b728f0464e172de84"
+        },
+        "48": {
+          "regular": "628c9be32804137009186dd59753dddff8785607f6b1499cc7342b922137d312",
+          "filled": "7b5b592c1b1e2fce112c0e06010c4bbeb163cdcdf1b2af0cb00bfaaa125aac42"
+        },
+        "64": {
+          "regular": "2213813c99d02802968baed61ebe67820f48c2832f7aae9af01c49d467c78c1e",
+          "filled": "a0ae5351c42b94d720e12fc86b61ca7ae789b185f9d2596735e12c7a1b826b16"
+        }
+      }
+    },
+    {
+      "name": "currency-kip",
+      "category": "Data & commerce",
+      "tags": [
+        "lak",
+        "lao kip",
+        "laos",
+        "money",
+        "price"
+      ],
+      "aliases": [],
+      "componentSet": "794:136309",
+      "source": {
+        "regular": "794:136312",
+        "filled": "794:136322"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/currency-kip.svg",
+        "filled": "icons/filled/currency-kip.svg"
+      },
+      "sha256": {
+        "regular": "08f4b8c79922cc124143e9c29b9b2a88e4fc32bc6b76e24e09f9a962fd3a82fa",
+        "filled": "87af623644d98126608f371bb90f96542f210902b2c7cf5d339d204c0f2a7184"
+      },
+      "sizes": {
+        "16": {
+          "regular": "2de4fbefb71ffd122a020929c8153e6c5896d814e7bbf06fc2a9b674759d2d48",
+          "filled": "8d677d86fcf1e24fbee077b5cc26cdfd8dbb307cc92bb5e78da29605cc9a64c4"
+        },
+        "32": {
+          "regular": "a20f578854c4654cafd1a88714f0cd3f992c65c658a33b9c6af6ba5cb62f3a7f",
+          "filled": "fb1cdc713ec6949ba312669f4cc6d0a256b3033e96a0338b481b748e75eafce4"
+        },
+        "48": {
+          "regular": "6644f267942eb4450412d8f20173a50c368d7e71ab62bf595a75dde65e7fef6b",
+          "filled": "7f9a8f3e1b884ea89190d739b345181320469034aef26ef0df06a45bef291388"
+        },
+        "64": {
+          "regular": "471b134a9191b965e3d7a550e83af4bf5e3d72da42250c9e28837c7df40aa520",
+          "filled": "8b7da3349fe5c79439ce8e9287e3e6108ff251a3e90faee1f47eee72c7b65228"
+        }
+      }
+    },
+    {
+      "name": "currency-kip-circle",
+      "category": "Data & commerce",
+      "tags": [
+        "lak",
+        "lao kip",
+        "laos",
+        "money",
+        "coin"
+      ],
+      "aliases": [],
+      "componentSet": "794:136168",
+      "source": {
+        "regular": "794:136171",
+        "filled": "794:136181"
+      },
+      "keyline": {
+        "key": "Circle",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/currency-kip-circle.svg",
+        "filled": "icons/filled/currency-kip-circle.svg"
+      },
+      "sha256": {
+        "regular": "54fdc708478dba7d85c55f347c576730e7040f5190f91d31c26f030ab2646845",
+        "filled": "328ec20db1a80cda0915263ab94c02daf93971e117e1a79c87db32cfc41cdb75"
+      },
+      "sizes": {
+        "16": {
+          "regular": "e0b5d0021d4db1568b7a4448c3af994feccb877dad7393e6724b8a04378cdc20",
+          "filled": "dbe96dceb41f0e8c7aa23f9c571657e4ef6931ecad06115aa8be00929f32ad6e"
+        },
+        "32": {
+          "regular": "138ce712bd61cb067c9f52075501afdbc8fc0765421b1eccbafb159a277018e4",
+          "filled": "aa700f954c851c039a214b4eea3b02ffdfb9ab4c8f00e6317ad0da6218960676"
+        },
+        "48": {
+          "regular": "3b3f1d52f3bab9a7d0d05f3ad619f947698020a1802de21a61a61367e3d98dfc",
+          "filled": "43c205b10a1da761e973bdbc8efe4ffc1f389c3de828188e0f74e056ff8506f4"
+        },
+        "64": {
+          "regular": "20e15550b82579adba43f366f0b87d494e2983fc05afb5ba717feb1a174f0548",
+          "filled": "7ea94268ff0271138c43f840a2909191b82e224df71ebf63d2fcf4fc23d76682"
         }
       }
     },
@@ -45214,6 +46064,158 @@
       }
     },
     {
+      "name": "currency-rial",
+      "category": "Data & commerce",
+      "tags": [
+        "irr",
+        "yer",
+        "iranian rial",
+        "iran",
+        "yemen",
+        "money",
+        "price"
+      ],
+      "aliases": [],
+      "componentSet": "794:136440",
+      "source": {
+        "regular": "794:136443",
+        "filled": "794:136453"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/currency-rial.svg",
+        "filled": "icons/filled/currency-rial.svg"
+      },
+      "sha256": {
+        "regular": "d1f0ffca7e03ea29f0c61862babfc709440fb622dc4cdcb8dbbc3c1fd853801a",
+        "filled": "7b1061aa60753d878f216c54b8095804e1f0230ae5488e0986a689d8b5717aa4"
+      },
+      "sizes": {
+        "16": {
+          "regular": "fc7fef96fc60fb50fea0efe737c74093eb1d607620524ea9519c7ba1d4ec87e8",
+          "filled": "d19c82c91a68fa901983b25b2a77d0e20fee65ee19668e482319cf23591547fd"
+        },
+        "32": {
+          "regular": "0037eee53df266c92b62e2648d4607441c4d09b8ce1b568abaca8485946735ae",
+          "filled": "76f5da12d57a1adb71a899a19c3b8ccd85318b29ca5e32c808692780a662c708"
+        },
+        "48": {
+          "regular": "c28dcd9ec550bbd6abd62d92dbe22a873860079b9ab966ab039621f8d8136bbd",
+          "filled": "0ec96a4cfdb1199ab775a6a907fa0fb0dca04fe726b6a62c1418eb439685210a"
+        },
+        "64": {
+          "regular": "d3f053fb038d12dbb739a08b0a049af0572ceac50bff23bcc1ffe5a748fc3750",
+          "filled": "319f960f00cba82c2c63edfabb8c08bbaa1da46b441f3d2aa1e44976e65d896a"
+        }
+      }
+    },
+    {
+      "name": "currency-riel",
+      "category": "Data & commerce",
+      "tags": [
+        "khr",
+        "cambodian riel",
+        "cambodia",
+        "money",
+        "price"
+      ],
+      "aliases": [],
+      "componentSet": "794:136727",
+      "source": {
+        "regular": "794:136730",
+        "filled": "794:136740"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/currency-riel.svg",
+        "filled": "icons/filled/currency-riel.svg"
+      },
+      "sha256": {
+        "regular": "b616c15984b1f3ab9727fb478a117ff49b41061b8638109022d77f2b29278211",
+        "filled": "100b0daaf80edb1080adefc5fcae24404a2fdb6d6289729061de64819033c265"
+      },
+      "sizes": {
+        "16": {
+          "regular": "7b2dfaeb54a4a06fbe71f010be6cd04b673d738baa866f39896d787b10f95abe",
+          "filled": "981c399e99cffac0651317242a486ba3f7af8b0939aac841518450e998d77471"
+        },
+        "32": {
+          "regular": "137c27fb98632e8ede5c782e180dd0296a9280a9442afd6f82a949123b5e4c81",
+          "filled": "6dababf9cfc3214086fdc01a55d3306cd9876bcfe31b50fbd70722921791d3b9"
+        },
+        "48": {
+          "regular": "a78397291ea29c2dcc8d3fb7ba9b46b2aca986f51ac5cb9148861dd2541dcdf9",
+          "filled": "b948fe5c06d88e309a74dacf7a6495f8146c241352f4684e80f583398cd6758e"
+        },
+        "64": {
+          "regular": "49c449544dd93b66a47d4ff525c85050ef64aef42032ac2a521356bc741b2e91",
+          "filled": "420323a48d0fee0d8df2bcb4a9e506828c34052686882c461099591c3b2c5749"
+        }
+      }
+    },
+    {
+      "name": "currency-riel-circle",
+      "category": "Data & commerce",
+      "tags": [
+        "khr",
+        "cambodian riel",
+        "cambodia",
+        "money",
+        "coin"
+      ],
+      "aliases": [],
+      "componentSet": "794:136586",
+      "source": {
+        "regular": "794:136589",
+        "filled": "794:136599"
+      },
+      "keyline": {
+        "key": "Circle",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/currency-riel-circle.svg",
+        "filled": "icons/filled/currency-riel-circle.svg"
+      },
+      "sha256": {
+        "regular": "d382f7ef6d80ca411fae360dc87b00be23045e0009255e0f165b4ca787257bf7",
+        "filled": "91d479c9d8b1694e93136e0b062366b143d9d1883afab12aca5a75848ec7195a"
+      },
+      "sizes": {
+        "16": {
+          "regular": "f22992266e4ed6e63ce376b8fe95de247441a88eb4654ca8bb3fd652347162f7",
+          "filled": "9b1dee40d0dab0501c3838ffa0f618845b809ec4d1c617492f65fdfdb4c55fa5"
+        },
+        "32": {
+          "regular": "72f1a4460de8dc1ca7ad2715e6d2377c5eea59d5b18fb9dd8a4475cb30a5d838",
+          "filled": "ca52be5e3e93f8629e4794128e574e90dc69df13cdfd496ade21164a639a84a4"
+        },
+        "48": {
+          "regular": "ee4eaca93134e1a6f818d784af806902a08619722a014de7c82d67a94f439ee4",
+          "filled": "0ced35281264b8eb76151cd4f2203ead0f904ce3bd7a74f92c9b038d7afcf527"
+        },
+        "64": {
+          "regular": "2dd8dee750102d83c3403c7f6ed2977746f24b4661b353409592327715a09b77",
+          "filled": "42198e66c291dae24ca4c759efcc6c5585f39bf7f053f0a1c4b559098d4ac81c"
+        }
+      }
+    },
+    {
       "name": "currency-ruble",
       "category": "Data & commerce",
       "tags": [
@@ -45316,6 +46318,106 @@
       }
     },
     {
+      "name": "currency-rufiyaa",
+      "category": "Data & commerce",
+      "tags": [
+        "mvr",
+        "maldivian rufiyaa",
+        "maldives",
+        "money",
+        "price"
+      ],
+      "aliases": [],
+      "componentSet": "794:136999",
+      "source": {
+        "regular": "794:137002",
+        "filled": "794:137012"
+      },
+      "keyline": {
+        "key": "Horizontal",
+        "width": 20,
+        "height": 16,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/currency-rufiyaa.svg",
+        "filled": "icons/filled/currency-rufiyaa.svg"
+      },
+      "sha256": {
+        "regular": "da9985421f388200fc8da933cf7249adb270bb73380fabd08eb67cfc5781bc55",
+        "filled": "5738dc51a632881be58986dd332df9f2f9efaf1dc70ce5a2533b4853ccdf9f11"
+      },
+      "sizes": {
+        "16": {
+          "regular": "f51d76ceca99805bbbe7ac38d0d3cf13eaa5a0291ac134d41df63966dcd5f1aa",
+          "filled": "f4c040220878856575903ee900f83fe7e4731967205efdc9d8566dfcc44925ed"
+        },
+        "32": {
+          "regular": "ea186367d4b5b0fbaa1ef6936c33c378156bf6d39d698e77ffb500ec19cb30e8",
+          "filled": "3e634cff758f72e5822cdb1c06189261dcfcbbbc46df7d81650ca862d7ccd445"
+        },
+        "48": {
+          "regular": "9f507fe710eb8a860fdbd5f7839fd43d7b254dbd2368d5a7c05eedfb888a8365",
+          "filled": "d08ad83efb484b0550769067201da4419ef0d3bb189ddc10fa6cfa7549c1dbdf"
+        },
+        "64": {
+          "regular": "bd5d9b7c04f82058bf7f97d0531566034567b60d988b7b0f89a4512b55342c40",
+          "filled": "9c97d1e6ebc90e615e2628982ce2cfbfca9f725ea5d7e50c0f27df884920cf5e"
+        }
+      }
+    },
+    {
+      "name": "currency-rufiyaa-circle",
+      "category": "Data & commerce",
+      "tags": [
+        "mvr",
+        "maldivian rufiyaa",
+        "maldives",
+        "money",
+        "coin"
+      ],
+      "aliases": [],
+      "componentSet": "794:136858",
+      "source": {
+        "regular": "794:136861",
+        "filled": "794:136871"
+      },
+      "keyline": {
+        "key": "Circle",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/currency-rufiyaa-circle.svg",
+        "filled": "icons/filled/currency-rufiyaa-circle.svg"
+      },
+      "sha256": {
+        "regular": "009b28129e01e90609042f095157f9f1ccf3a366dc70ba7e9cd3eff1216f58ab",
+        "filled": "648ed6bd728b69fd2746060966ebca615ee26c5e7e6b934f566b039f64c3dad3"
+      },
+      "sizes": {
+        "16": {
+          "regular": "34e2103a4e8af7b087c1678fb58f25ac189632a81f17abc3b5b2428bf1bdd86c",
+          "filled": "5e845e1ff4c5c738fe01c08e2cd972437ee0d47cf9e194c5a8f2745b4469fb9f"
+        },
+        "32": {
+          "regular": "578d569a10668c45dd0a2d42eca2f69eea591c60150a46d6180664985004c5d7",
+          "filled": "12af4609fc8984e8b102f6e30b312fc94b425ad2b2c7c7c985bdde16abba1bc1"
+        },
+        "48": {
+          "regular": "ccdf8482eb0f0bb6d7a792d7d862676deac984ee21c80f29a13f06d570aa076f",
+          "filled": "32de704c255dcb4c31464cc92ddbee27e9b8aaec5a3a8233497fa6bdc586f731"
+        },
+        "64": {
+          "regular": "ffb481fa33d01a43f2668e25101a5f47db65d4a1b07a34a5775c0b3dbe73645a",
+          "filled": "1cae95fa6ab796fb65c067706650bb977b07837320a704bd781a29b06810e22e"
+        }
+      }
+    },
+    {
       "name": "currency-rupee",
       "category": "Data & commerce",
       "tags": [
@@ -45414,6 +46516,310 @@
         "64": {
           "regular": "b9166a369d8f8149c6c6fe8082a94e929af1fd442327cb29a5786d241fd764dd",
           "filled": "e02a02615b9d66807a9708144ae5e95385e9a5242ec1875b94ab53d56bcd3ff8"
+        }
+      }
+    },
+    {
+      "name": "currency-rupee-generic",
+      "category": "Data & commerce",
+      "tags": [
+        "rs",
+        "pkr",
+        "lkr",
+        "pakistan",
+        "sri lanka",
+        "money",
+        "price"
+      ],
+      "aliases": [],
+      "componentSet": "794:137271",
+      "source": {
+        "regular": "794:137274",
+        "filled": "794:137284"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/currency-rupee-generic.svg",
+        "filled": "icons/filled/currency-rupee-generic.svg"
+      },
+      "sha256": {
+        "regular": "77d50c57f8fed78ceb00e32858db7e1f3b44de589093e0807bf9f035581a782a",
+        "filled": "9bbe036e5d6562679466e8cccb384645c8debe2680d9d3f899b64cafb580ab71"
+      },
+      "sizes": {
+        "16": {
+          "regular": "fcf24807cf289982e4c802194596565e2dd422a35e17d5667bb5e5be6404fe8d",
+          "filled": "a0f2e534a65d91041c0a643b7a7abf3ee84627b28e6d9f38fec3f3ff79950577"
+        },
+        "32": {
+          "regular": "e8cda268be1e231cb5b714efbdc43b9acfb701d60496c1884efe03dc480e78a0",
+          "filled": "7dd1c17fca3da3d781f863081f8a46c99e4dc00928c11f5479363bce920bf630"
+        },
+        "48": {
+          "regular": "7e0b9c313f1b3c215cdbabc7eecbc02140e253b510966b12b58edd2a13e9e5de",
+          "filled": "6821f6762bcf496f84ca52f3ab17276e85aa718487ac242f718461e659d8f708"
+        },
+        "64": {
+          "regular": "baf2236ca5e510fbcd47476b9a26b2764b8c989350fefe5f8888c948d827cf0d",
+          "filled": "64aef8c072be34441815b5bdd6d94f2c4f635d03a97912e73ff90c48eb6821b4"
+        }
+      }
+    },
+    {
+      "name": "currency-rupee-generic-circle",
+      "category": "Data & commerce",
+      "tags": [
+        "rs",
+        "pkr",
+        "lkr",
+        "pakistan",
+        "sri lanka",
+        "money",
+        "coin"
+      ],
+      "aliases": [],
+      "componentSet": "794:137130",
+      "source": {
+        "regular": "794:137133",
+        "filled": "794:137143"
+      },
+      "keyline": {
+        "key": "Circle",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/currency-rupee-generic-circle.svg",
+        "filled": "icons/filled/currency-rupee-generic-circle.svg"
+      },
+      "sha256": {
+        "regular": "5c2641e02d1684c50925052d55a13c9276900baebe6ddf8ef039ed9bb59d2c72",
+        "filled": "2898e17a103520aaa42400e2e6be27f7be1ca3e0e18050705625d03d588b3e1b"
+      },
+      "sizes": {
+        "16": {
+          "regular": "2913183f234686afeb56373938b871ad9effa425a8115ca400c18726bc58d051",
+          "filled": "87e9bc33d81eb0b69aa1b663dedf5d64bb37e86b0fb340e89f23f383c2ef616d"
+        },
+        "32": {
+          "regular": "570e5b7ded411599493af8f138ae20edebb954ee285f3bb6004f7cffad2271c2",
+          "filled": "7d04644e928cf867e374a6015ddd7af4391ad5dc1f1d4715141299a82548e311"
+        },
+        "48": {
+          "regular": "5fb842a9bf96038eada863759d5eb9c0aba39d587608bd79e0eedc12538f02e1",
+          "filled": "aa79a75efa39c21c16b7705503bac87a0ca0da108275cc2c67e6f8158abad290"
+        },
+        "64": {
+          "regular": "2e1bac7d2e6af09f86eb40468540949b8e0389ff5f8f6db04174aa73a2b90d86",
+          "filled": "1e294cb4d23e734c8ff481d17189b0bd7bd32d28bacd0103d0afdaa355ab6927"
+        }
+      }
+    },
+    {
+      "name": "currency-shekel",
+      "category": "Data & commerce",
+      "tags": [
+        "ils",
+        "israeli new shekel",
+        "israel",
+        "money",
+        "price"
+      ],
+      "aliases": [],
+      "componentSet": "794:133781",
+      "source": {
+        "regular": "794:133784",
+        "filled": "794:133794"
+      },
+      "keyline": {
+        "key": "Square",
+        "width": 18,
+        "height": 18,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/currency-shekel.svg",
+        "filled": "icons/filled/currency-shekel.svg"
+      },
+      "sha256": {
+        "regular": "da4227ff1d34bbfc8e1330270dcc56bf1fdb466b938c2b467377c8a313cf7ec6",
+        "filled": "f107f2594a6fdaee0d1f16623f31bd515894506e308671ddfd97fe61fd3ac877"
+      },
+      "sizes": {
+        "16": {
+          "regular": "6a864684f45b0b5dde6d164b67bff0c5697d05ed7f6fcf3cd3595b4e36512c41",
+          "filled": "8329266bea35028cbca893995806531b7462ca97a622db9dd4d9765181c62bc4"
+        },
+        "32": {
+          "regular": "5e65d7d53bc55a1b7257c8fff35ca28c909e6945817766abd0fdc9e1b18e6071",
+          "filled": "70d0e9412ac56bb95349f966de359c63759bbb9f65f61573ce0eb5322d959746"
+        },
+        "48": {
+          "regular": "d3b15c91a0c485a3b57092b2e7e9397e9eae303dfec47ad7c11e6c9d0a402a93",
+          "filled": "d7fcf23d02303d2f6461f51c1799781302d552648c682dd9dbcc4ced74895be4"
+        },
+        "64": {
+          "regular": "9956b5804b45f6423309292ef0cb1b323cf2aaac0e9215e307b915c6c9603ef4",
+          "filled": "fd5de97dc9402936b4c9be7721b0cb5f0210240c9b2671d51a29a68f1f4cca78"
+        }
+      }
+    },
+    {
+      "name": "currency-shekel-circle",
+      "category": "Data & commerce",
+      "tags": [
+        "ils",
+        "israeli new shekel",
+        "israel",
+        "money",
+        "coin"
+      ],
+      "aliases": [],
+      "componentSet": "794:133912",
+      "source": {
+        "regular": "794:133915",
+        "filled": "794:133925"
+      },
+      "keyline": {
+        "key": "Circle",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/currency-shekel-circle.svg",
+        "filled": "icons/filled/currency-shekel-circle.svg"
+      },
+      "sha256": {
+        "regular": "bcadfc75e7a675e39c4354fb3c1bd335ef222421371cec8b616a17a17f2ca1d0",
+        "filled": "b35482195923a43dfe87d3fabc0cef58bd6df990b37a0324c4e31ce56a82296b"
+      },
+      "sizes": {
+        "16": {
+          "regular": "f501d6a02ed6e12532f6ea4599c4d6ddd2b0fe9955e2b292293315b1ca4889c6",
+          "filled": "248a765320b87b913e8032e1e8716063e4f5863e9e02917f546842462285e715"
+        },
+        "32": {
+          "regular": "db6597a5538a6d5cc4d4b97c078640e3bad8b3b5c57e028fc0eb7575d5f830e3",
+          "filled": "5e6244724df7d718ea308cb300549e7c75bcdcf1823fd0d768ae002739688701"
+        },
+        "48": {
+          "regular": "cbd5eb5d421b1e40f4cd336304abd29a167d16adda43a9035ce6ff8685e375bc",
+          "filled": "bcb60c89694c35b6f6867731ae057cd858e88a1524fd0e8a0f61e4b7fde0cef0"
+        },
+        "64": {
+          "regular": "d79e51e2efdedc0b718c26fc4f0f0688f0c18d699ffa2df0502a4db1c7ddf136",
+          "filled": "9e568c6800f365b1e32e02cb3c522af89a1bc704ebeef62ab7117378fff59794"
+        }
+      }
+    },
+    {
+      "name": "currency-som",
+      "category": "Data & commerce",
+      "tags": [
+        "kgs",
+        "kyrgyz som",
+        "kyrgyzstan",
+        "money",
+        "price"
+      ],
+      "aliases": [],
+      "componentSet": "794:137543",
+      "source": {
+        "regular": "794:137546",
+        "filled": "794:137556"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/currency-som.svg",
+        "filled": "icons/filled/currency-som.svg"
+      },
+      "sha256": {
+        "regular": "dc61bd8775340430246260e7f709f5a21ed1c5ac5f7eaec3539a0019e119d5f8",
+        "filled": "a8cbd611e3c5c508632e60e1bc35ff08afdb709249669275a64bb13fe35357ed"
+      },
+      "sizes": {
+        "16": {
+          "regular": "208f360343a96818c0f37de108e0a8cd7d5c8bd83035d5a18ce19ef267628bda",
+          "filled": "26e3c16ec4a2d36c89865919308b8d826d854a94fc8502549155062132a163d9"
+        },
+        "32": {
+          "regular": "38a858ac7c177cce6bcd631a163310ae918cdee7ffb2422481aa4de838838669",
+          "filled": "305137d613b12ac1e34d9f34a43094fb94fb189bc7276648362983501e4dc82c"
+        },
+        "48": {
+          "regular": "98111cb2f606a4d7f9b6cca635a65c98de32ca864aa5931438eddd6cf8b47859",
+          "filled": "abec9564a42d019cfdadb3f9916705538b41e431560537a02c6526a2a74ac24c"
+        },
+        "64": {
+          "regular": "16de4b7d8e387b8eb65a0e5a84619d8bae52d41a02fe44bd2bca6735795fad57",
+          "filled": "dde12c690b8a7ea734bbc9cbb42e4279adf12de4918f8e6e9243cc69bb44fb7a"
+        }
+      }
+    },
+    {
+      "name": "currency-som-circle",
+      "category": "Data & commerce",
+      "tags": [
+        "kgs",
+        "kyrgyz som",
+        "kyrgyzstan",
+        "money",
+        "coin"
+      ],
+      "aliases": [],
+      "componentSet": "794:137402",
+      "source": {
+        "regular": "794:137405",
+        "filled": "794:137415"
+      },
+      "keyline": {
+        "key": "Circle",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/currency-som-circle.svg",
+        "filled": "icons/filled/currency-som-circle.svg"
+      },
+      "sha256": {
+        "regular": "ec8ac070ac11a3e66817cdb4953eee086bdf130c1dac34e1b599fd02a80baffc",
+        "filled": "1db2c801b157a515688818b10d8af5a385c1a05205fbd0f97ff4801ef44ddb99"
+      },
+      "sizes": {
+        "16": {
+          "regular": "c53427c17d4b75d64b2f966c039cec0fce1f34e78b8e2d3a6cb027028d1ac06b",
+          "filled": "f455e1b21c72c50ab14765af0447226cc64420873135c10014046cb936002d91"
+        },
+        "32": {
+          "regular": "54505642fa108185c62cbb85c1189045c0dc74486b4bc00e4599d56598891e2b",
+          "filled": "a352f0e5a0b8a2d0942510e1fd59082999974a88532fa8d276d40d0a9fd5b1f6"
+        },
+        "48": {
+          "regular": "f037ae0bcc764b494986cb3251a2cf6385699dbfe6715b7fd8304e33cd39aec5",
+          "filled": "577b7a0b6e856a97b81c51f3d5def6465559716050a148636cb5265981bd8849"
+        },
+        "64": {
+          "regular": "1e013312be988cadb847007fdaade6fdaf649e1a7d0c50d91174356dc6f59b66",
+          "filled": "5e4790b130f397e0051dab28d0b208e8ab1e73de442a08e8a1ae6fe019eb0131"
         }
       }
     },
@@ -45614,6 +47020,108 @@
         "64": {
           "regular": "afa3da41eb0a8f6c2c62666f23223f658428e2e02a5fbcce2e69043bf3023c83",
           "filled": "a3fdc061a7c4b12f05e5337ee7c5020e13ffdefdc10976a0e058ae8d5e5040bf"
+        }
+      }
+    },
+    {
+      "name": "currency-tugrik",
+      "category": "Data & commerce",
+      "tags": [
+        "mnt",
+        "mongolian tugrik",
+        "togrog",
+        "mongolia",
+        "money",
+        "price"
+      ],
+      "aliases": [],
+      "componentSet": "794:137815",
+      "source": {
+        "regular": "794:137818",
+        "filled": "794:137828"
+      },
+      "keyline": {
+        "key": "Vertical",
+        "width": 16,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/currency-tugrik.svg",
+        "filled": "icons/filled/currency-tugrik.svg"
+      },
+      "sha256": {
+        "regular": "a2cb10585a08a4aa965e1ae5c4f06533a2c5a89f8a6967cc337e7216c38e559e",
+        "filled": "160f3f5f3c85f558d26a80e1c06c65a07f9c4935a51a675eae1f226f95470462"
+      },
+      "sizes": {
+        "16": {
+          "regular": "cf817849177bb6fe1d098e1dea53f98b82efa6bd89954dbfb9facc433061623a",
+          "filled": "c6e02f47562e91f113430014140a36e61a5600c35188f1f62fc7c512a856c8ba"
+        },
+        "32": {
+          "regular": "866306c1a8633306d1514472cb04bc18cb834e342ab44b5e61dc0964f55a53c3",
+          "filled": "4ea28bf3996697ea46088ac316acd3afd0df1867fa09c9a26853e8a76d880daf"
+        },
+        "48": {
+          "regular": "fbea30a21a55745423c6f3d0829b445ea1cdc035da4c2b56c41cef2316437dc5",
+          "filled": "ebdd68ea22e400c005a7170a7b6fed042a7f0b561d0715e315bd884e6f8e00c9"
+        },
+        "64": {
+          "regular": "9f05ef9000d27773e978908464bc9f6297aba4bdf4d3a0eab608fe7f1c6d7078",
+          "filled": "faa04231b82de81a1f57aef998c87155b6c3fe8fe5c9f2fbceaaab2f73cba1d4"
+        }
+      }
+    },
+    {
+      "name": "currency-tugrik-circle",
+      "category": "Data & commerce",
+      "tags": [
+        "mnt",
+        "mongolian tugrik",
+        "togrog",
+        "mongolia",
+        "money",
+        "coin"
+      ],
+      "aliases": [],
+      "componentSet": "794:137674",
+      "source": {
+        "regular": "794:137677",
+        "filled": "794:137687"
+      },
+      "keyline": {
+        "key": "Circle",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/currency-tugrik-circle.svg",
+        "filled": "icons/filled/currency-tugrik-circle.svg"
+      },
+      "sha256": {
+        "regular": "c2d5b78f9e0c5d294f4d314fd6d51dd7e227789b056060b94a47a31ab393f2d3",
+        "filled": "3314585b8722e04c259c28f01b7e51d7ab0fd681d37d89aabfa988a3ba19b08b"
+      },
+      "sizes": {
+        "16": {
+          "regular": "aa76ed608a3fef7b4654b7ccb3a5c16dba0b56ad3d2d9a1644d00622c0c4d1b1",
+          "filled": "6cd4093c5b9427a745a825c7719a665cf88c118b1bfff833f3fbe5ce5f619317"
+        },
+        "32": {
+          "regular": "c10d8b66302f295585f33798f248a0550be51402771fbb1cd1d089e31cb51728",
+          "filled": "7794d8697a9a90d7a7fbf14d453f67fc3eee6448c13ebc3b594ccb334e99c75a"
+        },
+        "48": {
+          "regular": "6eedee44b38ef4d91eddf89921b9ed658b9bd6b01d63594242e2c2a50a959d77",
+          "filled": "e401a86aefab45b8e9e975cd7cc56157dc37c9b9a25aae29376f0ae6c78df60e"
+        },
+        "64": {
+          "regular": "e706103dae7a76d2df01a36c09014432516fab4e5140ad79876ce33ea8db4718",
+          "filled": "6091a8d1e66c6b2b670c9af349398d4172caf88b4d7263e54087d78c805fc61b"
         }
       }
     },
@@ -51785,6 +53293,57 @@
         "64": {
           "regular": "94385afef4ac8c313d3d29b913bd37be01681d910318c55a138159026c9706ce",
           "filled": "8be7efc6a04c1b2ecf0a2f837003f6b596da47f09837ac213693075ba80d2bbd"
+        }
+      }
+    },
+    {
+      "name": "emirati-dirham-circle",
+      "category": "Data & commerce",
+      "tags": [
+        "aed",
+        "united arab emirates",
+        "uae",
+        "money",
+        "currency",
+        "coin"
+      ],
+      "aliases": [],
+      "componentSet": "794:137946",
+      "source": {
+        "regular": "794:137949",
+        "filled": "794:137959"
+      },
+      "keyline": {
+        "key": "Circle",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/emirati-dirham-circle.svg",
+        "filled": "icons/filled/emirati-dirham-circle.svg"
+      },
+      "sha256": {
+        "regular": "cd5bdec2b9d376d786fb0f41db7d2aa07d5b680f48d65334af15e02865bcec4b",
+        "filled": "c6d024436c1038c2303177524ff663e755b0059a7b66d89b70fd776def7dc8ac"
+      },
+      "sizes": {
+        "16": {
+          "regular": "181540e55b436993cadbd0520cd0691af5d7ee4983da0973d1aae01de7bd2ec6",
+          "filled": "a62e878dc57e6a2437f3e0700f85240047209b8ecc18fbd389931d5be96dc617"
+        },
+        "32": {
+          "regular": "e36b76d496957b190fc031537e6e76ae6b31dd98f6e73ad5fe9f4a73467e4707",
+          "filled": "8a5e7373bb88450fe103380ba271998f8dc49e6fdecbf925447e95c8615e8060"
+        },
+        "48": {
+          "regular": "84a266c97ddd01fbebf1f83e3b3f144326973e5704dcd64e05ec948d104b5b68",
+          "filled": "4ce12f3491f9816bf9d40bf4ddbee9030e06fbea6f6d05bee938a5995b4f840d"
+        },
+        "64": {
+          "regular": "12ad4d8ffb448d11a81611dde943f0cafabc8510ac5633cfad7a8494c3869b7e",
+          "filled": "fa1959b54194e9f869fe9cd0b5132afbf5e937d2f5af7c798cac76d879e6c900"
         }
       }
     },
@@ -101924,6 +103483,56 @@
       }
     },
     {
+      "name": "nepali-rupee-circle",
+      "category": "Data & commerce",
+      "tags": [
+        "npr",
+        "nepal",
+        "money",
+        "currency",
+        "coin"
+      ],
+      "aliases": [],
+      "componentSet": "794:138097",
+      "source": {
+        "regular": "794:138100",
+        "filled": "794:138110"
+      },
+      "keyline": {
+        "key": "Circle",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/nepali-rupee-circle.svg",
+        "filled": "icons/filled/nepali-rupee-circle.svg"
+      },
+      "sha256": {
+        "regular": "827f7726b835f1eb277e5d0d42ceabc230d1ebec5e9dff292105bac596ea2887",
+        "filled": "7e8f0a4e01997ca1c2865a1928f9dedef0693f2f54f50d3132d799956511ac54"
+      },
+      "sizes": {
+        "16": {
+          "regular": "6be2a804280f5f60bd89f248eb4bc3963f3e5fb897af805dd1c4527f5234b821",
+          "filled": "86eca6e9d06ecf7d50f511d62027c3f144eedf49b7c001d3ddd02133b2be34a7"
+        },
+        "32": {
+          "regular": "76312d5f381ae899d40402524de49b60560820581f457d30d9ac97fe7b9ac0a8",
+          "filled": "cd3ce5ccb0f82851910258e3e82563a920c4a7812853c85c8d98cf5d216a4fcb"
+        },
+        "48": {
+          "regular": "a3e84e8441d36ab11c3cb4af76e335541cec51ef0413ba2ce0bd06c89fbc2a4a",
+          "filled": "1e962e7b18b6d81c0b2b0e73694b89af4003d26b541062c9e989019e9403dbb4"
+        },
+        "64": {
+          "regular": "1d15dd52dc1dfd0e17b2635fd372ed2b0d05e84e9a116e0a465b5f4ef1028341",
+          "filled": "b87a4bf61a7809a996bf01e645fae63a789e273b901df618c6fa2757646802cd"
+        }
+      }
+    },
+    {
       "name": "net-volleyball",
       "category": "Sports & fitness",
       "tags": [
@@ -104655,6 +106264,106 @@
         "64": {
           "regular": "d5f3a9b21053e67e1c46553cad3231609cb26c4f5a031790bbfe87b52fbdeb19",
           "filled": "8db535225f63dc728c876f48900793c3b86966d9c8b078249eeb2360c0e79b3a"
+        }
+      }
+    },
+    {
+      "name": "omani-rial",
+      "category": "Data & commerce",
+      "tags": [
+        "omr",
+        "oman",
+        "money",
+        "currency",
+        "price"
+      ],
+      "aliases": [],
+      "componentSet": "794:138379",
+      "source": {
+        "regular": "794:138382",
+        "filled": "794:138392"
+      },
+      "keyline": {
+        "key": "Horizontal",
+        "width": 20,
+        "height": 16,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/omani-rial.svg",
+        "filled": "icons/filled/omani-rial.svg"
+      },
+      "sha256": {
+        "regular": "d96ab598d62a46bfed8bef427a174c8a893531788155ee720802ce33f15e3a46",
+        "filled": "2128d6bd35cc075c67bc2dd516d5aa86102eb8b78e9cc756a0e157ea60edd4b9"
+      },
+      "sizes": {
+        "16": {
+          "regular": "7c3890ad9bb7d7b69c0fdf95bb7655f9bd88b67107c06f08f7b0f7c11098782f",
+          "filled": "5ae55189e6061069297c8fc19aba9908e267a67fee0101750130791629762890"
+        },
+        "32": {
+          "regular": "53beae22a626443a8e79e7939d3a29e9ed05b50a90fe128f553b95e5777c724b",
+          "filled": "4714c9f21ce88445fbb1a539a02ab5c352452562e2d34309d385c3f820a08af1"
+        },
+        "48": {
+          "regular": "91e6563311776655d9c20c41bc8c5b8f60b1e09b3a6f76aed318944f44646eca",
+          "filled": "c579435edd4e193e73f49195e686edbff1b003eaa670d2cc36fc0618716a7076"
+        },
+        "64": {
+          "regular": "a9e6be2eddb5f12b252ab4ed44a863e5c27af9cb93141d3a7ed034306a3eee2c",
+          "filled": "fada301803be9ae59f0a886eca245037f2a6a3c9849d34a1925ae9155c43b177"
+        }
+      }
+    },
+    {
+      "name": "omani-rial-circle",
+      "category": "Data & commerce",
+      "tags": [
+        "omr",
+        "oman",
+        "money",
+        "currency",
+        "coin"
+      ],
+      "aliases": [],
+      "componentSet": "794:138238",
+      "source": {
+        "regular": "794:138241",
+        "filled": "794:138251"
+      },
+      "keyline": {
+        "key": "Circle",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/omani-rial-circle.svg",
+        "filled": "icons/filled/omani-rial-circle.svg"
+      },
+      "sha256": {
+        "regular": "d7d2b061f217e132c5f6d78682a490f66fc35db4b928606e1a8c9fe87c97fdf8",
+        "filled": "90d1fc50b6a03c72057a32a946e13954dc4e7d6743e71d6a13f9bbf486b266ed"
+      },
+      "sizes": {
+        "16": {
+          "regular": "8b616bde9056e611daa1968151c354fb710c75a5c3457e69fabc38dad7067e08",
+          "filled": "216ffedc400a63a3bb02593fd8328a0b7edfe1efaa2e02714e49e49b301dda3e"
+        },
+        "32": {
+          "regular": "96c36bf2671af101bead0a108e08b25007158203a3803ef483bbacb6a830e7e0",
+          "filled": "a7b436ad84f97c093b3f7306acd54cd0d467dc2d43b6a8565a4ea18ca8e1ce33"
+        },
+        "48": {
+          "regular": "2dd378dcd6ad3180e8ba07c5c74513a2be56c35d4922f9d22b610431d801178b",
+          "filled": "1ea71c246f13f4b59f890ae398d2c951d67148a871c5c42a6c082bfb137bdc33"
+        },
+        "64": {
+          "regular": "62cf6323e6b169f1f50de352315a4d6150033a0e8da88bdab6d26fb0b00aa105",
+          "filled": "0d73797b33c66b1772eb2e93497120ef5c87ec28ce92b74526ceede81718d965"
         }
       }
     },
@@ -117786,6 +119495,56 @@
         "64": {
           "regular": "fbdd2b9ad4179a794bc301508942e36d2721201baaf9d1d4ac717ad5af252274",
           "filled": "f6fa25ec5a12b7dbd963c87da13d7e6e8958e84b1757632a375da2e465b94cde"
+        }
+      }
+    },
+    {
+      "name": "saudi-riyal-circle",
+      "category": "Data & commerce",
+      "tags": [
+        "sar",
+        "saudi arabia",
+        "money",
+        "currency",
+        "coin"
+      ],
+      "aliases": [],
+      "componentSet": "794:138510",
+      "source": {
+        "regular": "794:138513",
+        "filled": "794:138523"
+      },
+      "keyline": {
+        "key": "Circle",
+        "width": 20,
+        "height": 20,
+        "stroke": 1.25,
+        "margin": 2
+      },
+      "files": {
+        "regular": "icons/regular/saudi-riyal-circle.svg",
+        "filled": "icons/filled/saudi-riyal-circle.svg"
+      },
+      "sha256": {
+        "regular": "8f2d1b8b72a0923b21244b3e313cf55e4a9db5cb98f27d54a0363b1e80c79b24",
+        "filled": "9bf869fd5c340e729a51e3dcd352cbfdbb3589da01dc277c48beda8dc9a00b9d"
+      },
+      "sizes": {
+        "16": {
+          "regular": "983153b98015a7cab80b0a5fb11491b43ea03fa4913ee23f6e0783664338ee1f",
+          "filled": "5d060112954a571dc08bbb1a11dd95003c59a394707fccdf9e565616882f5cd3"
+        },
+        "32": {
+          "regular": "155271c2e0a9692b2f9572eb807a8264443e2724bcd01369a485ab9bd2b83459",
+          "filled": "5fffa373ec0469d9c950213205b227ad5cdb2085c246ac607756ade4f5b828ab"
+        },
+        "48": {
+          "regular": "3eacd855a827820e46315796387e448501e452ddeeac86300289478c520c5f57",
+          "filled": "4a9a7f2193dad1064c547210c14df151f24f94fa8e09923c06daa2ac0ce948eb"
+        },
+        "64": {
+          "regular": "83504d6d37a22a86f255c3cd5360ab3d900fa5258c0530d9bd29ebb484ee2f6c",
+          "filled": "f8f624e3a371584c0721cbe521042080fea73e356087f364c35057065e503dc1"
         }
       }
     },
