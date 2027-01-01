@@ -1,6 +1,6 @@
 # Fos Icons for Compose
 
-Native vector icons for Jetpack Compose and Compose Multiplatform, with the <!-- fact:icons -->2,876<!-- /fact -->
+Native vector icons for Jetpack Compose and Compose Multiplatform, with the <!-- fact:icons -->2,911<!-- /fact -->
 canonical icons in Regular and Filled under the MIT license. The library targets
 Android (API 24+), JVM desktop, and iOS (devices and Apple silicon simulators). It loads the 24-unit vector artwork on
 demand from Compose Multiplatform resources and inherits Material 3's content color.

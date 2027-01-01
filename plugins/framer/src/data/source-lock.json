@@ -1,7 +1,7 @@
 {
   "repository": "https://github.com/fos-icons/fos-icons",
-  "revision": "ed1ac3fe1fc097fc2114cc5ebed72830be0a2dbe",
-  "manifestSha256": "fb1b75eeccc32f37d2f36dc017324f4e6f0063ebf7282fdae8e9a0e04ef79bfb",
-  "snapshotSha256": "c38273994fea01136724149e657313f353a25d1bc83474b1604864058f4dd8e6",
-  "count": 2876
+  "revision": "bea2dea65b174afd0ec6d221fcbdb895b8b6d96b",
+  "manifestSha256": "735e9d5339f9c5bfa8b31abb3d2b7aa5fd7cd16c02d1a13bd187dec23cabf5ca",
+  "snapshotSha256": "ff35b12a5f5727d7b56e312da4655fd3ec2eaab571876a445a34d2854002ad2b",
+  "count": 2911
 }
