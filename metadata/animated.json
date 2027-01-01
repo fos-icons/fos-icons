@@ -3491,7 +3491,7 @@
     },
     "calendar-month-1": {
       "split": true,
-      "roll": { "digits": [[4, 5]], "window": [6.8, 7.7, 10.4, 7.3] },
+      "roll": { "digits": [[5, 4]], "window": [6.8, 7.7, 10.4, 7.3] },
       "motions": [
         { "type": "keyframes", "parts": [3], "origin": [12, 17.941], "dur": 2.2, "frames": { "18%": "transform:none", "36%,45%": "transform:translateY(1.65px) scaleX(.965)", "65%,100%": "transform:none" } }
       ]
@@ -3505,14 +3505,14 @@
     },
     "calendar-month-28": {
       "split": true,
-      "roll": { "digits": [[6], [4, 5]], "window": [6.8, 7.7, 10.4, 7.3] },
+      "roll": { "digits": [[5], [4]], "window": [6.8, 7.7, 10.4, 7.3] },
       "motions": [
         { "type": "keyframes", "parts": [3], "origin": [12, 17.941], "dur": 2.2, "frames": { "18%": "transform:none", "36%,52%": "transform:translateY(1.65px) scaleX(.965)", "72%,100%": "transform:none" } }
       ]
     },
     "calendar-month-29": {
       "split": true,
-      "roll": { "digits": [[6], [4, 5]], "window": [6.8, 7.7, 10.4, 7.3] },
+      "roll": { "digits": [[5], [4]], "window": [6.8, 7.7, 10.4, 7.3] },
       "motions": [
         { "type": "keyframes", "parts": [3], "origin": [12, 17.941], "dur": 2.2, "frames": { "18%": "transform:none", "36%,52%": "transform:translateY(1.65px) scaleX(.965)", "72%,100%": "transform:none" } }
       ]
@@ -3526,7 +3526,7 @@
     },
     "calendar-month-31": {
       "split": true,
-      "roll": { "digits": [[6], [4, 5]], "window": [6.8, 7.7, 10.4, 7.3] },
+      "roll": { "digits": [[6], [5, 4]], "window": [6.8, 7.7, 10.4, 7.3] },
       "motions": [
         { "type": "keyframes", "parts": [3], "origin": [12, 17.941], "dur": 2.2, "frames": { "18%": "transform:none", "36%,52%": "transform:translateY(1.65px) scaleX(.965)", "72%,100%": "transform:none" } }
       ]
@@ -4167,7 +4167,7 @@
     },
     "file": { "split": true, "fileMotion": "fold" },
     "file-add": { "split": true, "fileMotion": "add" },
-    "file-ai": { "split": true, "fileMotion": "label", "letterBadge": { "background": 2, "letters": [[3, 5], [4]] } },
+    "file-ai": { "split": true, "fileMotion": "label", "letterBadge": { "background": 2, "letters": [[4, 5], [3]] } },
     "file-attachment": { "split": true, "fileMotion": "attach" },
     "file-bookmark": { "split": true, "fileMotion": "bookmark" },
     "file-cancel": { "split": true, "fileMotion": "cancel" },
@@ -4175,45 +4175,45 @@
     "file-check": { "split": true, "fileMotion": "check" },
     "file-code": { "split": true, "fileMotion": "code" },
     "file-css": { "split": true, "fileMotion": "label", "letterBadge": { "background": 2, "letters": [[3], [4], [5]] } },
-    "file-csv": { "split": true, "fileMotion": "label", "letterBadge": { "background": 2, "letters": [[3], [4], [5]] } },
-    "file-doc": { "split": true, "fileMotion": "label", "letterBadge": { "background": 2, "letters": [[5, 7], [4, 6], [3]] } },
+    "file-csv": { "split": true, "fileMotion": "label", "letterBadge": { "background": 2, "letters": [[4], [5], [3]] } },
+    "file-doc": { "split": true, "fileMotion": "label", "letterBadge": { "background": 2, "letters": [[3, 6], [4, 7], [5]] } },
     "file-download": { "split": true, "fileMotion": "download" },
-    "file-eps": { "split": true, "fileMotion": "label", "letterBadge": { "background": 2, "letters": [[4], [5, 6], [3]] } },
+    "file-eps": { "split": true, "fileMotion": "label", "letterBadge": { "background": 2, "letters": [[3], [4, 6], [5]] } },
     "file-export": { "split": true, "fileMotion": "export" },
-    "file-fig": { "split": true, "fileMotion": "label", "letterBadge": { "background": 2, "letters": [[4], [5], [3]] } },
+    "file-fig": { "split": true, "fileMotion": "label", "letterBadge": { "background": 2, "letters": [[3], [4], [5]] } },
     "file-gif": { "split": true, "fileMotion": "label", "letterBadge": { "background": 2, "letters": [[3], [4], [5]] } },
     "file-heart": { "split": true, "fileMotion": "heart" },
     "file-html": { "split": true, "fileMotion": "label", "letterBadge": { "background": 2, "letters": [[3], [4], [5], [6]] } },
-    "file-jpg": { "split": true, "fileMotion": "label", "letterBadge": { "background": 2, "letters": [[4], [5, 6], [3]] } },
-    "file-js": { "split": true, "fileMotion": "label", "letterBadge": { "background": 2, "letters": [[4], [3]] } },
-    "file-json": { "split": true, "fileMotion": "label", "letterBadge": { "background": 2, "letters": [[5], [3], [4, 7], [6]] } },
+    "file-jpg": { "split": true, "fileMotion": "label", "letterBadge": { "background": 2, "letters": [[3], [4, 6], [5]] } },
+    "file-js": { "split": true, "fileMotion": "label", "letterBadge": { "background": 2, "letters": [[3], [4]] } },
+    "file-json": { "split": true, "fileMotion": "label", "letterBadge": { "background": 2, "letters": [[3], [4], [5, 7], [6]] } },
     "file-lock": { "split": true, "fileMotion": "lock" },
     "file-md": { "split": true, "fileMotion": "label", "letterBadge": { "background": 2, "letters": [[3], [4, 5]] } },
     "file-minus": { "split": true, "fileMotion": "minus" },
-    "file-mov": { "split": true, "fileMotion": "label", "letterBadge": { "background": 2, "letters": [[4], [3, 6], [5]] } },
-    "file-mp3": { "split": true, "fileMotion": "label", "letterBadge": { "background": 2, "letters": [[4], [5, 6], [3]] } },
-    "file-mp4": { "split": true, "fileMotion": "label", "letterBadge": { "background": 2, "letters": [[3], [4, 7], [5, 6]] } },
-    "file-pdf": { "split": true, "fileMotion": "label", "letterBadge": { "background": 2, "letters": [[3, 7], [4, 6], [5]] } },
+    "file-mov": { "split": true, "fileMotion": "label", "letterBadge": { "background": 2, "letters": [[4], [5, 6], [3]] } },
+    "file-mp3": { "split": true, "fileMotion": "label", "letterBadge": { "background": 2, "letters": [[3], [4, 6], [5]] } },
+    "file-mp4": { "split": true, "fileMotion": "label", "letterBadge": { "background": 2, "letters": [[3], [4, 6], [5, 7]] } },
+    "file-pdf": { "split": true, "fileMotion": "label", "letterBadge": { "background": 2, "letters": [[3, 6], [4, 7], [5]] } },
     "file-plus-corner": { "modifierMotion": true },
     "cloud-check": { "modifierMotion": true },
-    "file-png": { "split": true, "fileMotion": "label", "letterBadge": { "background": 2, "letters": [[4, 6], [5], [3]] } },
+    "file-png": { "split": true, "fileMotion": "label", "letterBadge": { "background": 2, "letters": [[3, 6], [4], [5]] } },
     "file-ppt": { "split": true, "fileMotion": "label", "letterBadge": { "background": 2, "letters": [[3, 6], [4, 7], [5]] } },
-    "file-psd": { "split": true, "fileMotion": "label", "letterBadge": { "background": 2, "letters": [[4, 7], [3], [5, 6]] } },
+    "file-psd": { "split": true, "fileMotion": "label", "letterBadge": { "background": 2, "letters": [[3, 6], [4], [5, 7]] } },
     "file-question": { "split": true, "fileMotion": "question" },
     "file-remove": { "split": true, "fileMotion": "remove" },
     "file-ruler": { "split": true, "fileMotion": "ruler" },
     "file-search": { "split": true, "fileMotion": "search" },
     "file-settings": { "split": true, "fileMotion": "settings" },
     "file-shield": { "split": true, "fileMotion": "shield" },
-    "file-sms": { "split": true, "fileMotion": "label", "letterBadge": { "background": 2, "letters": [[3], [5], [4]] } },
+    "file-sms": { "split": true, "fileMotion": "label", "letterBadge": { "background": 2, "letters": [[3], [4], [5]] } },
     "file-sparkles": { "split": true, "fileMotion": "sparkles" },
-    "file-sql": { "split": true, "fileMotion": "label", "letterBadge": { "background": 2, "letters": [[4], [3, 6], [5]] } },
-    "file-svg": { "split": true, "fileMotion": "label", "letterBadge": { "background": 2, "letters": [[3], [5], [4]] } },
+    "file-sql": { "split": true, "fileMotion": "label", "letterBadge": { "background": 2, "letters": [[3], [4, 6], [5]] } },
+    "file-svg": { "split": true, "fileMotion": "label", "letterBadge": { "background": 2, "letters": [[4], [3], [5]] } },
     "file-text": { "split": true, "fileMotion": "text" },
-    "file-ts": { "split": true, "fileMotion": "label", "letterBadge": { "background": 2, "letters": [[4], [3]] } },
+    "file-ts": { "split": true, "fileMotion": "label", "letterBadge": { "background": 2, "letters": [[3], [4]] } },
     "file-txt": { "split": true, "fileMotion": "label", "letterBadge": { "background": 2, "letters": [[3], [4], [5]] } },
-    "file-wav": { "split": true, "fileMotion": "label", "letterBadge": { "background": 2, "letters": [[3], [4, 6], [5]] } },
-    "file-xls": { "split": true, "fileMotion": "label", "letterBadge": { "background": 2, "letters": [[4], [5], [3]] } },
+    "file-wav": { "split": true, "fileMotion": "label", "letterBadge": { "background": 2, "letters": [[4], [5, 6], [3]] } },
+    "file-xls": { "split": true, "fileMotion": "label", "letterBadge": { "background": 2, "letters": [[3], [4], [5]] } },
     "file-xml": { "split": true, "fileMotion": "label", "letterBadge": { "background": 2, "letters": [[3], [4], [5]] } },
     "file-zip": { "split": true, "fileMotion": "label", "letterBadge": { "background": 2, "letters": [[3], [4], [5, 6]] } },
     "filter-lines": {
@@ -10055,14 +10055,14 @@
       "motions": [
         {"type":"keyframes","parts":[0,1],"dur":2,"frames":{"0%,8%,63%,100%":"transform:none","28%,42%":"transform:translate(0px,0.95px)"}},
         {"type":"keyframes","parts":[2],"dur":2,"frames":{"0%,8%,63%,100%":"transform:none","28%,42%":"transform:translate(0px,0.85px)"},"delay":0},
-        {"type":"keyframes","parts":[3,4],"dur":2,"frames":{"0%,8%,63%,100%":"transform:none","28%,42%":"transform:translate(0px,0.85px)"},"delay":0.12}
+        {"type":"keyframes","parts":[3],"dur":2,"frames":{"0%,8%,63%,100%":"transform:none","28%,42%":"transform:translate(0px,0.85px)"},"delay":0.12}
       ]
     },
     "sort-0-9-up": {
       "split": true,
       "motions": [
         {"type":"keyframes","parts":[0,1],"dur":2,"frames":{"0%,8%,63%,100%":"transform:none","28%,42%":"transform:translate(0px,-0.95px)"}},
-        {"type":"keyframes","parts":[3,4],"dur":2,"frames":{"0%,8%,63%,100%":"transform:none","28%,42%":"transform:translate(0px,-0.85px)"},"delay":0},
+        {"type":"keyframes","parts":[3],"dur":2,"frames":{"0%,8%,63%,100%":"transform:none","28%,42%":"transform:translate(0px,-0.85px)"},"delay":0},
         {"type":"keyframes","parts":[2],"dur":2,"frames":{"0%,8%,63%,100%":"transform:none","28%,42%":"transform:translate(0px,-0.85px)"},"delay":0.12}
       ]
     },
@@ -10070,16 +10070,16 @@
       "split": true,
       "motions": [
         {"type":"keyframes","parts":[0,1],"dur":2,"frames":{"0%,8%,63%,100%":"transform:none","28%,42%":"transform:translate(0px,0.95px)"}},
-        {"type":"keyframes","parts":[2,3],"dur":2,"frames":{"0%,8%,63%,100%":"transform:none","28%,42%":"transform:translate(0px,0.85px)"},"delay":0},
-        {"type":"keyframes","parts":[4],"dur":2,"frames":{"0%,8%,63%,100%":"transform:none","28%,42%":"transform:translate(0px,0.85px)"},"delay":0.12}
+        {"type":"keyframes","parts":[2],"dur":2,"frames":{"0%,8%,63%,100%":"transform:none","28%,42%":"transform:translate(0px,0.85px)"},"delay":0},
+        {"type":"keyframes","parts":[3],"dur":2,"frames":{"0%,8%,63%,100%":"transform:none","28%,42%":"transform:translate(0px,0.85px)"},"delay":0.12}
       ]
     },
     "sort-9-0-up": {
       "split": true,
       "motions": [
         {"type":"keyframes","parts":[0,1],"dur":2,"frames":{"0%,8%,63%,100%":"transform:none","28%,42%":"transform:translate(0px,-0.95px)"}},
-        {"type":"keyframes","parts":[4],"dur":2,"frames":{"0%,8%,63%,100%":"transform:none","28%,42%":"transform:translate(0px,-0.85px)"},"delay":0},
-        {"type":"keyframes","parts":[2,3],"dur":2,"frames":{"0%,8%,63%,100%":"transform:none","28%,42%":"transform:translate(0px,-0.85px)"},"delay":0.12}
+        {"type":"keyframes","parts":[3],"dur":2,"frames":{"0%,8%,63%,100%":"transform:none","28%,42%":"transform:translate(0px,-0.85px)"},"delay":0},
+        {"type":"keyframes","parts":[2],"dur":2,"frames":{"0%,8%,63%,100%":"transform:none","28%,42%":"transform:translate(0px,-0.85px)"},"delay":0.12}
       ]
     },
     "sort-a-z-down": {

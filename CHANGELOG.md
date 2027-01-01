@@ -13,6 +13,14 @@ Changes are recorded under Unreleased until a package release is published and t
 - **Letters, Greek letters and numbers** are redrawn with the letter shapes of Fos
   Sans, so every character in the set matches: A to Z, 24 Greek letters and 1 to 20,
   170 icons in all sizes, with their animations. Names are unchanged.
+- **Every other icon that carries a letter or a number** now uses the same Fos shapes:
+  149 icons, among them the calendar days, file types, text formatting, sorting,
+  network, skip, letter-pair and parking icons. All sizes and animations are updated;
+  names are unchanged.
+
+### Fixed
+
+- The letters of the **letters-…-off** icons keep their open counters while animated.
 
 ## 1.2.0 (2027-01-01)
 

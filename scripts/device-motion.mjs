@@ -16,7 +16,7 @@ const blinkTwice = (parts, first, second, min = .12) => {
     [`${b}%,${b + 4}%,${e}%,${e + 4}%`]: `opacity:${min}`,
   });
 };
-const chase = (parts, step = 9) => parts.map((part, i) => dim([part], 8 + i * step, 17 + i * step, 32 + i * step));
+const chase = (parts, step = 9) => parts.map((part, i) => dim([part].flat(), 8 + i * step, 17 + i * step, 32 + i * step));
 const move = (parts, transform, origin) => frames(parts, {
   '0%,9%,56%,100%': 'transform:none', '26%,33%': `transform:${transform}`,
 }, { origin });
@@ -110,7 +110,7 @@ export const deviceMotion = {
   'headset-mic': [dim([4])],
   image: [trace([2], { span: .65 }), dim([1], 8, 18, 49)],
   keyboard: chase([1, 6, 4, 8], 9),
-  'lightbulb-ai': chase([3, 4, 5], 7),
+  'lightbulb-ai': chase([3, 4, [5, 6, 7]], 7),
   'lightbulb-bolt': [blinkTwice([3], [8, 16, 32], [36, 44, 58])],
   'lightbulb-classic-sparkle': [press(3, [12, 9.35], .6)],
   'lightbulb-filament': [dim([3, 4], 8, 18, 40)],

@@ -243,7 +243,7 @@ export const workspaceMotion = {
   'letter-spacing': splitPlane(3, 4, -1.2, 0),
   library: write([3, 4], { span: .76 }),
   'line-height': splitPlane(0, 2, 0, -1.15),
-  'list-ordered': write([3, 0, 4, 1, 5, 2], { span: .87, retract: .89 }),
+  'list-ordered': write([3, 4, 0, 5, 1, 6, 2], { span: .87, retract: .89 }),
   magnet: write([1, 2], { span: .69, retract: .95 }),
   'magnet-zap': [sequence([1, 2], { span: .46 }), { ...sequence([3], { span: .46, retract: .94 }), delay: .54 }],
   marker: write([0, 2], { span: .71, reverse: [0, 2] }),
@@ -296,10 +296,10 @@ export const workspaceMotion = {
   spray: write([2, 3, 4, 5], { span: .75, retract: .92 }),
   stamp: [move([0, 1], 0, 1.8, { at: '24%,32%' }), { ...sequence([2], { span: .45 }), delay: .36 }],
   stand: write([4, 2, 3], { span: .8, reverse: [2] }),
-  strikethrough: type([2, 3]),
-  'strikethrough-square': type([2]),
-  subscript: [move([4], 0, -2.8, { at: '14%,23%' })],
-  superscript: [move([4], 0, 2.8, { at: '14%,23%' })],
+  strikethrough: type([0, 1]),
+  'strikethrough-square': type([1]),
+  subscript: [move([2], 0, -2.8, { at: '14%,23%' })],
+  superscript: [move([2], 0, 2.8, { at: '14%,23%' })],
   swatchbook: [turn([0], -5, [12, 14]), turn([1], 7, [14, 17]), sequence([3, 4], { span: .71 })],
   telescope: [frames([4, 5], {
     '0%,12%,92%,100%': 'transform:rotate(0deg)',
@@ -319,11 +319,11 @@ export const workspaceMotion = {
   type: type([1, 0]),
   'type-square': type([1, 2]),
   'type-strikethrough': type([2]),
-  underline: type([1]),
+  underline: type([0]),
   'underline-pen': [sequence([3], { span: .78, retract: .87 }), move([0, 1, 2], 1.1, 0)],
-  'underline-square': type([2]),
+  'underline-square': type([1]),
   'unfold-vertical': splitPlane(0, 1, 0, 1.65),
-  variable: type([2, 3, 5, 4]),
+  variable: type([2, 3]),
 };
 
 function cutCorners(parts) {
