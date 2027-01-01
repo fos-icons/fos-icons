@@ -51,6 +51,11 @@ a 1.25 px default stroke for line styles at 24 px.
 - Use symmetry when it supports the symbol; don't force mechanical symmetry
   onto forms that should look natural.
 - Keep related geometry consistent across Regular and Filled interpretations.
+- **Characters.** Letters, Greek letters and numbers follow the shapes of Fos
+  Sans, drawn as centre lines at the icon stroke so they match the other icons.
+  Take a character from its existing icon when a new icon needs one, scaled to
+  fit, instead of drawing another form. Capital I keeps its two bars so it is
+  never read as a small l.
 
 ## Style variants
 
@@ -110,6 +115,10 @@ shade. Run `scripts/shaded/check.mjs` on the output.
     bow tie's knot or a camera aperture, keep the Regular corner.
   - If the crossing point would leave the live area, keep the Regular corner.
     Shorten an overshoot that would leave the live area instead of bending it.
+  - Letters, Greek letters and numbers cross only at their real corners, such
+    as the top of A or the turns of M: a turn of over 45° within 1.75 units,
+    with at least 25° at the corner itself. Their sides run less far past it:
+    1.4 on a plain character, 1.0 in a circle or square and 0.35 on a number.
   - If an overshoot would touch or come within 0.6 of another part of the
     drawing, keep the Regular corner. For example, the serif of an "i" runs
     up into its dot.
