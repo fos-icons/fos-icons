@@ -13,7 +13,7 @@ plugins {
 }
 
 group = "com.fosicons"
-version = "1.1.0"
+version = "1.2.0"
 
 // Desktop-only development does not require downloading the Android SDK.
 val desktopOnly = providers.gradleProperty("desktopOnly").orNull == "true"

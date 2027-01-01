@@ -4,6 +4,8 @@ Changes are recorded under Unreleased until a package release is published and t
 
 ## Unreleased
 
+## 1.2.0 (2027-01-01)
+
 ### Added
 
 - **35 currency icons.** 16 new signs: afghani, baht, cedi, colón, đồng, guaraní,
@@ -14,6 +16,8 @@ Changes are recorded under Unreleased until a package release is published and t
 
 ### Changed
 
+- **command** and **simcard** Filled redrawn: the command sign is an open looped line,
+  and the SIM chip shows its four contact pads.
 - **Kotlin Compose** now builds with Kotlin 2.5 and Compose Multiplatform 1.13.
   It needs Android 7.0 (API 24) or later instead of API 21, and Kotlin 2.5 for
   iOS apps. Version 1.1.0 stays available for older projects.

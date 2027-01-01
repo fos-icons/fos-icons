@@ -4,6 +4,15 @@ Changes are recorded under Unreleased until a release is published to npm.
 
 ## Unreleased
 
+## 1.2.0
+
+- Added 35 currency icons in Regular and Filled, bringing both styles to 2,911
+  icons. The new signs are afghani, baht, cedi, colón, đồng, guaraní, hryvnia,
+  kip, rial, riel, rufiyaa, rupee (Rs), shekel, som, tugrik and the Omani rial.
+  All but the rial have a circle version, and so do `belarusian-ruble`,
+  `emirati-dirham`, `nepali-rupee` and `saudi-riyal` now.
+- Redrew the Filled `command` and `simcard` icons.
+
 ## 1.1.0
 
 - Added short names: `import { Camera } from '@fos-icons/vue'` is the Regular
