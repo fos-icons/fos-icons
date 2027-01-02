@@ -24,7 +24,7 @@ export const detailMotion = {
   'bookmark-check': [trace(1)],
   'bookmark-minus': [trace(1)],
   'camera-plus': [mark([4, 5], 18.3, 10.95)],
-  'music-note-plus': [mark([6, 7, 8, 9], 5.9, 8)],
+  'music-note-plus': [mark([3, 4], 5.3, 5.6)],
   'package-check': [trace(4)],
   'package-minus': [trace(4)],
   'package-plus': [mark([4, 5, 6, 7], 12, 14.8)],

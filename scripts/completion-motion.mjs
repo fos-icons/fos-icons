@@ -89,83 +89,78 @@ export const completionMotion = {
 
   cactus: ['The cactus traces upward from the ground and branches.', [ink([0], .74)]],
   cat: ['Both eyes blink together while the face stays still.', [
-    blink([1, 2]),
+    blink([2, 3]),
   ]],
   crab: ['The claws flex at the end of their arms.', [
-    turn([1], -9, [6.4, 9.4]), turn([2], 9, [17.6, 9.4], 5),
+    turn([1], -9, [5, 9.7]), turn([2], 9, [19, 9.7], 5),
   ]],
   dog: ['The ears perk up without moving the head.', [
-    turn([1], 7, [7.4, 5.6]), turn([2], -7, [16.6, 5.6]),
+    turn([2, 4], 4, [7.3, 5.5]), turn([3, 5], -4, [16.7, 5.5]),
   ]],
-  dolphin: ['The dolphin crests upward and glides forward.', [swim([0, 1, 2, 3], .75, -1.05)]],
-  elephant: ['The ear fans gently at its base.', [gesture([1], 'scaleX(.78)', [12.8, 7.3])]],
+  dolphin: ['The dolphin crests upward and glides forward.', [swim([0, 1], .75, -1.05)]],
+  elephant: ['The ear fans gently at its base.', [gesture([1], 'scaleX(.78)', [12.9, 6.7])]],
   fish: ['The fish swims forward in one shallow stroke.', [swim([0, 1, 2], -.9)]],
-  flower: ['The petals open above a fixed stem and leaves.', [gesture([0, 1], 'scale(.86)', [12, 13.6]), light([2])]],
+  flower: ['The petals open above a fixed stem and leaf.', [gesture([0, 3], 'scale(.86)', [12, 14])]],
   horse: ['The horse blinks while its outline stays still.', [blink([1])]],
   ladybug: ['The antennae flex and the spots turn on in pairs.', [
-    turn([2], -9, [10.6, 5.2]), turn([3], 9, [13.4, 5.2]), ...beat([[5, 6], [7, 8]], 12),
+    turn([2], -9, [9.7, 4.6]), turn([3], 9, [14.3, 4.6]), ...beat([[6, 7], [8, 9]], 12),
   ]],
-  leaf: ['The vein draws from the stem toward the leaf tip.', [ink([1], .66)]],
-  'leaf-split': ['The veins trace outward along the leaf.', [ink([3, 2, 1], .72)]],
+  leaf: ['The vein draws from the stem toward the leaf tip.', [ink([1, 2], .66, [1, 2])]],
+  'leaf-split': ['The veins trace outward along the leaf.', [ink([2, 3, 4], .72, [2])]],
   octopus: ['The arms curl in alternating pairs while the head stays put.', [
-    turn([1], -11, [7.2, 12.4]), turn([4], 11, [16.8, 12.4]),
-    turn([2], -9, [9.6, 13.3], 10), turn([3], 9, [14.4, 13.3], 10),
+    turn([1], -11, [6.2, 13.1]), turn([2], 11, [17.8, 13.1]),
+    turn([3], -9, [9.9, 14.5], 10), turn([4], 9, [14.1, 14.5], 10),
   ]],
   'palm-tree': ['The fronds bend in one breeze at the crown, not at the ground.', [
-    turn([0, 1, 2, 3], 7, [12.4, 9]),
+    turn([0, 1, 2, 3], 7, [12.6, 8.8]),
   ]],
   paw: ['The toes and central pad press down in sequence like a paw print.', [
     ...beat([[1, 4], [2, 3], [0]], 10),
   ]],
   rabbit: ['The ears listen and perk in turn.', [
-    turn([1], -8, [8.5, 11.1]), turn([2], 8, [15.5, 11.1], 8),
+    turn([1], -8, [9.9, 9]), turn([2], 8, [14.1, 9], 8),
   ]],
   shark: ['The shark cruises forward in one shallow stroke.', [
-    swim([0, 1, 2, 3, 4, 5], .9),
+    swim([0, 1, 2, 3], .9),
   ]],
   tree: ['The crown shifts a little in the wind; the trunk stays anchored.', [
-    turn([0], 5, [12, 14.8]),
+    turn([0], 5, [12, 16]),
   ]],
   'tree-pine': ['The crown flexes from the trunk joint.', [turn([0], -4, [12, 18.1])]],
   turtle: ['The two legs take alternating steps under a still shell.', [
-    turn([2], -14, [6.8, 14.4]), turn([3], 14, [14.4, 14.4], 13),
+    turn([2], -14, [5.2, 15.2]), turn([3], 14, [14.2, 15.2], 13),
   ]],
   whale: ['The blowhole spout rises and fans out, leaving the whale still.', [
-    gesture([1, 2, 3], 'scale(.7)', [9.8, 6.5]),
+    gesture([1, 2], 'scale(.7)', [9.3, 5.2]),
   ]],
   'zen-stones': ['The top of the stack settles onto the lowest stone.', [
     gesture([1, 2], 'translateY(.6px)'),
   ]],
 
-  banjo: ['The strings resonate from the bridge toward the neck.', [ink([5, 1], .65)]],
-  clarinet: ['The keys are pressed down the instrument in order.', beat([1, 2, 3], 10)],
-  flute: ['The tone holes are covered in sequence.', beat([1, 2, 3, 4], 9)],
+  banjo: ['The drum head resonates while the neck stays still.', [gesture([3], 'scale(.82)', [8.15, 15.85])]],
+  clarinet: ['The keys are pressed down the instrument in order.', beat([3, 4, 5], 10)],
+  flute: ['The tone holes are covered in sequence.', beat([3, 4, 5, 6], 9)],
   guitar: ['The string is plucked; the sound hole responds.', [
-    gesture([6], 'translateX(.45px)'), light([5], 23, 33, 54),
+    gesture([3], 'translateX(.45px)'), light([4], 23, 33, 54),
   ]],
   'guitar-electric': ['A strum passes the pickups while the body stays still.', [
-    gesture([7], 'translateX(.45px)'), ...beat([6, 5], 10),
+    ...beat([3, 4], 10), light([5], 30, 40, 58),
   ]],
   harp: ['The strings are plucked in an arpeggio.', beat([1, 2, 3], 11)],
   maracas: ['The two shakers snap about their own handles on alternating beats.', [
-    turn([0, 2, 4], -9, [6.9, 13.7]), turn([1, 3, 5], 9, [14.6, 15.8], 11),
+    turn([0, 2, 4], -7, [8.2, 12.8]), turn([1, 3, 5], 7, [15.8, 12.8], 11),
   ]],
   piano: ['The keys are pressed from left to right while the case stays put.', beat([1, 2, 3], 11)],
   saxophone: ['Fingers move down the keywork in sequence.', beat([2, 3, 4], 10)],
   trombone: ['The slide grip moves along the tube without shifting the bell.', [
     gesture([2, 3], 'translateX(-1.35px)'),
   ]],
-  trumpet: ['Each valve cap drops as the exposed stem slips into the body.', [
-    ...[[6, 7, 8], [9, 10, 11], [12, 13, 14]].flatMap(([stem, ...cap], i) => [
-      gesture(cap, 'translateY(1.35px)', undefined, i * 8),
-      frames([stem], {
-        [`0%,${9 + i * 8}%,${58 + i * 8}%,100%`]: 'stroke-dasharray:1 2;stroke-dashoffset:0',
-        [`${27 + i * 8}%,${34 + i * 8}%`]: 'stroke-dasharray:1 2;stroke-dashoffset:-.386',
-      }),
-    ]),
-  ]],
+  trumpet: ['Each valve presses down into the tube in turn.', [4, 5, 6].map((valve, i) => frames([valve], {
+    [`0%,${9 + i * 8}%,${58 + i * 8}%,100%`]: 'stroke-dasharray:1 2;stroke-dashoffset:0',
+    [`${27 + i * 8}%,${34 + i * 8}%`]: 'stroke-dasharray:1 2;stroke-dashoffset:.3',
+  }))],
   violin: ['The bow moves lengthwise while the violin stays still.', [
-    gesture([6, 7, 8, 9, 10, 11, 12], 'translateY(-.7px)'),
+    gesture([3, 4], 'translate(.6px,-.6px)'),
   ]],
 
   colors: ['The three color circles appear in channel order.', beat([0, 1, 2], 10)],
