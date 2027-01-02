@@ -24,5 +24,12 @@
     "motion": "15.1.0",
     "svgo": "4.1.0"
   },
-  "version": ""
+  "version": "",
+  "overrides": {
+    "svgo": {
+      "css-select": "^7.0.0",
+      "css-what": "^8.1.0",
+      "domutils": "^4.2.0"
+    }
+  }
 }
