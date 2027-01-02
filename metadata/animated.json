@@ -2719,10 +2719,7 @@
           "parts": [
             1
           ],
-          "origin": [
-            12,
-            9.23
-          ],
+          "origin": [12,8.5],
           "dur": 2.2,
           "ease": "ease-in-out",
           "frames": {
@@ -9054,7 +9051,7 @@
     "duck": {
       "split": true,
       "motions": [
-        {"type":"keyframes","parts":[0,1,2,3],"dur":2,"frames":{"0%,8%,63%,100%":"transform:none","28%,42%":"transform:rotate(-4deg)"},"origin":[12,18]}
+        {"type":"keyframes","parts":[0,1,2],"dur":2,"frames":{"0%,8%,63%,100%":"transform:none","28%,42%":"transform:rotate(-4deg)"},"origin":[12,18]}
       ]
     },
     "fire-extinguisher": {
@@ -9195,14 +9192,14 @@
     "metronome": {
       "split": true,
       "motions": [
-        {"type":"keyframes","parts":[2,3],"dur":2,"frames":{"0%,8%,63%,100%":"transform:none","28%,42%":"transform:rotate(18deg)"},"origin":[12,16]}
+        {"type":"keyframes","parts":[2,3],"dur":2,"frames":{"0%,8%,63%,100%":"transform:none","28%,42%":"transform:rotate(18deg)"},"origin":[12,16.6]}
       ]
     },
     "panda": {
       "split": true,
       "motions": [
-        {"type":"keyframes","parts":[1],"dur":2,"frames":{"0%,100%":"opacity:1","14%,24%":"opacity:.15","36%":"opacity:1"}},
-        {"type":"keyframes","parts":[2],"dur":2,"frames":{"0%,100%":"opacity:1","14%,24%":"opacity:.15","36%":"opacity:1"},"delay":0.12}
+        {"type":"keyframes","parts":[2],"dur":2,"frames":{"0%,100%":"opacity:1","14%,24%":"opacity:.15","36%":"opacity:1"}},
+        {"type":"keyframes","parts":[3],"dur":2,"frames":{"0%,100%":"opacity:1","14%,24%":"opacity:.15","36%":"opacity:1"},"delay":0.12}
       ]
     },
     "party-popper": {
@@ -9279,7 +9276,7 @@
     "shrub": {
       "split": true,
       "motions": [
-        {"type":"keyframes","parts":[0],"dur":2,"frames":{"0%,8%,63%,100%":"transform:none","28%,42%":"transform:rotate(3deg)"},"origin":[12,19]}
+        {"type":"keyframes","parts":[0,1,2],"dur":2,"frames":{"0%,8%,63%,100%":"transform:none","28%,42%":"transform:rotate(3deg)"},"origin":[12,20]}
       ]
     },
     "snail": {
@@ -9303,7 +9300,7 @@
     "squirrel": {
       "split": true,
       "motions": [
-        {"type":"keyframes","parts":[0],"dur":2,"frames":{"0%,8%,63%,100%":"transform:none","28%,42%":"transform:rotate(-6deg)"},"origin":[14,20]}
+        {"type":"keyframes","parts":[0],"dur":2,"frames":{"0%,8%,63%,100%":"transform:none","28%,42%":"transform:rotate(-6deg)"},"origin":[14,21]}
       ]
     },
     "stone": {
@@ -9407,7 +9404,7 @@
     "volcano": {
       "split": true,
       "motions": [
-        {"type":"keyframes","parts":[2],"dur":2,"frames":{"0%,8%,63%,100%":"transform:none","28%,42%":"transform:translate(0px,-0.6px)"}}
+        {"type":"keyframes","parts":[1,2,3],"dur":2,"frames":{"0%,8%,63%,100%":"transform:none","28%,42%":"transform:translate(0px,-0.6px)"}}
       ]
     },
     "worm": {
